@@ -1,0 +1,9 @@
+Rotline art batch 19: ammunition pickups
+
+Finished 32x32 PNGs: pkp_ammo_9mm_mag, pkp_ammo_9mm_box, pkp_ammo_shells. Each is centred and bottom-anchored, binary alpha, fixed Rotline palette, exactly one pale-yellow fullbright glint.
+
+Built-in image_gen was used. Exact prompts are in prompts.json; unmodified raw outputs in art-source/<id>/raw.png. Processed by magenta keying, silhouette crop, nearest-neighbour fitting within 30x30, palette quantisation without dithering, and one glint pixel.
+
+Preview columns: magazine, open ammo box, four-shell group; dark background above and light background below. Checked at final pixel density for identifiable shapes, blank packaging, no text, outline readability and distinct shells.
+
+Validation: npm run check:assets passes; 66/151 tier-one images present. Pistol reload, shotgun and the missing shared-gib reference remain pending as documented in earlier batches.
