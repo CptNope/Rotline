@@ -1,4 +1,5 @@
 [
+ "assets/textures/flats/cel_conc.png",
  "assets/textures/flats/cel_drop.png",
  "assets/textures/flats/cel_drop_light_f1.png",
  "assets/textures/flats/cel_drop_light_f2.png",
@@ -7,6 +8,7 @@
  "assets/textures/flats/flr_conc.png",
  "assets/textures/flats/flr_sidewalk.png",
  "assets/textures/flats/flr_wood.png",
+ "assets/textures/sky/sky_dusk.png",
  "assets/textures/walls/tex_z0_conc_a.png",
  "assets/textures/walls/tex_z0_conc_b.png",
  "assets/textures/walls/tex_z0_metal_corr.png",
@@ -17,5 +19,10 @@
  "assets/textures/walls/tex_z1_graffiti.png",
  "assets/textures/walls/tex_z1_shutter.png",
  "assets/textures/walls/tex_z1_storefront.png",
- "assets/textures/walls/tex_z1_wallpaper.png"
+ "assets/textures/walls/tex_z1_wallpaper.png",
+ "assets/weapons/wpn_axe_idle_f1.png",
+ "assets/weapons/wpn_axe_swing_f1.png",
+ "assets/weapons/wpn_axe_swing_f2.png",
+ "assets/weapons/wpn_axe_swing_f3.png",
+ "assets/weapons/wpn_axe_swing_f4.png"
 ]
