@@ -1,0 +1,9 @@
+Rotline art batch 18: health and armour pickups
+
+Finished 32x32 PNGs: pkp_bandage, pkp_medkit, pkp_vest. Each silhouette is centred and bottom-anchored, alpha is binary, every opaque pixel is an exact Rotline palette colour, and exactly one pixel uses the pale-yellow fullbright glint. Generated with built-in image_gen, exact prompts in prompts.json, unmodified sources in art-source/<id>/raw.png.
+
+Processing: magenta key removal, crop to silhouette, nearest-neighbour fit within 30x30, palette quantisation without dithering, one glint pixel. Preview columns: bandage, medkit, vest. Upper row dark background; lower row light background. Viewed at 6x nearest-neighbour scale for readability.
+
+Validation: npm run check:assets passes; 63/151 tier-one images present. Checked shape, medkit cross, no lettering, bottom anchor and contrast.
+
+Pending earlier work: pistol reload and shotgun image-service rejections. Shared enm_gib generation references enm_gib_ref, which is absent from both manifest.references and art-source/references; no unsupported reference was substituted in this batch.
