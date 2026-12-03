@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "sourceCommit": "fdc2a9257fef321be69a370fd9250115b9ec763e",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "enm_shambler_ref",
+      "file": "art-source/references/enm_shambler_ref.png",
+      "prompt": "character reference sheet of rotting zombie in a torn office shirt and tie, grey-green skin, glowing green eyes, arms reaching forward, neutral standing pose, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nArt bible constraints: Original character design. Gore only as chunky red pixels and cartoon detail, never realistic wounds. Zombie eyes glow green. No generated text of any kind. Reference image only; do not add labels or multiple views. Target output 1024 by 1024 pixels."
+    },
+    {
+      "id": "enm_runner_ref",
+      "file": "art-source/references/enm_runner_ref.png",
+      "prompt": "character reference sheet of emaciated zombie in a ripped tracksuit, hunched forward mid-sprint, jaw hanging open, glowing green eyes, neutral standing pose, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nArt bible constraints: Original character design. Gore only as chunky red pixels and cartoon detail, never realistic wounds. Zombie eyes glow green. No generated text of any kind. Reference image only; do not add labels or multiple views. Target output 1024 by 1024 pixels."
+    },
+    {
+      "id": "enm_crawler_ref",
+      "file": "art-source/references/enm_crawler_ref.png",
+      "prompt": "character reference sheet of legless zombie torso dragging itself forward on its arms, low to the ground, glowing green eyes, neutral standing pose, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nArt bible constraints: Original character design. Gore only as chunky red pixels and cartoon detail, never realistic wounds. Zombie eyes glow green. No generated text of any kind. Reference image only; do not add labels or multiple views. Target output 1024 by 1024 pixels."
+    }
+  ]
+}
