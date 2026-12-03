@@ -1,0 +1,52 @@
+# AGENTS.md
+
+Instructions for AI agents working in this repository. The current job is **making the art**: turning the asset list into finished, palette-locked PNGs.
+
+## Read first
+
+1. [`docs/ART_BIBLE.md`](docs/ART_BIBLE.md): the rules. Palette, sizes, lighting, pipeline.
+2. [`assets/manifest.json`](assets/manifest.json): the work list. Every asset, every generation job, its prompt, its reference image and its output paths.
+3. [`docs/PROMPTS.md`](docs/PROMPTS.md): the same prompts in reading order, if your image tool needs them pasted by hand.
+
+## The loop
+
+Work through `manifest.references` first, then `manifest.assets` in the order listed (tier 1, then 2, then 3). For each job:
+
+1. **Skip it if done.** `npm run check:assets` lists what already exists.
+2. **Generate.** Use `job.prompt`, plus `job.negative` if your tool takes a negative prompt. If `job.reference` is set, attach `art-source/references/<reference>.png` as the character or image reference. Attach `assets/palette/rotline-swatch.png` as a colour reference if your tool accepts more than one image.
+3. **Save the raw output** to `art-source/<asset id>/`, unmodified.
+4. **Process** it through the pipeline in the art bible: key out `#FF00FF`, downscale with nearest-neighbour, slice strips into frames, quantise to `assets/palette/rotline.gpl` with no dithering, and clean up.
+5. **Write each frame** to the exact path in `job.files`. The file name is how the game finds it.
+6. **Check:** `npm run check:assets`. Fix anything it reports before moving on.
+
+Jobs with `type: "recolour"` or `type: "hand"` have `instructions` instead of a prompt. Do recolours after the source asset is finished. Leave hand-drawn jobs (fonts, logo, crosshairs, editor icons, tiny FX) for a human unless you can draw pixel art directly.
+
+## Hard rules
+
+- **Never change an asset ID, file path or canvas size** to make an image fit. If something can't be done as specified, stop and open an issue.
+- **Every opaque pixel must be a palette colour** and alpha must be 0 or 255. The checker fails otherwise.
+- **No text in images.** Signs and labels stay blank; a human letters them by hand.
+- **Nothing copied.** No existing game characters, logos, insignia or brands, even if a generation drifts toward them. Regenerate instead.
+- **Keep `art-source/` raw** and `assets/` finished. Don't commit unprocessed AI output into `assets/`.
+- **Don't edit generated files** (`assets/manifest.json`, `docs/ASSETS.md`, `docs/PROMPTS.md`). Change `tools/asset-source.mjs` and run `npm run build:assets`.
+
+## Quality bar
+
+Reject and regenerate when:
+
+- frames in a strip don't match (different face, clothes, size or proportions),
+- a sprite doesn't touch the bottom edge, or a texture shows a seam when tiled 3 × 3,
+- the image has perspective where it should be flat, a vignette, or a baked spotlight,
+- a zombie has no glowing green eyes, or a raider does.
+
+## Commits
+
+One commit per finished asset or per small batch, for example `art: enm_shambler walk and idle (tier 1)`. Include the raw files in `art-source/` in the same commit.
+
+## Setup
+
+```sh
+npm install
+npm run build:assets   # only after editing tools/asset-source.mjs
+npm run check:assets   # progress + rule check; add -- --tier 1 for one tier
+```

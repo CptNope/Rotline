@@ -1,0 +1,23 @@
+{
+  "name": "rotline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Retro raycast zombie-survival FPS for the browser, with palette-locked pixel art.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jeremy Anderson",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CptNope/Rotline.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:assets": "node tools/build-assets.mjs",
+    "check:assets": "node tools/check-assets.mjs"
+  },
+  "devDependencies": {
+    "pngjs": "^7.0.0"
+  }
+}

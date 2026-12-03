@@ -1,0 +1,80 @@
+# Rotline game design
+
+A retro first-person zombie-survival shooter for the browser, in the spirit of 1993–1996 boomer shooters: fast movement, keycards, secrets and a status-bar face, set in a dead New England city.
+
+## Setting
+
+Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city with a quarantine perimeter, **the Rotline**, and then lost it. You play a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
+
+The protagonist is a weathered scavenger in their 40s: shaved head, scarred cheek, stubble and a red bandana. You only see them as the status-bar portrait and the gloved hands on the weapons.
+
+## Zones
+
+Each zone is a campaign chapter with its own texture kit (asset IDs carry the zone code).
+
+| Zone | Code | Look and mood | Core materials | Boss |
+| --- | --- | --- | --- | --- |
+| Main Street | Z1 | Sooty storefronts at dusk, overturned cars | Red brick, vinyl siding, steel shutters, asphalt | — |
+| The Overpass | Z2 | Elevated highway, wreck pileups, wind | Poured concrete, jersey barriers, cracked asphalt | — |
+| St. Agnes Hospital | Z3 | Abandoned quarantine ward, flickering lights | White tile, plastic sheeting, linoleum | — |
+| The Underline | Z4 | Flooded subway and sewers, near-dark | Subway tile, slimy brick, standing water | The Abomination |
+| The Foundry | Z5 | Dead power plant, rust and steam | Corrugated metal, riveted plate, pipes, hazard stripes | — |
+| The Rotline | Z6 | Overrun military perimeter, floodlights | Sandbags, shipping containers, chain-link, blast doors | The Warden |
+| The Bloom | Z7 | The city being eaten by living fungus | Flesh walls, fungal veins, glowing pustules | The Hive Heart |
+
+Z0 textures are shared by every zone.
+
+## Modes
+
+```mermaid
+flowchart LR
+    T[Title screen] --> C[Campaign<br/>7 hand-built zones]
+    T --> S[Scavenge<br/>seeded procedural runs]
+    C --> E[Editor-built levels<br/>scripted triggers]
+    S --> P[Generated levels<br/>from unlocked zone kits]
+```
+
+- **Campaign:** the 7 zones, built by hand in the level editor, with scripted events (ambushes, collapsing streets, lockdown alarms, radio calls).
+- **Scavenge:** procedurally generated levels from a seed, using the zone kits the player has unlocked in the campaign. Built for replay. See [LEVEL_SYSTEMS.md](LEVEL_SYSTEMS.md) and [ADR 0009](adr/0009-campaign-handbuilt-scavenge-procedural.md).
+
+## Weapons
+
+| Slot | Weapon | Role | Ammo |
+| --- | --- | --- | --- |
+| 1 | Fire axe | Silent melee; pairs with Rage serum | — |
+| 2 | Service pistol | Accurate starter | 9mm |
+| 3 | Pump shotgun | Close-range workhorse | Shells |
+| 4 | Sawn-off double barrel | Huge burst, slow reload | Shells |
+| 5 | Assault rifle | Sustained mid-range fire | Rifle rounds |
+| 6 | Nail gun | Fast, cheap, weak per hit | Nails |
+| 7 | Flamethrower | Crowd control; sets enemies burning | Fuel |
+| 8 | Pipe bombs | Thrown area damage on a fuse | Pipe bombs |
+
+## Enemies
+
+| Enemy | Threat | Counter |
+| --- | --- | --- |
+| Shambler | Slow melee, comes in numbers. Three outfits (office, worker, nurse) | Anything; headcount is the danger |
+| Runner | Fast and fragile | Shotgun, or back into a corridor |
+| Crawler | Low and hard to hit | Aim down; explosives |
+| Bloater | Bursts into acid on death | Kill it at range, never in melee |
+| Spitter | Ranged acid | Close the gap or use cover |
+| Screamer | Shrieks to call the horde | Priority target |
+| Riot Brute | Armoured tank with a shield that blocks frontal fire | Explosives, flanking, fire |
+| Hazmat | Leaves a toxic cloud on death | Gas mask, or kill it at range |
+| Rot Hound | Fast lunging bite | Shotgun |
+| Raider gunner | Living human with a rifle | Cover and fire |
+| Raider firebug | Living human who throws firebombs | Close the distance |
+
+**Bosses:** the Abomination (Z4), a fused mass of bodies that slams and vomits acid. The Warden (Z6), a mutated commander with a rotary gun arm. The Hive Heart (Z7), a stationary fungal heart with tendrils and spawn pods, and an exposed core in phase two.
+
+## Items
+
+Health (canned food, bandage, first-aid tin, trauma bag, adrenaline), armour (scrap plate, kevlar vest, riot armour), ammo for each weapon, red, blue and yellow keycards, and power-ups: gas mask, Rage serum, rucksack, night-vision goggles and survey map. Survivor tapes are the secret collectible. Values are in [ASSETS.md](ASSETS.md#pickups-and-items) and are starting points for balancing.
+
+## Presentation
+
+- 384 × 216 internal resolution, scaled ×5 ([ADR 0002](adr/0002-internal-resolution-384x216.md)).
+- A full-width status bar: ammo, health, survivor portrait, armour and keys.
+- The portrait reacts to health, damage, pickups and the gas mask.
+- Damage flash, night-vision tint and the automap are drawn in code.
