@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rotline</title>
+  <meta name="description" content="A retro raycast zombie-survival shooter for the browser.">
+  <meta name="theme-color" content="#0B0A0C">
+  <link rel="icon" href="data:,">
+  <style>
+    html, body { margin: 0; height: 100%; background: #0B0A0C; color: #CFCBD0; overflow: hidden; }
+    body { display: grid; place-items: center; font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+    canvas { display: block; image-rendering: pixelated; image-rendering: crisp-edges; cursor: crosshair; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; letter-spacing: 0.2em; }
+  </style>
+</head>
+<body>
+  <canvas id="screen" aria-label="Rotline game screen"></canvas>
+  <div id="loading">LOADING ROTLINE…</div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

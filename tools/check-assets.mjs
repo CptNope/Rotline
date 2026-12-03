@@ -11,7 +11,7 @@
 //
 // Exits 1 if any existing file breaks a rule.
 
-import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PNG } from 'pngjs';
@@ -51,6 +51,7 @@ function checkPng(path, [w, h]) {
 }
 
 const expected = new Set();
+const present = [];
 const errors = [];
 const byTier = { 1: [0, 0], 2: [0, 0], 3: [0, 0] };
 
@@ -62,6 +63,7 @@ for (const asset of manifest.assets) {
       byTier[asset.tier][1]++;
       const path = join(ROOT, file);
       if (!existsSync(path)) continue;
+      present.push(file);
       byTier[asset.tier][0]++;
       const problems = checkPng(path, asset.canvas);
       if (problems.length) errors.push(`${file}: ${problems.join('; ')}`);
@@ -78,6 +80,9 @@ const unknown = walk(join(ROOT, 'assets'))
   .filter((p) => p.endsWith('.png'))
   .map((p) => relative(ROOT, p).split('\\').join('/'))
   .filter((p) => !expected.has(p) && !p.startsWith('assets/palette/'));
+
+// The game only requests PNGs on this list, so missing art costs no 404s.
+if (!onlyTier) writeFileSync(join(ROOT, 'assets/present.json'), `${JSON.stringify(present.sort(), null, 1)}\n`);
 
 for (const [tier, [done, total]] of Object.entries(byTier)) {
   if (!total) continue;

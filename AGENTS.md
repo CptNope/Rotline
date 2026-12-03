@@ -17,7 +17,7 @@ Work through `manifest.references` first, then `manifest.assets` in the order li
 3. **Save the raw output** to `art-source/<asset id>/`, unmodified.
 4. **Process** it through the pipeline in the art bible: key out `#FF00FF`, downscale with nearest-neighbour, slice strips into frames, quantise to `assets/palette/rotline.gpl` with no dithering, and clean up.
 5. **Write each frame** to the exact path in `job.files`. The file name is how the game finds it.
-6. **Check:** `npm run check:assets`. Fix anything it reports before moving on.
+6. **Check:** `npm run check:assets`. Fix anything it reports before moving on. It also rewrites `assets/present.json`, the list the game uses to know which PNGs exist, so commit that file with the art.
 
 Jobs with `type: "recolour"` or `type: "hand"` have `instructions` instead of a prompt. Do recolours after the source asset is finished. Leave hand-drawn jobs (fonts, logo, crosshairs, editor icons, tiny FX) for a human unless you can draw pixel art directly.
 
@@ -43,10 +43,16 @@ Reject and regenerate when:
 
 One commit per finished asset or per small batch, for example `art: enm_shambler walk and idle (tier 1)`. Include the raw files in `art-source/` in the same commit.
 
+## Code
+
+The game itself is vanilla ES modules with no build step ([docs/ENGINE.md](docs/ENGINE.md)). Before committing code changes, run `npm test`. The game must stay playable with zero PNGs, because placeholders stand in for anything missing. Don't hard-code art; refer to assets by manifest ID.
+
 ## Setup
 
 ```sh
 npm install
+npm start              # play at http://localhost:8080
+npm test
 npm run build:assets   # only after editing tools/asset-source.mjs
 npm run check:assets   # progress + rule check; add -- --tier 1 for one tier
 ```

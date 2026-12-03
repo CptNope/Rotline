@@ -5,7 +5,7 @@ Phases in order, with the art each one needs. No dates yet: each phase ends at a
 ```mermaid
 flowchart LR
     P0[0 Foundations<br/>docs, manifest, palette]:::done --> P1[1 Prove the pipeline<br/>3 assets]
-    P1 --> P2[2 Engine core]
+    P1 --> P2[2 Engine core]:::done
     P2 --> P3[3 Level editor]
     P3 --> P4{4 Vertical slice<br/>tier 1: 151 images<br/>Is it fun?}
     P4 -- yes --> P5[5 Campaign Z2-Z7<br/>tier 2: 422 images]
@@ -25,28 +25,29 @@ flowchart LR
 - [x] 40-colour palette files and swatch
 - [x] Asset checker (`npm run check:assets`)
 
-## Phase 1: Prove the pipeline
+## Phase 1: Prove the pipeline (next)
 
-Gate: three finished assets look like one game, in a real raycaster.
+Gate: three finished assets look like one game, in the real engine.
 
 - [ ] `tex_z1_brick_a` through the full pipeline
 - [ ] `enm_shambler_ref` reference sheet
 - [ ] `enm_shambler` walk strip (4 frames)
-- [ ] A bare raycaster that shows them
+- [x] A raycaster that shows them (the engine picks up new PNGs on reload)
 - [ ] Adjust the palette, templates or pipeline now if they don't hold up, before making 600 more images
 
-## Phase 2: Engine core
+## Phase 2: Engine core ✅
 
-Gate: a test map you can walk, with sprites, doors and the status bar.
+Gate: a test map you can walk, with sprites, doors and the status bar. See [docs/ENGINE.md](docs/ENGINE.md).
 
-- [ ] Raycaster with floor and ceiling casting at 384 × 216 ([ADR 0001](docs/adr/0001-raycaster-engine.md), [ADR 0002](docs/adr/0002-internal-resolution-384x216.md))
-- [ ] Billboard sprites, distance shading, fullbright colours
-- [ ] Manifest-driven asset loader
-- [ ] Movement, collision, doors, switches, keycards
-- [ ] Level file loader ([ADR 0007](docs/adr/0007-shared-level-file-format.md)) and trigger runner ([ADR 0008](docs/adr/0008-data-driven-triggers.md))
-- [ ] Weapon view, firing, enemy AI (chase, attack, pain, death)
-- [ ] Status bar and portrait
-- [ ] Deploy to GitHub Pages from `main`
+- [x] Raycaster with floor and ceiling casting at 384 × 216 ([ADR 0001](docs/adr/0001-raycaster-engine.md), [ADR 0002](docs/adr/0002-internal-resolution-384x216.md))
+- [x] Billboard sprites, distance shading, per-cell light, fullbright colours, sky panorama
+- [x] Manifest-driven asset loader with placeholder art ([ADR 0010](docs/adr/0010-placeholder-art.md))
+- [x] Movement, collision, sliding doors with jambs, switches, keycards, secret doors
+- [x] Level file loader ([ADR 0007](docs/adr/0007-shared-level-file-format.md)) and trigger runner ([ADR 0008](docs/adr/0008-data-driven-triggers.md))
+- [x] All 8 weapons, enemy AI for every enemy and boss type (wake, chase with flow field, attack, pain, death, gibs)
+- [x] Status bar, reactive portrait, messages, automap, death and level-complete screens
+- [x] Test suite (`npm test`)
+- [ ] Turn on GitHub Pages: Settings → Pages → Deploy from branch `main`, folder `/` (root)
 
 ## Phase 3: Level editor
 
@@ -63,11 +64,12 @@ Gate: the Main Street level can be built and played from the editor.
 Gate: one scripted Main Street level that's fun to replay. If it isn't, go back to the engine, not forward to more art.
 
 - [ ] All tier 1 art (`npm run check:assets -- --tier 1` at 100%)
-- [ ] Fire axe, pistol and shotgun
-- [ ] Shambler and Runner, plus shared gibs
-- [ ] Z1 textures, core pickups, red and blue keycards
-- [ ] At least one scripted ambush and one collapse
-- [ ] Title screen, status bar, portrait, fonts
+- [x] Fire axe, pistol and shotgun
+- [x] Shambler and Runner, plus shared gibs
+- [x] Main Street level: shop, alley, corridor, key door, secret, exit (`levels/z1_main_street.json`, hand-written for now)
+- [x] Scripted ambushes, a power failure, a lever-locked door and a collapsing barricade
+- [ ] Rebuild or polish the level in the editor once phase 3 lands
+- [ ] Playtest: is it fun?
 
 ## Phase 5: Campaign, Z2 to Z7 (tier 2)
 

@@ -1,0 +1,111 @@
+// AssetStore: reads assets/manifest.json and hands out Textures by asset ID,
+// state and frame. A PNG that exists is used; a missing one becomes a
+// placeholder of the same size, so the game always runs.
+
+import { makePlaceholder } from './placeholder.js';
+import { Texture } from './texture.js';
+
+/** Default PNG loader for the browser. Resolves to a Texture, or null if missing. */
+export function browserImageLoader(root) {
+  const canvas = typeof OffscreenCanvas !== 'undefined' ? null : document.createElement('canvas');
+  return (file) =>
+    new Promise((resolve) => {
+      const img = new Image();
+      img.onload = () => {
+        const c = canvas || new OffscreenCanvas(img.width, img.height);
+        c.width = img.width;
+        c.height = img.height;
+        const ctx = c.getContext('2d', { willReadFrequently: true });
+        ctx.clearRect(0, 0, img.width, img.height);
+        ctx.drawImage(img, 0, 0);
+        const { data } = ctx.getImageData(0, 0, img.width, img.height);
+        const tex = new Texture(img.width, img.height, new Uint32Array(data.buffer.slice(0)));
+        resolve(tex.finalize());
+      };
+      img.onerror = () => resolve(null);
+      img.src = root + file;
+    });
+}
+
+export class AssetStore {
+  /**
+   * @param {object} opts
+   * @param {object} opts.manifest   the parsed manifest
+   * @param {function} [opts.loadImage]  (file) => Promise<Texture|null>; omit to use placeholders only
+   */
+  constructor({ manifest, loadImage = null }) {
+    this.manifest = manifest;
+    this.loadImage = loadImage;
+    this.byId = new Map(manifest.assets.map((a) => [a.id, a]));
+    this.textures = new Map(); // file path -> Texture
+    this.loaded = new Set(); // asset IDs already loaded
+    this.stats = { real: 0, placeholder: 0 };
+  }
+
+  has(id) {
+    return this.byId.has(id);
+  }
+
+  asset(id) {
+    const a = this.byId.get(id);
+    if (!a) throw new Error(`Unknown asset ${id}`);
+    return a;
+  }
+
+  /** Names of the animation states of an asset (null for single-state assets). */
+  states(id) {
+    return this.asset(id).jobs.map((j) => j.state);
+  }
+
+  /** The job (state) of an asset; falls back to the first job. */
+  job(id, state = null) {
+    const a = this.asset(id);
+    return a.jobs.find((j) => j.state === state) || a.jobs[0];
+  }
+
+  frameCount(id, state = null) {
+    return this.job(id, state).files.length;
+  }
+
+  /** Load every frame of the given assets. Safe to call repeatedly. */
+  async load(ids) {
+    const todo = [...new Set(ids)].filter((id) => !this.loaded.has(id) && this.has(id));
+    await Promise.all(todo.map((id) => this.loadAsset(id)));
+  }
+
+  async loadAsset(id) {
+    const a = this.asset(id);
+    this.loaded.add(id);
+    await Promise.all(a.jobs.flatMap((job) => job.files.map(async (file, i) => {
+      let tex = this.loadImage ? await this.loadImage(file) : null;
+      if (tex) {
+        this.stats.real++;
+      } else {
+        tex = makePlaceholder(a, job.state, i, job.files.length);
+        this.stats.placeholder++;
+      }
+      this.textures.set(file, tex);
+    })));
+  }
+
+  /** Texture for one frame. Loads synchronously as a placeholder if it wasn't preloaded. */
+  frame(id, state = null, index = 0) {
+    const job = this.job(id, state);
+    const n = job.files.length;
+    const i = ((index % n) + n) % n;
+    const file = job.files[i];
+    let tex = this.textures.get(file);
+    if (!tex) {
+      tex = makePlaceholder(this.asset(id), job.state, i, n);
+      this.textures.set(file, tex);
+      this.stats.placeholder++;
+    }
+    return tex;
+  }
+
+  /** Frame of a looping animation at time `t` seconds. */
+  animated(id, t, fps = 6, state = null) {
+    const n = this.frameCount(id, state);
+    return this.frame(id, state, n > 1 ? Math.floor(t * fps) % n : 0);
+  }
+}

@@ -13,3 +13,5 @@ Each ADR records one decision: the context, what was decided, and what it costs.
 | [0007](0007-shared-level-file-format.md) | Editor and generator write the same level file | Accepted | 2026-12-03 |
 | [0008](0008-data-driven-triggers.md) | Level scripting is data: triggers and actions, no code | Accepted | 2026-12-03 |
 | [0009](0009-campaign-handbuilt-scavenge-procedural.md) | Hand-built campaign, procedural Scavenge mode | Accepted | 2026-12-03 |
+| [0010](0010-placeholder-art.md) | Draw placeholder art for any missing PNG | Accepted | 2026-12-03 |
+| [0011](0011-vanilla-es-modules-no-build.md) | Vanilla ES modules, no build step | Accepted | 2026-12-03 |
