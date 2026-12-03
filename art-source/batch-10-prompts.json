@@ -1,0 +1,33 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "flr_asphalt_line",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/flats/flr_asphalt_line.png",
+      "finalPrompt": "seamless tileable asphalt with a faded yellow lane line texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Coarse 64 by 64 pixel design enlarged with nearest-neighbour to approximately 1024 pixels. Strictly top-down, zero perspective. No outer border or sprite outline. Muted concrete/khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#1A1820 #2B2A33 #45434D #6B6873 #9A97A0), rust/earth (#2A160F #4A2617 #6E3A1F #9A5A2C). No rot-green, glowing colours or emitted light. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, numerals, logos, objects, scenery, vignette or cast shadow. A single straight faded yellow-ochre lane stripe (#E0B46A #C4853F), about 6 target pixels wide, runs vertically through the tile centre and continues uninterrupted through the top and bottom edges. Asphalt is dark grey, coarse and worn."
+    },
+    {
+      "id": "flr_sidewalk",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/flats/flr_sidewalk.png",
+      "finalPrompt": "seamless tileable square concrete sidewalk slabs, chipped texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Coarse 64 by 64 pixel design enlarged with nearest-neighbour to approximately 1024 pixels. Strictly top-down, zero perspective. No outer border or sprite outline. Muted concrete/khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#1A1820 #2B2A33 #45434D #6B6873 #9A97A0), rust/earth (#2A160F #4A2617 #6E3A1F #9A5A2C). No rot-green, glowing colours or emitted light. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, numerals, logos, objects, scenery, vignette or cast shadow. Four square concrete slabs in a 2 by 2 arrangement, large joints on the target 0 and 32 pixel grid, chipped edges and slight wear, no grass or vegetation."
+    },
+    {
+      "id": "flr_conc",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/flats/flr_conc.png",
+      "finalPrompt": "seamless tileable plain stained concrete floor texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Coarse 64 by 64 pixel design enlarged with nearest-neighbour to approximately 1024 pixels. Strictly top-down, zero perspective. No outer border or sprite outline. Muted concrete/khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#1A1820 #2B2A33 #45434D #6B6873 #9A97A0), rust/earth (#2A160F #4A2617 #6E3A1F #9A5A2C). No rot-green, glowing colours or emitted light. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, numerals, logos, objects, scenery, vignette or cast shadow. Plain concrete with broad subtle oil and water stains, fine surface grain, no regular panel or tile grid, no brick pattern. Use restrained contrast."
+    }
+  ]
+}
