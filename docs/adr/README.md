@@ -1,0 +1,15 @@
+# Architecture decision records
+
+Each ADR records one decision: the context, what was decided, and what it costs. To change a decision, add a new ADR that supersedes the old one. Don't edit an accepted ADR's decision. Copy [template.md](template.md) to start a new one.
+
+| ADR | Decision | Status | Date |
+| --- | --- | --- | --- |
+| [0001](0001-raycaster-engine.md) | A 2.5D raycaster on HTML5 canvas, not ray tracing | Accepted | 2026-12-03 |
+| [0002](0002-internal-resolution-384x216.md) | Render at 384 × 216, scaled ×5 | Accepted | 2026-12-03 |
+| [0003](0003-fixed-40-colour-palette.md) | One fixed 40-colour palette for all art | Accepted | 2026-12-03 |
+| [0004](0004-front-only-enemy-sprites.md) | Front-only enemy sprites in version 1 | Accepted | 2026-12-03 |
+| [0005](0005-ai-art-with-cleanup-pipeline.md) | AI-generated art, finished by a fixed cleanup pipeline | Accepted | 2026-12-03 |
+| [0006](0006-asset-ids-and-generated-manifest.md) | Asset IDs are file names; one source file generates the manifest | Accepted | 2026-12-03 |
+| [0007](0007-shared-level-file-format.md) | Editor and generator write the same level file | Accepted | 2026-12-03 |
+| [0008](0008-data-driven-triggers.md) | Level scripting is data: triggers and actions, no code | Accepted | 2026-12-03 |
+| [0009](0009-campaign-handbuilt-scavenge-procedural.md) | Hand-built campaign, procedural Scavenge mode | Accepted | 2026-12-03 |

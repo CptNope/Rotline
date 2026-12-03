@@ -1,0 +1,263 @@
+# Rotline art bible
+
+The rules every sprite and texture follows. The full asset list is in [ASSETS.md](ASSETS.md), every ready-to-paste prompt is in [PROMPTS.md](PROMPTS.md), and both are generated from [`tools/asset-source.mjs`](../tools/asset-source.mjs).
+
+**At a glance:** 649 images, 151 of them in the tier 1 vertical slice. One 40-colour palette. 64 × 64 textures. Billboard sprites anchored bottom-centre. Front-facing enemies only in version 1. Every image starts as an AI generation and is finished by hand.
+
+- [Art direction](#art-direction)
+- [Palette](#palette)
+- [Rules every asset follows](#rules-every-asset-follows)
+- [Technical specs](#technical-specs)
+- [Pipeline](#pipeline)
+- [Prompt templates](#prompt-templates)
+- [Rules for level systems](#rules-for-level-systems)
+- [Appendix: the brief this bible was written from](#appendix-the-brief-this-bible-was-written-from)
+
+## Art direction
+
+A grimy, desaturated 1990s boomer shooter. Warm rust and concrete for the world, sick green and dried blood for the dead, and a handful of fullbright colours for anything that glows. The look comes from three locks: one palette, flat lighting and a fixed pixel density. Without them, 600 separate AI generations would never look like one game.
+
+## Palette
+
+40 colours in 8 ramps, dark to light. The files are in [`assets/palette/`](../assets/palette/):
+
+| File | Use |
+| --- | --- |
+| `rotline.gpl` | Load in Aseprite (Palette → Load), GIMP, Krita or LibreSprite |
+| `rotline.hex` | Lospec and most web tools |
+| `rotline-swatch.png` | Attach to the image AI as a colour reference |
+
+| Ramp | Hex, dark → light | Used for |
+| --- | --- | --- |
+| Neutral `n0–n7` | `#0B0A0C` `#1A1820` `#2B2A33` `#45434D` `#6B6873` `#9A97A0` `#CFCBD0` `#F2ECE0` | Outlines, metal, shadows, UI text |
+| Rust and earth `r0–r5` | `#2A160F` `#4A2617` `#6E3A1F` `#9A5A2C` `#C4853F` `#E0B46A` | Brick, rust, wood, dirt |
+| Concrete and khaki `c0–c3` | `#3B382C` `#5C5843` `#827C5E` `#AAA37F` | Concrete, military gear, sandbags |
+| Rot green `g0–g4` | `#1F2A1A` `#34452A` `#52663B` `#789152` `#A8B878` | Zombie skin, mould, the Bloom, dead grass |
+| Blood `b0–b3` | `#2E0A0C` `#5A1014` `#8C1C1E` `#C03028` | Blood, gore, red keycards, warning paint |
+| Flesh and bone `f0–f3` | `#5E3D33` `#8F6450` `#C4987A` `#E6CFAE` | Living skin, player hands, bone, paper |
+| Night and cold `k0–k3` | `#10182A` `#1F3048` `#35506E` `#5F86A6` | Skies, water, glass, steel highlights |
+| Fullbright `x0–x4` | `#FF9A2E` `#FFD25A` `#FFF3B0` `#3BFF6A` `#B6FF3A` | Fire, sodium lamps, muzzle flash, acid, zombie eyes |
+
+## Rules every asset follows
+
+- **Light** comes from the upper left: one step of highlight, one or two steps of shadow. Textures carry no cast shadows and no spotlights, because the engine adds distance shading on top.
+- **Fullbright colours** (`x0–x4`) are never darkened by the engine. Use them only for things that emit light: fire, lamps, screens, acid and zombie eyes. Glowing eyes keep enemies readable in dark corridors.
+- **Outlines:** sprites get a selective 1 px outline in `n0` or the darkest colour of their own ramp. Textures get none.
+- **Readability:** enemies are green and red; walls are rust, grey and khaki. Never paint a wall in the rot-green ramp outside the Bloom (Z7), or zombies will vanish against it.
+- **Dithering:** ordered 2 × 2 dithering is allowed on skies and large textures only, never on sprites.
+- **Gore:** 1990s level, meaning chunky red pixels and cartoon gibs, not realistic wounds.
+- **Text:** never generated. Signs are made blank and lettered by hand in the pixel font.
+- **Originality:** every character and design is original. Prompts say "1990s boomer shooter" instead of naming real games, so the AI doesn't copy existing game art. No real logos, insignia or brands.
+
+## Technical specs
+
+The engine renders at **384 × 216** and scales ×5 to 1920 × 1080 with nearest-neighbour filtering ([ADR 0002](adr/0002-internal-resolution-384x216.md)). One map cell is 64 × 64 texels.
+
+### Canvas sizes
+
+| Asset class | Canvas (px) | Anchor | Notes |
+| --- | --- | --- | --- |
+| Wall texture | 64 × 64 | — | Tiles left-right and top-bottom |
+| Floor and ceiling | 64 × 64 | — | Straight top-down view, tiles every way |
+| Sky panorama | 1024 × 160 | — | 1024 px = 360°, wraps left-right |
+| Standard enemy | 64 × 64 | Bottom-centre | Adult figure about 56 px tall; crawlers and dogs sit in the lower half |
+| Large enemy | 96 × 96 | Bottom-centre | Bloater, Riot Brute |
+| Boss | 160 × 160 | Bottom-centre | Hive Heart is 192 × 192; its tendril is 64 × 128 |
+| Pickup | 32 × 32 | Bottom-centre | One fullbright glint pixel so it reads in the dark |
+| Weapon pickup | 64 × 32 | Bottom-centre | Side view, lying on the floor |
+| Prop | 64 × 64 · 64 × 128 tall · 128 × 64 wide | Bottom-centre | Size listed per prop |
+| First-person weapon | 192 × 128 | Bottom-centre of screen | Same gloved hands on every weapon |
+| Muzzle flash | 192 × 128 | Same as its weapon | Separate overlay, fullbright colours only |
+| FX | 16 × 16 · 32 × 32 · 64 × 64 · 96 × 96 | Centre | Size listed per effect |
+| Status bar | 384 × 32 | Bottom of screen | Full screen width |
+| Survivor portrait | 32 × 32 | — | Sits in the centre of the status bar |
+
+### Angles
+
+- **Version 1: front only (A1).** Most zombies run straight at you, so the front view covers what players see almost all the time ([ADR 0004](adr/0004-front-only-enemy-sprites.md)).
+- **Version 2, optional: 5 angles for idle and walk only.** A1 front, A2 front-left 45°, A3 left 90°, A4 back-left 135°, A5 back. The engine mirrors A2–A4 for the right-hand side. Attack, pain and death stay front-only. This adds about 260 frames and is not in the totals.
+
+### Animation states
+
+| State | Code | Frames | Loops | Speed |
+| --- | --- | --- | --- | --- |
+| Idle | `idle` | 2 | Yes | 4 fps |
+| Walk or chase | `walk` / `run` / `crawl` | 4 | Yes | 8 fps |
+| Melee attack | `atk` / `bite` | 3 | No | 10 fps |
+| Ranged attack | `shoot` / `spit` / `throw` / `scream` | 2–3 | No | 10 fps |
+| Pain | `pain` | 1 | No | Held for 150 ms |
+| Death | `die` | 5 | No; the last frame stays as the corpse | 10 fps |
+| Gib death | `gib` | 6, one sheet shared by all humanoids | No | 12 fps |
+
+A standard melee zombie is 15 frames: 2 idle + 4 walk + 3 attack + 1 pain + 5 death.
+
+Weapons have no raise or lower frames. The engine slides the idle frame down and up, and adds the walk bob.
+
+### File names and folders
+
+The asset ID is the file name. Characters and weapons add the state, enemies and bosses add the angle, and anything with more than one frame adds the frame number:
+
+```text
+tex_z1_brick_a.png                     single image
+flr_water_f1.png … flr_water_f4.png    animated texture
+wpn_shotgun_pump_f2.png                weapon state, frame 2
+enm_shambler_walk_a1_f3.png            enemy state, angle 1 (front), frame 3
+```
+
+```text
+assets/
+  manifest.json      every asset, job, prompt and output path (generated)
+  palette/           rotline.gpl, rotline.hex, rotline-swatch.png
+  textures/walls/    tex_*
+  textures/flats/    flr_*  cel_*
+  textures/sky/      sky_*
+  sprites/enemies/   enm_*
+  sprites/bosses/    bos_*
+  sprites/pickups/   pkp_*  wpk_*
+  sprites/props/     prp_*  dcl_*
+  sprites/doors/     int_*
+  sprites/fx/        fx_*
+  weapons/           wpn_*
+  ui/                ui_*
+  editor/            ed_*   editor only, never shipped
+art-source/          raw AI outputs and reference sheets, never shipped
+```
+
+**Export rules:** PNG, alpha either fully on or fully off, every opaque pixel an exact palette colour, lowercase file names. `npm run check:assets` enforces all of these.
+
+## Pipeline
+
+AI image tools draw fake pixel art: soft edges, a pixel grid that drifts, and hundreds of colours. Treat every generation as a sketch that gets cut down to size, locked to the palette and touched up by hand. Expect to throw away 1 to 2 generations for every keeper. Animation frames need the most hand work.
+
+```mermaid
+flowchart LR
+    R[Reference sheet] --> G[Generate large<br/>1024 px, magenta bg]
+    G --> K[Key out magenta]
+    K --> D[Downscale<br/>nearest-neighbour]
+    D --> Q[Quantise to<br/>rotline.gpl]
+    Q --> C[Hand cleanup]
+    C --> S{Texture?}
+    S -- yes --> T[Seam test 3×3]
+    T -- seams --> C
+    T -- clean --> V
+    S -- no --> V[npm run check:assets]
+    V -- fails --> C
+    V -- passes --> A[Commit to assets/]
+```
+
+1. **Lock references first.** Before any frames, generate the reference sheet for the asset (listed in [ASSETS.md](ASSETS.md#references-art-source-only)). Attach it as the character or image reference for every frame of that asset.
+2. **Generate large.** Ask for 1024 px output. The fake pixels are cleaned up in step 5.
+3. **Generate strips, not single frames.** Every multi-frame job in [PROMPTS.md](PROMPTS.md) already asks for one horizontal strip. Frames made in one image share colours and proportions far better than separate generations do. Slice the strip afterwards.
+4. **Key out the background.** Remove the flat magenta (`#FF00FF`) at about 30 tolerance before any other step, so magenta can't bleed into the palette.
+5. **Downscale with nearest-neighbour.** Find the AI's fake pixel size (often 8 or 16 px), divide by it, then fit to the canvas in the specs. Never use bilinear resizing.
+6. **Quantise to the palette.** Convert to indexed colour using `rotline.gpl` with dithering off. In Aseprite: Sprite → Color Mode → Indexed with the palette loaded.
+7. **Clean up by hand** in Aseprite, Pixelorama or LibreSprite. Remove stray pixels, fix the outline, put the feet on the bottom row, and check frame alignment with onion skin.
+8. **Seam-test textures.** Preview the tile 3 × 3 (Aseprite's tiled mode). Offset it by 32 px with wrap-around, repaint the visible cross, then offset back.
+9. **Check and export.** Run `npm run check:assets`, then commit the PNG to `assets/` and the raw generation to `art-source/`.
+
+## Prompt templates
+
+[PROMPTS.md](PROMPTS.md) has every prompt already filled in. These are the templates behind it, for anything new. Put the asset's subject where it says `{SUBJECT}`.
+
+**Sprite** (enemies, bosses, props):
+
+```text
+{SUBJECT}, single sprite for a 1990s boomer-shooter first-person game, retro pixel art,
+front view facing the camera, full figure, bottom of the figure touching the bottom edge,
+centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust
+brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left,
+solid flat magenta #FF00FF background, no ground shadow, no scenery
+```
+
+**Animation strip:** add this to any sprite, weapon or FX prompt, and drop the word "single":
+
+```text
+horizontal sprite sheet of {N} evenly spaced frames showing {ACTION}, the exact same
+character at the same size and colours in every frame, frames do not overlap
+```
+
+**Wall texture:**
+
+```text
+seamless tileable {SUBJECT} texture, 1990s boomer-shooter wall texture, retro pixel art,
+straight-on orthographic front view, flat even lighting with no spotlight or vignette,
+pattern fills the whole square edge to edge, no perspective, nothing in front of the
+surface, muted post-apocalyptic palette of rust, concrete grey and grime
+```
+
+**Floor or ceiling:** the wall template with "seen from directly above, top-down" in place of "straight-on orthographic front view".
+
+**Sky:**
+
+```text
+wide 360-degree panoramic sky for a 1990s boomer shooter, retro pixel art, the left and
+right edges match seamlessly, silhouetted ruined skyline along the bottom, {SUBJECT}
+```
+
+**First-person weapon:**
+
+```text
+first-person view of {SUBJECT} held by the player's hands in black fingerless gloves with
+taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the
+bottom centre of the frame and points straight ahead into the screen, {STATE}, chunky
+hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background
+```
+
+**UI element:**
+
+```text
+retro pixel art game interface element, {SUBJECT}, 1990s shooter status bar style,
+riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers,
+solid flat magenta #FF00FF background
+```
+
+**Negative prompt** (strips and textures have their own variants in [PROMPTS.md](PROMPTS.md#negative-prompts)):
+
+```text
+blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly,
+high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow,
+cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs
+```
+
+## Rules for level systems
+
+The level editor and the procedural generator both pick art from the manifest ([LEVEL_SYSTEMS.md](LEVEL_SYSTEMS.md)). That adds three rules:
+
+- **Tags on every asset.** `assets/manifest.json` tags each asset with a role (`wall`, `floor`, `ceiling`, `door`, `prop` …) and a zone. Room types and weights are filled in when the generator's rooms are designed.
+- **A complete kit per zone:** at least 3 variants of the main wall, an accent wall, a door, a door jamb, 2 floors, a ceiling and 6 props. The filler variants in the *Level systems* category exist for this.
+- **A seam grid.** Mortar, panel and tile lines fall on 0, 16, 32 and 48 px, so any two walls from the same zone sit side by side without a visible jump.
+
+## Appendix: the brief this bible was written from
+
+```text
+Act as art director and technical artist for a browser-based retro first-person shooter.
+
+GAME: ROTLINE (working title). A post-apocalyptic zombie survival FPS in the style of
+1993-1996 "boomer shooters" (Wolfenstein 3D / Doom / Duke Nukem 3D era). 2.5D raycast
+engine on HTML5 canvas: textured walls, floors and ceilings; every enemy, item and prop
+is a 2D billboard sprite; hand-drawn first-person weapon sprites; a bottom status bar.
+
+TASK: Write a complete art bible and asset manifest for every sprite and texture the
+full game needs. All art will be made with an image AI and then cleaned up by hand, so:
+1. Lock the art direction: a fixed palette with hex codes, lighting rules, pixel
+   density and mood.
+2. Lock the technical specs: internal resolution, texture sizes, sprite canvas sizes,
+   anchor points, rotation angles, frames per animation state, file naming and
+   export format.
+3. Give a step-by-step pipeline that turns AI output into clean, palette-locked,
+   tileable pixel art.
+4. Give reusable master prompt templates (sprite, texture, first-person weapon, UI)
+   plus a negative prompt.
+5. List every asset by category (walls, floors/ceilings/skies, weapons, enemies,
+   bosses, pickups, props, doors/switches, FX, HUD/UI), with ID, file name, size,
+   frame count and a one-line prompt subject.
+6. Plan the art that two level systems need: a browser level editor for hand-built
+   scripted levels, and a seeded procedural generator. Both write the same level file,
+   so tag every asset for the generator.
+7. Count the total images and sort them into priority tiers, starting with a
+   vertical slice of one playable level.
+
+CONSTRAINTS: every character and design is original (no copied assets, no trademarked
+characters). No text inside generated images. Animations must stay simple enough for an
+AI to keep consistent from frame to frame.
+```
