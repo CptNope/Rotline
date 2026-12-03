@@ -1,0 +1,11 @@
+Rotline art batch 17: finish Runner
+
+Nine new 64x64 frames: attack (3), pain (1), death (5). All Runner states now have their 15 specified images, including the corrected run cycle committed separately after batch 16.
+
+Unmodified raw outputs are in art-source/enm_runner/. prompts.json records the exact built-in image_gen prompts, supplied with art-source/references/enm_runner_ref.png. Processing includes magenta keying, strip slicing, nearest-neighbour resampling at one scale per strip, bottom alignment, palette quantisation without dithering, eye highlight preservation, and removal of disconnected fragments from neighbouring cells.
+
+Validation: npm run check:assets passes; 60/151 tier-one images present. The all-15 sheet is ordered idle (2), run (4), attack (3), pain (1), death (5), left to right then top to bottom. GIF previews show attack at 10 fps, pain between ready poses, and death at 10 fps with the corpse held before preview repetition. The actual death animation does not loop in game.
+
+New death pose heights are 56,48,36,25,16 pixels on a fixed 64x64 canvas. Full sheet checked for distinct poses, ground contact, appearance, scale and clean silhouettes. The archive includes only this batch's new game images, plus raw outputs and previews.
+
+Pistol reload and shotgun remain pending following earlier image-service rejections.
