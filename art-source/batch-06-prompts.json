@@ -1,0 +1,33 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "tex_z0_conc_a",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z0_conc_a.png",
+      "finalPrompt": "seamless tileable poured concrete panels with form-tie holes and water streaks texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or a preview. Design on a coarse 64 by 64 pixel grid, enlarged with nearest-neighbour to approximately 1024 pixels. No sprite outline. Muted concrete and khaki (#3B382C #5C5843 #827C5E #AAA37F) and neutral greys (#2B2A33 #45434D #6B6873 #9A97A0); rust accents only (#4A2617 #6E3A1F #9A5A2C). No green, no luminous colours. Major panel or sheet boundaries align to 0,16,32,48 of the 64-pixel grid. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, scenery, frame, border, floor, vignette or cast shadow."
+    },
+    {
+      "id": "tex_z0_conc_b",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z0_conc_b.png",
+      "finalPrompt": "seamless tileable cracked concrete wall with exposed rusty rebar texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or a preview. Design on a coarse 64 by 64 pixel grid, enlarged with nearest-neighbour to approximately 1024 pixels. No sprite outline. Muted concrete and khaki (#3B382C #5C5843 #827C5E #AAA37F) and neutral greys (#2B2A33 #45434D #6B6873 #9A97A0); rust accents only (#4A2617 #6E3A1F #9A5A2C). No green, no luminous colours. Major panel or sheet boundaries align to 0,16,32,48 of the 64-pixel grid. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, scenery, frame, border, floor, vignette or cast shadow."
+    },
+    {
+      "id": "tex_z0_plywood",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z0_plywood.png",
+      "finalPrompt": "seamless tileable weathered grey plywood sheets nailed over a window texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or a preview. Design on a coarse 64 by 64 pixel grid, enlarged with nearest-neighbour to approximately 1024 pixels. No sprite outline. Muted concrete and khaki (#3B382C #5C5843 #827C5E #AAA37F) and neutral greys (#2B2A33 #45434D #6B6873 #9A97A0); rust accents only (#4A2617 #6E3A1F #9A5A2C). No green, no luminous colours. Major panel or sheet boundaries align to 0,16,32,48 of the 64-pixel grid. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, scenery, frame, border, floor, vignette or cast shadow."
+    }
+  ]
+}
