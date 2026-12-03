@@ -1,0 +1,33 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "tex_z1_wallpaper",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z1_wallpaper.png",
+      "finalPrompt": "seamless tileable peeling floral wallpaper over cracked plaster texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Coarse 64 by 64 pixel design enlarged with nearest-neighbour to approximately 1024 pixels. No outer border or sprite outline. Muted concrete/khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#0B0A0C #1A1820 #2B2A33 #45434D #6B6873 #9A97A0), rust/brick (#2A160F #4A2617 #6E3A1F #9A5A2C), and dried red (#2E0A0C #5A1014 #8C1C1E). No rot-green or luminous colours. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, numerals, logos, scenery, vignette or cast shadow. Bold faded floral motifs in brown and grey on beige wallpaper, torn sections exposing plain cracked plaster. Keep small details simple enough to survive 64-pixel downscaling."
+    },
+    {
+      "id": "tex_z1_graffiti",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z1_graffiti.png",
+      "finalPrompt": "seamless tileable red brick with spray-painted survivor tally marks and arrows, no letters texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Coarse 64 by 64 pixel design enlarged with nearest-neighbour to approximately 1024 pixels. No outer border or sprite outline. Muted concrete/khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#0B0A0C #1A1820 #2B2A33 #45434D #6B6873 #9A97A0), rust/brick (#2A160F #4A2617 #6E3A1F #9A5A2C), and dried red (#2E0A0C #5A1014 #8C1C1E). No rot-green or luminous colours. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, numerals, logos, scenery, vignette or cast shadow. Exactly four bricks across and eight brick courses high; each target brick 16 by 8 pixels with staggered joints. Only a few large simple white spray-painted tally strokes and directional arrows, no words; keep them away from tile edges."
+    },
+    {
+      "id": "flr_asphalt",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/flats/flr_asphalt.png",
+      "finalPrompt": "seamless tileable cracked grey asphalt road surface texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Coarse 64 by 64 pixel design enlarged with nearest-neighbour to approximately 1024 pixels. No outer border or sprite outline. Muted concrete/khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#0B0A0C #1A1820 #2B2A33 #45434D #6B6873 #9A97A0), rust/brick (#2A160F #4A2617 #6E3A1F #9A5A2C), and dried red (#2E0A0C #5A1014 #8C1C1E). No rot-green or luminous colours. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, numerals, logos, scenery, vignette or cast shadow. Strictly top-down asphalt, no road markings, no objects. Large readable cracks on coarse dark-grey aggregate; no green moss."
+    }
+  ]
+}

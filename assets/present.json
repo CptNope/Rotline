@@ -1,4 +1,5 @@
 [
+ "assets/textures/flats/flr_asphalt.png",
  "assets/textures/walls/tex_z0_conc_a.png",
  "assets/textures/walls/tex_z0_conc_b.png",
  "assets/textures/walls/tex_z0_metal_corr.png",
@@ -6,6 +7,8 @@
  "assets/textures/walls/tex_z0_sign_blank.png",
  "assets/textures/walls/tex_z1_brick_a.png",
  "assets/textures/walls/tex_z1_brick_b.png",
+ "assets/textures/walls/tex_z1_graffiti.png",
  "assets/textures/walls/tex_z1_shutter.png",
- "assets/textures/walls/tex_z1_storefront.png"
+ "assets/textures/walls/tex_z1_storefront.png",
+ "assets/textures/walls/tex_z1_wallpaper.png"
 ]
