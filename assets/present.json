@@ -1,8 +1,12 @@
 [
+ "assets/textures/flats/cel_drop.png",
+ "assets/textures/flats/cel_drop_light_f1.png",
+ "assets/textures/flats/cel_drop_light_f2.png",
  "assets/textures/flats/flr_asphalt.png",
  "assets/textures/flats/flr_asphalt_line.png",
  "assets/textures/flats/flr_conc.png",
  "assets/textures/flats/flr_sidewalk.png",
+ "assets/textures/flats/flr_wood.png",
  "assets/textures/walls/tex_z0_conc_a.png",
  "assets/textures/walls/tex_z0_conc_b.png",
  "assets/textures/walls/tex_z0_metal_corr.png",

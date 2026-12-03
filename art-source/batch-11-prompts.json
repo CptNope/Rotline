@@ -1,0 +1,40 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "flr_wood",
+      "canvas": [
+        64,
+        64
+      ],
+      "files": [
+        "assets/textures/flats/flr_wood.png"
+      ],
+      "finalPrompt": "seamless tileable scuffed wooden floorboards texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Coarse 64 by 64 pixel design enlarged with nearest-neighbour to approximately 1024 pixels. Strictly flat orthographic surface view, zero perspective. No outer border or sprite outline. Muted concrete/khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#1A1820 #2B2A33 #45434D #6B6873 #9A97A0), rust/wood (#2A160F #4A2617 #6E3A1F #9A5A2C #C4853F). No green. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, numerals, logos, objects, scenery, vignette or cast shadow. Parallel scuffed planks, board joints on the 16-pixel grid, wood grain in bold readable clusters; no luminous colours."
+    },
+    {
+      "id": "cel_drop",
+      "canvas": [
+        64,
+        64
+      ],
+      "files": [
+        "assets/textures/flats/cel_drop.png"
+      ],
+      "finalPrompt": "seamless tileable water-stained drop-ceiling tiles texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Coarse 64 by 64 pixel design enlarged with nearest-neighbour to approximately 1024 pixels. Strictly flat orthographic surface view, zero perspective. No outer border or sprite outline. Muted concrete/khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#1A1820 #2B2A33 #45434D #6B6873 #9A97A0), rust/wood (#2A160F #4A2617 #6E3A1F #9A5A2C #C4853F). No green. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, numerals, logos, objects, scenery, vignette or cast shadow. Four square ceiling tiles in a 2 by 2 grid, grid lines at target coordinates 0 and 32; beige-grey acoustic material, brown water stains, flat thin gunmetal support rails. No luminous colours, no lamp."
+    },
+    {
+      "id": "cel_drop_light",
+      "canvas": [
+        64,
+        64
+      ],
+      "files": [
+        "assets/textures/flats/cel_drop_light_f1.png",
+        "assets/textures/flats/cel_drop_light_f2.png"
+      ],
+      "finalPrompt": "seamless tileable drop-ceiling with a fluorescent light panel texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Coarse 64 by 64 pixel design enlarged with nearest-neighbour to approximately 1024 pixels. Strictly flat orthographic surface view, zero perspective. No outer border or sprite outline. Muted concrete/khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#1A1820 #2B2A33 #45434D #6B6873 #9A97A0), rust/wood (#2A160F #4A2617 #6E3A1F #9A5A2C #C4853F). No green. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, numerals, logos, objects, scenery, vignette or cast shadow. Four square ceiling tiles in a 2 by 2 grid, grid lines at 0 and 32. A single rectangular fluorescent panel centred on the canvas: glowing interior occupies target pixels x=16..47 and y=16..47, inside a thin grey metal frame; surrounding tiles stained beige grey. Only the lamp's flat pale yellow-white face (#FFF3B0) emits light, with no halo, no light falloff and no light cast onto adjacent tiles. Generate the lamp ON, one frame only."
+    }
+  ]
+}
