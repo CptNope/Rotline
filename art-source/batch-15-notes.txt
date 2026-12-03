@@ -1,0 +1,11 @@
+Rotline art batch 15: finish Shambler
+
+Nine new frames: attack (3), pain (1), death (5). All 64x64, bottom-centred, binary alpha, fixed Rotline palette, fullbright visible eyes. The last corpse frame has no visible eyes because its face is down.
+
+All 15 Shambler frames are now complete. The full preview is ordered idle f1-f2, walk f1-f4, attack f1-f3, pain f1, death f1-f5, left-to-right then top-to-bottom. The preview includes the six frames from batch 14; this archive's assets folder includes only the nine newly finished frames.
+
+Unmodified sources are in art-source/enm_shambler/. prompts.json records the exact prompts and the manifest character reference enm_shambler_ref, supplied from art-source/references/enm_shambler_ref.png. Built-in image_gen was used.
+
+Processing: remove magenta, slice cells, nearest-neighbour resize with one scale per strip, bottom-align, palette quantise without dithering, preserve tiny eye highlights. All death poses share a scale so the body gets shorter as it falls.
+
+Validation: npm run check:assets passes; 45/151 tier-one images present. Full Shambler preview reviewed for character consistency, motion, scale and anchoring. Pistol reload and shotgun remain pending from earlier batches.
