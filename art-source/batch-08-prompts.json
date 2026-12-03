@@ -1,0 +1,33 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "tex_z1_brick_b",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z1_brick_b.png",
+      "finalPrompt": "seamless tileable red brick wall with bullet holes and a dried blood smear texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Design on a coarse 64 by 64 pixel grid, enlarged with nearest-neighbour to approximately 1024 pixels. No outer border or sprite outline. Muted concrete and khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#0B0A0C #1A1820 #2B2A33 #45434D #6B6873 #9A97A0), and rust brick (#2A160F #4A2617 #6E3A1F #9A5A2C #C4853F). Blood accents only dark dried red (#2E0A0C #5A1014 #8C1C1E). No green or luminous colours. Major construction lines align to 0,16,32,48 of the 64-pixel grid. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, symbols, floor, vignette, cast shadow or perspective vanishing point. Use staggered bricks exactly 16 pixels wide and 8 pixels tall at target resolution, with thin dark mortar; blood and small bullet holes are surface marks, no realistic gore."
+    },
+    {
+      "id": "tex_z1_storefront",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z1_storefront.png",
+      "finalPrompt": "seamless tileable shattered shop window with dark, empty store shelves behind it texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Design on a coarse 64 by 64 pixel grid, enlarged with nearest-neighbour to approximately 1024 pixels. No outer border or sprite outline. Muted concrete and khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#0B0A0C #1A1820 #2B2A33 #45434D #6B6873 #9A97A0), and rust brick (#2A160F #4A2617 #6E3A1F #9A5A2C #C4853F). Blood accents only dark dried red (#2E0A0C #5A1014 #8C1C1E). No green or luminous colours. Major construction lines align to 0,16,32,48 of the 64-pixel grid. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, symbols, floor, vignette, cast shadow or perspective vanishing point. Shop shelving is strictly straight-on with no perspective; shattered glass and dark empty shelves must read clearly as simple bold pixel clusters."
+    },
+    {
+      "id": "tex_z1_shutter",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z1_shutter.png",
+      "finalPrompt": "seamless tileable rolled-down steel store shutter, dented and rusty texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Design on a coarse 64 by 64 pixel grid, enlarged with nearest-neighbour to approximately 1024 pixels. No outer border or sprite outline. Muted concrete and khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#0B0A0C #1A1820 #2B2A33 #45434D #6B6873 #9A97A0), and rust brick (#2A160F #4A2617 #6E3A1F #9A5A2C #C4853F). Blood accents only dark dried red (#2E0A0C #5A1014 #8C1C1E). No green or luminous colours. Major construction lines align to 0,16,32,48 of the 64-pixel grid. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, symbols, floor, vignette, cast shadow or perspective vanishing point. Shutter slats run horizontally, with dents and rust clearly readable as large pixel clusters."
+    }
+  ]
+}
