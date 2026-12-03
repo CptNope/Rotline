@@ -1,0 +1,8 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Edit the attached THREE-frame Runner attack strip for an original retro pixel-art game. The existing raised leg in all three cells is wrong. REDRAW THE LEGS IN ALL THREE CELLS so BOTH SHOES ARE FLAT ON THE SAME BOTTOM BASELINE in every frame. Two visibly separate shoes, stance shoulder-width, both soles on the baseline, no leg lifted, no tiptoe, no hopping, no crossed legs. Keep the same two planted foot positions across the three frames. Animate only knees, torso and arms: CELL 1 crouched wind-up with knees flexed, torso pulled slightly back and arms drawn back; CELL 2 planted swipe with torso leaning forward and both arms reaching towards camera; CELL 3 recovering with torso returning to hunch and arms retracting. Keep the same face, ragged hair, thin build, rust-red tracksuit with pale stripes, costume tears, grey-green skin, green glowing eyes, shoes, head size and physical scale. Keep upper-body attack gestures recognizable but correct the supporting stance. No mirroring entire frames. Exactly three equal-width square cells in one horizontal strip with no gutters or dividers. Entire figure contained, both shoe soles touch the bottom edge of each cell, same ground baseline and body scale. Target each cell 64x64, figure about56 pixels tall. Solid magenta #FF00FF outside the character. No ground line, floor, shadow, scenery, text, logo or label. Chunky hard-edged pixel art, flat upper-left light, no antialiasing or dithering. Cartoon detail only.",
+  "inputImages": [
+    "art-source/enm_runner/atk-raw.png"
+  ],
+  "output": "art-source/enm_runner/atk-grounded-raw.png"
+}

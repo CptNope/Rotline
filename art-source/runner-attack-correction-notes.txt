@@ -1,0 +1,7 @@
+Runner attack footing correction
+
+Replaces the three attack frames with a planted wind-up, forward swipe, and recovery. Both shoes stay flat on the same baseline throughout. The source is a built-in image_gen edit of art-source/enm_runner/atk-raw.png, preserved unmodified as atk-grounded-raw.png. The original source remains in the repository.
+
+Processing uses one shared scale, source-cell centre, top reference and bottom baseline across all three cells. This avoids the feet sliding when the arms change the silhouette width. Export is 64x64, nearest-neighbour, fixed Rotline palette, binary alpha, emissive green eyes, clean silhouette.
+
+Validation: npm run check:assets passes. Each frame has exactly two sole-contact spans on bottom row 63: x16..24 and x37..46, identical for all three poses. Full sheet visually reviewed for grounded stance and distinct upper-body gestures. GIF preview uses 100ms per frame, the art bible's 10fps attack rate. Count stays 60/151 tier-one images.
