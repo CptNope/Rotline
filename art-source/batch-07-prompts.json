@@ -1,0 +1,33 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "tex_z0_metal_corr",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z0_metal_corr.png",
+      "finalPrompt": "seamless tileable rusted corrugated sheet metal with vertical ridges texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Design on a coarse 64 by 64 pixel grid, enlarged with nearest-neighbour to approximately 1024 pixels. No sprite outline or outer border. Muted concrete and khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#2B2A33 #45434D #6B6873 #9A97A0), and rust brick (#2A160F #4A2617 #6E3A1F #9A5A2C #C4853F). No green or luminous colours. Major panel and mortar lines align to 0,16,32,48 of the 64-pixel grid. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, symbols, scenery, frame, floor, vignette, or cast shadow. "
+    },
+    {
+      "id": "tex_z0_sign_blank",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z0_sign_blank.png",
+      "finalPrompt": "seamless tileable blank weathered metal sign panel bolted to concrete texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Design on a coarse 64 by 64 pixel grid, enlarged with nearest-neighbour to approximately 1024 pixels. No sprite outline or outer border. Muted concrete and khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#2B2A33 #45434D #6B6873 #9A97A0), and rust brick (#2A160F #4A2617 #6E3A1F #9A5A2C #C4853F). No green or luminous colours. Major panel and mortar lines align to 0,16,32,48 of the 64-pixel grid. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, symbols, scenery, frame, floor, vignette, or cast shadow. The sign is a completely blank worn metal panel with ample clear space for later lettering by a human."
+    },
+    {
+      "id": "tex_z1_brick_a",
+      "canvas": [
+        64,
+        64
+      ],
+      "file": "assets/textures/walls/tex_z1_brick_a.png",
+      "finalPrompt": "seamless tileable sooty red brick wall with dark mortar texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: one single square texture tile, not a sheet or tiled preview. Design on a coarse 64 by 64 pixel grid, enlarged with nearest-neighbour to approximately 1024 pixels. No sprite outline or outer border. Muted concrete and khaki (#3B382C #5C5843 #827C5E #AAA37F), neutral greys (#2B2A33 #45434D #6B6873 #9A97A0), and rust brick (#2A160F #4A2617 #6E3A1F #9A5A2C #C4853F). No green or luminous colours. Major panel and mortar lines align to 0,16,32,48 of the 64-pixel grid. Match both pairs of opposing edges for seamless repetition. Flat even illumination. No text, letters, symbols, scenery, frame, floor, vignette, or cast shadow. "
+    }
+  ]
+}
