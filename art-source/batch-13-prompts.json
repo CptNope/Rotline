@@ -1,0 +1,79 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "asset": "wpn_pistol",
+  "jobs": [
+    {
+      "job": "wpn_pistol:idle",
+      "state": "idle",
+      "frames": 1,
+      "type": "generate",
+      "files": [
+        "assets/weapons/wpn_pistol_idle_f1.png"
+      ],
+      "reference": "wpn_hands_ref",
+      "prompt": "first-person view of a worn black 9mm semi-automatic pistol, held in the right hand held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, at rest, steady, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+      "finalPrompt": "first-person view of a worn black 9mm semi-automatic pistol, held in the right hand held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, at rest, steady, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nProduction constraints: original unbranded weapon and hands, no text or insignia, no cast shadows or scenery. Palette reference: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a\nThe reference image specifies the exact black fingerless gloves, grey duct-taped wrists and living scarred skin. A compact worn black semi-automatic pistol, plain squared slide, no attachments. In this first-person rear view the barrel points away from the viewer. Aim centred into the screen; muzzle/sight at target x=96,y=32, right-hand grip rising from bottom centre. Preserve gun proportions and hands across all frames. No muzzle flash baked into any weapon image. Solid flat magenta background. Single 192:128 frame.",
+      "status": "generated",
+      "inputImages": [
+        "art-source/references/wpn_hands_ref.png"
+      ]
+    },
+    {
+      "job": "wpn_pistol:fire",
+      "state": "fire",
+      "frames": 2,
+      "type": "generate",
+      "files": [
+        "assets/weapons/wpn_pistol_fire_f1.png",
+        "assets/weapons/wpn_pistol_fire_f2.png"
+      ],
+      "reference": "wpn_hands_ref",
+      "prompt": "first-person view of a worn black 9mm semi-automatic pistol, held in the right hand held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, recoiling upward just after firing, then settling back down, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing recoiling upward just after firing, then settling back down, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames",
+      "finalPrompt": "first-person view of a worn black 9mm semi-automatic pistol, held in the right hand held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, recoiling upward just after firing, then settling back down, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing recoiling upward just after firing, then settling back down, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames\nProduction constraints: original unbranded weapon and hands, no text or insignia, no cast shadows or scenery. Palette reference: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a\nThe reference image specifies the exact black fingerless gloves, grey duct-taped wrists and living scarred skin. A compact worn black semi-automatic pistol, plain squared slide, no attachments. In this first-person rear view the barrel points away from the viewer. Aim centred into the screen; muzzle/sight at target x=96,y=32, right-hand grip rising from bottom centre. Preserve gun proportions and hands across all frames. No muzzle flash baked into any weapon image. Solid flat magenta background. Exactly 2 equal-width frames in one horizontal strip, no gutters or labels, each cell target aspect 192:128. Forearms extend to each cell's bottom. Two clear poses: 1 recoil with slide back and muzzle raised, 2 settling to the ready aim.\nAdditional reference: the second image is the approved pistol idle design. Keep the same squared black slide, sight, wear pattern, proportions, and gloves. Do not add a muzzle flash; it is a separate overlay.",
+      "status": "generated",
+      "inputImages": [
+        "art-source/references/wpn_hands_ref.png",
+        "art-source/wpn_pistol/idle-raw.png"
+      ]
+    },
+    {
+      "job": "wpn_pistol:reload",
+      "state": "reload",
+      "frames": 4,
+      "type": "generate",
+      "files": [
+        "assets/weapons/wpn_pistol_reload_f1.png",
+        "assets/weapons/wpn_pistol_reload_f2.png",
+        "assets/weapons/wpn_pistol_reload_f3.png",
+        "assets/weapons/wpn_pistol_reload_f4.png"
+      ],
+      "reference": "wpn_hands_ref",
+      "prompt": "first-person view of a worn black 9mm semi-automatic pistol, held in the right hand held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, tilted to the side, mid-reload, swapping the ammunition, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 4 evenly spaced frames showing tilted to the side, mid-reload, swapping the ammunition, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames",
+      "finalPrompt": "first-person view of a worn black 9mm semi-automatic pistol, held in the right hand held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, tilted to the side, mid-reload, swapping the ammunition, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 4 evenly spaced frames showing tilted to the side, mid-reload, swapping the ammunition, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames\nProduction constraints: original unbranded weapon and hands, no text or insignia, no cast shadows or scenery. Palette reference: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a\nThe reference image specifies the exact black fingerless gloves, grey duct-taped wrists and living scarred skin. A compact worn black semi-automatic pistol, plain squared slide, no attachments. In this first-person rear view the barrel points away from the viewer. Aim centred into the screen; muzzle/sight at target x=96,y=32, right-hand grip rising from bottom centre. Preserve gun proportions and hands across all frames. No muzzle flash baked into any weapon image. Solid flat magenta background. Exactly 4 equal-width frames in one horizontal strip, no gutters or labels, each cell target aspect 192:128. Forearms extend to each cell's bottom. Four clear poses: 1 tilt pistol to expose magazine well, 2 left hand pulls magazine down, 3 left hand pushes replacement magazine into grip, 4 pistol returns toward ready.\nAdditional reference: the second image is the approved pistol idle design. Keep the same squared black slide, sight, wear pattern, proportions, and gloves. Do not add a muzzle flash; it is a separate overlay.",
+      "status": "generation_rejected_reload_pending",
+      "inputImages": [
+        "art-source/references/wpn_hands_ref.png",
+        "art-source/wpn_pistol/idle-raw.png"
+      ]
+    },
+    {
+      "job": "wpn_pistol:flash",
+      "state": "flash",
+      "frames": 1,
+      "type": "generate",
+      "files": [
+        "assets/weapons/wpn_pistol_flash_f1.png"
+      ],
+      "reference": "wpn_hands_ref",
+      "prompt": "bright orange and yellow muzzle flash burst, star shape, retro pixel art for a 1990s boomer shooter, chunky hard-edged pixels, only bright orange, yellow and pale yellow colours, centred, solid flat magenta #FF00FF background",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+      "finalPrompt": "bright orange and yellow muzzle flash burst, star shape, retro pixel art for a 1990s boomer shooter, chunky hard-edged pixels, only bright orange, yellow and pale yellow colours, centred, solid flat magenta #FF00FF background\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nProduction constraints: original unbranded weapon and hands, no text or insignia, no cast shadows or scenery. Palette reference: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a\nOne isolated muzzle-flash overlay only: no pistol, no hands, no smoke, no cartridge, no border. A compact sharp eight-point star in #FF9A2E #FFD25A #FFF3B0 only, on solid magenta. Target canvas 192 by 128, star centred horizontally with its core at x=96,y=32; burst approximately 48 pixels wide and 40 pixels tall.",
+      "status": "generated",
+      "inputImages": []
+    }
+  ]
+}

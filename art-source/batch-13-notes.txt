@@ -1,0 +1,7 @@
+Rotline art batch 13: pistol idle, fire, and flash
+
+Four finished palette-locked 192x128 PNGs, three unmodified raw outputs, exact prompts and reference inputs, processing script, and filmstrip with a flash composite.
+
+The four reload frames remain pending because image generation was rejected by the image service (output moderation, illicit category). No reload files were created. The pistol asset is partially complete.
+
+Validation: npm run check:assets passes; 30/151 tier-one images present. Flash contains only palette x0-x2 and is aligned over recoil frame 1. Background alpha is binary. Magenta removed before palette quantisation; nearest-neighbour resampling and tiny-fragment cleanup used.
