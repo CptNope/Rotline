@@ -1,4 +1,10 @@
 [
+ "assets/sprites/enemies/enm_shambler_idle_a1_f1.png",
+ "assets/sprites/enemies/enm_shambler_idle_a1_f2.png",
+ "assets/sprites/enemies/enm_shambler_walk_a1_f1.png",
+ "assets/sprites/enemies/enm_shambler_walk_a1_f2.png",
+ "assets/sprites/enemies/enm_shambler_walk_a1_f3.png",
+ "assets/sprites/enemies/enm_shambler_walk_a1_f4.png",
  "assets/textures/flats/cel_conc.png",
  "assets/textures/flats/cel_drop.png",
  "assets/textures/flats/cel_drop_light_f1.png",

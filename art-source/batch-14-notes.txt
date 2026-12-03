@@ -1,0 +1,8 @@
+Rotline art batch 14
+
+Completed: Shambler idle (2 frames), Shambler walk (4 frames), 64x64, bottom-centred, 56 pixels tall, binary alpha, palette-locked with fullbright green eyes.
+Source images are unmodified in art-source/enm_shambler/. Exact generation prompts are in shambler-prompts.json, using art-source/references/enm_shambler_ref.png as the supplied reference.
+
+Pending: shotgun generation was rejected by the image service (output moderation, illicit category), beginning with the idle job. No shotgun image was produced, and later shotgun jobs were not attempted. prompts.json records that attempted prompt and the unattempted work. Pistol reload from batch 13 also remains pending.
+
+Validation: npm run check:assets passes, 36/151 tier-one images present. Shambler filmstrip visually reviewed for appearance, baseline, eyes and motion. Shambler attack, pain and death are not yet complete.

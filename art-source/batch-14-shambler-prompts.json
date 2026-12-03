@@ -1,0 +1,37 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "asset": "enm_shambler",
+  "jobs": [
+    {
+      "job": "enm_shambler:idle",
+      "state": "idle",
+      "frames": 2,
+      "type": "generate",
+      "files": [
+        "assets/sprites/enemies/enm_shambler_idle_a1_f1.png",
+        "assets/sprites/enemies/enm_shambler_idle_a1_f2.png"
+      ],
+      "reference": "enm_shambler_ref",
+      "prompt": "rotting zombie in a torn office shirt and tie, grey-green skin, glowing green eyes, arms reaching forward, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 2 evenly spaced frames showing standing idle, swaying slightly, the exact same character at the same size and colours in every frame, frames do not overlap",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames",
+      "finalPrompt": "rotting zombie in a torn office shirt and tie, grey-green skin, glowing green eyes, arms reaching forward, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 2 evenly spaced frames showing standing idle, swaying slightly, the exact same character at the same size and colours in every frame, frames do not overlap\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames\nProduction constraints: original fictional zombie game sprite, chunky cartoon red pixels only, no realistic wounds. Match the attached Shambler reference: same torn light-grey office shirt, brown-red tie, brown trousers, ragged hair, grey-green face and hands, two glowing green eyes. No text, labels, logos, shadows, floor, scenery or border. Exactly 2 equal-width square cells in a horizontal strip, no gutters. Each cell represents a 64 by 64 pixel frame, character about 56 pixels tall with feet touching bottom row, centred at same scale and baseline. Flat magenta #FF00FF everywhere outside the character. No antialiasing, no dithering. Make only the motion in the supplied prompt; no perspective camera change. Palette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    },
+    {
+      "job": "enm_shambler:walk",
+      "state": "walk",
+      "frames": 4,
+      "type": "generate",
+      "files": [
+        "assets/sprites/enemies/enm_shambler_walk_a1_f1.png",
+        "assets/sprites/enemies/enm_shambler_walk_a1_f2.png",
+        "assets/sprites/enemies/enm_shambler_walk_a1_f3.png",
+        "assets/sprites/enemies/enm_shambler_walk_a1_f4.png"
+      ],
+      "reference": "enm_shambler_ref",
+      "prompt": "rotting zombie in a torn office shirt and tie, grey-green skin, glowing green eyes, arms reaching forward, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 4 evenly spaced frames showing walking toward the camera, the exact same character at the same size and colours in every frame, frames do not overlap",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames",
+      "finalPrompt": "rotting zombie in a torn office shirt and tie, grey-green skin, glowing green eyes, arms reaching forward, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 4 evenly spaced frames showing walking toward the camera, the exact same character at the same size and colours in every frame, frames do not overlap\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames\nProduction constraints: original fictional zombie game sprite, chunky cartoon red pixels only, no realistic wounds. Match the attached Shambler reference: same torn light-grey office shirt, brown-red tie, brown trousers, ragged hair, grey-green face and hands, two glowing green eyes. No text, labels, logos, shadows, floor, scenery or border. Exactly 4 equal-width square cells in a horizontal strip, no gutters. Each cell represents a 64 by 64 pixel frame, character about 56 pixels tall with feet touching bottom row, centred at same scale and baseline. Flat magenta #FF00FF everywhere outside the character. No antialiasing, no dithering. Make only the motion in the supplied prompt; no perspective camera change. Palette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    }
+  ]
+}

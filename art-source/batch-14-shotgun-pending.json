@@ -1,0 +1,81 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "asset": "wpn_shotgun",
+  "jobs": [
+    {
+      "job": "wpn_shotgun:idle",
+      "state": "idle",
+      "frames": 1,
+      "type": "generate",
+      "files": [
+        "assets/weapons/wpn_shotgun_idle_f1.png"
+      ],
+      "reference": "wpn_hands_ref",
+      "prompt": "first-person view of a pump-action shotgun with a scratched wooden stock and forend held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, at rest, steady, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+      "finalPrompt": "first-person view of a pump-action shotgun with a scratched wooden stock and forend held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, at rest, steady, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nProduction constraints: original unbranded fictional game art, no text or insignia, no cast shadows or scenery. Palette reference: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a\nThe reference image specifies the exact black fingerless gloves, grey duct-taped wrists and living scarred skin. A worn steel pump-action shotgun with reddish brown wooden stock and ribbed wooden fore-end. In this first-person rear view the barrel points away from the viewer, centred into the screen. Muzzle/sight at target x=96,y=28, held by the right hand with the left hand under the fore-end. Preserve gun proportions and hands across all frames. No muzzle flash baked into any weapon image. Solid flat magenta background. Single 192:128 frame.",
+      "status": "generation_rejected"
+    },
+    {
+      "job": "wpn_shotgun:fire",
+      "state": "fire",
+      "frames": 2,
+      "type": "generate",
+      "files": [
+        "assets/weapons/wpn_shotgun_fire_f1.png",
+        "assets/weapons/wpn_shotgun_fire_f2.png"
+      ],
+      "reference": "wpn_hands_ref",
+      "prompt": "first-person view of a pump-action shotgun with a scratched wooden stock and forend held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, recoiling upward just after firing, then settling back down, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing recoiling upward just after firing, then settling back down, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames",
+      "finalPrompt": "first-person view of a pump-action shotgun with a scratched wooden stock and forend held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, recoiling upward just after firing, then settling back down, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing recoiling upward just after firing, then settling back down, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames\nProduction constraints: original unbranded fictional game art, no text or insignia, no cast shadows or scenery. Palette reference: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a\nThe reference image specifies the exact black fingerless gloves, grey duct-taped wrists and living scarred skin. A worn steel pump-action shotgun with reddish brown wooden stock and ribbed wooden fore-end. In this first-person rear view the barrel points away from the viewer, centred into the screen. Muzzle/sight at target x=96,y=28, held by the right hand with the left hand under the fore-end. Preserve gun proportions and hands across all frames. No muzzle flash baked into any weapon image. Solid flat magenta background. Exactly 2 equal-width frames in one horizontal strip, no gutters or labels, each cell target aspect 192:128. Forearms extend to each cell's bottom edge. Depict only the poses specified in the original prompt, as game animation art.",
+      "status": "not_attempted"
+    },
+    {
+      "job": "wpn_shotgun:pump",
+      "state": "pump",
+      "frames": 3,
+      "type": "generate",
+      "files": [
+        "assets/weapons/wpn_shotgun_pump_f1.png",
+        "assets/weapons/wpn_shotgun_pump_f2.png",
+        "assets/weapons/wpn_shotgun_pump_f3.png"
+      ],
+      "reference": "wpn_hands_ref",
+      "prompt": "first-person view of a pump-action shotgun with a scratched wooden stock and forend held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, pumping the forend back and then forward, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 3 evenly spaced frames showing pumping the forend back and then forward, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames",
+      "finalPrompt": "first-person view of a pump-action shotgun with a scratched wooden stock and forend held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, pumping the forend back and then forward, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 3 evenly spaced frames showing pumping the forend back and then forward, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames\nProduction constraints: original unbranded fictional game art, no text or insignia, no cast shadows or scenery. Palette reference: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a\nThe reference image specifies the exact black fingerless gloves, grey duct-taped wrists and living scarred skin. A worn steel pump-action shotgun with reddish brown wooden stock and ribbed wooden fore-end. In this first-person rear view the barrel points away from the viewer, centred into the screen. Muzzle/sight at target x=96,y=28, held by the right hand with the left hand under the fore-end. Preserve gun proportions and hands across all frames. No muzzle flash baked into any weapon image. Solid flat magenta background. Exactly 3 equal-width frames in one horizontal strip, no gutters or labels, each cell target aspect 192:128. Forearms extend to each cell's bottom edge. Depict only the poses specified in the original prompt, as game animation art.",
+      "status": "not_attempted"
+    },
+    {
+      "job": "wpn_shotgun:load",
+      "state": "load",
+      "frames": 2,
+      "type": "generate",
+      "files": [
+        "assets/weapons/wpn_shotgun_load_f1.png",
+        "assets/weapons/wpn_shotgun_load_f2.png"
+      ],
+      "reference": "wpn_hands_ref",
+      "prompt": "first-person view of a pump-action shotgun with a scratched wooden stock and forend held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, thumbing a shell into the loading port, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing thumbing a shell into the loading port, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames",
+      "finalPrompt": "first-person view of a pump-action shotgun with a scratched wooden stock and forend held by the player's hands in black fingerless gloves with taped wrists, 1990s boomer-shooter weapon sprite, retro pixel art, weapon rises from the bottom centre of the frame and points straight ahead into the screen, thumbing a shell into the loading port, chunky hard-edged pixels, flat lighting from the upper left, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing thumbing a shell into the loading port, the exact same weapon and hands at the same size and colours in every frame, frames do not overlap\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames\nProduction constraints: original unbranded fictional game art, no text or insignia, no cast shadows or scenery. Palette reference: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a\nThe reference image specifies the exact black fingerless gloves, grey duct-taped wrists and living scarred skin. A worn steel pump-action shotgun with reddish brown wooden stock and ribbed wooden fore-end. In this first-person rear view the barrel points away from the viewer, centred into the screen. Muzzle/sight at target x=96,y=28, held by the right hand with the left hand under the fore-end. Preserve gun proportions and hands across all frames. No muzzle flash baked into any weapon image. Solid flat magenta background. Exactly 2 equal-width frames in one horizontal strip, no gutters or labels, each cell target aspect 192:128. Forearms extend to each cell's bottom edge. Depict only the poses specified in the original prompt, as game animation art.",
+      "status": "not_attempted"
+    },
+    {
+      "job": "wpn_shotgun:flash",
+      "state": "flash",
+      "frames": 1,
+      "type": "generate",
+      "files": [
+        "assets/weapons/wpn_shotgun_flash_f1.png"
+      ],
+      "reference": "wpn_hands_ref",
+      "prompt": "bright orange and yellow muzzle flash burst, star shape, retro pixel art for a 1990s boomer shooter, chunky hard-edged pixels, only bright orange, yellow and pale yellow colours, centred, solid flat magenta #FF00FF background",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+      "finalPrompt": "bright orange and yellow muzzle flash burst, star shape, retro pixel art for a 1990s boomer shooter, chunky hard-edged pixels, only bright orange, yellow and pale yellow colours, centred, solid flat magenta #FF00FF background\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nProduction constraints: original unbranded fictional game art, no text or insignia, no cast shadows or scenery. Palette reference: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a\nOne isolated muzzle-flash overlay only: no weapon, no hands, no smoke, no cartridge, no border. A compact sharp star in #FF9A2E #FFD25A #FFF3B0 only, on solid magenta. Target canvas 192 by 128, flash core at x=96,y=22, burst approximately 56 pixels wide and 44 pixels tall.",
+      "status": "not_attempted"
+    }
+  ]
+}
