@@ -1,0 +1,421 @@
+// World: one running level. Owns the level, the player, every thing in it,
+// the trigger runner and the rules that connect them (damage, pickups, use).
+
+import { USE_RANGE } from '../config.js';
+import { Level } from '../engine/level.js';
+import { castRay, lineOfSight } from '../engine/raycast.js';
+import { PICKUPS, WEAPONS, rollDamage } from './defs.js';
+import { Effect, Enemy, Marker, Pickup, Projectile, Prop, createThing } from './entities.js';
+import { Player } from './player.js';
+import { TriggerRunner } from './triggers.js';
+
+// Things every level needs whether or not the level file mentions them.
+export const ALWAYS_LOAD = [
+  ...WEAPONS.map((w) => w.id), 'enm_gib',
+  'fx_puff', 'fx_blood', 'fx_explosion', 'fx_spawn_dirt', 'fx_ceiling_dust', 'fx_pipebomb_fly', 'fx_flame_stream',
+  'fx_acid_spit', 'fx_acid_splash', 'fx_firebomb_fly', 'fx_fire_loop', 'fx_toxic_cloud', 'fx_scream_ring', 'fx_spore', 'fx_tracer',
+  'tex_z0_collapse', 'int_door_jamb',
+  'ui_statusbar', 'ui_face_hp_c', 'ui_face_hp_l', 'ui_face_hp_r', 'ui_face_special', 'ui_key_icons', 'ui_crosshair', 'ui_overlay_gasmask',
+];
+
+export class World {
+  constructor(assets, levelJson, opts = {}) {
+    this.assets = assets;
+    this.level = new Level(levelJson);
+    this.player = new Player(this.level.start);
+    this.time = 0;
+    this.kills = 0;
+    this.secrets = 0;
+    this.god = Boolean(opts.god);
+    this.messages = [];
+    this.events = [];
+    this.state = 'playing'; // playing | dead | complete
+    this.next = null;
+    this.alarm = false;
+    this.collapsing = [];
+    this.rand = opts.rand || Math.random;
+    this.things = this.level.things.map((spec) => createThing(spec, assets));
+    this.totalEnemies = this.things.filter((t) => t instanceof Enemy).length;
+    this.triggers = new TriggerRunner(this, this.level.triggers);
+    this.flow = new Int16Array(this.level.w * this.level.h).fill(-1);
+    this.flowFrom = -1;
+    this.flowTimer = 0;
+    // Alarm lights stay dark until an alarm action turns them on.
+    this.level.walls.forEach((id, i) => { if (id === 'int_alarm') this.level.wallFrame[i] = 1; });
+  }
+
+  static assetIds(levelJson) {
+    return [...new Level(levelJson).assetIds(), ...ALWAYS_LOAD];
+  }
+
+  // ---------------------------------------------------------------- tick
+  update(dt, input) {
+    this.time += dt;
+    this.events.length = 0;
+    this.level.update(dt);
+    if (this.state === 'playing') this.player.update(dt, input, this);
+    else this.player.update(dt, { forward: 0, strafe: 0, turn: 0, mouseX: 0 }, this);
+    this.flowTimer -= dt;
+    if (this.flowTimer <= 0) { this.flowTimer = 0.4; this.updateFlow(); }
+    for (const t of this.things) t.update(dt, this);
+    this.things = this.things.filter((t) => !t.removed);
+    this.triggers.update(dt);
+    this.updateCollapses(dt);
+    for (const m of this.messages) m.t -= dt;
+    this.messages = this.messages.filter((m) => m.t > 0);
+  }
+
+  sprites() {
+    const out = [];
+    for (const t of this.things) {
+      if (!t.visible) continue;
+      const s = t.sprite(this);
+      if (s) out.push(s);
+    }
+    return out;
+  }
+
+  message(text, seconds = 2.5) {
+    this.messages.push({ text, t: seconds });
+    if (this.messages.length > 4) this.messages.shift();
+  }
+
+  sound(id) {
+    // Audio arrives in phase 7; triggers can already name sounds.
+    this.events.push({ type: 'sound', id });
+  }
+
+  onPlayerDied() {
+    this.state = 'dead';
+    this.message('You died. Press Enter to try again.', 999);
+  }
+
+  complete(next) {
+    if (this.state !== 'playing') return;
+    this.state = 'complete';
+    this.next = next;
+  }
+
+  // ---------------------------------------------------------------- movement
+  /** Move a body by (dx, dy), sliding along walls, doors and blocking things. */
+  moveThing(body, dx, dy) {
+    const r = body.radius;
+    const free = (x, y) => {
+      const l = this.level;
+      for (const [cx, cy] of [[x - r, y - r], [x + r, y - r], [x - r, y + r], [x + r, y + r]]) {
+        if (l.blocks(Math.floor(cx), Math.floor(cy))) {
+          // Enemies open plain doors they walk into.
+          const d = l.doorAt(Math.floor(cx), Math.floor(cy));
+          if (d && body instanceof Enemy && !d.key && !d.locked && !d.secret) d.target = 1;
+          return false;
+        }
+      }
+      for (const t of this.things) {
+        if (!t.blocks || t === body) continue;
+        const rr = t.radius + r;
+        const was = Math.hypot(body.x - t.x, body.y - t.y);
+        if (Math.hypot(x - t.x, y - t.y) < rr && Math.hypot(x - t.x, y - t.y) < was) return false;
+      }
+      if (body !== this.player && !this.player.dead) {
+        const rr = this.player.radius + r;
+        if (Math.hypot(x - this.player.x, y - this.player.y) < rr) return false;
+      }
+      return true;
+    };
+    if (free(body.x + dx, body.y)) body.x += dx;
+    if (free(body.x, body.y + dy)) body.y += dy;
+  }
+
+  /** Breadth-first distance field from the player's cell, for enemies that can't see the player. */
+  updateFlow() {
+    const { level, player } = this;
+    const start = Math.floor(player.y) * level.w + Math.floor(player.x);
+    if (start === this.flowFrom) return;
+    this.flowFrom = start;
+    const flow = this.flow.fill(-1);
+    const passable = (x, y) => {
+      if (!level.inside(x, y) || level.walls[y * level.w + x] !== null) return false;
+      const d = level.doorAt(x, y);
+      return !d || d.passable || (!d.key && !d.locked && !d.secret);
+    };
+    const queue = [start];
+    flow[start] = 0;
+    for (let qi = 0; qi < queue.length; qi++) {
+      const i = queue[qi];
+      const x = i % level.w, y = Math.floor(i / level.w);
+      for (const [nx, ny] of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]]) {
+        const ni = ny * level.w + nx;
+        if (passable(nx, ny) && flow[ni] < 0) { flow[ni] = flow[i] + 1; queue.push(ni); }
+      }
+    }
+  }
+
+  /** Centre of the neighbouring cell that is one step closer to the player. */
+  flowStep(x, y) {
+    const { level } = this;
+    const cx = Math.floor(x), cy = Math.floor(y);
+    const here = this.flow[cy * level.w + cx];
+    if (here < 0) return null;
+    let best = null, bestD = here;
+    for (const [nx, ny] of [[cx + 1, cy], [cx - 1, cy], [cx, cy + 1], [cx, cy - 1]]) {
+      if (!level.inside(nx, ny)) continue;
+      const d = this.flow[ny * level.w + nx];
+      if (d >= 0 && d < bestD) { bestD = d; best = { x: nx + 0.5, y: ny + 0.5 }; }
+    }
+    return best;
+  }
+
+  // ---------------------------------------------------------------- spawning
+  spawnEffect(type, x, y, opts = {}) {
+    if (!this.assets.has(type)) return null;
+    const e = new Effect(type, x, y, this.assets, opts);
+    this.things.push(e);
+    return e;
+  }
+
+  spawnPickup(type, x, y) {
+    if (!this.assets.has(type)) return;
+    this.things.push(new Pickup({ type, x, y }));
+  }
+
+  markerPos(at) {
+    if (Array.isArray(at)) return { x: at[0], y: at[1] };
+    const m = this.things.find((t) => t.id === at);
+    if (!m) throw new Error(`No marker "${at}"`);
+    return { x: m.x, y: m.y };
+  }
+
+  spawnEnemies(type, at, count) {
+    const { x, y } = this.markerPos(at);
+    for (let i = 0; i < count; i++) {
+      const ang = (i / Math.max(1, count)) * Math.PI * 2;
+      let sx = x, sy = y;
+      if (count > 1) {
+        const ox = x + Math.cos(ang) * 0.7, oy = y + Math.sin(ang) * 0.7;
+        if (!this.level.blocks(Math.floor(ox), Math.floor(oy))) { sx = ox; sy = oy; }
+      }
+      const e = new Enemy({ type, x: sx, y: sy }, this.assets);
+      this.things.push(e);
+      this.totalEnemies++;
+      e.wake(this);
+      this.spawnEffect('fx_spawn_dirt', sx, sy, { z: 0.3 });
+    }
+  }
+
+  // ---------------------------------------------------------------- level changes
+  collapse(x, y) {
+    const l = this.level;
+    if (!l.inside(x, y)) return;
+    const i = l.idx(x, y);
+    if (l.walls[i] === null) return;
+    l.walls[i] = 'tex_z0_collapse';
+    l.wallFrame[i] = 0;
+    this.collapsing.push({ i, t: 0 });
+    this.spawnEffect('fx_ceiling_dust', x + 0.5, y + 0.5, { z: 0.6 });
+  }
+
+  updateCollapses(dt) {
+    const l = this.level;
+    const frames = this.assets.frameCount('tex_z0_collapse');
+    for (const c of this.collapsing) {
+      c.t += dt;
+      const f = Math.floor(c.t * 6);
+      if (f >= frames) {
+        l.walls[c.i] = null;
+        l.wallFrame[c.i] = -1;
+        c.done = true;
+        this.flowFrom = -1;
+      } else {
+        l.wallFrame[c.i] = f;
+      }
+    }
+    this.collapsing = this.collapsing.filter((c) => !c.done);
+  }
+
+  setAlarm(on) {
+    this.alarm = on;
+    this.level.walls.forEach((id, i) => { if (id === 'int_alarm') this.level.wallFrame[i] = on ? -1 : 1; });
+    if (on) for (const t of this.things) if (t instanceof Enemy) t.wake(this);
+  }
+
+  // ---------------------------------------------------------------- player actions
+  use() {
+    const p = this.player;
+    const hit = castRay(this.level, p.x, p.y, Math.cos(p.angle), Math.sin(p.angle), USE_RANGE);
+    if (!hit) return;
+    if (hit.door) {
+      const d = hit.door;
+      if (d.locked) { this.message("It's locked.", 1.5); return; }
+      if (d.key && !p.keys.has(d.key)) { this.message(`You need the ${d.key} keycard.`, 2); return; }
+      if (d.secret && !d.found) { d.found = true; this.secrets++; this.message('A secret!', 2); }
+      d.target = d.target > 0.5 ? 0 : 1;
+      return;
+    }
+    const handled = this.triggers.use(hit.cellX, hit.cellY);
+    const id = this.level.wallAt(hit.cellX, hit.cellY);
+    if (handled && id && /^int_(switch|keypad)/.test(id)) this.level.wallFrame[this.level.idx(hit.cellX, hit.cellY)] = 1;
+  }
+
+  /** The nearest enemy or shootable prop along a ray, before the wall. */
+  traceShot(x, y, ang, maxRange = 64) {
+    const dx = Math.cos(ang), dy = Math.sin(ang);
+    const wall = castRay(this.level, x, y, dx, dy, maxRange);
+    const wallDist = wall ? wall.dist : maxRange;
+    let best = null, bestT = wallDist;
+    for (const t of this.things) {
+      const target = (t instanceof Enemy && t.alive) || (t instanceof Prop && t.shootable);
+      if (!target) continue;
+      const rx = t.x - x, ry = t.y - y;
+      const along = rx * dx + ry * dy;
+      if (along <= 0 || along >= bestT) continue;
+      const off = Math.abs(rx * dy - ry * dx);
+      if (off < t.radius) { best = t; bestT = along; }
+    }
+    return { thing: best, dist: bestT, wallHit: !best && wall ? wall : null, x: x + dx * bestT, y: y + dy * bestT };
+  }
+
+  playerHitscan(d) {
+    const p = this.player;
+    for (let i = 0; i < d.pellets; i++) {
+      const ang = p.angle + (this.rand() - 0.5) * 2 * d.spread;
+      const shot = this.traceShot(p.x, p.y, ang);
+      if (shot.thing) {
+        shot.thing.damage(rollDamage(d.damage, this.rand), this);
+        if (shot.thing instanceof Enemy) this.spawnEffect('fx_blood', shot.x, shot.y, { z: 0.45 });
+      } else if (shot.wallHit) {
+        const back = Math.max(0, shot.dist - 0.05);
+        this.spawnEffect('fx_puff', p.x + Math.cos(ang) * back, p.y + Math.sin(ang) * back, { z: 0.5 });
+      }
+    }
+    this.noise(p.x, p.y, 14);
+  }
+
+  playerMelee(d) {
+    const p = this.player;
+    let best = null, bestD = d.range;
+    for (const t of this.things) {
+      if (!((t instanceof Enemy && t.alive) || (t instanceof Prop && t.shootable))) continue;
+      const dx = t.x - p.x, dy = t.y - p.y;
+      const dist = Math.hypot(dx, dy) - t.radius;
+      const diff = Math.abs(Math.atan2(Math.sin(Math.atan2(dy, dx) - p.angle), Math.cos(Math.atan2(dy, dx) - p.angle)));
+      if (dist < bestD && diff < 0.6) { best = t; bestD = dist; }
+    }
+    if (!best) return;
+    const mult = p.power.rage > 0 ? 5 : 1;
+    best.damage(rollDamage(d.damage, this.rand) * mult, this);
+    if (best instanceof Enemy) this.spawnEffect('fx_blood', best.x, best.y, { z: 0.5 });
+  }
+
+  playerFlame(d) {
+    const p = this.player;
+    this.spawnEffect('fx_flame_stream', p.x + Math.cos(p.angle) * 1.2, p.y + Math.sin(p.angle) * 1.2, { z: 0.35, fullbright: true, fps: 20 });
+    for (const t of this.things) {
+      if (!(t instanceof Enemy && t.alive)) continue;
+      const dx = t.x - p.x, dy = t.y - p.y;
+      const dist = Math.hypot(dx, dy);
+      const diff = Math.abs(Math.atan2(Math.sin(Math.atan2(dy, dx) - p.angle), Math.cos(Math.atan2(dy, dx) - p.angle)));
+      if (dist < d.range && diff < d.arc && lineOfSight(this.level, p.x, p.y, t.x, t.y)) t.damage(rollDamage(d.damage, this.rand), this, { explosive: true });
+    }
+    this.noise(p.x, p.y, 8);
+  }
+
+  playerThrow(d) {
+    const p = this.player;
+    this.things.push(new Projectile({
+      fx: 'fx_pipebomb_fly', x: p.x + Math.cos(p.angle) * 0.4, y: p.y + Math.sin(p.angle) * 0.4,
+      dx: Math.cos(p.angle), dy: Math.sin(p.angle), speed: 7, friction: 6, fuse: d.fuse, owner: 'player',
+      explode: { damage: d.damage, radius: d.radius }, damage: [0, 0],
+    }, this.assets));
+  }
+
+  /** Wake enemies that can hear a noise at (x, y). Ambushers only wake by sight. */
+  noise(x, y, radius) {
+    for (const t of this.things) {
+      if (t instanceof Enemy && !t.awake && !t.ambush && Math.hypot(t.x - x, t.y - y) < radius) t.wake(this);
+    }
+  }
+
+  // ---------------------------------------------------------------- enemy actions
+  enemyAttack(e, atk) {
+    const p = this.player;
+    const dist = Math.hypot(p.x - e.x, p.y - e.y);
+    if (atk.type === 'melee') {
+      if (dist <= atk.range + 0.3) p.damage(rollDamage(atk.damage, this.rand), this, e);
+    } else if (atk.type === 'hitscan') {
+      for (let i = 0; i < (atk.pellets || 1); i++) {
+        const miss = (dist / atk.range) * 0.5 + atk.spread;
+        if (lineOfSight(this.level, e.x, e.y, p.x, p.y) && this.rand() > miss) p.damage(rollDamage(atk.damage, this.rand), this, e);
+      }
+    } else if (atk.type === 'projectile') {
+      const len = dist || 1;
+      this.things.push(new Projectile({
+        fx: atk.fx, x: e.x, y: e.y, dx: (p.x - e.x) / len, dy: (p.y - e.y) / len, speed: atk.speed,
+        damage: atk.damage, owner: 'enemy', hitFx: atk.hitFx, fire: atk.fire, source: e,
+      }, this.assets));
+    } else if (atk.type === 'scream') {
+      this.spawnEffect(atk.fx, e.x, e.y, { z: 0.5 });
+      this.message('A scream echoes through the street.', 2);
+      for (const t of this.things) if (t instanceof Enemy && Math.hypot(t.x - e.x, t.y - e.y) < atk.range) t.wake(this);
+    }
+  }
+
+  // ---------------------------------------------------------------- area damage
+  explode(x, y, damage, radius, { fx = 'fx_explosion', acid = false, source = null } = {}) {
+    if (fx) this.spawnEffect(fx, x, y, { z: 0.6, fullbright: !acid, fps: 14 });
+    const hurt = (t, dist) => Math.round(rollDamage(damage, this.rand) * (1 - dist / radius));
+    const p = this.player;
+    const pd = Math.hypot(p.x - x, p.y - y);
+    if (pd < radius && lineOfSight(this.level, x, y, p.x, p.y)) p.damage(hurt(p, pd), this, source || { x, y });
+    for (const t of [...this.things]) {
+      if (t === source) continue;
+      const d = Math.hypot(t.x - x, t.y - y);
+      if (d >= radius || !lineOfSight(this.level, x, y, t.x, t.y)) continue;
+      if (t instanceof Enemy && t.alive) t.damage(hurt(t, d), this, { explosive: true });
+      else if (t instanceof Prop && t.shootable) t.damage(hurt(t, d), this);
+    }
+    this.noise(x, y, 16);
+  }
+
+  areaHurt(x, y, { damage, radius, toxic = false }) {
+    const p = this.player;
+    if (Math.hypot(p.x - x, p.y - y) < radius) p.damage(damage, this, null, { toxic });
+    if (!toxic) for (const t of this.things) if (t instanceof Enemy && t.alive && Math.hypot(t.x - x, t.y - y) < radius) t.damage(damage, this, { explosive: true });
+  }
+
+  // ---------------------------------------------------------------- pickups
+  tryPickup(item) {
+    const p = this.player;
+    const d = item.def;
+    let took = false;
+    if (d.health && p.health < (d.max || 100)) { p.health = Math.min(d.max || 100, p.health + d.health); took = true; }
+    if (d.armor && p.armor < (d.max || 100)) { p.armor = Math.min(d.max || 100, p.armor + d.armor); took = true; }
+    if (d.backpack && !p.backpack) {
+      p.backpack = true;
+      for (const k of Object.keys(p.ammoMax)) p.ammoMax[k] *= 2;
+      took = true;
+    }
+    if (d.ammo) {
+      for (const [k, n] of Object.entries(d.ammo)) {
+        if (p.ammo[k] < p.ammoMax[k]) { p.ammo[k] = Math.min(p.ammoMax[k], p.ammo[k] + n); took = true; }
+      }
+    }
+    if (d.weapon) {
+      if (p.give(d.weapon)) { took = true; p.lastGrinAt = this.time; }
+    }
+    if (d.key && !p.keys.has(d.key)) { p.keys.add(d.key); took = true; }
+    if (d.power) for (const [k, s] of Object.entries(d.power)) { p.power[k] = Math.max(p.power[k], s); took = true; }
+    if (d.map && !p.hasMap) { p.hasMap = true; took = true; }
+    if (d.tape) { this.tapes = (this.tapes || 0) + 1; took = true; }
+    if (took) {
+      p.flash = 1;
+      this.message(`Picked up: ${d.msg || item.type}`, 2);
+    }
+    return took;
+  }
+
+  stats() {
+    return { kills: this.kills, enemies: this.totalEnemies, secrets: this.secrets, totalSecrets: this.level.secrets, time: this.time };
+  }
+}
+
+export { Marker, PICKUPS };

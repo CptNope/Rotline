@@ -41,7 +41,25 @@ One JSON file per level: grid layers of asset IDs, a list of placed things, and 
 }
 ```
 
-Grids are stored row by row. Coordinates are in map cells; `x.5` is the middle of a cell. `angle` is in degrees, 0 = east.
+Grids are stored row by row. Coordinates are in map cells; `x.5` is the middle of a cell. `angle` is in degrees, 0 = east, 90 = south.
+
+Each grid (`walls`, `floors`, `ceilings`, `light`) can be written in any of three forms. The engine reads all three, and the editor will write the legend form:
+
+- a flat array of `w × h` IDs, with `null` for empty;
+- an array of `h` rows, each an array of `w` IDs;
+- `{ "legend": { "#": "tex_z1_brick_a", ... }, "rows": ["####", "#..#", ...] }`. Characters not in the legend are empty.
+
+Other fields:
+
+| Field | Meaning |
+| --- | --- |
+| `ambient` | Default light level for every cell, 0–255 (default 200) |
+| `lights` | `[{ "area": [x, y, w, h], "level": 0-255 }]`, applied over `ambient` |
+| `sky` | Sky panorama shown wherever a ceiling cell is `null` |
+
+**Things:** doors (`int_door_*`, `int_secret_crack`) go on an empty cell with walls on two opposite sides; the engine works out which way they slide. Add `"flags": ["locked"]` to lock one until a script unlocks it. Enemies take `"flags": ["ambush"]` to ignore gunfire and wake only on sight. Editor markers are `ed_player_start`, `ed_spawner`, `ed_item_spawn`, `ed_trigger`, `ed_script`, `ed_light`, `ed_sound`, `ed_secret`, `ed_exit` and `ed_waypoint`. They're invisible in the game, and spawn actions refer to them by `id`.
+
+**Switches and the exit** are walls (`int_switch_*`, `int_keypad`, `int_door_exit`) with a trigger whose `use` is that cell. Using one fires the trigger and flips the switch to its second frame.
 
 ## Scripting: triggers and actions
 
@@ -61,7 +79,7 @@ Scripts are data, not code ([ADR 0008](adr/0008-data-driven-triggers.md)). A tri
 | `trigger` | `target` trigger id | Chain triggers |
 | `end` | optional `next` level id | Level exit |
 
-Triggers have `once` (default `true`) and optional `requires` (a key, or a count of enemies killed).
+A trigger fires from `rect: [x, y, w, h]` (the player walks in) or `use: [x, y]` (the player uses that wall). It has `once` (default `true`) and optional `requires`: `{ "key": "red" }` or `{ "kills": 10 }`.
 
 ## The editor
 

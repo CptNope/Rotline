@@ -2,7 +2,28 @@
 
 A retro first-person zombie-survival shooter for the browser, in the style of 1990s boomer shooters. A 2.5D raycaster, palette-locked pixel art, a hand-built scripted campaign and a procedural Scavenge mode.
 
-> **Status: pre-production.** The design, art bible and full asset list are done. Sprite and texture generation is next. No game code yet; see the [roadmap](ROADMAP.md).
+> **Status: engine playable, art in progress.** The raycaster, weapons, enemies, scripting and a full Main Street level work today, drawn with placeholder art. Real sprites replace the placeholders as they're added, with no code changes. See the [roadmap](ROADMAP.md).
+
+## Play
+
+```sh
+npm install
+npm start          # http://localhost:8080
+```
+
+| Key | Action |
+| --- | --- |
+| W A S D / arrows | Move and strafe / turn |
+| Mouse (click to capture) | Look |
+| Left click / Ctrl | Fire |
+| E / Space | Use: doors, switches, the exit |
+| R | Reload |
+| 1–8, mouse wheel | Weapons |
+| Shift | Walk |
+| Tab | Automap |
+| Esc | Pause |
+
+URL options: `?god=1` (no damage), `?placeholders=1` (ignore PNGs), `?level=<id>`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
 
 Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Rotline**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
 
@@ -71,8 +92,7 @@ pie showData
 ### Making art
 
 ```sh
-npm install
-npm run check:assets            # progress by tier, and a rule check of every PNG
+npm run check:assets            # progress by tier, a rule check of every PNG, and updates assets/present.json
 npm run check:assets -- --tier 1
 npm run build:assets            # after editing tools/asset-source.mjs
 ```
@@ -100,6 +120,7 @@ An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A perso
 | [docs/ASSETS.md](docs/ASSETS.md) | Every asset, by category (generated) |
 | [docs/PROMPTS.md](docs/PROMPTS.md) | Every generation prompt in work order (generated) |
 | [docs/LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md) | Level file format, triggers, editor, procedural generator |
+| [docs/ENGINE.md](docs/ENGINE.md) | Code layout, the frame, lighting, placeholders, gameplay rules |
 | [docs/adr/](docs/adr/README.md) | Architecture decision records |
 | [ROADMAP.md](ROADMAP.md) | Phases and gates |
 | [CHANGELOG.md](CHANGELOG.md) | What changed |
@@ -108,14 +129,19 @@ An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A perso
 ## Repository layout
 
 ```text
-assets/          finished, palette-locked PNGs + manifest.json + palette/
+index.html       the game page
+src/engine/      renderer, ray casting, level loading, assets, placeholders, input
+src/game/        world rules, player and weapons, enemies, triggers, HUD
+levels/          level files + index.json
+assets/          finished PNGs + manifest.json + present.json + palette/
 art-source/      raw AI outputs and reference sheets (never shipped)
-docs/            design, art bible, generated asset list and prompts, ADRs
-tools/           asset source list, build script, asset checker
-levels/          hand-built level files (planned)
+docs/            design, art bible, engine, generated asset list and prompts, ADRs
+tools/           asset build, asset checker, dev server
+tests/           node:test suite (npm test)
 editor/          the level editor (planned)
-src/             the engine and the procedural generator (planned)
 ```
+
+Deploy: GitHub Pages from `main`, repo root. There's no build step ([ADR 0011](docs/adr/0011-vanilla-es-modules-no-build.md)).
 
 ## License
 
