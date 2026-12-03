@@ -1,0 +1,9 @@
+Rotline art batch 16: Runner idle and run
+
+Six finished 64x64 frames: idle (2), run (4). All bottom-centred with binary alpha, fixed Rotline palette, and fullbright green eyes.
+
+Unmodified source images are in art-source/enm_runner/. The first run strip was revised because several frames repeated the same planted foot. run-v1-raw.png preserves that input; run-raw.png is the final revised source. prompts.json contains exact generation and revision prompts. Initial generation used art-source/references/enm_runner_ref.png; revision used run-v1-raw.png.
+
+Processing: magenta removal, strip slicing, nearest-neighbour resampling with one physical scale per strip, bottom alignment, palette quantisation without dithering, and preservation of tiny glowing eyes. Preview order: idle f1-f2, run f1-f4.
+
+Validation: npm run check:assets passes; 51/151 tier-one images present. Filmstrip visually reviewed for stride, character consistency and anchoring. Runner attack, pain and death remain pending. Pistol reload and shotgun remain pending from earlier batches.
