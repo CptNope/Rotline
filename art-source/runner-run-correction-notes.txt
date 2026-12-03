@@ -1,0 +1,7 @@
+Runner run-cycle correction
+
+Corrects the repeated support leg and airborne-looking transfer poses in batch 16. The four new run frames show contact, transfer, opposite contact, opposite transfer. All frames are 56 pixels tall on a 64x64 canvas, share the bottom baseline, and preserve the glowing eyes and Rotline palette. The two idle frames are unchanged; their subtle similarity is intentional idle sway.
+
+Generated with built-in image_gen and processed with nearest-neighbour resampling, binary magenta keying, palette quantisation and eye preservation. Raw outputs and exact prompts retained. The first correction draft still repeated frames and was revised before export.
+
+Validation: npm run check:assets passes, 51/151 tier-one images present. Corrected filmstrip reviewed for alternating foot contacts and stable height. GIF previews use 125 ms per frame (8 fps), matching the art bible. runner-before.gif shows the superseded version; runner-corrected.gif shows the correction.
