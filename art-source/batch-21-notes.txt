@@ -1,0 +1,7 @@
+Rotline art batch 21: weapon pickups
+
+Finished 64x32 pickups: wpk_axe, wpk_pistol, wpk_shotgun. Each is a horizontal side view, centred and bottom-anchored, binary alpha, fixed palette, one pale-yellow fullbright glint. The pistol occupies 36 pixels in width so it does not appear as long as the axe or shotgun, which occupy 62 pixels.
+
+Built-in image_gen used; exact prompts in prompts.json and unmodified raw sources in art-source/<id>/raw.png. Processing: magenta key removal, silhouette crop, proportional nearest-neighbour fit, palette quantisation without dithering, and one glint pixel.
+
+Validation: npm run check:assets passes; 72/151 tier-one images present. Preview columns axe, pistol, shotgun, dark background above and light below. Checked shape, side view, outline contrast, relative size, no lettering, and bottom anchor. These are pickup sprites; the separate first-person shotgun animation and pistol reload remain pending as documented earlier.

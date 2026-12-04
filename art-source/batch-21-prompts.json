@@ -1,0 +1,39 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "wpk_axe",
+      "canvas": [
+        64,
+        32
+      ],
+      "files": [
+        "assets/sprites/pickups/wpk_axe.png"
+      ],
+      "finalPrompt": "red fire axe, single weapon pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, side view, lying flat on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nProduction constraints: a single original unbranded fictional retro-game weapon pickup icon, not a scene, sheet, instruction diagram or first-person view. Exact horizontal side profile, laid horizontally; no hands, person, extra items or visible floor. Canvas target64x32, simple chunky pixel clusters enlarged to around1024 pixels. Entire object visible, centred, lowest point touching canvas bottom. Dark selective one-pixel outline, flat upper-left lighting. Pure magenta #FF00FF background, no shadow, halo, border, words, letters, numbers, insignia or logo. No antialiasing or dithering. One tiny pale-yellow glint, no other luminous pixels. Red-painted fire-axe head with chipped silver blade and worn brown wooden handle, matching the existing fire-axe design. Long handle runs horizontally, broad blade at one end.\nPalette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    },
+    {
+      "id": "wpk_pistol",
+      "canvas": [
+        64,
+        32
+      ],
+      "files": [
+        "assets/sprites/pickups/wpk_pistol.png"
+      ],
+      "finalPrompt": "black 9mm pistol, single weapon pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, side view, lying flat on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nProduction constraints: a single original unbranded fictional retro-game weapon pickup icon, not a scene, sheet, instruction diagram or first-person view. Exact horizontal side profile, laid horizontally; no hands, person, extra items or visible floor. Canvas target64x32, simple chunky pixel clusters enlarged to around1024 pixels. Entire object visible, centred, lowest point touching canvas bottom. Dark selective one-pixel outline, flat upper-left lighting. Pure magenta #FF00FF background, no shadow, halo, border, words, letters, numbers, insignia or logo. No antialiasing or dithering. One tiny pale-yellow glint, no other luminous pixels. Plain compact black semi-automatic pistol in side silhouette, worn squared slide and small grip, matching the existing black pistol. No accessories, muzzle flash or separate ammunition.\nPalette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    },
+    {
+      "id": "wpk_shotgun",
+      "canvas": [
+        64,
+        32
+      ],
+      "files": [
+        "assets/sprites/pickups/wpk_shotgun.png"
+      ],
+      "finalPrompt": "pump shotgun, single weapon pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, side view, lying flat on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nProduction constraints: a single original unbranded fictional retro-game weapon pickup icon, not a scene, sheet, instruction diagram or first-person view. Exact horizontal side profile, laid horizontally; no hands, person, extra items or visible floor. Canvas target64x32, simple chunky pixel clusters enlarged to around1024 pixels. Entire object visible, centred, lowest point touching canvas bottom. Dark selective one-pixel outline, flat upper-left lighting. Pure magenta #FF00FF background, no shadow, halo, border, words, letters, numbers, insignia or logo. No antialiasing or dithering. One tiny pale-yellow glint, no other luminous pixels. Plain worn steel pump-action shotgun in side silhouette with scratched reddish-brown wooden stock and ribbed wooden fore-end. No accessories, muzzle flash or separate ammunition.\nPalette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    }
+  ]
+}
