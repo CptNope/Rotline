@@ -1,0 +1,5 @@
+Rotline art batch 27: lever switch and keycard reader, two states each.
+Built-in image_gen base images; exact prompts and unmodified raw outputs included. Per manifest notes, second states derived by hand in palette pixels from frame 1 for exact registration.
+64x64 opaque textures, nearest-neighbour reduction, fixed40 palette without dithering. Lever mechanism finished directly as up/down states around one fixed pivot. Surrounding panel identical; only 175 pixels change. Reader lens red b3 to green x3; exactly 100 pixels change, all surrounding pixels identical. Matched boundary texels.
+Validation: npm run check:assets passes; 93/151 tier-one images. State pairs inspected visually.
+Palette limitation: no red fullbright exists. Red reader lens uses b3 and shades with distance; green x3 remains fullbright. No engine or palette changes.
