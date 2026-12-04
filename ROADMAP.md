@@ -80,8 +80,8 @@ Gate: one scripted Main Street level that's fun to replay. If it isn't, go back 
 One zone at a time: its textures, then its enemies, then its boss, so every zone ships complete and playable.
 
 - [x] Z2 The Overpass, layout and scripting (`levels/z2_overpass.json`). Uses 65 assets, 15 drawn so far
-- [ ] Z3 St. Agnes Hospital (next, built in the editor)
-- [ ] Z4 The Underline, plus the Abomination
+- [x] Z3 St. Agnes Hospital, layout and scripting (`levels/z3_st_agnes.json`). Uses 104 assets, 24 fully drawn so far
+- [ ] Z4 The Underline, plus the Abomination (next)
 - [ ] Z5 The Foundry
 - [ ] Z6 The Rotline, plus the Warden
 - [ ] Z7 The Bloom, plus the Hive Heart

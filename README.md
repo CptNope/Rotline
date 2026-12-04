@@ -2,7 +2,7 @@
 
 A retro first-person zombie-survival shooter for the browser, in the style of 1990s boomer shooters. A 2.5D raycaster, palette-locked pixel art, a hand-built scripted campaign and a procedural Scavenge mode.
 
-> **Status: two levels playable, with sound, menus and a level editor. Art in progress.** The engine, all 8 weapons, every enemy type, scripting, two campaign levels (Main Street and The Overpass), synthesized sound effects and music, and in-game settings work today. Anything not drawn yet shows as placeholder art, and real sprites replace it with no code changes. See the [roadmap](ROADMAP.md).
+> **Status: two levels playable, with sound, menus and a level editor. Art in progress.** The engine, all 8 weapons, every enemy type, scripting, three campaign levels (Main Street, The Overpass and St. Agnes Hospital), synthesized sound effects and music, and in-game settings work today. Anything not drawn yet shows as placeholder art, and real sprites replace it with no code changes. See the [roadmap](ROADMAP.md).
 
 Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Rotline**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
 
@@ -53,7 +53,7 @@ The game is plain ES modules with no build step, so edit and reload.
 | Assets | 649 images in 242 assets; 151 for the vertical slice |
 | Levels | Hand-built scripted campaign plus procedural Scavenge runs, one level format ([ADR 0007](docs/adr/0007-shared-level-file-format.md), [ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md)) |
 | Content | 7 zones, 8 weapons, 11 enemy types, 3 bosses |
-| Levels built | Z1 Main Street, Z2 The Overpass (gear carries over between them) |
+| Levels built | Z1 Main Street, Z2 The Overpass, Z3 St. Agnes Hospital (gear carries over between them) |
 | Sound | Every effect and each zone's music synthesized in code; recordings can replace any of them ([ADR 0014](docs/adr/0014-synthesized-audio-with-overrides.md)) |
 | Tools | Browser level editor with live problem checks and one-key playtest ([ADR 0013](docs/adr/0013-browser-level-editor.md)); level import and export in the game |
 | License | [MIT](LICENSE) |
