@@ -1,0 +1,9 @@
+Rotline art batch 24: sodium lamp and prone civilian
+
+Finished prp_lamp (64x128) and prp_corpse_a (64x64). The lamp bulb uses 35 fullbright orange/yellow pixels, all confined to the top bulb region. The metal pole stays non-emissive. The fully clothed face-down body has a low 62x16 silhouette and no luminous pixels or graphic wounds. Both are centred and bottom-anchored.
+
+Built-in image_gen used, exact final prompts in prompts.json, unmodified raw images in art-source/<id>/raw.png. Processing: remove magenta, crop silhouette, proportional nearest-neighbour fit, fixed-palette quantisation without dithering, binary alpha. Only the lamp bulb uses the fullbright ramp.
+
+Validation: npm run check:assets passes; 83/151 tier-one images present. Bottom contact and bulb colour region checked programmatically; shapes, transparency and light/dark contrast visually reviewed. Preview shows the two different canvas sizes on one common bottom baseline at 3x nearest-neighbour scale.
+
+Earlier pending first-person weapon and missing shared-gib reference jobs remain documented in prior batches.
