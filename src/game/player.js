@@ -1,7 +1,7 @@
 // The player: movement, collision, health and armour, weapons and power-ups.
 
 import { MAX_PITCH, PLAYER_RADIUS } from '../config.js';
-import { AMMO_MAX, WEAPONS, WEAPON_BY_ID } from './defs.js';
+import { AMMO_MAX, FLOORS, WEAPONS, WEAPON_BY_ID } from './defs.js';
 
 const MOVE_SPEED = 4.2; // cells per second
 const TURN_SPEED = 2.6; // radians per second, keyboard
@@ -34,6 +34,8 @@ export class Player {
     this.moving = 0;
     this.viewBob = 0;
     this.bobScale = 1; // 0 turns off view and weapon bob (Settings → View bob)
+    this.floorT = 0; // timer for floor steps and floor damage
+    this.floorTint = 0;
     this.hurt = 0; // red flash
     this.flash = 0; // pickup flash
     this.lastHurtAt = -10;
@@ -100,8 +102,9 @@ export class Player {
     this.pitch += (input.look || 0) * 90 * dt - (input.mouseY || 0) * 0.45 * (this.invertY ? -1 : 1);
     if (input.lookCenter) this.pitch = 0;
     this.pitch = Math.max(-MAX_PITCH, Math.min(MAX_PITCH, this.pitch));
-    // Move
-    const speed = MOVE_SPEED * (this.power.adrenaline > 0 ? 1.35 : 1) * (input.walk ? 0.5 : 1);
+    // Move (some floors slow you, splash or burn: FLOORS in defs.js)
+    const floor = FLOORS[world.level.floorAt?.(this.x, this.y)] || null;
+    const speed = MOVE_SPEED * (this.power.adrenaline > 0 ? 1.35 : 1) * (input.walk ? 0.5 : 1) * (floor?.speed ?? 1);
     const fx = Math.cos(this.angle), fy = Math.sin(this.angle);
     let mx = fx * input.forward - fy * input.strafe;
     let my = fy * input.forward + fx * input.strafe;
@@ -110,6 +113,18 @@ export class Player {
     world.moveThing(this, mx * speed * dt, my * speed * dt);
     this.moving = Math.min(1, len);
     this.bob += dt * 9 * this.moving;
+    this.floorTint = Math.max(0, this.floorTint - dt * 2);
+    if (floor) {
+      this.floorT += dt;
+      if (floor.step && this.moving > 0.2 && this.floorT >= floor.stepEvery) { this.floorT = 0; world.sfx(floor.step); }
+      if (floor.damage && this.floorT >= floor.every) {
+        this.floorT = 0;
+        this.damage(floor.damage, world);
+        if (floor.sound) world.sfx(floor.sound);
+        this.floorTint = 1;
+      }
+    } else this.floorT = 0;
+    this.floorFx = floor?.tint || null;
     this.viewBob = Math.sin(this.bob * 2) * 1.5 * this.moving * this.bobScale;
 
     // Weapons
@@ -305,6 +320,7 @@ export class Player {
     if (this.hurt > 0) out.push({ r: 192, g: 48, b: 40, a: this.hurt * 0.6 });
     if (this.flash > 0) out.push({ r: 255, g: 210, b: 90, a: this.flash * 0.3 });
     if (this.dead) out.push({ r: 90, g: 16, b: 20, a: 0.45 });
+    if (this.floorFx && this.floorTint > 0) out.push({ ...this.floorFx, a: this.floorFx.a * this.floorTint });
     return out;
   }
 }

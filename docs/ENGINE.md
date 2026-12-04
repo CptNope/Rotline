@@ -128,6 +128,8 @@ Every cell has a light level (0–255) from the level's `ambient`, `light` and `
 - **Doors** are things in the level file, placed on an empty cell between two walls. They slide open with use, need a keycard if they're `int_door_red`, `_blue` or `_yellow`, can be locked by script, and the cell beside them shows `int_door_jamb`. `int_secret_crack` is a secret door that counts toward secrets.
 - **Enemies** wake on sight, on hearing gunfire within about 14 cells (unless flagged `ambush`), or when hit. They chase in a straight line when they can see you, and otherwise follow a breadth-first flow field to your cell. They open plain doors.
 - **Armour** absorbs a third of incoming damage.
+- **Floors:** water, mud and flesh slow you; acid burns (`FLOORS` in `defs.js`). The `floor` trigger action changes floors mid-level, and the renderer re-indexes its flats when it does.
+- **Bosses** have a `name` and show a health bar at the bottom of the view while awake. A boss with `enrage` (the Abomination, below half health) moves faster and attacks more often. Any enemy can carry `onDeath` and `onHalf` trigger ids for level scripting.
 - **Overkill** (damage past −30 hp, or explosions) gibs humanoid enemies with the shared `enm_gib` animation.
 - **Looking up and down** shears the view (Build-engine style): the horizon moves by `player.pitch` pixels, up to ±60. Walls stay vertical, the weapon stays put, and the crosshair stays centred.
 - **Aiming** is pixel-accurate. A shot hits only if it crosses an opaque pixel of the target's current sprite at the height it's aimed, set by `pitch`. A small vertical aim assist that grows with distance, like Doom's, keeps low targets hittable without perfect aim (`World.traceShot`).

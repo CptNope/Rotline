@@ -41,6 +41,7 @@ export class Renderer {
   /** Index the level's flats once, so the per-pixel loop works on small integers. */
   prepare(level) {
     this.level = level;
+    this.levelVersion = level.version || 0;
     const ids = [...new Set([...level.floors, ...level.ceilings].filter(Boolean))];
     this.flatIds = ids;
     const index = new Map(ids.map((id, i) => [id, i]));
@@ -58,7 +59,7 @@ export class Renderer {
 
   render(world) {
     const { level, assets, player, time } = world;
-    if (level !== this.level) this.prepare(level);
+    if (level !== this.level || (level.version || 0) !== this.levelVersion) this.prepare(level);
     this.buf.fill(0); // the HUD layer starts transparent
     const buf = this.view;
     const glow = this.glow;

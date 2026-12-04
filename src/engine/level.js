@@ -129,6 +129,20 @@ export class Level {
     return d ? !d.passable : false;
   }
 
+  /** The floor ID under a world position (null outside the map). */
+  floorAt(x, y) {
+    const cx = Math.floor(x), cy = Math.floor(y);
+    return this.inside(cx, cy) ? this.floors[cy * this.w + cx] : null;
+  }
+
+  /** Change the floor in an area (the `floor` trigger action: flooding, draining). */
+  setFloor([x, y, w, h], id) {
+    for (let yy = y; yy < y + h; yy++) for (let xx = x; xx < x + w; xx++) {
+      if (this.inside(xx, yy) && this.floors[yy * this.w + xx] !== null) this.floors[yy * this.w + xx] = id;
+    }
+    this.version = (this.version || 0) + 1; // the renderer re-indexes its flats
+  }
+
   lightAt(x, y) {
     const cx = Math.floor(x), cy = Math.floor(y);
     return this.inside(cx, cy) ? this.light[cy * this.w + cx] : 0;

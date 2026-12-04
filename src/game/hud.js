@@ -35,6 +35,10 @@ export class Hud {
     // Messages, newest at the bottom
     world.messages.slice(-4).forEach((m, i) => this.text(buf, m.text, 4, 4 + i * 8, P('n7')));
 
+    // Boss health, bottom centre of the view, while a boss is awake
+    const boss = world.things.find((t) => t.def?.boss && t.awake && t.alive && t.def.name);
+    if (boss && !this.showMap) this.bossBar(buf, boss, world.time);
+
     // Power-up timers, top right
     let py = 4;
     for (const [k, label] of [['gasmask', 'MASK'], ['nightVision', 'NV'], ['adrenaline', 'ADR']]) {
@@ -88,6 +92,19 @@ export class Hud {
       this.center(buf, `SECRETS  ${s.secrets} / ${s.totalSecrets}`, 92, P('n7'));
       this.center(buf, `TIME  ${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`, 102, P('n7'));
       this.center(buf, 'PRESS ENTER', 120, P('x1'));
+    }
+  }
+
+  bossBar(buf, boss, time) {
+    const W = 180, x0 = Math.round((SCREEN_W - W) / 2), y0 = VIEW_H - 12;
+    const frac = Math.max(0, boss.hp / boss.def.hp);
+    const fill = boss.enraged ? (Math.floor(time * 6) % 2 ? P('b3') : P('x1')) : P('b3');
+    this.center(buf, boss.def.name, y0 - 10, boss.enraged ? P('x1') : P('n7'));
+    for (let y = y0 - 1; y < y0 + 5; y++) {
+      for (let x = x0 - 1; x < x0 + W + 1; x++) {
+        const edge = y === y0 - 1 || y === y0 + 4 || x === x0 - 1 || x === x0 + W;
+        buf[y * SCREEN_W + x] = edge ? P('n1') : x - x0 < W * frac ? fill : P('n2');
+      }
     }
   }
 

@@ -49,18 +49,32 @@ export function validateLevel(json, ids) {
     if (!ew && !ns) err(`Door ${d.id || d.type} needs walls on two opposite sides`, [d.x, d.y]);
   }
 
+  const triggerIds = new Set(l.triggers.map((t) => t.id).filter(Boolean));
+  // Triggers something else fires: a `trigger` action, or an enemy's onDeath / onHalf.
+  const calledBy = new Set([
+    ...l.triggers.flatMap((t) => (t.actions || []).filter((a) => a.do === 'trigger').map((a) => a.target)),
+    ...(json.things || []).flatMap((t) => [t.onDeath, t.onHalf]).filter(Boolean),
+  ]);
+  // Enemy hooks: trigger ids fired on death or at half health
+  for (const t of json.things || []) {
+    for (const k of ['onDeath', 'onHalf']) {
+      if (!t[k]) continue;
+      if (!/^(enm|bos)_/.test(t.type)) warn(`${t.type} has ${k}, but only enemies use it`, [t.x, t.y]);
+      if (!triggerIds.has(t[k])) err(`${t.type}: ${k} names no trigger "${t[k]}"`, [t.x, t.y]);
+    }
+  }
+
   // Player start
   const sx = Math.floor(l.start.x), sy = Math.floor(l.start.y);
   if (!(json.things || []).some((t) => t.type === 'ed_player_start')) err('No player start (ed_player_start)');
   else if (!l.inside(sx, sy) || l.walls[sy * l.w + sx] !== null) err('The player starts inside a wall', [l.start.x, l.start.y]);
 
   // Triggers
-  const triggerIds = new Set(l.triggers.map((t) => t.id).filter(Boolean));
-  const markerIds = new Set(l.things.map((t) => t.id).filter(Boolean));
+    const markerIds = new Set(l.things.map((t) => t.id).filter(Boolean));
   let hasEnd = false;
   for (const t of l.triggers) {
     const name = t.id || '(trigger without id)';
-    if (!t.rect && !t.use) warn(`${name} has no rect or use cell, so only another trigger can fire it`);
+    if (!t.rect && !t.use && !calledBy.has(t.id)) warn(`${name} has no rect or use cell, and nothing fires it`);
     if (t.use && !l.isWall(t.use[0], t.use[1])) err(`${name}: its use cell is not a wall`, t.use);
     for (const a of t.actions || []) {
       if (!ACTIONS.includes(a.do)) { err(`${name}: unknown action "${a.do}"`); continue; }
@@ -71,6 +85,10 @@ export function validateLevel(json, ids) {
       }
       if (a.do === 'collapse' && !l.isWall(a.target?.[0], a.target?.[1])) warn(`${name}: nothing to collapse at ${a.target}`, a.target);
       if (a.do === 'trigger' && !triggerIds.has(a.target)) err(`${name}: no trigger with id "${a.target}"`);
+      if (a.do === 'floor') {
+        if (!/^flr_/.test(a.id || '') || !ids.has(a.id)) err(`${name}: "floor" needs a floor ID (flr_…), got "${a.id}"`);
+        if (!Array.isArray(a.area) || a.area.length !== 4) err(`${name}: "floor" needs an area [x, y, w, h]`);
+      }
       if (a.do === 'sound') {
         if (!SOUNDS[SOUND_ALIASES[a.id] || a.id]) warn(`${name}: no built-in sound "${a.id}" (fine only if assets/audio/sounds.json supplies it)`);
         if (typeof a.at === 'string' && !markerIds.has(a.at)) err(`${name}: no marker with id "${a.at}"`);
