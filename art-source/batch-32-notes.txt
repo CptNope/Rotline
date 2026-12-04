@@ -1,0 +1,6 @@
+Rotline art batch 32: directly authored font sheets per manifest hand jobs.
+ui_font_big.png: 132x16, eleven 12x16 cells in order 0123456789%. Original bold 5x7 digit patterns doubled and finished with native-pixel transparent stencil bridges. Glyph origin1,1; fixed advance12.
+ui_font_small.png: 128x48, sixteen columns and six rows of 8x8 cells. ASCII codepoints32..127 in ascending row-major order. Column=(code-32)%16, row=floor((code-32)/16). Glyph origin1,0, baseline6, advance8. Space32 and DEL127 blank; lowercase cells intentionally use uppercase artwork. Printable ASCII punctuation present. Original glyph pixel maps, layout and stencil bridge coordinates saved in art-source.
+Every opaque pixel is neutral n7 #F2ECE0, alpha0/255, no fullbright, no dithering. Preview shows both sheets and sample HUD strings. No generated lettering or copied external font; no image_gen call for these explicit hand assets.
+Validation: npm run check:assets passes, 115/151 tier-one images. Glyph coverage and sample words/numbers reviewed.
+Integration limitation: current src/engine/font.js still draws its built-in3x5 glyphs. New sheets are art-ready and listed in present.json but not wired into runtime text rendering. Using8x8/12x16 cells will require a separate renderer/layout change. No game code changes made.
