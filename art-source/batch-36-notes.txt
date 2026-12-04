@@ -1,0 +1,5 @@
+Rotline art batch 36: first two tier-two wall textures.
+tex_z0_metal_plate and tex_z0_hazard, built-in image_gen sources unmodified, exact prompts retained. Nearest-neighbour reduction to64x64, fixed-palette n/r/c ramps only, no dithering, fully opaque. Plate paint uses khaki/olive concrete ramp, respecting art bible prohibition on rot-green walls outside Bloom. Yellow hazard paint uses muted earth r4/r5, no fullbright.
+Native cleanup registers steel mechanical seams at32px for plates and16px for hazard panels. Hazard diagonal paint phase repaired to periodic8px repeat across middle32px band; source steel wear retained above/below. Repeated edge seams use same dark/bevel cadence as internal seams.
+Validation: npm run check:assets passes: tier1 132/151, tier2 2/422. Both3x3 tile previews and32px wrap offsets visually reviewed. No manifest or engine changes.
+Tier1 remaining19 frames are previously blocked pistol reload/shotgun jobs and missing enm_gib_ref reference. These have not been represented as complete. Tier2 work proceeds around those earlier unresolved jobs.
