@@ -1,0 +1,5 @@
+Rotline art batch54: dead brown grass and industrial floor grate.
+Built-in image_gen, two separate original sources generated using Rotline swatch as colour reference. Exact augmented prompts and unmodified raw outputs retained. Nearest-neighbour reduction to64x64, nondithered fixed-palette quantization, fully opaque, no fullbright or rot green.
+Grass: flattened tangled dry brown/straw vegetation over dark earth;2px opposite-edge periodic cleanup and requantization.
+Grate: regular8px grid,2px-wide bars cleaned at native resolution, grid compatible with16px seam alignment. Retained source metal highlights/rust variation; all opening interiors explicitly opaque n0 darkness. No masked-floor renderer required.
+Validation: npm run check:assets passes; tier1 151/151, tier2 94/422, tier3 29/76. Both3x3 repeats and32px wrap-offset previews visually reviewed. No game code or manifest changes.
