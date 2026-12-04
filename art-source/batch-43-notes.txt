@@ -1,0 +1,5 @@
+Rotline art batch43: bloody hospital handprints and quarantine sheeting.
+Built-in image_gen; exact prompts and unmodified raw outputs retained. Existing tex_z3_tile supplied as material reference. Nearest-neighbour reduction to64x64 and nondithered fixed-palette quantisation, alpha255 throughout, no fullbright.
+Tile variant: only85 red texels from generated handprints/smears applied to approved hospital tile. All unmarked material and outer4px perimeter unchanged. Blood uses b0-b3; olive stripe uses existing concrete/khaki colours. Matches neighbouring clean tile exactly.
+Quarantine sheeting: pale angular plastic creases over muted backing and stapled frame, dark printed conventional biohazard pictogram, no lettering. Opaque wall texture suggests clear plastic over backing; no semi-transparent alpha. Palette neutral/rust/concrete only; periodic3px edge cleanup for repeat.
+Validation: npm run check:assets passes. Tier1 151/151; tier2 12/422.3x3 neighbouring tile/repeated tarp and32px wrap-offset previews reviewed. No game code or manifest changes.
