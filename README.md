@@ -2,7 +2,7 @@
 
 A retro first-person zombie-survival shooter for the browser, in the style of 1990s boomer shooters. A 2.5D raycaster, palette-locked pixel art, a hand-built scripted campaign and a procedural Scavenge mode.
 
-> **Status: two levels playable, level editor working, art in progress.** The engine, all 8 weapons, every enemy type, scripting and two campaign levels (Main Street and The Overpass) work today. Tier 1 art is 72 of 151 images done; anything not drawn yet shows as placeholder art, and real sprites replace it with no code changes. See the [roadmap](ROADMAP.md).
+> **Status: two levels playable, with sound, menus and a level editor. Art in progress.** The engine, all 8 weapons, every enemy type, scripting, two campaign levels (Main Street and The Overpass), synthesized sound effects and music, and in-game settings work today. Anything not drawn yet shows as placeholder art, and real sprites replace it with no code changes. See the [roadmap](ROADMAP.md).
 
 Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Rotline**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
 
@@ -25,13 +25,15 @@ npm start          # http://localhost:8080
 | Shift | Walk |
 | Tab | Automap |
 | V | Video preset: Arcade, Clean, Off |
-| Esc | Pause |
+| Esc | Pause menu: settings, levels, restart, editor |
 
-URL options: `?god=1` (no damage), `?placeholders=1` (ignore PNGs), `?level=<id>`, `?video=arcade|clean|off`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
+**Settings** (title or pause menu): video preset, master, effects and music volume, mouse sensitivity, invert mouse, view bob, invincible, FPS counter. They're saved in your browser. **Levels** lists the campaign and your own levels, and imports and exports level files.
+
+URL options for testing: `?level=<id>`, `?god=1`, `?placeholders=1`, `?video=arcade|clean|off`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
 
 ## Build levels
 
-Run `npm start` and open http://localhost:8080/editor/. Paint walls, floors and ceilings, place things, script triggers, and press P to playtest from the cell under the cursor. See [the editor guide](docs/LEVEL_SYSTEMS.md#the-editor).
+Choose **Level editor** in the game's menu (or open `/editor/`). Paint walls, floors and ceilings, place things, script triggers, and press P to playtest from the cell under the cursor. **Add to game** puts the level in the game's Levels menu straight away, which works on the GitHub Pages site too, and **Save** writes the level file. See [the editor guide](docs/LEVEL_SYSTEMS.md#the-editor).
 
 ## Develop
 
@@ -52,7 +54,8 @@ The game is plain ES modules with no build step, so edit and reload.
 | Levels | Hand-built scripted campaign plus procedural Scavenge runs, one level format ([ADR 0007](docs/adr/0007-shared-level-file-format.md), [ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md)) |
 | Content | 7 zones, 8 weapons, 11 enemy types, 3 bosses |
 | Levels built | Z1 Main Street, Z2 The Overpass (gear carries over between them) |
-| Tools | Browser level editor with live problem checks and one-key playtest ([ADR 0013](docs/adr/0013-browser-level-editor.md)) |
+| Sound | Every effect and each zone's music synthesized in code; recordings can replace any of them ([ADR 0014](docs/adr/0014-synthesized-audio-with-overrides.md)) |
+| Tools | Browser level editor with live problem checks and one-key playtest ([ADR 0013](docs/adr/0013-browser-level-editor.md)); level import and export in the game |
 | License | [MIT](LICENSE) |
 
 ## How it fits together
@@ -146,8 +149,10 @@ An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A perso
 
 ```text
 index.html       the game page
-src/engine/      renderer, ray casting, level loading and validation, assets, placeholders, video, input
+src/engine/      renderer, ray casting, level loading and validation, assets, placeholders, video, input, browser storage
 src/game/        world rules, player and weapons, enemies, triggers, HUD
+src/audio/       synthesized sound effects and music, Web Audio playback
+src/ui/          menus: title, pause, settings, levels, controls
 levels/          level files + index.json
 assets/          finished PNGs + manifest.json + present.json + palette/
 art-source/      raw AI outputs and reference sheets (never shipped)

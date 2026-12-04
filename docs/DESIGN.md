@@ -77,6 +77,8 @@ Health (canned food, bandage, first-aid tin, trauma bag, adrenaline), armour (sc
 
 - 384 × 216 internal resolution ([ADR 0002](adr/0002-internal-resolution-384x216.md)), scaled to fill the screen with sharp pixels. Video presets add bloom on glowing colours and scanlines ([ADR 0012](adr/0012-webgl-presenter-with-fallback.md)).
 - Free look up and down, Build-engine style, with a small Doom-style vertical aim assist.
+- Sound: positional effects for every weapon, enemy and door, and a music loop per zone whose drums and guitar come in when enemies close in. A heartbeat at low health.
+- Menus for settings, levels (with import and export) and controls, usable with keyboard or mouse.
 - A full-width status bar: ammo, health, survivor portrait, armour and keys.
 - The portrait reacts to health, damage, pickups and the gas mask.
 - Damage flash, night-vision tint and the automap are drawn in code.

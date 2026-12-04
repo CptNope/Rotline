@@ -2,7 +2,7 @@
 // and invisible editor markers. Each one knows how to update itself and which
 // texture to show.
 
-import { ENEMIES, PICKUPS, PROPS, rollDamage } from './defs.js';
+import { ENEMIES, PICKUPS, PROPS, rollDamage, voiceOf } from './defs.js';
 import { lineOfSight } from '../engine/raycast.js';
 
 /** Plays one animation state of an asset. */
@@ -66,6 +66,7 @@ export class Enemy extends Thing {
   constructor(spec, assets) {
     super(spec);
     this.def = ENEMIES[spec.type] || ENEMIES.enm_shambler;
+    this.voice = voiceOf(spec.type);
     this.hp = this.def.hp;
     this.radius = this.def.radius;
     this.blocks = true;
@@ -101,6 +102,7 @@ export class Enemy extends Thing {
     this.mode = 'chase';
     this.play(this.def.walk || 'walk', 8 * Math.max(0.6, this.def.speed / 1.2), true);
     world.events.push({ type: 'wake', thing: this });
+    world.sfx(`${this.voice}_wake`, this.x, this.y);
   }
 
   update(dt, world) {
@@ -176,11 +178,13 @@ export class Enemy extends Thing {
     if (this.def.frontArmor && !explosive) amount *= this.def.frontArmor;
     this.hp -= amount;
     world.events.push({ type: 'hit', thing: this, amount });
+    world.sfx('flesh_hit', this.x, this.y);
     if (this.hp <= 0) { this.die(world, explosive || this.hp < -30); return; }
     this.wake(world);
     if (this.mode !== 'attack' && Math.random() < (this.def.boss ? 0.05 : 0.35)) {
       this.mode = 'pain';
       this.play('pain', 10, false);
+      world.sfx(`${this.voice}_pain`, this.x, this.y);
     }
   }
 
@@ -189,6 +193,7 @@ export class Enemy extends Thing {
     this.blocks = false;
     world.kills++;
     const humanoid = this.type.startsWith('enm_') && !['enm_dog', 'enm_crawler', 'enm_bloater'].includes(this.type);
+    world.sfx(overkill && humanoid ? 'gib' : `${this.voice}_die`, this.x, this.y);
     if (overkill && humanoid) {
       this.type = 'enm_gib';
       this.anim.set('enm_gib', 'gib', 12, false);
@@ -354,6 +359,7 @@ export class Projectile extends Thing {
     this.removed = true;
     if (this.explode) world.explode(this.x, this.y, this.explode.damage, this.explode.radius, { fx: 'fx_explosion', source: this });
     if (this.hitFx) {
+      world.sfx(this.fire ? 'fire' : 'acid', this.x, this.y);
       const hurt = this.fire ? { damage: 6, radius: 0.9, every: 0.4 } : null;
       world.spawnEffect(this.hitFx, this.x, this.y, this.fire ? { loopFor: this.fire, hurt, fullbright: true } : {});
     }

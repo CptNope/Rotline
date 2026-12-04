@@ -3,16 +3,14 @@
 
 import { AssetStore, browserImageLoader } from '../engine/assets.js';
 import { MARKERS } from '../engine/level.js';
+import { SOUND_ALIASES, SOUNDS } from '../audio/synth.js';
+import { customLevels, store } from '../engine/storage.js';
 import { validateLevel } from '../engine/validate.js';
 import { ACTIONS } from '../game/triggers.js';
 import { EditorLevel, formatLevel, GRID_LAYERS, isDoor } from './model.js';
 
 const ROOT = '../';
 const $ = (s) => document.querySelector(s);
-const store = {
-  get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
-  set: (k, v) => { try { localStorage.setItem(k, v); return true; } catch { return false; } },
-};
 const fetchJson = async (p) => { const r = await fetch(ROOT + p); if (!r.ok) throw new Error(`${p}: ${r.status}`); return r.json(); };
 
 const LAYERS = [
@@ -325,7 +323,10 @@ function inspectTrigger(box, t) {
       if (f === 'cell') { a.target = a.target || [1, 1]; row.append('cell', ...[0, 1].map((k) => input(a.target[k], (v) => { a.target[k] = v; }, { type: 'number' }))); }
       if (f === 'area') { a.area = a.area || [0, 0, 1, 1]; row.append('area', ...[0, 1, 2, 3].map((k) => input(a.area[k], (v) => { a.area[k] = v; }, { type: 'number' }))); }
       if (f === 'level') row.append('level', input(a.level ?? 60, (v) => { a.level = v; }, { type: 'number', min: 0, max: 255 }));
-      if (f === 'sound') row.append(input(a.id, (v) => { a.id = v; }, { placeholder: 'sound id' }));
+      if (f === 'sound') {
+        row.append(input(a.id, (v) => { a.id = v; }, { placeholder: 'sound id', list: datalist('dl-sounds', [...Object.keys(SOUND_ALIASES), ...Object.keys(SOUNDS)]) }));
+        row.append('at', select([['', '(everywhere)'], ...markers.map((m) => [m])], a.at || '', (v) => { if (v) a.at = v; else delete a.at; }));
+      }
       if (f === 'text') { const ti = input(a.text, (v) => { a.text = v; }); ti.style.flex = '1'; row.append(ti); }
       if (f === 'seconds') row.append(input(a.seconds ?? '', (v) => { if (v) a.seconds = v; else delete a.seconds; }, { type: 'number', step: 0.1, placeholder: 'sec' }), 's');
       if (f === 'on') row.append(check(a.on !== false, (on) => { a.on = on; }, 'on'));
@@ -744,12 +745,30 @@ async function boot() {
 
   // Header
   const ls = $('#level-select');
-  ls.append(el('option', { value: '' }, 'Open level…'), ...S.levels.map((l) => el('option', { value: l.id }, `${l.name} (${l.id})`)));
+  const fillLevels = () => {
+    const mine = customLevels.list();
+    ls.replaceChildren(...[el('option', { value: '' }, 'Open level…'),
+      el('optgroup', { label: 'Campaign' }, ...S.levels.map((l) => el('option', { value: l.id }, `${l.name} (${l.id})`))),
+      mine.length ? el('optgroup', { label: 'Your levels (this browser)' }, ...mine.map(({ json }) => el('option', { value: `@custom:${json.id}` }, `${json.name || json.id} (${json.id})`))) : null].filter(Boolean));
+  };
+  fillLevels();
+  ls.onfocus = fillLevels;
   ls.onchange = async () => {
-    const entry = S.levels.find((l) => l.id === ls.value);
+    const v = ls.value;
     ls.value = '';
-    if (!entry || !confirmDiscard()) return;
-    loadLevel(await fetchJson(entry.file), entry.file.split('/').pop());
+    if (!v || !confirmDiscard()) return;
+    if (v.startsWith('@custom:')) { const json = customLevels.get(v.slice(8)); if (json) loadLevel(json, `${json.id}.json`); return; }
+    const entry = S.levels.find((l) => l.id === v);
+    if (entry) loadLevel(await fetchJson(entry.file), entry.file.split('/').pop());
+  };
+  $('#btn-addgame').onclick = () => {
+    const json = S.level.toJSON();
+    const errors = validateLevel(json, S.ids).filter((p) => p.severity === 'error');
+    if (errors.length) { alert(`Fix the ${errors.length} error${errors.length === 1 ? '' : 's'} in Problems first.`); return; }
+    if (S.levels.some((l) => l.id === json.id) && !confirm(`"${json.id}" is a campaign level. Add your copy under Your levels? (The campaign file isn't changed.)`)) return;
+    if (!customLevels.put(json, 'editor')) { alert('Browser storage is full or turned off.'); return; }
+    fillLevels();
+    $('#status').textContent = `Added "${json.name || json.id}" to the game: Levels → Your levels. Save it as a file too if you want to keep it outside this browser.`;
   };
   $('#btn-new').onclick = () => {
     if (!confirmDiscard()) return;
@@ -785,7 +804,9 @@ async function boot() {
   const params = new URLSearchParams(location.search);
   const auto = store.get('rotline.editor.autosave');
   const want = params.get('level') && S.levels.find((l) => l.id === params.get('level'));
-  if (want) loadLevel(await fetchJson(want.file), want.file.split('/').pop());
+  const mine = params.get('custom') && customLevels.get(params.get('custom'));
+  if (mine) loadLevel(mine, `${mine.id}.json`);
+  else if (want) loadLevel(await fetchJson(want.file), want.file.split('/').pop());
   else if (auto) {
     const { fileName, json } = JSON.parse(auto);
     loadLevel(json, fileName);

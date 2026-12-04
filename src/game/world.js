@@ -55,6 +55,14 @@ export class World {
     this.time += dt;
     this.events.length = 0;
     this.level.update(dt);
+    // A door starting to move makes a sound, whoever moved it (player, enemy or script).
+    for (const d of this.level.doors.values()) {
+      if (d.heard !== d.target) {
+        if (d.heard !== undefined) this.sfx(d.target > 0.5 ? 'door_open' : 'door_close', d.x + 0.5, d.y + 0.5);
+        d.heard = d.target;
+      }
+    }
+    if (this.alarm && (this.alarmT -= dt) <= 0) { this.alarmT = 9; this.sfx('alarm'); }
     if (this.state === 'playing') this.player.update(dt, input, this);
     else this.player.update(dt, { forward: 0, strafe: 0, turn: 0, mouseX: 0 }, this);
     this.flowTimer -= dt;
@@ -82,18 +90,26 @@ export class World {
     if (this.messages.length > 4) this.messages.shift();
   }
 
-  sound(id) {
-    // Audio arrives in phase 7; triggers can already name sounds.
-    this.events.push({ type: 'sound', id });
+  /** Queue a sound for the audio system. With x, y it comes from that spot; without, from the player. */
+  sfx(id, x, y) {
+    this.events.push({ type: 'sound', id, x, y });
+  }
+
+  /** The `sound` trigger action: anywhere, or at a marker. */
+  sound(id, at) {
+    if (at == null) return this.sfx(id);
+    try { const p = this.markerPos(at); this.sfx(id, p.x, p.y); } catch { this.sfx(id); }
   }
 
   onPlayerDied() {
+    this.sfx('player_death');
     this.state = 'dead';
     this.message('You died. Press Enter to try again.', 999);
   }
 
   complete(next) {
     if (this.state !== 'playing') return;
+    this.sfx('level_complete');
     this.state = 'complete';
     this.next = next;
   }
@@ -213,6 +229,7 @@ export class World {
     l.walls[i] = 'tex_z0_collapse';
     l.wallFrame[i] = 0;
     this.collapsing.push({ i, t: 0 });
+    this.sfx('collapse', x + 0.5, y + 0.5);
     this.spawnEffect('fx_ceiling_dust', x + 0.5, y + 0.5, { z: 0.6 });
   }
 
@@ -235,6 +252,7 @@ export class World {
   }
 
   setAlarm(on) {
+    if (on && !this.alarm) this.alarmT = 0; // sounds on the next tick, then every 9 s
     this.alarm = on;
     this.level.walls.forEach((id, i) => { if (id === 'int_alarm') this.level.wallFrame[i] = on ? -1 : 1; });
     if (on) for (const t of this.things) if (t instanceof Enemy) t.wake(this);
@@ -247,15 +265,16 @@ export class World {
     if (!hit) return;
     if (hit.door) {
       const d = hit.door;
-      if (d.locked) { this.message("It's locked.", 1.5); return; }
-      if (d.key && !p.keys.has(d.key)) { this.message(`You need the ${d.key} keycard.`, 2); return; }
-      if (d.secret && !d.found) { d.found = true; this.secrets++; this.message('A secret!', 2); }
+      if (d.locked) { this.message("It's locked.", 1.5); this.sfx('door_locked'); return; }
+      if (d.key && !p.keys.has(d.key)) { this.message(`You need the ${d.key} keycard.`, 2); this.sfx('door_locked'); return; }
+      if (d.secret && !d.found) { d.found = true; this.secrets++; this.message('A secret!', 2); this.sfx('secret'); }
       d.target = d.target > 0.5 ? 0 : 1;
       return;
     }
     const handled = this.triggers.use(hit.cellX, hit.cellY);
     const id = this.level.wallAt(hit.cellX, hit.cellY);
-    if (handled && id && /^int_(switch|keypad)/.test(id)) this.level.wallFrame[this.level.idx(hit.cellX, hit.cellY)] = 1;
+    if (handled && id && /^int_(switch|keypad)/.test(id)) { this.level.wallFrame[this.level.idx(hit.cellX, hit.cellY)] = 1; this.sfx('switch'); }
+    else if (!handled) this.sfx('use_fail');
   }
 
   /**
@@ -319,6 +338,7 @@ export class World {
         if (shot.thing instanceof Enemy) this.spawnEffect('fx_blood', shot.x, shot.y, { z });
       } else if (shot.wallHit) {
         const back = Math.max(0, shot.dist - 0.05);
+        if (i === 0) this.sfx('impact', p.x + Math.cos(ang) * back, p.y + Math.sin(ang) * back);
         const z = Math.max(0.05, Math.min(0.95, EYE + this.aimSlope() * shot.dist));
         this.spawnEffect('fx_puff', p.x + Math.cos(ang) * back, p.y + Math.sin(ang) * back, { z });
       }
@@ -337,6 +357,7 @@ export class World {
       if (dist < bestD && diff < 0.6) { best = t; bestD = dist; }
     }
     if (!best) return;
+    this.sfx('axe_hit', best.x, best.y);
     const mult = p.power.rage > 0 ? 5 : 1;
     best.damage(rollDamage(d.damage, this.rand) * mult, this);
     if (best instanceof Enemy) this.spawnEffect('fx_blood', best.x, best.y, { z: 0.5 });
@@ -375,6 +396,8 @@ export class World {
   enemyAttack(e, atk) {
     const p = this.player;
     const dist = Math.hypot(p.x - e.x, p.y - e.y);
+    const sound = { melee: `${e.voice}_attack`, hitscan: 'raider_shot', projectile: atk.fire ? 'throw' : 'spit', scream: 'scream' }[atk.type];
+    if (sound) this.sfx(sound, e.x, e.y);
     if (atk.type === 'melee') {
       if (dist <= atk.range + 0.3) p.damage(rollDamage(atk.damage, this.rand), this, e);
     } else if (atk.type === 'hitscan') {
@@ -398,6 +421,7 @@ export class World {
   // ---------------------------------------------------------------- area damage
   explode(x, y, damage, radius, { fx = 'fx_explosion', acid = false, source = null } = {}) {
     if (fx) this.spawnEffect(fx, x, y, { z: 0.6, fullbright: !acid, fps: 14 });
+    if (!acid) this.sfx('explosion', x, y);
     const hurt = (t, dist) => Math.round(rollDamage(damage, this.rand) * (1 - dist / radius));
     const p = this.player;
     const pd = Math.hypot(p.x - x, p.y - y);
@@ -444,6 +468,8 @@ export class World {
     if (d.tape) { this.tapes = (this.tapes || 0) + 1; took = true; }
     if (took) {
       p.flash = 1;
+      this.sfx(d.weapon && !d.ammo?.bombs ? 'pickup_weapon' : d.key ? 'pickup_key'
+        : d.power || d.backpack || d.map || d.tape ? 'pickup_power' : d.health || d.armor ? 'pickup_health' : 'pickup_item');
       this.message(`Picked up: ${d.msg || item.type}`, 2);
     }
     return took;

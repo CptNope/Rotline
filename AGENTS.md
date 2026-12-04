@@ -55,6 +55,10 @@ Levels are JSON in `levels/`, listed in `levels/index.json`. The format is in [d
 - Run `npm test`. `tests/levels.test.mjs` runs `src/engine/validate.js` on every level and fails on any error (missing floor, open map edge, door without walls, broken trigger target, unknown asset ID).
 - Every level needs a player start and a use trigger on an exit wall with an `end` action.
 
+## Sound
+
+Sounds are synthesized (`src/audio/synth.js`). To replace one with a recording, add the file under `assets/audio/` and list it in `assets/audio/sounds.json` (`{ "pistol": "audio/pistol.ogg" }`). Keep names from `SOUNDS`; `npm test` checks that every sound the game code uses exists.
+
 ## Setup
 
 ```sh

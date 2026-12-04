@@ -17,3 +17,5 @@ Each ADR records one decision: the context, what was decided, and what it costs.
 | [0011](0011-vanilla-es-modules-no-build.md) | Vanilla ES modules, no build step | Accepted | 2026-12-03 |
 | [0012](0012-webgl-presenter-with-fallback.md) | WebGL filter pass (sharp scaling, bloom, scanlines) with a 2D fallback | Accepted | 2026-12-03 |
 | [0013](0013-browser-level-editor.md) | A browser level editor that shares the engine, level format and level checks | Accepted | 2026-12-03 |
+| [0014](0014-synthesized-audio-with-overrides.md) | Synthesize every sound in code; recordings can replace any of them | Accepted | 2026-12-03 |
+| [0015](0015-html-menus-over-the-canvas.md) | Menus are HTML over the game canvas | Accepted | 2026-12-03 |

@@ -102,8 +102,12 @@ Starts after the slice, on the finished Z1 kit. Each later zone adds its kit whe
 - [ ] Screamer and Raider firebug
 - [ ] Decals (if the engine supports flat sprites)
 - [ ] Remaining textures, props and FX
-- [ ] Sound and music
-- [ ] Settings, save games, accessibility options
+- [x] Sound and music, synthesized ([ADR 0014](docs/adr/0014-synthesized-audio-with-overrides.md))
+- [ ] Recorded or generated sounds to replace the synthesized ones where they fall short (`assets/audio/sounds.json`)
+- [x] Settings menu: video, volumes, mouse, view bob, invincible, FPS
+- [x] Continue from the last campaign level reached
+- [x] Level import and export in the game
+- [ ] Save games mid-level, key rebinding, more accessibility options (subtitles for sounds, flash reduction)
 
 ## Phase 8: Optional
 
