@@ -1,0 +1,5 @@
+Rotline art batch 29: six-frame explosion effect.
+Built-in image_gen horizontal strip, exact prompt and unmodified raw retained.
+Processing: isolate six non-overlapping regions at magenta gaps (generator spacing is uneven), one common nearest-neighbour scale for all frames, common vertical centre, horizontal registration, magenta keyed to transparent, nondithered fixed-palette quantisation. No per-frame size normalisation, so ignition stays small and expansion remains visible. Fire uses fullbright x0-x2; smoke uses neutral n0-n3 and cooling embers rust ramp. No green fullbright on smoke.
+Finished files 96x96, alpha 0/255; particles clear all four canvas edges. Ignition -> expanding fire -> peak -> breakup -> smoke -> remnants. Fullbright pixel counts: 308,1587,4185,1948,37,0.
+Validation: npm run check:assets passes; 107/151 tier-one images. Six-frame progression, particle clipping, palette, transparency reviewed. No engine changes.
