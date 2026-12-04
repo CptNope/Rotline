@@ -1,0 +1,21 @@
+{
+  "mode": "built-in image_gen keycard; direct pixel crosshairs",
+  "assets": [
+    {
+      "id": "ui_key_icons",
+      "prompt": "Use case: stylized-concept.\nretro pixel art game interface element, tiny keycard icon, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 3 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames.\nManifest note takes priority over generic strip wording: generate ONE red keycard only, no sheet or duplicates. The blue and yellow versions will be exact palette recolours of this one. Flat front view of one horizontal rectangular red security keycard, 4:3 proportions, centered on pure #FF00FF magenta. Very simple bold retro pixel art to survive reduction to only 8x8 pixels. Thick dark gunmetal rim, solid red face #C03028, one pale small square contact chip in the upper-left of the card, one simple dark horizontal strip across the lower third. No text, letters, numbers, emblems, holes, lanyard, hands or shadows. No perspective, no bevel perspective, no highlights outside outline, no glow. Card occupies about 80% canvas width. Hard squared pixel corners. Few colours only: #0B0A0C #2B2A33 #5A1014 #8C1C1E #C03028 #CFCBD0. No shading noise or tiny decoration."
+    }
+  ],
+  "hand": {
+    "job": "ui_crosshair",
+    "state": null,
+    "frames": 3,
+    "type": "hand",
+    "files": [
+      "assets/ui/ui_crosshair_f1.png",
+      "assets/ui/ui_crosshair_f2.png",
+      "assets/ui/ui_crosshair_f3.png"
+    ],
+    "instructions": "Draw by hand at 16 x 16: three crosshair styles: dot, cross, open brackets."
+  }
+}
