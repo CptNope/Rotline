@@ -1,0 +1,9 @@
+Rotline art batch 23: barrels
+
+Six finished 64x64 images: rusty steel drum, red fuel barrel, and four burning-barrel frames. Raw built-in image_gen outputs preserved in art-source/<id>/raw.png; exact prompts recorded in prompts.json.
+
+All frames use the fixed palette and binary alpha. Static barrels are non-emissive; flames use only x0-x2. For the fire loop, one common cell scale and origin is used and rows 26-63 are copied from frame 1 into the other frames. The barrel body and rim therefore stay pixel-identical; only flames above move. Distinct flame regions verified. Preview GIF runs at 8fps.
+
+Processing: remove magenta, silhouette/cell crop, nearest-neighbour fit, palette quantisation with dithering off, stable fire-barrel body. Fixed canvas sizes and manifest paths retained. Bottom alignment and outlines visually reviewed.
+
+Validation: npm run check:assets passes; 81/151 tier-one images present. Fire frame body equality and at least three distinct flame poses checked programmatically. Static fuel barrel has only a flame pictogram, no text. Prior pending weapon/gib jobs remain documented in earlier batches.
