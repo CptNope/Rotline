@@ -1,0 +1,4 @@
+Rotline art batch40: water-damaged1970s wood panelling and rust-stained overpass concrete.
+Built-in image_gen; exact prompts and unmodified raw sources retained. Nearest-neighbour reduction to64x64, fixed neutral/rust/concrete palette, fully opaque, no dithering or fullbright colours. No rot-green wall paint.
+Wood: native vertical groove rhythm at x0/16/32/48. Four-texel periodic top/bottom edge cleanup, palette requantised without smoothing the pixel grid. Concrete: matched edge cleanup, thin casting joints at y0/32, colour-aware rust quantisation keeps warm runoff separate from khaki grime. Material remains flat, no physical pillar silhouette or baked spotlight.
+Validation: npm run check:assets passes. Tier1 142/151; tier2 6/422.3x3 repetition and32px wrap-offset previews visually reviewed. No game code or manifest changes.
