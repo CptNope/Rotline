@@ -73,6 +73,7 @@ Every cell has a light level (0–255) from the level's `ambient`, `light` and `
 - **Aiming** is pixel-accurate. A shot hits only if it crosses an opaque pixel of the target's current sprite at the height it's aimed, set by `pitch`. A small vertical aim assist that grows with distance, like Doom's, keeps low targets hittable without perfect aim (`World.traceShot`).
 - **Weapon placement:** weapon art is bottom-aligned, then lowered by `drop` pixels (22 by default, 34 for the axe, set in `defs.js`) so the sights sit just under the crosshair.
 - **Missing states fall back to real art:** if a weapon or enemy has finished art but one state is still a placeholder (the pistol reload, say), the engine shows the real idle frame, moved to suggest the action, instead of mixing in placeholder art.
+- **Progression:** finishing a level carries health, armour, weapons and ammo into the next one (`Player.snapshot` / `applyKit`). Keys and power-ups stay behind. Dying restarts the level with the gear you arrived with. A level started directly from the URL uses its `startKit`.
 - **Pickups** are drawn at 3/4 scale because their art fills the whole 32 px canvas.
 - **Weapons** read their animation states from the manifest: `idle`, `fire`, `flash`, `reload` / `load`, `pump`, `swing`, `light`, `throw`. Numbers are in `src/game/defs.js`.
 

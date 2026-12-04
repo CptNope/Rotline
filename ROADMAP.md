@@ -75,7 +75,7 @@ Gate: one scripted Main Street level that's fun to replay. If it isn't, go back 
 
 One zone at a time: its textures, then its enemies, then its boss, so every zone ships complete and playable.
 
-- [ ] Z2 The Overpass
+- [x] Z2 The Overpass, layout and scripting (`levels/z2_overpass.json`); art still mostly placeholders
 - [ ] Z3 St. Agnes Hospital
 - [ ] Z4 The Underline, plus the Abomination
 - [ ] Z5 The Foundry

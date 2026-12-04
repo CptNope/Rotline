@@ -1,0 +1,861 @@
+{
+ "version": 1,
+ "id": "z2_overpass",
+ "name": "The Overpass",
+ "zone": "Z2",
+ "size": [
+  48,
+  30
+ ],
+ "sky": "sky_night",
+ "ambient": 150,
+ "startKit": {
+  "weapons": [
+   "wpn_axe",
+   "wpn_pistol",
+   "wpn_shotgun"
+  ],
+  "ammo": {
+   "9mm": 60,
+   "shells": 16
+  },
+  "health": 100,
+  "armor": 25
+ },
+ "walls": {
+  "legend": {
+   "R": "tex_z2_retaining",
+   "r": "tex_z2_retaining_b",
+   "P": "tex_z2_pillar",
+   "W": "tex_z2_wreckwall",
+   "B": "tex_z2_billboard",
+   "F": "tex_z2_fence",
+   "C": "tex_z0_conc_a",
+   "m": "tex_z0_metal_plate",
+   "M": "tex_z0_metal_corr",
+   "K": "int_keypad",
+   "L": "int_switch_breaker",
+   "E": "int_door_exit"
+  },
+  "rows": [
+   "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RRRRR...RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RRRRR...RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RRRRR...RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+   "RrRRRR.RRBBBBRRRrRRRRPRRRRrRRRRPRRRRFFFFFrRPRRrR",
+   "R.................W...............M............R",
+   "R.................W...............M............R",
+   "R.................W....PP....PP...M............R",
+   "R.................W....PP....PP...K............R",
+   "R.................W............................E",
+   "R.................W....PP....PP...M............R",
+   "R.................W....PP....PP...M............R",
+   "R.................W...............M............R",
+   "R.................W...............M............R",
+   "Rr......RRRrRC.CrRRRRrRRRC.CRRRrRRRRrRRRRrRRRRrR",
+   "RR......RCCCCC.CCCCCCCCCCC.CCCCRRRRRRRRRRRRRRRRR",
+   "RR......C......................CRRRRRRRRRRRRRRRR",
+   "RR......RCCC...................CRRRRRRRRRRRRRRRR",
+   "RR......RRRRCCCCCCCCCCCCC.CCCCCRRRRRRRRRRRRRRRRR",
+   "RR......RRRRRRRRRRRRRm.......mRRRRRRRRRRRRRRRRRR",
+   "RR......RRRRRRRRRRRRRm.......LRRRRRRRRRRRRRRRRRR",
+   "RR......RRRRRRRRRRRRRm.......mRRRRRRRRRRRRRRRRRR",
+   "RR......RRRRRRRRRRRRRm.......mRRRRRRRRRRRRRRRRRR",
+   "RRRRRRRRRRRRRRRRRRRRRRmmmmmmmRRRRRRRRRRRRRRRRRRR"
+  ]
+ },
+ "floors": {
+  "legend": {
+   "a": "flr_asphalt",
+   "l": "flr_asphalt_line",
+   "w": "flr_asphalt_weeds",
+   "o": "flr_conc",
+   "g": "flr_grate"
+  },
+  "rows": [
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo",
+   "owwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwo",
+   "oaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaao",
+   "oalalalalalalalalalalalalalalalalalalalalalalalo",
+   "oaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaao",
+   "oaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaao",
+   "oaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaao",
+   "oalalalalalalalalalalalalalalalalalalalalalalalo",
+   "oaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaao",
+   "owwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwo",
+   "ooaaaaaaoooooooooooooooooooooooooooooooooooooooo",
+   "ooaaaaaaoooooogooooooooooogooooooooooooooooooooo",
+   "ooaaaaaaoooogggggggggggggggggggooooooooooooooooo",
+   "ooaaaaaaoooogggggggggggggggggggooooooooooooooooo",
+   "ooaaaaaaoooooooooooooooooooooooooooooooooooooooo",
+   "ooaaaaaaoooooooooooooooooooooooooooooooooooooooo",
+   "ooaaaaaaoooooooooooooooooooooooooooooooooooooooo",
+   "ooaaaaaaoooooooooooooooooooooooooooooooooooooooo",
+   "ooaaaaaaoooooooooooooooooooooooooooooooooooooooo",
+   "oooooooooooooooooooooooooooooooooooooooooooooooo"
+  ]
+ },
+ "ceilings": {
+  "legend": {
+   "k": "cel_conc",
+   "p": "cel_pipes",
+   "m": "cel_metal"
+  },
+  "rows": [
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "k..............................................k",
+   "k..............................................k",
+   "k..............................................k",
+   "k..............................................k",
+   "k..............................................k",
+   "k..............................................k",
+   "k..............................................k",
+   "k..............................................k",
+   "k..............................................k",
+   "kk......kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kk......kkkkkkpkkkkkkkkkkkpkkkkkkkkkkkkkkkkkkkkk",
+   "kk......kkkkpppppppppppppppppppkkkkkkkkkkkkkkkkk",
+   "kk......kkkkpppppppppppppppppppkkkkkkkkkkkkkkkkk",
+   "kk......kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+   "kk......kkkkkkkkkkkkkkmmmmmmmkkkkkkkkkkkkkkkkkkk",
+   "kk......kkkkkkkkkkkkkkmmmmmmmkkkkkkkkkkkkkkkkkkk",
+   "kk......kkkkkkkkkkkkkkmmmmmmmkkkkkkkkkkkkkkkkkkk",
+   "kk......kkkkkkkkkkkkkkmmmmmmmkkkkkkkkkkkkkkkkkkk",
+   "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+  ]
+ },
+ "lights": [
+  {
+   "area": [
+    12,
+    21,
+    19,
+    3
+   ],
+   "level": 105
+  },
+  {
+   "area": [
+    9,
+    22,
+    3,
+    1
+   ],
+   "level": 80
+  },
+  {
+   "area": [
+    22,
+    24,
+    7,
+    5
+   ],
+   "level": 70
+  },
+  {
+   "area": [
+    5,
+    7,
+    3,
+    4
+   ],
+   "level": 85
+  },
+  {
+   "area": [
+    19,
+    11,
+    15,
+    9
+   ],
+   "level": 140
+  }
+ ],
+ "things": [
+  {
+   "type": "ed_player_start",
+   "x": 4.5,
+   "y": 27.5,
+   "angle": 270
+  },
+  {
+   "id": "door_hatch",
+   "type": "int_door_metal",
+   "x": 14,
+   "y": 20
+  },
+  {
+   "id": "door_office",
+   "type": "int_door_metal",
+   "x": 25,
+   "y": 24
+  },
+  {
+   "id": "door_lift",
+   "type": "int_door_garage",
+   "x": 26,
+   "y": 20,
+   "flags": [
+    "locked"
+   ]
+  },
+  {
+   "id": "door_blue",
+   "type": "int_door_blue",
+   "x": 34,
+   "y": 15
+  },
+  {
+   "id": "secret_closet",
+   "type": "int_secret_crack",
+   "texture": "tex_z2_retaining",
+   "x": 6,
+   "y": 10
+  },
+  {
+   "id": "secret_alcove",
+   "type": "int_secret_crack",
+   "texture": "tex_z0_conc_a",
+   "x": 11,
+   "y": 22
+  },
+  {
+   "id": "sp_tunnel",
+   "type": "ed_spawner",
+   "x": 13.5,
+   "y": 22.5
+  },
+  {
+   "id": "sp_plaza",
+   "type": "ed_spawner",
+   "x": 20.5,
+   "y": 11.5
+  },
+  {
+   "id": "sp_east",
+   "type": "ed_spawner",
+   "x": 44.5,
+   "y": 11.5
+  },
+  {
+   "id": "sp_ramp",
+   "type": "ed_spawner",
+   "x": 4.5,
+   "y": 21.5
+  },
+  {
+   "type": "enm_shambler",
+   "x": 5.5,
+   "y": 22.5,
+   "angle": 90
+  },
+  {
+   "type": "enm_shambler",
+   "x": 8.5,
+   "y": 14.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_shambler",
+   "x": 12.5,
+   "y": 12.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_crawler",
+   "x": 10.5,
+   "y": 17.5,
+   "angle": 180,
+   "flags": [
+    "ambush"
+   ]
+  },
+  {
+   "type": "enm_crawler",
+   "x": 15.5,
+   "y": 15.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_shambler_hivis",
+   "x": 16.5,
+   "y": 12.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_runner",
+   "x": 16.5,
+   "y": 18.5,
+   "angle": 180,
+   "flags": [
+    "ambush"
+   ]
+  },
+  {
+   "type": "enm_dog",
+   "x": 13.5,
+   "y": 16.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_crawler",
+   "x": 18.5,
+   "y": 22.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_shambler",
+   "x": 21.5,
+   "y": 23.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_runner",
+   "x": 29.5,
+   "y": 22.5,
+   "angle": 180,
+   "flags": [
+    "ambush"
+   ]
+  },
+  {
+   "type": "enm_shambler",
+   "x": 24.5,
+   "y": 27.5,
+   "angle": 270,
+   "flags": [
+    "ambush"
+   ]
+  },
+  {
+   "type": "enm_crawler",
+   "x": 27.5,
+   "y": 26.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_raider_gun",
+   "x": 25.5,
+   "y": 15.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_raider_gun",
+   "x": 31.5,
+   "y": 12.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_raider_gun",
+   "x": 31.5,
+   "y": 18.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_shambler",
+   "x": 21.5,
+   "y": 18.5,
+   "angle": 0
+  },
+  {
+   "type": "enm_spitter",
+   "x": 28.5,
+   "y": 11.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_dog",
+   "x": 40.5,
+   "y": 13.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_dog",
+   "x": 42.5,
+   "y": 17.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_bloater",
+   "x": 44.5,
+   "y": 15.5,
+   "angle": 180
+  },
+  {
+   "type": "enm_shambler",
+   "x": 38.5,
+   "y": 12.5,
+   "angle": 180
+  },
+  {
+   "type": "pkp_ammo_9mm_mag",
+   "x": 6.5,
+   "y": 24.5
+  },
+  {
+   "type": "pkp_ammo_shells",
+   "x": 9.5,
+   "y": 18.5
+  },
+  {
+   "type": "pkp_bandage",
+   "x": 3.5,
+   "y": 12.5
+  },
+  {
+   "type": "pkp_canned",
+   "x": 12.5,
+   "y": 18.5
+  },
+  {
+   "type": "pkp_backpack",
+   "x": 6.5,
+   "y": 8.5
+  },
+  {
+   "type": "pkp_ammo_shells_box",
+   "x": 5.5,
+   "y": 7.5
+  },
+  {
+   "type": "wpk_pipebomb",
+   "x": 9.5,
+   "y": 22.5
+  },
+  {
+   "type": "pkp_ammo_pipebomb_x3",
+   "x": 10.5,
+   "y": 22.5
+  },
+  {
+   "type": "pkp_medkit",
+   "x": 20.5,
+   "y": 22.5
+  },
+  {
+   "type": "pkp_ammo_shells",
+   "x": 28.5,
+   "y": 23.5
+  },
+  {
+   "type": "wpk_dbl",
+   "x": 23.5,
+   "y": 26.5
+  },
+  {
+   "type": "pkp_key_blue",
+   "x": 27.5,
+   "y": 27.5
+  },
+  {
+   "type": "pkp_vest",
+   "x": 22.5,
+   "y": 27.5
+  },
+  {
+   "type": "wpk_rifle",
+   "x": 27.5,
+   "y": 15.5
+  },
+  {
+   "type": "pkp_ammo_rifle_mag",
+   "x": 32.5,
+   "y": 15.5
+  },
+  {
+   "type": "pkp_medkit",
+   "x": 20.5,
+   "y": 15.0
+  },
+  {
+   "type": "pkp_ammo_rifle_box",
+   "x": 36.5,
+   "y": 18.5
+  },
+  {
+   "type": "pkp_medkit",
+   "x": 36.5,
+   "y": 11.5
+  },
+  {
+   "type": "prp_car_burnt",
+   "x": 7.5,
+   "y": 12.4
+  },
+  {
+   "type": "prp_car_burnt",
+   "x": 11.5,
+   "y": 15.0
+  },
+  {
+   "type": "prp_car_burnt",
+   "x": 15.5,
+   "y": 13.0
+  },
+  {
+   "type": "prp_van",
+   "x": 16.0,
+   "y": 17.2
+  },
+  {
+   "type": "prp_car_burnt",
+   "x": 40.0,
+   "y": 18.4
+  },
+  {
+   "type": "prp_barrier",
+   "x": 9.5,
+   "y": 11.4
+  },
+  {
+   "type": "prp_barrier",
+   "x": 20.5,
+   "y": 12.0
+  },
+  {
+   "type": "prp_barrier",
+   "x": 37.0,
+   "y": 15.0
+  },
+  {
+   "type": "prp_cone",
+   "x": 3.5,
+   "y": 18.5
+  },
+  {
+   "type": "prp_cone",
+   "x": 4.5,
+   "y": 18.0
+  },
+  {
+   "type": "prp_cone",
+   "x": 21.0,
+   "y": 16.0
+  },
+  {
+   "type": "prp_lamp",
+   "x": 5.5,
+   "y": 11.3
+  },
+  {
+   "type": "prp_lamp",
+   "x": 14.5,
+   "y": 11.3
+  },
+  {
+   "type": "prp_lamp",
+   "x": 26.5,
+   "y": 11.3
+  },
+  {
+   "type": "prp_lamp",
+   "x": 41.5,
+   "y": 11.3
+  },
+  {
+   "type": "prp_lamp_broken",
+   "x": 32.5,
+   "y": 19.6
+  },
+  {
+   "type": "prp_firebarrel",
+   "x": 27.0,
+   "y": 13.0
+  },
+  {
+   "type": "prp_firebarrel",
+   "x": 27.0,
+   "y": 17.6
+  },
+  {
+   "type": "prp_firebarrel",
+   "x": 45.5,
+   "y": 18.5
+  },
+  {
+   "type": "prp_barrel_red",
+   "x": 32.5,
+   "y": 13.6
+  },
+  {
+   "type": "prp_barrel_red",
+   "x": 16.5,
+   "y": 23.4
+  },
+  {
+   "type": "prp_sandbags",
+   "x": 32.6,
+   "y": 16.6
+  },
+  {
+   "type": "prp_crate",
+   "x": 30.5,
+   "y": 22.5
+  },
+  {
+   "type": "prp_crate",
+   "x": 30.5,
+   "y": 23.5
+  },
+  {
+   "type": "prp_generator",
+   "x": 28.4,
+   "y": 25.4
+  },
+  {
+   "type": "prp_corpse_a",
+   "x": 10.5,
+   "y": 19.0
+  },
+  {
+   "type": "prp_corpse_a",
+   "x": 39.5,
+   "y": 16.5
+  },
+  {
+   "type": "prp_corpse_pile",
+   "x": 30.0,
+   "y": 11.6
+  },
+  {
+   "type": "prp_bodybag",
+   "x": 24.5,
+   "y": 18.8
+  },
+  {
+   "type": "prp_trash",
+   "x": 3.5,
+   "y": 25.5
+  },
+  {
+   "type": "prp_rubble",
+   "x": 43.5,
+   "y": 12.0
+  },
+  {
+   "type": "prp_wire",
+   "x": 44.0,
+   "y": 19.3
+  }
+ ],
+ "triggers": [
+  {
+   "id": "t_intro",
+   "rect": [
+    2,
+    25,
+    6,
+    4
+   ],
+   "actions": [
+    {
+     "do": "message",
+     "text": "The Overpass. The wall is past the toll plaza.",
+     "seconds": 4
+    }
+   ]
+  },
+  {
+   "id": "t_jam",
+   "rect": [
+    15,
+    11,
+    3,
+    9
+   ],
+   "actions": [
+    {
+     "do": "message",
+     "text": "The pileup blocks the deck. There was a maintenance hatch back there.",
+     "seconds": 4
+    }
+   ]
+  },
+  {
+   "id": "t_tunnel",
+   "rect": [
+    12,
+    22,
+    4,
+    2
+   ],
+   "actions": [
+    {
+     "do": "light",
+     "area": [
+      12,
+      22,
+      19,
+      2
+     ],
+     "level": 50
+    },
+    {
+     "do": "wait",
+     "seconds": 0.2
+    },
+    {
+     "do": "light",
+     "area": [
+      12,
+      22,
+      19,
+      2
+     ],
+     "level": 105
+    },
+    {
+     "do": "message",
+     "text": "Something is down here with you."
+    }
+   ]
+  },
+  {
+   "id": "t_breaker",
+   "use": [
+    29,
+    26
+   ],
+   "actions": [
+    {
+     "do": "light",
+     "area": [
+      22,
+      25,
+      7,
+      4
+     ],
+     "level": 175
+    },
+    {
+     "do": "light",
+     "area": [
+      12,
+      21,
+      19,
+      3
+     ],
+     "level": 155
+    },
+    {
+     "do": "unlock",
+     "target": "door_lift"
+    },
+    {
+     "do": "open",
+     "target": "door_lift"
+    },
+    {
+     "do": "message",
+     "text": "Power's back. The service lift is open.",
+     "seconds": 3
+    },
+    {
+     "do": "wait",
+     "seconds": 1.2
+    },
+    {
+     "do": "spawn",
+     "what": "enm_runner",
+     "at": "sp_tunnel",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "t_plaza",
+   "rect": [
+    25,
+    18,
+    3,
+    2
+   ],
+   "actions": [
+    {
+     "do": "message",
+     "text": "Raiders. They've dug in at the toll booths."
+    },
+    {
+     "do": "spawn",
+     "what": "enm_shambler",
+     "at": "sp_plaza",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "t_east",
+   "rect": [
+    35,
+    11,
+    3,
+    9
+   ],
+   "actions": [
+    {
+     "do": "message",
+     "text": "Hounds! Off the north side!",
+     "seconds": 3
+    },
+    {
+     "do": "spawn",
+     "what": "enm_dog",
+     "at": "sp_east",
+     "count": 3
+    },
+    {
+     "do": "wait",
+     "seconds": 2.5
+    },
+    {
+     "do": "spawn",
+     "what": "enm_runner",
+     "at": "sp_plaza",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "id": "t_exit",
+   "use": [
+    47,
+    15
+   ],
+   "actions": [
+    {
+     "do": "message",
+     "text": "Off the overpass. The hospital is ahead."
+    },
+    {
+     "do": "end"
+    }
+   ]
+  }
+ ]
+}

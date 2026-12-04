@@ -1,3 +1,4 @@
 [
-  { "id": "z1_main_street", "file": "levels/z1_main_street.json", "name": "Main Street" }
+  { "id": "z1_main_street", "file": "levels/z1_main_street.json", "name": "Main Street" },
+  { "id": "z2_overpass", "file": "levels/z2_overpass.json", "name": "The Overpass" }
 ]

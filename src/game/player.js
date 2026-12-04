@@ -40,6 +40,42 @@ export class Player {
     this.hasMap = false;
   }
 
+  /** What carries over to the next level: health, armour, weapons and ammo (not keys or power-ups). */
+  snapshot() {
+    return {
+      health: this.health, armor: this.armor, weapon: this.weapon, backpack: Boolean(this.backpack),
+      weapons: [...this.owned], ammo: { ...this.ammo }, ammoMax: { ...this.ammoMax }, mag: { ...this.mag },
+    };
+  }
+
+  /**
+   * Start from a kit: a snapshot from the last level, or a level's `startKit`
+   * ({ weapons, ammo, health, armor }) when you start on that level directly.
+   */
+  applyKit(kit) {
+    if (!kit) return;
+    if (kit.health != null) this.health = Math.max(1, kit.health);
+    if (kit.armor != null) this.armor = kit.armor;
+    if (kit.backpack) this.backpack = true;
+    if (kit.ammoMax) Object.assign(this.ammoMax, kit.ammoMax);
+    if (kit.ammo) for (const [k, n] of Object.entries(kit.ammo)) this.ammo[k] = Math.min(this.ammoMax[k] ?? n, n);
+    if (kit.weapons) for (const id of kit.weapons) if (WEAPON_BY_ID[id]) this.owned.add(id);
+    if (kit.mag) {
+      Object.assign(this.mag, kit.mag);
+    } else {
+      // Fresh kit: load every magazine from the reserve.
+      for (const id of this.owned) {
+        const d = WEAPON_BY_ID[id];
+        if (!d.mag) continue;
+        const n = Math.min(d.mag - this.mag[id], this.ammo[d.ammo]);
+        this.mag[id] += n;
+        this.ammo[d.ammo] -= n;
+      }
+    }
+    const best = WEAPONS.filter((w) => this.owned.has(w.id) && w.type !== 'thrown').sort((a, b) => b.slot - a.slot)[0];
+    this.weapon = kit.weapon && this.owned.has(kit.weapon) ? kit.weapon : best?.id || this.weapon;
+  }
+
   get nightVision() {
     return this.power.nightVision;
   }

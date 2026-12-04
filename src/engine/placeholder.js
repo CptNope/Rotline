@@ -249,7 +249,7 @@ function flat(t, a, frame) {
     for (let y = 0; y < 64; y += 8) for (let x = 0; x < 64; x += 8) t.rect(x, y, 8, 8, ((x + y) / 8) % 2 ? P('n6') : P('n3'));
     if (has(s, 'blood')) for (let i = 0; i < 8; i++) t.rect(10 + i * 5, 20 + i * 2, 6, 3, P('b1'));
   } else if (has(s, 'grate')) {
-    t.fill(P('n0')); for (let x = 0; x < 64; x += 4) t.rect(x, 0, 2, 64, P('n3'));
+    t.fill(P('n1')); for (let x = 0; x < 64; x += 4) t.rect(x, 0, 1, 64, P('n2'));
   } else if (has(s, 'diamond')) {
     t.fill(P('n3')); for (let y = 2; y < 64; y += 8) for (let x = 2; x < 64; x += 8) t.line(x + ((y / 8) % 2) * 4, y, x + 3 + ((y / 8) % 2) * 4, y + 2, P('n5'));
   } else if (has(s, 'dirt', 'mud')) {
@@ -257,7 +257,7 @@ function flat(t, a, frame) {
   } else if (has(s, 'grass')) {
     t.fill(P('c1')); noise(t, rand, [P('g1'), P('r3'), P('c2')], 0.4);
   } else if (has(s, 'pipes')) {
-    t.fill(P('n1')); for (let y = 4; y < 64; y += 16) t.rect(0, y, 64, 8, P('n4'));
+    t.fill(P('n1')); for (let y = 4; y < 64; y += 16) { t.rect(0, y, 64, 8, P('n2')); t.rect(0, y, 64, 1, P('n3')); }
   } else if (has(s, 'corrugated')) {
     for (let x = 0; x < 64; x++) t.rect(x, 0, 1, 64, x % 6 < 3 ? P('n3') : P('n2'));
   } else if (has(s, 'fungal')) {

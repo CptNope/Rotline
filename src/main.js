@@ -51,12 +51,14 @@ class Game {
     window.rotline = this; // handy from the dev console
   }
 
-  async loadLevel(id) {
+  /** Load a level. `kit` is the gear carried in from the last level (null = the level's startKit). */
+  async loadLevel(id, kit = null) {
     const entry = this.levels.find((l) => l.id === id) || this.levels[0];
     const json = await fetchJson(entry.file);
     await this.assets.load(World.assetIds(json));
     this.levelId = entry.id;
-    this.world = new World(this.assets, json, { god: params.has('god') });
+    this.levelKit = kit; // dying restarts the level with the gear you entered it with
+    this.world = new World(this.assets, json, { god: params.has('god'), kit });
     this.world.message(entry.name || json.name, 3);
   }
 
@@ -100,10 +102,11 @@ class Game {
 
   async advance() {
     const w = this.world;
-    if (w.state === 'dead') return this.loadLevel(this.levelId);
+    if (w.state === 'dead') return this.loadLevel(this.levelId, this.levelKit);
     const i = this.levels.findIndex((l) => l.id === this.levelId);
-    const next = w.next || this.levels[i + 1]?.id || this.levels[0].id;
-    return this.loadLevel(next);
+    const next = w.next || this.levels[i + 1]?.id;
+    if (!next) return this.loadLevel(this.levels[0].id); // finished the last level: new game
+    return this.loadLevel(next, w.player.snapshot());
   }
 
   drawWorld(dt) {
