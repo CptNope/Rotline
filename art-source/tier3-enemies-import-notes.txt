@@ -1,0 +1,5 @@
+Imported user-supplied rotline-tier3-enemies.zip without image modification.
+29 finished64x64 frames: enm_screamer14, enm_raider_fire15. Six supplied raw strips retained: walk/combat/die for each enemy. Included README retained separately as provenance. No source prompts were supplied.
+All paths and frame counts match existing manifest jobs; all opaque pixels use exact Rotline palette colours and alpha is0/255. Full state sheets visually reviewed.28 frames touch the bottom edge; supplied raider death f4 has one transparent bottom row (bbox bottom63). That small collapse-frame offset is documented and preserved rather than altering supplied artwork.
+Both enemy definitions and their walk/scream/throw/death states already exist in the game; refreshing assets/present.json makes these PNGs available through the existing asset loader. No enemy behavior, code or manifest changes required.
+Import verified byte for byte against extracted files. npm run check:assets passes; tier1 151/151, tier2 92/422, tier3 29/76.
