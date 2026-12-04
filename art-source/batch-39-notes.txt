@@ -1,0 +1,5 @@
+Rotline art batch39: collapsed street brick and faded blue house siding.
+Built-in image_gen, exact prompts and unmodified raw sources retained. Brick uses existing tex_z1_brick_a.png as material reference; supporting input saved in bundle. Nearest-neighbour reduction to64x64, fixed palette without dithering, fully opaque.
+Brick: connected dark cavity isolated (640 texels) and broken edge retained within a2px band. Existing intact street brick supplies surrounding material. Outer4px perimeter exactly identical to tex_z1_brick_a, programmatically asserted. This preserves established brick courses and joins with adjacent intact tiles. Dark interior is opaque wall art.
+Siding: muted cold-blue/neutral faces, grey/khaki mould, no rot-green or fullbright. Native horizontal seams at y0/16/32/48; lateral edge colours matched within palette.
+Validation: npm run check:assets passes; tier1 142/151, tier2 4/422.3x3 neighbourhood/repetition and32px offset previews reviewed. No manifest or game code changes.
