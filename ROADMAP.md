@@ -4,7 +4,7 @@ Phases in order, with the art each one needs. No dates yet: each phase ends at a
 
 ```mermaid
 flowchart LR
-    P0[0 Foundations<br/>docs, manifest, palette]:::done --> P1[1 Prove the pipeline<br/>3 assets]
+    P0[0 Foundations<br/>docs, manifest, palette]:::done --> P1[1 Prove the pipeline<br/>3 assets]:::done
     P1 --> P2[2 Engine core]:::done
     P2 --> P3[3 Level editor]:::done
     P3 --> P4{4 Vertical slice<br/>tier 1: 151 images<br/>Is it fun?}
@@ -25,15 +25,15 @@ flowchart LR
 - [x] 40-colour palette files and swatch
 - [x] Asset checker (`npm run check:assets`)
 
-## Phase 1: Prove the pipeline (next)
+## Phase 1: Prove the pipeline ✅
 
 Gate: three finished assets look like one game, in the real engine.
 
-- [ ] `tex_z1_brick_a` through the full pipeline
-- [ ] `enm_shambler_ref` reference sheet
-- [ ] `enm_shambler` walk strip (4 frames)
+- [x] `tex_z1_brick_a` through the full pipeline
+- [x] `enm_shambler_ref` reference sheet
+- [x] `enm_shambler` walk strip (4 frames)
 - [x] A raycaster that shows them (the engine picks up new PNGs on reload)
-- [ ] Adjust the palette, templates or pipeline now if they don't hold up, before making 600 more images
+- [x] Review in the engine: the palette and templates held up; the problems found (weapon placement, hit boxes, missing reload frames) were fixed in code
 
 ## Phase 2: Engine core ✅
 
@@ -47,11 +47,14 @@ Gate: a test map you can walk, with sprites, doors and the status bar. See [docs
 - [x] All 8 weapons, enemy AI for every enemy and boss type (wake, chase with flow field, attack, pain, death, gibs)
 - [x] Status bar, reactive portrait, messages, automap, death and level-complete screens
 - [x] Test suite (`npm test`)
+- [x] Look up and down, pixel-accurate aiming
+- [x] Video presets: sharp scaling, bloom, scanlines ([ADR 0012](docs/adr/0012-webgl-presenter-with-fallback.md))
+- [x] Gear carries between levels
 - [ ] Turn on GitHub Pages: Settings → Pages → Deploy from branch `main`, folder `/` (root)
 
 ## Phase 3: Level editor ✅
 
-Gate: the Main Street level can be built and played from the editor. See [LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md#the-editor).
+Gate: the Main Street level can be built and played from the editor. See [LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md#the-editor) and [ADR 0013](docs/adr/0013-browser-level-editor.md).
 
 - [x] Grid painting for walls, floors and ceilings from the manifest (brush, rect, flood fill, pick)
 - [x] Thing placement with sprite icons and `ed_icons` markers
@@ -64,20 +67,20 @@ Gate: the Main Street level can be built and played from the editor. See [LEVEL_
 
 Gate: one scripted Main Street level that's fun to replay. If it isn't, go back to the engine, not forward to more art.
 
-- [ ] All tier 1 art (`npm run check:assets -- --tier 1` at 100%)
+- [ ] All tier 1 art (`npm run check:assets -- --tier 1` at 100%). **72 / 151 (48%)**: Z1 walls, floors, ceilings and sky, Shambler, Runner, axe, pickups done; pistol half done; HUD, portrait, shotgun and FX still to go
 - [x] Fire axe, pistol and shotgun
 - [x] Shambler and Runner, plus shared gibs
-- [x] Main Street level: shop, alley, corridor, key door, secret, exit (`levels/z1_main_street.json`, hand-written for now)
+- [x] Main Street level: shop, alley, corridor, key door, secret, exit (`levels/z1_main_street.json`)
 - [x] Scripted ambushes, a power failure, a lever-locked door and a collapsing barricade
-- [ ] Rebuild or polish the level in the editor once phase 3 lands
+- [ ] Polish Main Street in the editor once its art is in
 - [ ] Playtest: is it fun?
 
 ## Phase 5: Campaign, Z2 to Z7 (tier 2)
 
 One zone at a time: its textures, then its enemies, then its boss, so every zone ships complete and playable.
 
-- [x] Z2 The Overpass, layout and scripting (`levels/z2_overpass.json`); art still mostly placeholders
-- [ ] Z3 St. Agnes Hospital
+- [x] Z2 The Overpass, layout and scripting (`levels/z2_overpass.json`). Uses 65 assets, 15 drawn so far
+- [ ] Z3 St. Agnes Hospital (next, built in the editor)
 - [ ] Z4 The Underline, plus the Abomination
 - [ ] Z5 The Foundry
 - [ ] Z6 The Rotline, plus the Warden

@@ -16,3 +16,4 @@ Each ADR records one decision: the context, what was decided, and what it costs.
 | [0010](0010-placeholder-art.md) | Draw placeholder art for any missing PNG | Accepted | 2026-12-03 |
 | [0011](0011-vanilla-es-modules-no-build.md) | Vanilla ES modules, no build step | Accepted | 2026-12-03 |
 | [0012](0012-webgl-presenter-with-fallback.md) | WebGL filter pass (sharp scaling, bloom, scanlines) with a 2D fallback | Accepted | 2026-12-03 |
+| [0013](0013-browser-level-editor.md) | A browser level editor that shares the engine, level format and level checks | Accepted | 2026-12-03 |

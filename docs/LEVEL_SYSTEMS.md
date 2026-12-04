@@ -19,13 +19,17 @@ One JSON file per level: grid layers of asset IDs, a list of placed things, and 
 
 ```json
 {
+  "version": 1,
   "id": "z1_main_street",
+  "name": "Main Street",
   "zone": "Z1",
-  "size": [64, 64],
+  "size": [40, 26],
   "sky": "sky_dusk",
-  "walls":    ["...64 x 64 grid of wall IDs, null = open"],
-  "floors":   ["...64 x 64 grid of flr_ IDs"],
-  "ceilings": ["...64 x 64 grid of cel_ IDs, null = sky"],
+  "ambient": 200,
+  "walls":    { "legend": { "#": "tex_z1_brick_a" }, "rows": ["####", "#..#", "..."] },
+  "floors":   { "legend": { ".": "flr_asphalt" }, "rows": ["..."] },
+  "ceilings": { "legend": { "c": "cel_conc" }, "rows": ["..."] },
+  "lights":   [{ "area": [8, 2, 6, 5], "level": 90 }],
   "things": [
     { "id": "door_3", "type": "int_door_red", "x": 20, "y": 31 },
     { "type": "enm_shambler", "x": 12.5, "y": 30.5, "angle": 90, "flags": ["ambush"] },
@@ -43,7 +47,7 @@ One JSON file per level: grid layers of asset IDs, a list of placed things, and 
 
 Grids are stored row by row. Coordinates are in map cells; `x.5` is the middle of a cell. `angle` is in degrees, 0 = east, 90 = south.
 
-Each grid (`walls`, `floors`, `ceilings`, `light`) can be written in any of three forms. The engine reads all three, and the editor will write the legend form:
+Each grid (`walls`, `floors`, `ceilings`, `light`) can be written in any of three forms. The engine reads all three. The editor writes the legend form and keeps the characters a file already uses:
 
 - a flat array of `w × h` IDs, with `null` for empty;
 - an array of `h` rows, each an array of `w` IDs;
@@ -103,9 +107,18 @@ A trigger fires from `rect: [x, y, w, h]` (the player walks in) or `use: [x, y]`
 - **Save** (Ctrl+S) writes the file through the browser's file picker where it's supported (Chrome, Edge), so you can save straight into `levels/`. Elsewhere it downloads. The output is in the same layout as the hand-written files, and keeps their legend characters, so diffs stay readable. New levels must be added to `levels/index.json`; the editor prints the line to add.
 - **Autosave:** the current level is kept in browser storage, and the editor reopens it next time. `?level=<id>` opens a level from the index instead.
 
+### Making a new level
+
+1. **New**, give it an id like `z3_st_agnes` and a size. You get a walled box with a floor, ceiling and player start.
+2. Block out rooms on the Walls layer with Rect, then Fill floors and ceilings (erase ceilings for open sky).
+3. Place the player start, doors, enemies, pickups and props on the Things layer. Give a door or spawner an `id` if a script will refer to it.
+4. Script it on the Triggers layer. Every level needs a use trigger on an `int_door_exit` wall with an `end` action.
+5. Clear the Problems list, playtest, then **Save** into `levels/` and add the line it prints to `levels/index.json`.
+6. Run `npm test` before committing; it runs the same checks.
+
 ## The procedural generator
 
-A seeded generator in `src/procgen/`. The same seed always gives the same level. Any failed check throws the level away and tries the next seed.
+*Planned (roadmap phase 6); not built yet.* A seeded generator in `src/procgen/`. The same seed always gives the same level. Any failed check throws the level away and tries the next seed.
 
 ```mermaid
 flowchart TD

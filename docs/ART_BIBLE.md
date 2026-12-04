@@ -51,7 +51,7 @@ A grimy, desaturated 1990s boomer shooter. Warm rust and concrete for the world,
 
 ## Technical specs
 
-The engine renders at **384 × 216** and scales ×5 to 1920 × 1080 with nearest-neighbour filtering ([ADR 0002](adr/0002-internal-resolution-384x216.md)). One map cell is 64 × 64 texels.
+The engine renders at **384 × 216** ([ADR 0002](adr/0002-internal-resolution-384x216.md)). On screen it's scaled up with sharp-bilinear filtering, so pixels stay crisp at any size (×5 at 1080p), and the Arcade preset adds bloom to fullbright colours ([ADR 0012](adr/0012-webgl-presenter-with-fallback.md)). Judge art at ×1 and ×5 with the Clean preset. One map cell is 64 × 64 texels.
 
 ### Canvas sizes
 

@@ -4,9 +4,12 @@ All notable changes to Rotline are recorded here. The format follows [Keep a Cha
 
 ## [Unreleased]
 
+Everything so far, newest first within each section. Nothing has been tagged yet.
+
 ### Added
 
-- Level editor (`editor/`, open `/editor/` with `npm start`): six layers (walls, floors, ceilings, things, triggers, lights), brush, rect, flood fill and pick tools, sprite-icon palettes filtered by zone, an inspector for things, doors, triggers and their actions, undo and redo, live problem checks, playtest in a new tab (from the start or the cursor), save through the file picker, and autosave.
+- Documentation refresh: current status in the README, phases 1 and 3 marked done in the roadmap, a "making a new level" walkthrough, level notes for agents, and ADR 0013 (the level editor).
+- Level editor (`editor/`, open `/editor/` with `npm start`): six layers (walls, floors, ceilings, things, triggers, lights), brush, rect, flood fill and pick tools, sprite-icon palettes filtered by zone, an inspector for things, doors, triggers and their actions, undo and redo, live problem checks, playtest in a new tab (from the start or the cursor), save through the file picker, and autosave (ADR 0013).
 - Shared level validator (`src/engine/validate.js`) used by the tests and the editor.
 - Second level, The Overpass (`levels/z2_overpass.json`): a pileup forces a detour through a maintenance tunnel, then a breaker powers the service lift up to a raider camp at the toll plaza, a blue-keycard barricade, a hound pack and the exit. Two disguised secrets. It introduces crawlers, hounds, raider gunners, a spitter and a bloater, and the sawn-off, assault rifle and pipe bombs.
 - Gear carries between levels (health, armour, weapons, ammo). Dying restarts a level with the gear you entered it with, and `startKit` covers direct starts.
@@ -15,13 +18,7 @@ All notable changes to Rotline are recorded here. The format follows [Keep a Cha
 - Look up and down: mouse Y, Page Up / Page Down, Home or C to recentre, with Build-engine-style y-shearing.
 - Pixel-accurate, height-aware aiming with a small Doom-style vertical aim assist.
 - Fallback to real idle art when one animation state of a weapon or enemy hasn't been drawn yet.
-
-### Fixed
-
-- Crosshair no longer sits on the gun: weapons are lowered so the sights sit just under it (per-weapon `drop`).
-- Shots no longer miss what's under the crosshair: hit tests use the sprite's actual pixels instead of a 0.6-cell circle.
-- Pickups drawn at 3/4 size, since their art fills the whole canvas.
-
+- First tier 1 art: Z0 and Z1 walls, floors, ceilings and sky, Shambler, Runner, fire axe, pickups and keycards, half the pistol (72 of 151 tier 1 images).
 - Playable engine: a 384 × 216 software raycaster with textured walls, floors and ceilings, a sky panorama, per-cell lighting with distance shading, fullbright colours, billboard sprites and sliding doors with jambs (`src/engine/`).
 - Gameplay: movement and collision, all 8 weapons (melee, hitscan, flame cone, thrown pipe bombs) with magazines and reloads, enemy AI for every enemy and boss type, pickups, keycards, power-ups, secret doors, explosions and toxic clouds (`src/game/`).
 - Data-driven triggers: open, close, lock, unlock, spawn, collapse, light, sound, message, alarm, wait, trigger, end.
@@ -31,7 +28,6 @@ All notable changes to Rotline are recorded here. The format follows [Keep a Cha
 - First level, Main Street (`levels/z1_main_street.json`), and `levels/index.json`.
 - Test suite (`npm test`): level integrity, ray casting, palette-correct placeholders for all 649 images, and gameplay simulations.
 - `npm start` dev server, `docs/ENGINE.md`, ADRs 0010 and 0011.
-
 - Art bible: palette, lighting rules, canvas sizes, animation states, file naming and the AI-to-pixel-art pipeline (`docs/ART_BIBLE.md`).
 - Game design doc: setting, zones, modes, weapons, enemies and items (`docs/DESIGN.md`).
 - Level-systems doc: shared level file, trigger actions, level editor and procedural generator (`docs/LEVEL_SYSTEMS.md`).
@@ -41,3 +37,15 @@ All notable changes to Rotline are recorded here. The format follows [Keep a Cha
 - Asset checker for size, palette, alpha and file names (`npm run check:assets`).
 - `AGENTS.md` with instructions for the image-generation agent.
 - Roadmap (`ROADMAP.md`).
+
+### Changed
+
+- The game is no longer letterboxed at whole-number scales by default; the Off video preset keeps the old look.
+- `tests/levels.test.mjs` now runs the shared validator on every level in `levels/index.json`.
+
+### Fixed
+
+- Crosshair no longer sits on the gun: weapons are lowered so the sights sit just under it (per-weapon `drop`).
+- Shots no longer miss what's under the crosshair: hit tests use the sprite's actual pixels instead of a 0.6-cell circle.
+- Pickups drawn at 3/4 size, since their art fills the whole canvas.
+- Pistol reload no longer shows a placeholder block when only the idle frame is drawn.

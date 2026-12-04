@@ -35,6 +35,7 @@ flowchart LR
 ```
 
 - **Campaign:** the 7 zones, built by hand in the level editor, with scripted events (ambushes, collapsing streets, lockdown alarms, radio calls).
+- **Progression:** health, armour, weapons and ammo carry from one campaign level to the next. Keys and power-ups don't. Dying restarts the level with what you brought into it, so a bad run can't strand you.
 - **Scavenge:** procedurally generated levels from a seed, using the zone kits the player has unlocked in the campaign. Built for replay. See [LEVEL_SYSTEMS.md](LEVEL_SYSTEMS.md) and [ADR 0009](adr/0009-campaign-handbuilt-scavenge-procedural.md).
 
 ## Weapons
@@ -74,7 +75,8 @@ Health (canned food, bandage, first-aid tin, trauma bag, adrenaline), armour (sc
 
 ## Presentation
 
-- 384 × 216 internal resolution, scaled ×5 ([ADR 0002](adr/0002-internal-resolution-384x216.md)).
+- 384 × 216 internal resolution ([ADR 0002](adr/0002-internal-resolution-384x216.md)), scaled to fill the screen with sharp pixels. Video presets add bloom on glowing colours and scanlines ([ADR 0012](adr/0012-webgl-presenter-with-fallback.md)).
+- Free look up and down, Build-engine style, with a small Doom-style vertical aim assist.
 - A full-width status bar: ammo, health, survivor portrait, armour and keys.
 - The portrait reacts to health, damage, pickups and the gas mask.
 - Damage flash, night-vision tint and the automap are drawn in code.

@@ -1,6 +1,6 @@
 # Engine
 
-How the code is laid out and how a frame runs. Vanilla JavaScript ES modules, no build step and no runtime dependencies ([ADR 0011](adr/0011-vanilla-es-modules-no-build.md)).
+How the code is laid out and how a frame runs. The level editor is covered in [LEVEL_SYSTEMS.md](LEVEL_SYSTEMS.md#the-editor). Vanilla JavaScript ES modules, no build step and no runtime dependencies ([ADR 0011](adr/0011-vanilla-es-modules-no-build.md)).
 
 ## Modules
 
@@ -13,6 +13,8 @@ flowchart TD
         level[level.js<br/>level file, doors, light]
         ray[raycast.js<br/>DDA, doors, line of sight]
         render[renderer.js<br/>walls, flats, sky, sprites]
+        present[present.js<br/>WebGL filters, 2D fallback]
+        valid[validate.js<br/>level checks]
         input[input.js]
         tex[texture.js · color.js · font.js]
     end
@@ -28,14 +30,15 @@ flowchart TD
     present[(assets/present.json)] --> assets
     assets --> ph
     lvl[(levels/*.json)] --> level
-    main --> world & render & hud & input
+    main --> world & render & hud & input & present
     subgraph editor [src/editor]
         edui[editor.js<br/>layers, tools, inspector]
         model[model.js<br/>grids, undo, save format]
     end
-    valid[src/engine/validate.js<br/>level checks]
     edui --> model & valid & assets
+    edui -. playtest .-> main
     lvl --> model
+    tests[(tests/)] --> valid
     world --> level & player & ents & trig & defs
     render --> ray & assets
     ents --> ray
@@ -99,5 +102,8 @@ Every cell has a light level (0–255) from the level's `ambient`, `light` and `
 | `?placeholders=1` | Skip PNGs; draw everything as placeholders |
 | `?god=1` | No damage, and the automap shows enemies |
 | `?video=arcade` | Video preset: `arcade`, `clean` or `off` |
+| `?level=@editor` | Play the level the editor handed over (its Playtest button); dying or finishing restarts it |
+
+The editor page takes `?level=<id>` to open a level from the index.
 
 `window.rotline` is the running game, for poking at from the console: `rotline.world.player`, `rotline.world.things`.
