@@ -42,7 +42,7 @@ export class Renderer {
     const dirX = Math.cos(player.angle), dirY = Math.sin(player.angle);
     const planeX = -dirY * PLANE, planeY = dirX * PLANE;
     const px = player.x, py = player.y;
-    const horizon = Math.floor(VIEW_H / 2 + player.viewBob);
+    const horizon = Math.floor(VIEW_H / 2 + player.pitch + player.viewBob);
 
     // ---------------------------------------------------------------- sky + flats
     const flatTex = this.flatIds.map((id) => assets.animated(id, time, 4));
@@ -136,7 +136,7 @@ export class Renderer {
     for (const { sp, tx, depth } of sprites) {
       const t = sp.tex;
       const screenX = (VIEW_W / 2) * (1 + tx / depth);
-      const scale = PROJ / depth / 64; // 64 sprite pixels per world unit
+      const scale = (PROJ / depth / 64) * (sp.scale || 1); // 64 sprite pixels per world unit
       const sw = t.w * scale, sh = t.h * scale;
       const floorY = horizon + (EYE - (sp.z || 0)) * (PROJ / depth);
       const x0 = Math.floor(screenX - sw / 2), y0 = Math.floor(floorY - sh);

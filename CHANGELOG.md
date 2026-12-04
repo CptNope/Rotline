@@ -6,6 +6,16 @@ All notable changes to Rotline are recorded here. The format follows [Keep a Cha
 
 ### Added
 
+- Look up and down: mouse Y, Page Up / Page Down, Home or C to recentre, with Build-engine-style y-shearing.
+- Pixel-accurate, height-aware aiming with a small Doom-style vertical aim assist.
+- Fallback to real idle art when one animation state of a weapon or enemy hasn't been drawn yet.
+
+### Fixed
+
+- Crosshair no longer sits on the gun: weapons are lowered so the sights sit just under it (per-weapon `drop`).
+- Shots no longer miss what's under the crosshair: hit tests use the sprite's actual pixels instead of a 0.6-cell circle.
+- Pickups drawn at 3/4 size, since their art fills the whole canvas.
+
 - Playable engine: a 384 × 216 software raycaster with textured walls, floors and ceilings, a sky panorama, per-cell lighting with distance shading, fullbright colours, billboard sprites and sliding doors with jambs (`src/engine/`).
 - Gameplay: movement and collision, all 8 weapons (melee, hitscan, flame cone, thrown pipe bombs) with magazines and reloads, enemy AI for every enemy and boss type, pickups, keycards, power-ups, secret doors, explosions and toxic clouds (`src/game/`).
 - Data-driven triggers: open, close, lock, unlock, spawn, collapse, light, sound, message, alarm, wait, trigger, end.
