@@ -1,0 +1,69 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "int_door_metal",
+      "canvas": [
+        64,
+        64
+      ],
+      "files": [
+        "assets/sprites/doors/int_door_metal.png"
+      ],
+      "finalPrompt": "seamless tileable grey steel door with a small wire-glass window texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: single square64x64 target door texture enlarged with nearest-neighbour, strictly straight-on orthographic view, opaque surface fills canvas edge-to-edge. No scene, wall outside door, open doorway, visible floor, perspective, vignette, spotlight or cast shadows. Hard chunky pixels and flat even lighting, no antialiasing or dithering. No words, letters, numerals, signage, insignia, brands or labels. Muted neutral steel, grey, khaki and brown/rust palette; no green foliage. Plain battered grey steel door with one small rectangular dark wire-glass window in upper half and a simple metal handle. No decorative pattern or light.\nPalette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    },
+    {
+      "id": "int_door_wood",
+      "canvas": [
+        64,
+        64
+      ],
+      "files": [
+        "assets/sprites/doors/int_door_wood.png"
+      ],
+      "finalPrompt": "seamless tileable scuffed panelled wooden house door texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: single square64x64 target door texture enlarged with nearest-neighbour, strictly straight-on orthographic view, opaque surface fills canvas edge-to-edge. No scene, wall outside door, open doorway, visible floor, perspective, vignette, spotlight or cast shadows. Hard chunky pixels and flat even lighting, no antialiasing or dithering. No words, letters, numerals, signage, insignia, brands or labels. Muted neutral steel, grey, khaki and brown/rust palette; no green foliage. One worn brown wooden residential door with simple inset rectangular panels and a small plain dull metal knob; no windows, lettering, carving or light.\nPalette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    },
+    {
+      "id": "int_door_red",
+      "canvas": [
+        64,
+        64
+      ],
+      "files": [
+        "assets/sprites/doors/int_door_red.png"
+      ],
+      "finalPrompt": "seamless tileable steel security door with a glowing red light strip down the middle texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects\nProduction constraints: single square64x64 target door texture enlarged with nearest-neighbour, strictly straight-on orthographic view, opaque surface fills canvas edge-to-edge. No scene, wall outside door, open doorway, visible floor, perspective, vignette, spotlight or cast shadows. Hard chunky pixels and flat even lighting, no antialiasing or dithering. No words, letters, numerals, signage, insignia, brands or labels. Muted neutral steel, grey, khaki and brown/rust palette; no green foliage. One grey steel security door split symmetrically by one narrow straight red vertical light strip in the exact centre, about4 pixels wide at target resolution, running from top to bottom. Only the central strip is red: saturated red core #C03028 with darker edge #8C1C1E. Keep all rust and damage outside the strip in grey/brown, no other red marks, so only the strip can be recoloured blue. No glow halo or lighting spill on metal, no buttons, symbols or displays.\nPalette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    }
+  ],
+  "recolour": {
+    "id": "int_door_blue",
+    "category": "doors",
+    "tier": 1,
+    "canvas": [
+      64,
+      64
+    ],
+    "source": "recolour",
+    "recolourOf": "int_door_red",
+    "subject": "recolour of the red security door with a blue light strip",
+    "glow": true,
+    "images": 1,
+    "tags": {
+      "role": "door",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "int_door_blue",
+        "state": null,
+        "frames": 1,
+        "type": "recolour",
+        "files": [
+          "assets/sprites/doors/int_door_blue.png"
+        ],
+        "instructions": "Recolour the finished int_door_red frames: recolour of the red security door with a blue light strip. Keep every pixel position; change only colours, staying inside the palette."
+      }
+    ]
+  }
+}

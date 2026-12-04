@@ -1,0 +1,11 @@
+Rotline art batch 25: door textures
+
+Four finished opaque 64x64 doors: int_door_metal, int_door_wood, int_door_red, int_door_blue. Built-in image_gen produced the first three; blue is an exact recolour of the finished red security door as required by the manifest. Raw images and exact prompts retained.
+
+Processing: nearest-neighbour downscale, fixed-palette quantisation without dithering. Security stripe aligned symmetrically to x30..33; red uses b2/b3, blue k2/k3. Exactly 256 stripe pixels change between red and blue, with metal and all pixel positions unchanged. Preview order top row steel/wood, bottom row red/blue security.
+
+Validation: npm run check:assets passes; 87/151 tier-one images present. Opaque canvases, geometry, window, handle, panels, colour distinction and no lettering reviewed. Stripe-only recolour checked programmatically.
+
+Renderer limitation: the art bible's fullbright palette ramp contains orange/yellow/green but no red or blue. These stripe colours remain within the required palette and currently shade with distance; they do not have a true red/blue emissive mask in the existing engine. No palette, engine or manifest changes made.
+
+Earlier pending weapon/gib jobs remain documented in prior batches.

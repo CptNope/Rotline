@@ -1,4 +1,8 @@
 [
+ "assets/sprites/doors/int_door_blue.png",
+ "assets/sprites/doors/int_door_metal.png",
+ "assets/sprites/doors/int_door_red.png",
+ "assets/sprites/doors/int_door_wood.png",
  "assets/sprites/enemies/enm_runner_atk_a1_f1.png",
  "assets/sprites/enemies/enm_runner_atk_a1_f2.png",
  "assets/sprites/enemies/enm_runner_atk_a1_f3.png",
