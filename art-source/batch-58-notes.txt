@@ -1,0 +1,5 @@
+Rotline art batch58: corrugated metal roof underside and fungal ceiling.
+Built-in image_gen produced two original sources. Metal uses Rotline swatch reference; fungus uses approved tex_z7_fungus plus palette reference. Exact augmented prompts and unmodified raws retained. Finished64x64 textures, nearest-neighbour sampling, nondithered palette quantization, fully opaque, no fullbright or rot-green ramp.
+Metal: eight regular vertical corrugations at8px pitch with muted rust wear.2px top/bottom periodic edge cleanup; horizontal repeat preserves natural rib/groove transition.
+Fungus: rust/khaki scalloped growth, small drip knobs, pale branching mycelium over dark backing, matching approved fungal material.2px periodic edge cleanup in both directions.
+Validation: npm run check:assets passes; tier1 151/151, tier2 109/422, tier3 29/76. Both3x3 repeats and32px wrap-offset previews visually reviewed. No game code or manifest changes.

@@ -1,0 +1,20 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "cel_metal",
+      "prompt": "Use case: stylized-concept.\nPrimary request: seamless tileable underside of a corrugated metal roof texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime.\nInput image1: Rotline colour palette reference only.\nProduction: ONE opaque square1024x1024 coarse pixel-art ceiling material for64x64. Orthographic plan view of the underside of old galvanized corrugated steel, evenly spaced straight vertical ribs continuing from top to bottom. Eight identical-pitch shallow corrugations across the square; each represents8 final pixels. Broad flat grey bands with a one-step lighter upper-left edge and dark groove, scattered small rusty flecks and short wear marks. All four boundaries repeat seamlessly, no central seam, isolated sheet perimeter or frame. Material only, no roof scene, horizon, sky, lights, hanging objects, fasteners, labels or text. Uniform flat lighting without gradients or cast shadows; the rib shading is restrained inherent pixel material detail. Palette #1A1820 #2B2A33 #45434D #6B6873 #9A97A0, sparse rust #4A2617 #6E3A1F #9A5A2C. No green, no fullbright, no anti-aliasing or dithering, chunky readable hard pixel clusters.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "cel_fungus",
+      "prompt": "Use case: stylized-concept.\nPrimary request: seamless tileable ceiling dripping with fungal growth texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime.\nInput image1: approved Rotline wall fungus material reference; match its original fungal shelf colours and pale mycelium. Image2: Rotline colour palette only.\nProduction: ONE opaque square1024x1024 coarse original pixel-art ceiling texture for64x64 final. Flat orthographic plan view of dense fungal ceiling growth, overlapping irregular scalloped tan/rust/grey fungal clusters with thin pale mycelium threads over dark grimy backing. A few blunt rounded fungal drip knobs viewed along their axis as small rounded clusters; no gravity direction in image, no side-on hanging stalks. Broad clustered shapes and short branching threads, no tiny noise. Repeat-safe irregular layout evenly covering all four boundaries. Muted rust #4A2617 #6E3A1F #9A5A2C, khaki #5C5843 #827C5E, neutral #2B2A33 #45434D #6B6873, pale thread accents #AAA37F #CFCBD0. No fullbright or green glow. Flat uniform material lighting, subtle one-step upper-left highlights only, no cast shadows, no perspective room or horizon, gradients, dithering, scenery, organisms with faces, text, objects, border or frame.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects.",
+      "reference_images": [
+        "assets/textures/walls/tex_z7_fungus.png",
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
