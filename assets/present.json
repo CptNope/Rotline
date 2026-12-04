@@ -1,5 +1,7 @@
 [
  "assets/sprites/doors/int_door_blue.png",
+ "assets/sprites/doors/int_door_exit.png",
+ "assets/sprites/doors/int_door_jamb.png",
  "assets/sprites/doors/int_door_metal.png",
  "assets/sprites/doors/int_door_red.png",
  "assets/sprites/doors/int_door_wood.png",

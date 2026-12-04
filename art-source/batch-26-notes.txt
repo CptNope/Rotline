@@ -1,0 +1,4 @@
+Rotline art batch 26: steel door jamb and exit door.
+Built-in image_gen; raw outputs unmodified, exact prompts included.
+Finished textures: opaque 64x64; nearest-neighbour reduction; fixed-palette quantisation without dithering; opposite boundary texels matched for seamless tiling. Exit sign blank for human lettering, fullbright green palette only on luminous sign.
+Validation: npm run check:assets passes, 89/151 tier-one images. 3x3 tile previews reviewed. No engine changes.

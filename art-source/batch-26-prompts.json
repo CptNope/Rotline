@@ -1,0 +1,13 @@
+{
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "int_door_jamb",
+      "prompt": "Use case: stylized-concept.\nseamless tileable narrow steel door frame, for the side walls of a door opening texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects.\nProduction constraints: square image 1024x1024, deliberately coarse pixel art suitable for reducing to 64x64. This is the flat exposed jamb surface, NOT a whole doorway: continuous vertical steel channels and narrow rusty seams running top to bottom. No opening, no door slab. Top and bottom edges identical for vertical tiling; left and right edges identical for horizontal tiling. Use limited grey, dark neutral, rust brown colours. No gradients, no atmospheric glow."
+    },
+    {
+      "id": "int_door_exit",
+      "prompt": "Use case: stylized-concept.\nseamless tileable heavy door with a blank green sign above it texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects.\nProduction constraints: square image 1024x1024, deliberately coarse pixel art suitable for reducing to 64x64. One heavy steel door slab fills the square; blank horizontal luminous green rectangular sign inset across the top, thick industrial metal, battered neutral grey and rust, simple push bar. Sign contains absolutely no letters or symbols. Structural edges meet seamlessly. Use limited grey, dark neutral, rust brown colours, and bright #3BFF6A for the sign face only. No gradients, no atmospheric glow."
+    }
+  ]
+}
