@@ -1,0 +1,4 @@
+Rotline art batch 31: five forward-facing health portraits, ui_face_hp_c.
+Built-in image_gen with locked ui_face_ref.png identity reference. Exact prompt, unmodified strip and input reference included. Shared five-cell crop, identical scale and eye baseline, nearest-neighbour reduction to 32x32, magenta key, nondithered fixed-palette quantisation. Native pixel cleanup makes living eyes readable and damage cues cumulative; all touchups constrained to original opaque silhouette. No fullbright eye colours.
+Stages healthy -> minor cheek scrape -> forehead/cheek damage -> bruised eye and nose -> battered, swollen eye, exhausted. Original red bandana and healed cheek scar retained.
+Validation: npm run check:assets passes; 113/151 tier-one images. Actual Hud.draw executed at health100/80/60/40/20, and final status-bar previews reviewed. Other portrait look directions and special expressions remain pending and use engine placeholders. No engine changes.
