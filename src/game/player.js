@@ -33,6 +33,7 @@ export class Player {
     this.bob = 0;
     this.moving = 0;
     this.viewBob = 0;
+    this.bobScale = 1; // 0 turns off view and weapon bob (Settings → View bob)
     this.hurt = 0; // red flash
     this.flash = 0; // pickup flash
     this.lastHurtAt = -10;
@@ -109,12 +110,12 @@ export class Player {
     world.moveThing(this, mx * speed * dt, my * speed * dt);
     this.moving = Math.min(1, len);
     this.bob += dt * 9 * this.moving;
-    this.viewBob = Math.sin(this.bob * 2) * 1.5 * this.moving;
+    this.viewBob = Math.sin(this.bob * 2) * 1.5 * this.moving * this.bobScale;
 
     // Weapons
     if (input.weaponSlot) this.select(input.weaponSlot);
     if (input.nextWeapon) this.cycle(input.nextWeapon);
-    if (input.reload) this.startReload();
+    if (input.reload && this.startReload() && this.def.reloadSound) world.sfx(this.def.reloadSound);
     this.updateWeapon(dt, input, world);
     if (input.use) world.use();
   }
@@ -130,6 +131,7 @@ export class Player {
       dmg -= absorbed;
     }
     this.health -= dmg;
+    if (dmg > 0 && this.health > 0) world.sfx('player_pain');
     this.hurt = Math.min(0.8, this.hurt + dmg / 40);
     this.lastHurtAt = world.time;
     if (source) this.hurtFrom = Math.atan2(source.y - this.y, source.x - this.x);
@@ -191,7 +193,7 @@ export class Player {
     // Switching: lower, swap, raise.
     if (this.pending && ws.state === 'idle') {
       this.switchT = Math.min(1, this.switchT + dt / SWITCH_TIME);
-      if (this.switchT >= 1) { this.weapon = this.pending; this.pending = null; }
+      if (this.switchT >= 1) { this.weapon = this.pending; this.pending = null; world.sfx('weapon_up'); }
       return;
     }
     if (!this.pending && this.switchT > 0) {
@@ -204,9 +206,13 @@ export class Player {
       if (input.fire && (d.auto || input.firePressed || d.type === 'melee')) {
         if (this.loaded() > 0 && (!d.perShot || this.loaded() >= d.perShot || d.mag === undefined)) {
           this.setWs('fire', d.time / (this.power.rage > 0 && d.type === 'melee' ? 1.4 : 1));
+          if (d.sound) world.sfx(d.sound);
           if (d.type === 'hitscan' || d.type === 'cone') this.shoot(world);
-        } else if (!this.startReload() && input.firePressed) {
+        } else if (this.startReload()) {
+          if (d.reloadSound) world.sfx(d.reloadSound);
+        } else if (input.firePressed) {
           world.message('Out of ammo', 1);
+          world.sfx('dryfire');
           this.autoSwitch();
         }
       }
@@ -216,12 +222,12 @@ export class Player {
       if (d.type === 'melee' && !ws.fired && ws.t >= ws.len * 0.45) { ws.fired = true; world.playerMelee(d); }
       if (ws.t >= ws.len) {
         if (d.type === 'thrown') { this.ammo[d.ammo]--; world.playerThrow(d); }
-        if (d.after) this.setWs('after', d.afterTime);
-        else this.endFire();
+        if (d.after) { this.setWs('after', d.afterTime); if (d.afterSound) world.sfx(d.afterSound); }
+        else this.endFire(world);
       }
       return;
     }
-    if (ws.state === 'after' && ws.t >= ws.len) { this.endFire(); return; }
+    if (ws.state === 'after' && ws.t >= ws.len) { this.endFire(world); return; }
     if (ws.state === 'reload' && ws.t >= ws.len) {
       const need = d.mag - this.mag[d.id];
       const n = Math.min(need, this.ammo[d.ammo]);
@@ -231,10 +237,10 @@ export class Player {
     }
   }
 
-  endFire() {
+  endFire(world) {
     this.setWs('idle', 0);
     const d = this.def;
-    if (d.mag && this.mag[d.id] === 0) this.startReload();
+    if (d.mag && this.mag[d.id] === 0) { if (this.startReload() && d.reloadSound) world?.sfx(d.reloadSound); }
     else if (d.type === 'thrown' && this.ammo[d.ammo] <= 0) this.autoSwitch();
   }
 
@@ -259,9 +265,9 @@ export class Player {
     const { assets } = world;
     const d = this.def;
     const ws = this.ws;
-    const bx = Math.sin(this.bob) * 7 * this.moving;
+    const bx = Math.sin(this.bob) * 7 * this.moving * this.bobScale;
     // `drop` lowers the art so its sights sit just under the crosshair instead of on it.
-    const by = (d.drop ?? WEAPON_DROP) + Math.abs(Math.cos(this.bob)) * 5 * this.moving + this.switchT * 130 + (this.dead ? 200 : 0);
+    const by = (d.drop ?? WEAPON_DROP) + Math.abs(Math.cos(this.bob)) * 5 * this.moving * this.bobScale + this.switchT * 130 + (this.dead ? 200 : 0);
     const states = assets.states(d.id);
     let state = 'idle', frame = 0;
     const progress = ws.len ? Math.min(0.999, ws.t / ws.len) : 0;

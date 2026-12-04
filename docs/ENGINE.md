@@ -31,6 +31,16 @@ flowchart TD
     assets --> ph
     lvl[(levels/*.json)] --> level
     main --> world & render & hud & input & present
+    subgraph audio [src/audio]
+        synth[synth.js<br/>effects and music as samples]
+        play[audio.js<br/>Web Audio, positions, music layers]
+        mw[music-worker.js]
+    end
+    menu[src/ui/menu.js<br/>title, pause, settings, levels]
+    store[(browser storage<br/>settings, progress, your levels)]
+    main --> play & menu
+    play --> synth & mw
+    menu --> store
     subgraph editor [src/editor]
         edui[editor.js<br/>layers, tools, inspector]
         model[model.js<br/>grids, undo, save format]
@@ -63,6 +73,31 @@ The renderer also writes an emissive layer, `Renderer.glow`: the colour of every
 
 V cycles the presets, the choice is saved in browser storage, and `?video=` overrides it. Without WebGL, the game falls back to a 2D canvas at whole-number scale. Preset numbers live in `PRESETS` in `src/engine/present.js` ([ADR 0012](adr/0012-webgl-presenter-with-fallback.md)).
 
+## Audio
+
+Every sound is synthesized in code (`src/audio/synth.js`): about 80 effects and a loop of music for each zone and the title screen. They're built from oscillators, noise, filters and envelopes, with a few variants of each voice so repeats don't sound identical. It's the same idea as placeholder art: the game has full sound before any recordings exist ([ADR 0014](adr/0014-synthesized-audio-with-overrides.md)).
+
+- **Gameplay emits sound events.** `World.sfx(id, x, y)` queues a sound for the tick: weapons, reloads, impacts, doors (whoever moves them), switches, pickups, secrets, explosions, collapses, alarms, the player's pain and death, and each enemy's wake, pain, attack and death. Enemies speak with a voice from `voiceOf()` in `defs.js` (zombie, runner, crawler, bloater, spitter, brute, dog, raider, boss); a voice without its own sound for something falls back to the zombie's.
+- **Placement.** `AudioSystem` (`src/audio/audio.js`) plays world sounds quieter with distance (silent past 22 cells), panned by where they are relative to where you face, with more reverb when far away. Up to 28 sounds play at once.
+- **Music** comes in two layers of the same length: ambient (pad, drone, echoing notes, wind or hum) and combat (drums, bass, a distorted guitar riff). The combat layer fades in as awake enemies close in and fades out when it's quiet. Each zone has its own key, tempo, drum pattern and texture (`MUSIC` in `synth.js`). Music is rendered in a Web Worker so loading never stutters.
+- **A heartbeat** plays under 25% health.
+- **Replacing a sound with a recording:** put the file in `assets/audio/` and list it in `assets/audio/sounds.json`, for example `{ "pistol": "audio/pistol.ogg", "music_Z1": "audio/main_street.ogg" }`. The game loads listed files and uses them in place of the synthesized ones; a recording that replaces music replaces both of that zone's layers. Sound names are the keys of `SOUNDS` in `synth.js`.
+
+## Menus, settings and storage
+
+The menus (`src/ui/menu.js`) are HTML laid over the canvas, so they work with the keyboard (arrows, Enter, Esc), the mouse and screen readers, and can open files. The title menu offers Continue, New game, Levels, Level editor, Settings and Controls; Esc during play opens the pause menu.
+
+Browser storage (`src/engine/storage.js`) keeps:
+
+| Key | What |
+| --- | --- |
+| `rotline.settings` | Video preset, volumes, mouse sensitivity, invert, view bob, invincible, FPS counter |
+| `rotline.progress` | The campaign level you're on and the gear you arrived with, for Continue |
+| `rotline.customLevels` | Your levels: imported files and levels sent from the editor with Add to game |
+| `rotline.editor.autosave`, `rotline.editor.playtest` | The editor's work in progress and its playtest level |
+
+Without storage (some private windows) everything still works; nothing is kept.
+
 ## Lighting
 
 Every cell has a light level (0–255) from the level's `ambient`, `light` and `lights`, which the `light` trigger action can change. A pixel's brightness is `light × max(minShade, 1 − distance / 24)`. Y-facing walls are 18% darker for depth. Fullbright palette colours (`x0–x4`) skip shading entirely, so lamps, fire, acid and zombie eyes glow in the dark ([ADR 0003](adr/0003-fixed-40-colour-palette.md)).
@@ -91,19 +126,21 @@ Every cell has a light level (0–255) from the level's `ambient`, `light` and `
 
 - See-through wall textures (`tex_z2_fence`) draw as solid.
 - Decals (`dcl_*`) aren't drawn; the engine has no flat sprites yet.
-- No audio. The `sound` action is accepted and ignored.
 - One sprite angle per enemy ([ADR 0004](adr/0004-front-only-enemy-sprites.md)).
 
 ## URL options
 
+For testing. Everything a player needs is in the menus.
+
 | Option | Effect |
 | --- | --- |
-| `?level=z1_main_street` | Start on a level from `levels/index.json` |
-| `?placeholders=1` | Skip PNGs; draw everything as placeholders |
-| `?god=1` | No damage, and the automap shows enemies |
-| `?video=arcade` | Video preset: `arcade`, `clean` or `off` |
+| `?level=z1_main_street` | Skip the title and start on a level from `levels/index.json` |
+| `?level=@custom:<id>` | Start on one of your levels kept in this browser |
 | `?level=@editor` | Play the level the editor handed over (its Playtest button); dying or finishing restarts it |
+| `?placeholders=1` | Skip PNGs; draw everything as placeholders |
+| `?god=1` | No damage, and the automap shows enemies (same as Settings → Invincible) |
+| `?video=arcade` | Video preset for this visit: `arcade`, `clean` or `off` |
 
-The editor page takes `?level=<id>` to open a level from the index.
+The editor page takes `?level=<id>` to open a campaign level and `?custom=<id>` to open one of your levels.
 
 `window.rotline` is the running game, for poking at from the console: `rotline.world.player`, `rotline.world.things`.

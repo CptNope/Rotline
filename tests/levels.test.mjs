@@ -35,11 +35,11 @@ test('the validator catches the mistakes that break levels', () => {
       { id: 'd', type: 'int_door_metal', x: 1, y: 1 },
       { type: 'pkp_nonsense', x: 1.5, y: 3.5 },
     ],
-    triggers: [{ id: 't', use: [1, 1], actions: [{ do: 'open', target: 'nope' }, { do: 'explode' }] }],
+    triggers: [{ id: 't', use: [1, 1], actions: [{ do: 'open', target: 'nope' }, { do: 'explode' }, { do: 'sound', id: 'kazoo', at: 'nowhere' }] }],
   });
   const messages = validateLevel(broken, ids).map((p) => p.message).join('\n');
   for (const expect of ['No player start', 'inside a wall', 'Door d needs walls', 'Unknown asset ID "pkp_nonsense"',
-    'map edge', 'use cell is not a wall', 'no door with id "nope"', 'unknown action "explode"']) {
+    'map edge', 'use cell is not a wall', 'no door with id "nope"', 'unknown action "explode"', 'no built-in sound "kazoo"', 'no marker with id "nowhere"']) {
     assert.ok(messages.includes(expect), `expected "${expect}" in:\n${messages}`);
   }
 });

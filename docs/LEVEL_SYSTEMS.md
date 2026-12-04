@@ -77,7 +77,7 @@ Scripts are data, not code ([ADR 0008](adr/0008-data-driven-triggers.md)). A tri
 | `spawn` | `what`, `at` spawner id, `count` | Ambush closets, a horde through a window |
 | `collapse` | `target` cell | Collapsing street, a wall blown open |
 | `light` | `area`, `level` 0–255 | Lights die when the generator fails |
-| `sound` | `id`, optional `at` | Distant screams, radio static |
+| `sound` | `id`, optional `at` marker id | Distant screams, radio static. Any sound name from `SOUNDS` in `src/audio/synth.js`, plus `growl`, `siren`, `roar`, `bark`, `explosion_distant`. Good ones for scripts: `radio`, `static`, `rumble`, `scream_distant`, `metal_bang`, `glass`, `alarm`. With `at`, it comes from that marker |
 | `message` | `text`, optional `seconds` | Radio calls, terminal text |
 | `alarm` | `on` / `off` | Switches `int_alarm` walls and alerts nearby enemies |
 | `wait` | `seconds` | Pace a sequence |
@@ -105,7 +105,12 @@ A trigger fires from `rect: [x, y, w, h]` (the player walks in) or `use: [x, y]`
 - **Problems** on the right are the same checks the test suite runs (`src/engine/validate.js`): missing floors, open map edges, doors without frames, unreachable items, broken trigger targets. Click one to jump to it.
 - **Playtest:** ▶ Playtest or Shift+P starts at the player start; P starts at the cell under the cursor. The game opens in its own tab with `?level=@editor`, with optional god mode. Dying or finishing restarts the playtest.
 - **Save** (Ctrl+S) writes the file through the browser's file picker where it's supported (Chrome, Edge), so you can save straight into `levels/`. Elsewhere it downloads. The output is in the same layout as the hand-written files, and keeps their legend characters, so diffs stay readable. New levels must be added to `levels/index.json`; the editor prints the line to add.
-- **Autosave:** the current level is kept in browser storage, and the editor reopens it next time. `?level=<id>` opens a level from the index instead.
+- **Add to game** keeps the level in this browser and lists it in the game under **Levels → Your levels**, ready to play. This is the quickest loop, and the only one on the GitHub Pages site, where the editor can't write into `levels/`.
+- **Autosave:** the current level is kept in browser storage, and the editor reopens it next time. `?level=<id>` opens a campaign level and `?custom=<id>` one of your levels instead.
+
+### Sharing levels
+
+In the game, **Levels** shows the campaign and your levels. **Export** downloads any of them as a level file. **Import level file…** adds level files to Your levels after running the same checks as the editor: a file with errors is refused with the reasons, so open it in the editor to fix it. To add a level to the campaign, put its file in `levels/` and add it to `levels/index.json`.
 
 ### Making a new level
 

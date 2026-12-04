@@ -2,6 +2,7 @@
 // Each problem: { severity: 'error' | 'warning', message, at?: [x, y] }.
 // Errors make a level unplayable or broken; warnings are worth a look.
 
+import { SOUND_ALIASES, SOUNDS } from '../audio/synth.js';
 import { ACTIONS } from '../game/triggers.js';
 import { Level, MARKERS } from './level.js';
 
@@ -70,6 +71,10 @@ export function validateLevel(json, ids) {
       }
       if (a.do === 'collapse' && !l.isWall(a.target?.[0], a.target?.[1])) warn(`${name}: nothing to collapse at ${a.target}`, a.target);
       if (a.do === 'trigger' && !triggerIds.has(a.target)) err(`${name}: no trigger with id "${a.target}"`);
+      if (a.do === 'sound') {
+        if (!SOUNDS[SOUND_ALIASES[a.id] || a.id]) warn(`${name}: no built-in sound "${a.id}" (fine only if assets/audio/sounds.json supplies it)`);
+        if (typeof a.at === 'string' && !markerIds.has(a.at)) err(`${name}: no marker with id "${a.at}"`);
+      }
       if (a.do === 'end') hasEnd = true;
     }
   }

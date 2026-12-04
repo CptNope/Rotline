@@ -8,6 +8,13 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- Sound: about 80 synthesized effects (every weapon, reload, impact, door, switch, pickup, explosion, alarm, and a voice per enemy type) placed in the world by distance and direction, and synthesized music for the title and each zone, with a combat layer that fades in when enemies close in. Any sound can be replaced by a recording listed in `assets/audio/sounds.json` (ADR 0014).
+- Menus: title (Continue, New game, Levels, Level editor, Settings, Controls) and pause (Resume, Restart level, Levels, Settings, Controls, Level editor, Quit to title), usable with keyboard or mouse (ADR 0015).
+- Settings, saved in the browser: video preset, master, effects and music volume, mouse sensitivity, invert mouse, view bob, invincible and an FPS counter.
+- Continue picks up at the last campaign level reached, with the gear you arrived with.
+- Levels menu: play or edit any level, export it as a file, import level files (checked first), and delete your own.
+- Editor: Add to game (puts the level in the game's Levels menu, which works on GitHub Pages), opening your levels, sound-name suggestions and a position for the `sound` action, and a link back to the game.
+- Level checks warn about unknown sound names and missing sound markers.
 - Documentation refresh: current status in the README, phases 1 and 3 marked done in the roadmap, a "making a new level" walkthrough, level notes for agents, and ADR 0013 (the level editor).
 - Level editor (`editor/`, open `/editor/` with `npm start`): six layers (walls, floors, ceilings, things, triggers, lights), brush, rect, flood fill and pick tools, sprite-icon palettes filtered by zone, an inspector for things, doors, triggers and their actions, undo and redo, live problem checks, playtest in a new tab (from the start or the cursor), save through the file picker, and autosave (ADR 0013).
 - Shared level validator (`src/engine/validate.js`) used by the tests and the editor.

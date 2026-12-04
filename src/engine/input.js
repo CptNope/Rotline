@@ -30,9 +30,11 @@ export class Input {
     this.wheel = 0;
     this.locked = false;
     this.target = target;
+    this.sensitivity = 1; // mouse look multiplier (Settings)
 
     addEventListener('keydown', (e) => {
-      if (e.code === 'Tab' || e.code === 'Space' || e.code.startsWith('Arrow')) e.preventDefault();
+      // Only while playing: in the menus these keys move focus, press buttons and move sliders.
+      if (this.locked && (e.code === 'Tab' || e.code === 'Space' || e.code.startsWith('Arrow'))) e.preventDefault();
       if (!this.down.has(e.code)) this.pressed.add(e.code);
       this.down.add(e.code);
     });
@@ -71,8 +73,8 @@ export class Input {
       forward: (this.is('forward') ? 1 : 0) - (this.is('back') ? 1 : 0),
       strafe: (this.is('right') ? 1 : 0) - (this.is('left') ? 1 : 0),
       turn: (this.is('turnRight') ? 1 : 0) - (this.is('turnLeft') ? 1 : 0),
-      mouseX: this.mouseX,
-      mouseY: this.mouseY,
+      mouseX: this.mouseX * this.sensitivity,
+      mouseY: this.mouseY * this.sensitivity,
       look: (this.is('lookUp') ? 1 : 0) - (this.is('lookDown') ? 1 : 0),
       lookCenter: this.was('lookCenter'),
       fire: this.is('fire') || this.mouseDown,

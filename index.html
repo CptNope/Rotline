@@ -8,14 +8,65 @@
   <meta name="theme-color" content="#0B0A0C">
   <link rel="icon" href="data:,">
   <style>
-    html, body { margin: 0; height: 100%; background: #0B0A0C; color: #CFCBD0; overflow: hidden; }
-    body { display: grid; place-items: center; font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+    :root { --bg: #0B0A0C; --panel: rgba(11, 10, 12, .88); --line: #3A3740; --text: #CFCBD0; --dim: #8D8993; --hot: #FFD25A; --eye: #3BFF6A; --bad: #E0533F; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); overflow: hidden; }
+    body { display: grid; place-items: center; font: 14px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     canvas { display: block; image-rendering: pixelated; image-rendering: crisp-edges; cursor: crosshair; }
-    #loading { position: fixed; inset: 0; display: grid; place-items: center; letter-spacing: 0.2em; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; letter-spacing: .2em; }
+
+    #menu { position: fixed; inset: 0; display: none; place-items: center; padding: 3vh 16px; box-sizing: border-box; }
+    #menu.open { display: grid; }
+    #menu[data-screen="title"] { place-items: end center; }
+    .panel { background: var(--panel); border: 2px solid var(--line); box-shadow: 0 0 0 4px rgba(0, 0, 0, .5), 0 12px 40px rgba(0, 0, 0, .6);
+      padding: 20px 24px; width: min(340px, 100%); max-height: 92vh; overflow: auto; box-sizing: border-box; text-transform: uppercase; letter-spacing: .06em; }
+    .panel.wide { width: min(620px, 100%); }
+    .panel.title { margin-bottom: 4vh; background: rgba(11, 10, 12, .72); }
+    h1 { margin: 0; font-size: 44px; letter-spacing: .18em; text-align: center; color: var(--hot); text-shadow: 3px 3px 0 #6B2A14, 0 0 18px rgba(255, 154, 46, .35); }
+    h2 { margin: 0 0 6px; font-size: 20px; letter-spacing: .14em; color: var(--hot); }
+    h3 { margin: 18px 0 8px; font-size: 12px; letter-spacing: .16em; color: var(--dim); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+    .tag { margin: 4px 0 14px; color: var(--dim); font-size: 11px; text-align: center; }
+    .panel:not(.title) .tag { text-align: left; }
+    .foot { margin: 14px 0 0; color: #5E5A64; font-size: 10px; text-align: center; }
+    .hint, .empty { color: var(--dim); font-size: 11px; text-transform: none; letter-spacing: 0; margin: 4px 0 8px; }
+    nav { display: grid; gap: 6px; margin-top: 10px; }
+    nav.row { grid-auto-flow: column; justify-content: end; margin-top: 18px; }
+    button { font: inherit; text-transform: inherit; letter-spacing: inherit; color: var(--text); background: #18161B; border: 1px solid var(--line);
+      padding: 8px 12px; text-align: left; cursor: pointer; }
+    nav:not(.row) > button { width: 100%; }
+    button:hover { border-color: var(--hot); }
+    button:focus-visible, button:focus { outline: none; background: var(--hot); color: var(--bg); border-color: var(--hot); }
+    button:focus::before { content: "▶ "; }
+    .actions button, nav.row button, .segmented button { padding: 5px 10px; font-size: 12px; }
+    .actions button:focus::before, nav.row button:focus::before, .segmented button:focus::before { content: none; }
+    .segmented { display: flex; gap: 0; }
+    .segmented button { flex: 1; text-align: center; margin-left: -1px; }
+    .segmented button.on { background: #3A2A12; color: var(--hot); border-color: var(--hot); position: relative; }
+    .segmented button.on:focus { background: var(--hot); color: var(--bg); }
+    .setting { display: grid; grid-template-columns: 1fr 180px 52px; align-items: center; gap: 10px; padding: 5px 0; font-size: 12px; }
+    .setting.toggle { grid-template-columns: 1fr auto; }
+    .setting small { display: block; color: var(--dim); text-transform: none; letter-spacing: 0; font-size: 11px; }
+    .setting output { text-align: right; color: var(--hot); }
+    input[type="range"] { width: 100%; accent-color: var(--hot); }
+    input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--hot); }
+    input:focus-visible { outline: 2px solid var(--hot); outline-offset: 2px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th { text-align: left; color: var(--hot); font-weight: normal; padding: 5px 12px 5px 0; white-space: nowrap; vertical-align: top; }
+    td { color: var(--text); text-transform: none; letter-spacing: 0; padding: 5px 0; }
+    tr + tr th, tr + tr td { border-top: 1px solid #222026; }
+    ul.levels { list-style: none; margin: 0; padding: 0; }
+    ul.levels li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 0; border-bottom: 1px solid #222026; }
+    .name { font-size: 13px; }
+    .name small { display: block; color: var(--dim); font-size: 10px; text-transform: none; letter-spacing: 0; }
+    .actions { display: flex; gap: 4px; flex-shrink: 0; }
+    .note { padding: 8px 10px; font-size: 12px; text-transform: none; letter-spacing: 0; border-left: 3px solid; }
+    .note.ok { border-color: var(--eye); background: rgba(59, 255, 106, .06); }
+    .note.error { border-color: var(--bad); background: rgba(224, 83, 63, .08); }
+    @media (max-width: 520px) { .setting { grid-template-columns: 1fr 1fr 44px; } ul.levels li { flex-wrap: wrap; } }
   </style>
 </head>
 <body>
   <canvas id="screen" aria-label="Rotline game screen"></canvas>
+  <div id="menu" role="dialog" aria-modal="true" aria-label="Menu"></div>
   <div id="loading">LOADING ROTLINE…</div>
   <script type="module" src="src/main.js"></script>
 </body>

@@ -5,14 +5,15 @@ export const AMMO_MAX = { '9mm': 200, shells: 50, rifle: 240, nails: 300, fuel: 
 
 export const WEAPONS = [
   // `drop`: pixels the art is lowered on screen so it doesn't cover the crosshair (default 22).
-  { id: 'wpn_axe', slot: 1, name: 'Fire axe', type: 'melee', damage: [25, 45], range: 1.3, time: 0.5, hitFrame: 2, drop: 34 },
-  { id: 'wpn_pistol', slot: 2, name: 'Service pistol', type: 'hitscan', ammo: '9mm', mag: 12, damage: [10, 16], spread: 0.01, pellets: 1, time: 0.32, reload: 1.1 },
-  { id: 'wpn_shotgun', slot: 3, name: 'Pump shotgun', type: 'hitscan', ammo: 'shells', mag: 6, damage: [6, 10], spread: 0.09, pellets: 7, time: 0.3, after: 'pump', afterTime: 0.45, reload: 1.4, reloadState: 'load' },
-  { id: 'wpn_dbl', slot: 4, name: 'Sawn-off', type: 'hitscan', ammo: 'shells', mag: 2, perShot: 2, damage: [6, 10], spread: 0.16, pellets: 16, time: 0.35, reload: 1.6 },
-  { id: 'wpn_rifle', slot: 5, name: 'Assault rifle', type: 'hitscan', ammo: 'rifle', mag: 30, damage: [9, 14], spread: 0.03, pellets: 1, time: 0.1, auto: true, reload: 1.5 },
-  { id: 'wpn_nailgun', slot: 6, name: 'Nail gun', type: 'hitscan', ammo: 'nails', mag: 50, damage: [5, 8], spread: 0.05, pellets: 1, time: 0.07, auto: true, reload: 1.3 },
-  { id: 'wpn_flamer', slot: 7, name: 'Flamethrower', type: 'cone', ammo: 'fuel', damage: [3, 5], range: 4.5, arc: 0.3, time: 0.08, auto: true, burn: 2 },
-  { id: 'wpn_pipebomb', slot: 8, name: 'Pipe bombs', type: 'thrown', ammo: 'bombs', damage: [80, 120], radius: 2.6, fuse: 1.6, time: 0.9, fireState: 'light', after: 'throw', afterTime: 0.4 },
+  // `sound`: played on firing; `afterSound`, `reloadSound`: on the pump/throw and on reloading (src/audio/synth.js).
+  { id: 'wpn_axe', slot: 1, name: 'Fire axe', type: 'melee', damage: [25, 45], range: 1.3, time: 0.5, hitFrame: 2, drop: 34, sound: 'axe_swing' },
+  { id: 'wpn_pistol', slot: 2, name: 'Service pistol', type: 'hitscan', ammo: '9mm', mag: 12, damage: [10, 16], spread: 0.01, pellets: 1, time: 0.32, reload: 1.1, sound: 'pistol', reloadSound: 'reload' },
+  { id: 'wpn_shotgun', slot: 3, name: 'Pump shotgun', type: 'hitscan', ammo: 'shells', mag: 6, damage: [6, 10], spread: 0.09, pellets: 7, time: 0.3, after: 'pump', afterTime: 0.45, reload: 1.4, reloadState: 'load', sound: 'shotgun', afterSound: 'shotgun_pump', reloadSound: 'reload_shells' },
+  { id: 'wpn_dbl', slot: 4, name: 'Sawn-off', type: 'hitscan', ammo: 'shells', mag: 2, perShot: 2, damage: [6, 10], spread: 0.16, pellets: 16, time: 0.35, reload: 1.6, sound: 'sawnoff', reloadSound: 'reload' },
+  { id: 'wpn_rifle', slot: 5, name: 'Assault rifle', type: 'hitscan', ammo: 'rifle', mag: 30, damage: [9, 14], spread: 0.03, pellets: 1, time: 0.1, auto: true, reload: 1.5, sound: 'rifle', reloadSound: 'reload' },
+  { id: 'wpn_nailgun', slot: 6, name: 'Nail gun', type: 'hitscan', ammo: 'nails', mag: 50, damage: [5, 8], spread: 0.05, pellets: 1, time: 0.07, auto: true, reload: 1.3, sound: 'nailgun', reloadSound: 'reload' },
+  { id: 'wpn_flamer', slot: 7, name: 'Flamethrower', type: 'cone', ammo: 'fuel', damage: [3, 5], range: 4.5, arc: 0.3, time: 0.08, auto: true, burn: 2, sound: 'flamer' },
+  { id: 'wpn_pipebomb', slot: 8, name: 'Pipe bombs', type: 'thrown', ammo: 'bombs', damage: [80, 120], radius: 2.6, fuse: 1.6, time: 0.9, fireState: 'light', after: 'throw', afterTime: 0.4, sound: 'pipebomb_light', afterSound: 'throw' },
 ];
 export const WEAPON_BY_ID = Object.fromEntries(WEAPONS.map((w) => [w.id, w]));
 
@@ -48,6 +49,13 @@ export const ENEMIES = {
   bos_tendril: { hp: 150, speed: 0, radius: 0.3, still: true, walk: 'sway', idle: 'sway',
     attack: { type: 'melee', state: 'lash', damage: [10, 16], range: 1.5, cooldown: 1.2 } },
 };
+
+/** Which voice an enemy uses: sounds are named `<voice>_wake`, `_pain`, `_die` and `_attack`. */
+const VOICES = {
+  enm_runner: 'runner', enm_crawler: 'crawler', enm_bloater: 'bloater', enm_spitter: 'spitter', enm_brute: 'brute',
+  enm_dog: 'dog', enm_raider_gun: 'raider', enm_raider_fire: 'raider',
+};
+export const voiceOf = (type) => (type.startsWith('bos_') ? 'boss' : VOICES[type] || 'zombie');
 
 // Pickup effects, keyed by asset ID.
 export const PICKUPS = {
