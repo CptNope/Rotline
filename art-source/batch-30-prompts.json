@@ -1,0 +1,9 @@
+{
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "ui_statusbar",
+      "prompt": "Use case: stylized-concept.\nretro pixel art game interface element, riveted gunmetal status bar with recessed slots for ammo, health, a face portrait, armour and three key slots, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs.\nProduction layout: ONE extremely wide, shallow rectangular metal HUD strip, aspect ratio precisely 12:1, centred horizontally and vertically on an otherwise completely solid magenta #FF00FF canvas. The bar extends almost the full image width but is only one quarter of the landscape image height. This is a long dashboard strip, not a square panel. All edges straight and square, no perspective. Thick dark gunmetal, small rust chips, a narrow upper-left bevel and rivets. Deliberately coarse crisp pixel art, flat front lighting, only neutral #0B0A0C #1A1820 #2B2A33 #45434D #6B6873 #9A97A0 and rust #4A2617 #6E3A1F #9A5A2C. No glow or bright green. Completely empty recessed dark display slots left to right: ammo at 1%-17% of bar width; health at 18%-36%; portrait at 46%-54%; armour at 64%-82%; key area at 84%-99%. Central portrait slot square, others shallow rectangles. Three tiny square key insets inside rightmost compartment. Make empty interiors flat near-black and clean for legible overlaid digits. NO text, digits, icons, face portrait, key objects, lettering, symbols, logos. No extra bars or extra rows. Whole strip fully visible, surrounded by magenta."
+    }
+  ]
+}
