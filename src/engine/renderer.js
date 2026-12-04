@@ -12,6 +12,9 @@ const TAU = Math.PI * 2;
 export class Renderer {
   constructor() {
     this.buf = new Uint32Array(SCREEN_W * SCREEN_H);
+    // Emissive layer: the colour of every fullbright pixel in the 3D view, black elsewhere.
+    // The presenter blurs it into bloom, so only things that give off light glow.
+    this.glow = new Uint32Array(SCREEN_W * SCREEN_H);
     this.zbuf = new Float32Array(VIEW_W);
     this.level = null;
     this.minShade = MIN_SHADE;
@@ -37,6 +40,8 @@ export class Renderer {
     const { level, assets, player, time } = world;
     if (level !== this.level) this.prepare(level);
     const buf = this.buf;
+    const glow = this.glow;
+    glow.fill(0);
     this.minShade = player.nightVision > 0 ? 0.75 : MIN_SHADE;
 
     const dirX = Math.cos(player.angle), dirY = Math.sin(player.angle);
@@ -86,7 +91,8 @@ export class Renderer {
         const ty = Math.floor((fy - cy) * t.h) & (t.h - 1);
         const i = ty * t.w + tx;
         const c = t.data[i];
-        buf[row + x] = t.bright[i] ? c | 0xff000000 : shade(c, this.light(rowDist, L));
+        if (t.bright[i]) buf[row + x] = glow[row + x] = c | 0xff000000;
+        else buf[row + x] = shade(c, this.light(rowDist, L));
       }
     }
 
@@ -118,7 +124,9 @@ export class Renderer {
       for (let y = y0; y < y1; y++, v += vStep) {
         const i = Math.min(t.h - 1, Math.floor(v)) * t.w + tx;
         const c = t.data[i];
-        buf[y * SCREEN_W + x] = t.bright[i] ? c | 0xff000000 : shade(c, s);
+        const k = y * SCREEN_W + x;
+        if (t.bright[i]) buf[k] = glow[k] = c | 0xff000000;
+        else { buf[k] = shade(c, s); glow[k] = 0; }
       }
     }
 
@@ -152,7 +160,9 @@ export class Renderer {
           const i = v * t.w + u;
           const c = t.data[i];
           if ((c >>> 24) < 128) continue;
-          buf[y * SCREEN_W + x] = t.bright[i] ? c | 0xff000000 : shade(c, s);
+          const k = y * SCREEN_W + x;
+          if (t.bright[i] || sp.fullbright) buf[k] = glow[k] = c | 0xff000000;
+          else { buf[k] = shade(c, s); glow[k] = 0; }
         }
       }
     }
@@ -173,7 +183,9 @@ export class Renderer {
           const i = y * t.w + x;
           const c = t.data[i];
           if ((c >>> 24) < 128) continue;
-          buf[sy * SCREEN_W + sx] = t.bright[i] || layer.fullbright ? c | 0xff000000 : shade(c, ws);
+          const k = sy * SCREEN_W + sx;
+          if (t.bright[i] || layer.fullbright) buf[k] = glow[k] = c | 0xff000000;
+          else { buf[k] = shade(c, ws); glow[k] = 0; }
         }
       }
     }

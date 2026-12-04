@@ -39,7 +39,19 @@ flowchart TD
 1. `main.js` collects input and runs the simulation in fixed 1/60 s ticks (`World.update`): doors slide, the player moves and fires, every thing updates, triggers run, collapsing walls advance.
 2. `Renderer.render` draws the 3D view into a 384 × 216 `Uint32Array`: floors and ceilings by row casting (open ceilings show the sky panorama), walls by DDA per column with a depth buffer, billboard sprites sorted far to near, then the weapon and its muzzle flash.
 3. `Hud.draw` adds the status bar, face, messages, automap and overlays.
-4. The buffer is copied to the canvas with `putImageData`, and CSS scales it up by a whole number.
+4. `Presenter.present` puts the frame on screen ([Video](#video)).
+
+## Video
+
+The renderer also writes an emissive layer, `Renderer.glow`: the colour of every fullbright pixel, black elsewhere. The presenter uploads the frame and that layer to WebGL, then:
+
+| Preset | Scaling | Bloom | Scanlines | Vignette |
+| --- | --- | --- | --- | --- |
+| Arcade (default) | Sharp-bilinear, fills the screen | 0.85, emissive pixels only | 22% (when ≥ 3× scale) | 0.3 |
+| Clean | Sharp-bilinear, fills the screen | — | — | — |
+| Off | Whole-number nearest, letterboxed | — | — | — |
+
+V cycles the presets, the choice is saved in browser storage, and `?video=` overrides it. Without WebGL, the game falls back to a 2D canvas at whole-number scale. Preset numbers live in `PRESETS` in `src/engine/present.js` ([ADR 0012](adr/0012-webgl-presenter-with-fallback.md)).
 
 ## Lighting
 
@@ -78,5 +90,6 @@ Every cell has a light level (0–255) from the level's `ambient`, `light` and `
 | `?level=z1_main_street` | Start on a level from `levels/index.json` |
 | `?placeholders=1` | Skip PNGs; draw everything as placeholders |
 | `?god=1` | No damage, and the automap shows enemies |
+| `?video=arcade` | Video preset: `arcade`, `clean` or `off` |
 
 `window.rotline` is the running game, for poking at from the console: `rotline.world.player`, `rotline.world.things`.

@@ -6,6 +6,7 @@ All notable changes to Rotline are recorded here. The format follows [Keep a Cha
 
 ### Added
 
+- Video presets through a WebGL presenter: sharp-bilinear scaling that fills any screen, bloom from fullbright pixels only, CRT scanlines and vignette. V cycles Arcade / Clean / Off, the choice is remembered, and there's a 2D fallback without WebGL (ADR 0012).
 - Look up and down: mouse Y, Page Up / Page Down, Home or C to recentre, with Build-engine-style y-shearing.
 - Pixel-accurate, height-aware aiming with a small Doom-style vertical aim assist.
 - Fallback to real idle art when one animation state of a weapon or enemy hasn't been drawn yet.
