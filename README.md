@@ -2,7 +2,7 @@
 
 A retro first-person zombie-survival shooter for the browser, in the style of 1990s boomer shooters. A 2.5D raycaster, palette-locked pixel art, a hand-built scripted campaign and a procedural Scavenge mode.
 
-> **Status: two levels playable, with sound, menus and a level editor. Art in progress.** The engine, all 8 weapons, every enemy type, scripting, three campaign levels (Main Street, The Overpass and St. Agnes Hospital), synthesized sound effects and music, and in-game settings work today. Anything not drawn yet shows as placeholder art, and real sprites replace it with no code changes. See the [roadmap](ROADMAP.md).
+> **Status: three levels playable, with sound, menus and a level editor. Art in progress.** The engine, all 8 weapons, every enemy type, scripting, three campaign levels (Main Street, The Overpass and St. Agnes Hospital), synthesized sound effects and music, and in-game settings work today. Anything not drawn yet shows as placeholder art, and real sprites replace it with no code changes. See the [roadmap](ROADMAP.md).
 
 Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Rotline**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
 
