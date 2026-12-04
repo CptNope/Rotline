@@ -1,0 +1,22 @@
+{
+  "mode": "built-in image_gen for fx_blood; direct pixel art for fx_puff",
+  "assets": [
+    {
+      "id": "fx_blood",
+      "prompt": "Use case: stylized-concept.\nblood spurt spraying outward, visual effect sprite for a 1990s boomer-shooter first-person game, retro pixel art, centred in the frame, bold simple shapes, chunky hard-edged pixels, limited palette, solid flat magenta #FF00FF background, horizontal sprite sheet of 4 evenly spaced frames showing the effect from start to finish, the exact same effect at the same size and colours in every frame, frames do not overlap\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames.\nProduction specification: one wide horizontal strip, exactly FOUR equal square cells, each cell depicts the same centred abstract cartoon particle burst at a successive instant. Cell1 compact initial red splash, cell2 expanding spiky burst with a few detached droplets, cell3 separated outward-travelling red droplets with smaller centre, cell4 sparse tiny falling red flecks and empty centre. Overall spread grows, solid mass decreases at the end. This is an isolated retro game visual effect, no people, animals, body parts or injuries. Bold chunky clusters suitable for 32x32 per frame, no fine spray. Identical magenta #FF00FF background everywhere, no grid lines, margins between frames sufficient to prevent overlap. Use only dark red #2E0A0C #5A1014 #8C1C1E #C03028, few orange red highlights, no glow, no gradients, no pink or white, no floor, no cast shadow. Keep all particles within each cell."
+    }
+  ],
+  "hand": {
+    "job": "fx_puff",
+    "state": null,
+    "frames": 4,
+    "type": "hand",
+    "files": [
+      "assets/sprites/fx/fx_puff_f1.png",
+      "assets/sprites/fx/fx_puff_f2.png",
+      "assets/sprites/fx/fx_puff_f3.png",
+      "assets/sprites/fx/fx_puff_f4.png"
+    ],
+    "instructions": "Draw by hand at 16 x 16: bullet impact: grey dust burst with a bright spark."
+  }
+}

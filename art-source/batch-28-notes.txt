@@ -1,0 +1,4 @@
+Rotline art batch 28: dust impact and blood-spurt effects, four frames each.
+fx_puff: authored directly at 16x16 per hand job instructions. Source pixel maps included, no AI raw for this hand asset. Neutral palette spark followed by dust expansion and dispersal. No fullbright colours because manifest glow=false.
+fx_blood: built-in image_gen horizontal four-frame strip; exact prompt and unmodified raw included. Equal horizontal cells, shared centred square vertical crop, nearest-neighbour sampled to 32x32, magenta keyed out, nondithered quantisation to blood b0-b3. Centre anchoring retained per FX specification. Compact burst, expansion, separated droplets, sparse remnants.
+All opaque pixels fixed-palette, alpha 0/255. npm run check:assets passes: 101/151 tier-one images. Final frame progression and no clipping reviewed. No engine changes.
