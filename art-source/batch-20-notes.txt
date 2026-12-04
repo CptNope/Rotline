@@ -1,0 +1,9 @@
+Rotline art batch 20: shell box and security cards
+
+Three finished 32x32 pickups: pkp_ammo_shells_box, pkp_key_red, pkp_key_blue. Two raw image_gen outputs are preserved under art-source/; prompts.json records exact prompts and the manifest's blue-key recolour instructions.
+
+The red and blue cards share identical pixel positions and alpha. The blue variant maps only the red blood-ramp colours b0-b3 to blue night-ramp k0-k3: 139 stripe pixels changed. Clip, white plastic, outlines and single fullbright glint stay unchanged. No raw AI generation was used for blue, as specified by the manifest.
+
+Processing: magenta keying, silhouette crop, nearest-neighbour fitting inside 30x30, bottom centring, palette quantisation without dithering, exactly one fullbright glint. Preview columns shell box, red card, blue card; dark background above, light below.
+
+Validation: npm run check:assets passes; 69/151 tier-one images present. Recolour silhouette equality checked; final-size readability, stripe distinction and lack of text visually reviewed. Earlier pending weapon/gib jobs remain documented in prior batches.

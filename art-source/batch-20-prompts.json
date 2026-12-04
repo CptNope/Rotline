@@ -1,0 +1,59 @@
+{
+  "source": "https://github.com/CptNope/Rotline",
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "pkp_ammo_shells_box",
+      "canvas": [
+        32,
+        32
+      ],
+      "files": [
+        "assets/sprites/pickups/pkp_ammo_shells_box.png"
+      ],
+      "finalPrompt": "open cardboard box full of red shotgun shells, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nProduction constraints: single original fictional retro-game pickup icon, not a scene or sheet. Target canvas32x32 pixels, bold simple clusters enlarged to approximately1024 pixels. Complete silhouette centred with bottom edge touching canvas bottom, slight three-quarter view. Flat upper-left lighting, dark selective one-pixel outline, no antialiasing, no dithering. Solid magenta #FF00FF backdrop, no ground shadow or visible floor. No text, letters, numerals, brands, labels or logos. Only one tiny pale-yellow highlight glint, no glow halo. An open blank brown cardboard carton containing multiple intact red cylindrical shotgun-shell pickups with brass bases visible, clustered neatly inside. No gun, hands, smoke, sparks or firing effects. Clear distinction from the earlier loose four-shell pickup.\nPalette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    },
+    {
+      "id": "pkp_key_red",
+      "canvas": [
+        32,
+        32
+      ],
+      "files": [
+        "assets/sprites/pickups/pkp_key_red.png"
+      ],
+      "finalPrompt": "plastic security keycard with a red stripe and a clip, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs\nProduction constraints: single original fictional retro-game pickup icon, not a scene or sheet. Target canvas32x32 pixels, bold simple clusters enlarged to approximately1024 pixels. Complete silhouette centred with bottom edge touching canvas bottom, slight three-quarter view. Flat upper-left lighting, dark selective one-pixel outline, no antialiasing, no dithering. Solid magenta #FF00FF backdrop, no ground shadow or visible floor. No text, letters, numerals, brands, labels or logos. Only one tiny pale-yellow highlight glint, no glow halo. A plain light-grey plastic rectangular access card with one broad saturated dried-red horizontal stripe across its lower-middle front face, visible grey metal clip at its top. No ID photo, words, barcode, digits or decorative red marks. Keep the red stripe the ONLY red area; other colours neutral grey and ivory so the stripe can be recoloured cleanly. Card should be recognisable at32px.\nPalette: 0b0a0c 1a1820 2b2a33 45434d 6b6873 9a97a0 cfcbd0 f2ece0 2a160f 4a2617 6e3a1f 9a5a2c c4853f e0b46a 3b382c 5c5843 827c5e aaa37f 1f2a1a 34452a 52663b 789152 a8b878 2e0a0c 5a1014 8c1c1e c03028 5e3d33 8f6450 c4987a e6cfae 10182a 1f3048 35506e 5f86a6 ff9a2e ffd25a fff3b0 3bff6a b6ff3a"
+    }
+  ],
+  "recolour": {
+    "id": "pkp_key_blue",
+    "category": "pickups",
+    "tier": 1,
+    "canvas": [
+      32,
+      32
+    ],
+    "source": "recolour",
+    "recolourOf": "pkp_key_red",
+    "subject": "recolour of the red keycard with a blue stripe",
+    "effect": "Opens blue doors",
+    "glow": false,
+    "images": 1,
+    "tags": {
+      "role": "item",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "pkp_key_blue",
+        "state": null,
+        "frames": 1,
+        "type": "recolour",
+        "files": [
+          "assets/sprites/pickups/pkp_key_blue.png"
+        ],
+        "instructions": "Recolour the finished pkp_key_red frames: recolour of the red keycard with a blue stripe. Keep every pixel position; change only colours, staying inside the palette."
+      }
+    ]
+  }
+}
