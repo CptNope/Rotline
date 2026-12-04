@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen",
+  "reference_images": [
+    "assets/palette/rotline-swatch.png"
+  ],
+  "jobs": [
+    {
+      "id": "flr_carpet",
+      "prompt": "Use case: stylized-concept.\nPrimary request: seamless tileable stained, worn motel carpet with a faded pattern texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime.\nInput image1: colour palette reference only, do not reproduce the swatch layout.\nProduction: ONE square1024x1024 opaque material texture intended for64x64 game pixels. Coarse hard pixel clusters, simple low-resolution original faded geometric motel carpet pattern. A small repeating pattern of worn rust-brown diamonds and dull khaki accents on dark charcoal-brown textile, scattered threadbare patches and modest grey-brown stains. Pattern repeats at regular even spacing on all edges, no central medallion or border. Surface is completely flat and flush, viewed directly from overhead. Materials fill whole canvas. Limited neutral #1A1820 #2B2A33 #45434D, earth #2A160F #4A2617 #6E3A1F #9A5A2C and khaki #3B382C #5C5843 #827C5E. No emissive colours, no green.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects."
+    },
+    {
+      "id": "flr_lino",
+      "prompt": "Use case: stylized-concept.\nPrimary request: seamless tileable grimy chequered hospital linoleum texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime.\nInput image1: colour palette reference only, not the composition.\nProduction: ONE square1024x1024 opaque floor material, to be reduced to64x64. Coarse crisp original pixel art. EXACT4x4 checkerboard of equally sized square linoleum tiles, aligned to full canvas edges: every tile exactly one quarter image width and height; checkerboard alternates aged grey-beige and charcoal-grey squares, starting grey-beige at upper-left. Four tiles across and four down, no diagonal layout. This grid must repeat seamlessly. Fine dark worn joins, patchy low-contrast grime and a few short scuffs distributed evenly across tile interiors, no strong focal stain. Linoleum is flat, no stone bevels, no raised tiles or depth. Palette light tile #AAA37F #9A97A0 #827C5E; dark tile #45434D #2B2A33 #6B6873; grime #3B382C #5C5843 #4A2617. Non-emissive only, no rot green.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Rotline art batch52: worn motel carpet and grimy hospital linoleum.
+Built-in image_gen, two original sources generated separately with Rotline swatch as colour reference. Exact augmented prompts and unmodified raw outputs retained. Nearest-neighbour reduction to64x64, nondithered fixed-palette quantization using neutral, earth and khaki ramps only; fully opaque, no fullbright.
+Carpet: faded rust/khaki diamond pattern, threadbare patches and subdued stains. Two-pixel opposite-edge periodic cleanup and requantization, interior retained.
+Linoleum:4x4 aligned grey-beige/charcoal checkerboard, worn dirt/scuffs. Joins cleaned on0/16/32/48px grid with a flat1px dark khaki seam; no raised bevel or cast shadows.
+Validation: npm run check:assets passes, tier1 151/151, tier2 32/422. Both3x3 repeats and32px wrap offsets visually reviewed. No game code or manifest changes.
