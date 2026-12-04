@@ -6,6 +6,8 @@ All notable changes to Rotline are recorded here. The format follows [Keep a Cha
 
 ### Added
 
+- Level editor (`editor/`, open `/editor/` with `npm start`): six layers (walls, floors, ceilings, things, triggers, lights), brush, rect, flood fill and pick tools, sprite-icon palettes filtered by zone, an inspector for things, doors, triggers and their actions, undo and redo, live problem checks, playtest in a new tab (from the start or the cursor), save through the file picker, and autosave.
+- Shared level validator (`src/engine/validate.js`) used by the tests and the editor.
 - Second level, The Overpass (`levels/z2_overpass.json`): a pileup forces a detour through a maintenance tunnel, then a breaker powers the service lift up to a raider camp at the toll plaza, a blue-keycard barricade, a hound pack and the exit. Two disguised secrets. It introduces crawlers, hounds, raider gunners, a spitter and a bloater, and the sawn-off, assault rifle and pipe bombs.
 - Gear carries between levels (health, armour, weapons, ammo). Dying restarts a level with the gear you entered it with, and `startKit` covers direct starts.
 - Doors can wear any wall texture (`"texture"`) and be flagged `"secret"`.

@@ -25,6 +25,8 @@ npm start          # http://localhost:8080
 | V | Video preset: Arcade, Clean, Off |
 | Esc | Pause |
 
+Level editor: run `npm start` and open http://localhost:8080/editor/. See [the editor guide](docs/LEVEL_SYSTEMS.md#the-editor).
+
 URL options: `?god=1` (no damage), `?placeholders=1` (ignore PNGs), `?level=<id>`, `?video=arcade|clean|off`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
 
 Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Rotline**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
@@ -140,7 +142,7 @@ art-source/      raw AI outputs and reference sheets (never shipped)
 docs/            design, art bible, engine, generated asset list and prompts, ADRs
 tools/           asset build, asset checker, dev server
 tests/           node:test suite (npm test)
-editor/          the level editor (planned)
+editor/          the level editor page (code in src/editor/)
 ```
 
 Deploy: GitHub Pages from `main`, repo root. There's no build step ([ADR 0011](docs/adr/0011-vanilla-es-modules-no-build.md)).

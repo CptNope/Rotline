@@ -45,7 +45,7 @@ One commit per finished asset or per small batch, for example `art: enm_shambler
 
 ## Code
 
-The game itself is vanilla ES modules with no build step ([docs/ENGINE.md](docs/ENGINE.md)). Before committing code changes, run `npm test`. The game must stay playable with zero PNGs, because placeholders stand in for anything missing. Don't hard-code art; refer to assets by manifest ID.
+The game itself is vanilla ES modules with no build step ([docs/ENGINE.md](docs/ENGINE.md)). Before committing code changes, run `npm test`. The game must stay playable with zero PNGs, because placeholders stand in for anything missing. Don't hard-code art; refer to assets by manifest ID. Build and change levels in the editor (`/editor/`) or by editing `levels/*.json`; `npm test` runs the same level checks the editor shows.
 
 ## Setup
 

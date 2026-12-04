@@ -6,7 +6,7 @@ Phases in order, with the art each one needs. No dates yet: each phase ends at a
 flowchart LR
     P0[0 Foundations<br/>docs, manifest, palette]:::done --> P1[1 Prove the pipeline<br/>3 assets]
     P1 --> P2[2 Engine core]:::done
-    P2 --> P3[3 Level editor]
+    P2 --> P3[3 Level editor]:::done
     P3 --> P4{4 Vertical slice<br/>tier 1: 151 images<br/>Is it fun?}
     P4 -- yes --> P5[5 Campaign Z2-Z7<br/>tier 2: 422 images]
     P4 -- yes --> P6[6 Scavenge mode<br/>procedural generator]
@@ -49,15 +49,16 @@ Gate: a test map you can walk, with sprites, doors and the status bar. See [docs
 - [x] Test suite (`npm test`)
 - [ ] Turn on GitHub Pages: Settings → Pages → Deploy from branch `main`, folder `/` (root)
 
-## Phase 3: Level editor
+## Phase 3: Level editor ✅
 
-Gate: the Main Street level can be built and played from the editor.
+Gate: the Main Street level can be built and played from the editor. See [LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md#the-editor).
 
-- [ ] Grid painting for walls, floors and ceilings from the manifest
-- [ ] Thing placement with sprite icons and `ed_icons` markers
-- [ ] Trigger rectangles and action lists
-- [ ] Play-test in the engine from the editor
-- [ ] Save and load in `levels/`
+- [x] Grid painting for walls, floors and ceilings from the manifest (brush, rect, flood fill, pick)
+- [x] Thing placement with sprite icons and `ed_icons` markers
+- [x] Trigger rectangles, use triggers and action lists; light areas
+- [x] Live problem list from the shared level validator
+- [x] Playtest in the engine from the editor, from the start or the cursor
+- [x] Save and load in `levels/`, undo and redo, autosave
 
 ## Phase 4: Vertical slice (tier 1: 151 images)
 
