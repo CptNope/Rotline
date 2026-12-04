@@ -84,15 +84,24 @@ A trigger fires from `rect: [x, y, w, h]` (the player walks in) or `use: [x, y]`
 
 ## The editor
 
-A browser editor in `editor/`, sharing the engine's renderer.
+`npm start`, then open **http://localhost:8080/editor/**. It uses the same manifest, art and level format as the game, so real PNGs show up as soon as they exist.
 
-- Paint walls, floors and ceilings on the grid, one layer at a time, from palettes built from `assets/manifest.json`.
-- Place enemies, items and props using their real sprites as icons. Invisible things (player start, spawners, triggers, lights, sounds, secrets, exits, waypoints) use the editor markers `ed_icons`.
-- Draw trigger rectangles and build their action lists from dropdowns.
-- Press a key to walk the level in first person in the real engine.
-- Save and load level files in `levels/`.
+| Layer (key) | Left click / drag | Right click | Notes |
+| --- | --- | --- | --- |
+| Walls (1) | Paint with the selected wall | Erase | Switches and the exit are walls too |
+| Floors (2) | Paint | Erase | Every open cell needs a floor |
+| Ceilings (3) | Paint | Erase to open sky | Open cells show the level's sky |
+| Things (4) | Place the selected thing; click one to select, drag to move | Delete | Doors snap to cells, others to quarter cells. Q/E turn |
+| Triggers (5) | Drag on floor for an area trigger; click a wall for a use trigger | Delete | Build actions in the inspector on the right |
+| Lights (6) | Drag a light area | Delete | Overrides `ambient` inside the area |
 
-The editor comes before the vertical slice, because the slice level is built in it.
+- **Tools** for the grid layers: Brush (B), Rect (R), Fill (F, flood fill), Pick (I, or Alt+click) to copy a cell's ID into the brush.
+- **Navigation:** mouse wheel zooms around the cursor; middle-drag or Space+drag pans.
+- **Undo and redo:** Ctrl+Z, Ctrl+Shift+Z (or Ctrl+Y). A whole drag is one step.
+- **Problems** on the right are the same checks the test suite runs (`src/engine/validate.js`): missing floors, open map edges, doors without frames, unreachable items, broken trigger targets. Click one to jump to it.
+- **Playtest:** ▶ Playtest or Shift+P starts at the player start; P starts at the cell under the cursor. The game opens in its own tab with `?level=@editor`, with optional god mode. Dying or finishing restarts the playtest.
+- **Save** (Ctrl+S) writes the file through the browser's file picker where it's supported (Chrome, Edge), so you can save straight into `levels/`. Elsewhere it downloads. The output is in the same layout as the hand-written files, and keeps their legend characters, so diffs stay readable. New levels must be added to `levels/index.json`; the editor prints the line to add.
+- **Autosave:** the current level is kept in browser storage, and the editor reopens it next time. `?level=<id>` opens a level from the index instead.
 
 ## The procedural generator
 

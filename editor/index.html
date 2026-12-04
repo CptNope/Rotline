@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rotline level editor</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #0B0A0C; --panel: #1A1820; --panel2: #2B2A33; --line: #45434D; --text: #CFCBD0; --dim: #9A97A0;
+      --accent: #FFD25A; --good: #789152; --bad: #C03028; --warn: #C4853F; --sel: #3BFF6A;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    body { display: grid; grid-template: "top top top" auto "left main right" 1fr "left status right" auto / 260px 1fr 320px; overflow: hidden; }
+    header { grid-area: top; display: flex; gap: 6px; align-items: center; padding: 6px 8px; background: var(--panel); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+    header h1 { font-size: 13px; margin: 0 8px 0 0; color: var(--accent); letter-spacing: .1em; }
+    header .file { color: var(--dim); margin-right: 8px; }
+    header .spacer { flex: 1; }
+    button, select, input, textarea { font: inherit; color: var(--text); background: var(--panel2); border: 1px solid var(--line); border-radius: 3px; padding: 3px 7px; }
+    button { cursor: pointer; }
+    button:hover { border-color: var(--dim); }
+    button.on { background: var(--accent); color: #0B0A0C; border-color: var(--accent); }
+    button.primary { border-color: var(--accent); color: var(--accent); }
+    input[type=number] { width: 64px; }
+    .tabs { display: flex; gap: 2px; }
+    aside { overflow: auto; background: var(--panel); padding: 8px; }
+    #left { grid-area: left; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
+    #right { grid-area: right; border-left: 1px solid var(--line); }
+    main { grid-area: main; position: relative; overflow: hidden; }
+    #grid { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; image-rendering: pixelated; }
+    #status { grid-area: status; padding: 4px 8px; background: var(--panel); border-top: 1px solid var(--line); color: var(--dim); white-space: nowrap; overflow: hidden; }
+    h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--dim); margin: 10px 0 6px; }
+    h2:first-child { margin-top: 0; }
+    .tools { display: flex; gap: 4px; flex-wrap: wrap; }
+    .palette { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 4px; }
+    .tile { background: var(--bg); border: 1px solid var(--line); border-radius: 3px; padding: 2px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; }
+    .tile canvas { width: 44px; height: 44px; image-rendering: pixelated; object-fit: contain; }
+    .tile span { font-size: 9px; color: var(--dim); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .tile.on { border-color: var(--accent); background: #2a2410; }
+    .group { grid-column: 1 / -1; color: var(--dim); font-size: 10px; text-transform: uppercase; letter-spacing: .1em; margin-top: 6px; }
+    .field { display: grid; grid-template-columns: 82px 1fr; gap: 6px; align-items: center; margin-bottom: 5px; }
+    .field > label { color: var(--dim); }
+    .row { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+    .action { border: 1px solid var(--line); border-radius: 4px; padding: 6px; margin-bottom: 6px; background: var(--bg); }
+    .action .row + .row { margin-top: 4px; }
+    .problems li { margin-bottom: 4px; cursor: pointer; list-style: none; }
+    .problems { padding: 0; margin: 0; }
+    .error { color: var(--bad); }
+    .warning { color: var(--warn); }
+    .ok { color: var(--good); }
+    .hint { color: var(--dim); font-size: 11px; }
+    .palette > .hint { grid-column: 1 / -1; margin: 0; }
+    textarea { width: 100%; min-height: 80px; }
+    kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 3px; padding: 0 4px; font-size: 10px; }
+    .keys { line-height: 1.9; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ROTLINE EDITOR</h1>
+    <span class="file" id="file-name">—</span>
+    <select id="level-select" title="Open a level from levels/index.json"></select>
+    <button id="btn-new" title="New blank level">New</button>
+    <button id="btn-open" title="Open a level file from disk">Open…</button>
+    <button id="btn-save" class="primary" title="Save (Ctrl+S)">Save</button>
+    <button id="btn-undo" title="Undo (Ctrl+Z)">Undo</button>
+    <button id="btn-redo" title="Redo (Ctrl+Shift+Z)">Redo</button>
+    <span class="tabs" id="layers"></span>
+    <span class="spacer"></span>
+    <label class="row"><input type="checkbox" id="god" checked> god mode</label>
+    <button id="btn-play" class="primary" title="Playtest from the player start (Shift+P), or from the cursor (P)">▶ Playtest</button>
+    <input type="file" id="file-input" accept=".json,application/json" hidden>
+  </header>
+  <aside id="left">
+    <div>
+      <h2>Tools</h2>
+      <div class="tools" id="tools"></div>
+    </div>
+    <div class="row">
+      <input id="search" placeholder="search" style="flex:1">
+      <select id="zone-filter" title="Zone"></select>
+    </div>
+    <div id="palette" class="palette"></div>
+    <div class="hint keys">
+      <kbd>1</kbd>–<kbd>6</kbd> layers · <kbd>B</kbd> brush <kbd>R</kbd> rect <kbd>F</kbd> fill <kbd>I</kbd> pick<br>
+      Left click paint/place · Right click erase/delete · <kbd>Alt</kbd>+click pick<br>
+      Middle drag or <kbd>Space</kbd>+drag pan · wheel zoom<br>
+      <kbd>Q</kbd>/<kbd>E</kbd> turn thing · <kbd>Del</kbd> delete · <kbd>P</kbd> play from cursor
+    </div>
+  </aside>
+  <main><canvas id="grid"></canvas></main>
+  <aside id="right"><div id="inspector"></div><h2>Problems</h2><ul class="problems" id="problems"></ul></aside>
+  <div id="status">Loading…</div>
+  <script type="module" src="../src/editor/editor.js"></script>
+</body>
+</html>

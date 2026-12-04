@@ -29,6 +29,13 @@ flowchart TD
     assets --> ph
     lvl[(levels/*.json)] --> level
     main --> world & render & hud & input
+    subgraph editor [src/editor]
+        edui[editor.js<br/>layers, tools, inspector]
+        model[model.js<br/>grids, undo, save format]
+    end
+    valid[src/engine/validate.js<br/>level checks]
+    edui --> model & valid & assets
+    lvl --> model
     world --> level & player & ents & trig & defs
     render --> ray & assets
     ents --> ray

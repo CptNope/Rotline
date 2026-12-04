@@ -5,6 +5,7 @@
 //   ?placeholders=1         skip PNG loading and draw every asset as a placeholder
 //   ?god=1                  the player takes no damage (testing)
 //   ?video=arcade|clean|off  screen filter preset (V cycles it in game; the choice is remembered)
+//   ?level=@editor          play the level the editor just handed over (its Playtest button)
 
 import { ASSET_ROOT, TICK } from './config.js';
 import { AssetStore, browserImageLoader } from './engine/assets.js';
@@ -53,8 +54,15 @@ class Game {
 
   /** Load a level. `kit` is the gear carried in from the last level (null = the level's startKit). */
   async loadLevel(id, kit = null) {
-    const entry = this.levels.find((l) => l.id === id) || this.levels[0];
-    const json = await fetchJson(entry.file);
+    let entry, json;
+    if (id === '@editor') {
+      json = JSON.parse(store.get('rotline.editor.playtest') || 'null');
+      if (!json) throw new Error('No playtest level from the editor');
+      entry = { id: '@editor', name: `Playtest: ${json.name || json.id}` };
+    } else {
+      entry = this.levels.find((l) => l.id === id) || this.levels[0];
+      json = await fetchJson(entry.file);
+    }
     await this.assets.load(World.assetIds(json));
     this.levelId = entry.id;
     this.levelKit = kit; // dying restarts the level with the gear you entered it with
@@ -102,7 +110,7 @@ class Game {
 
   async advance() {
     const w = this.world;
-    if (w.state === 'dead') return this.loadLevel(this.levelId, this.levelKit);
+    if (w.state === 'dead' || this.levelId === '@editor') return this.loadLevel(this.levelId, this.levelKit);
     const i = this.levels.findIndex((l) => l.id === this.levelId);
     const next = w.next || this.levels[i + 1]?.id;
     if (!next) return this.loadLevel(this.levels[0].id); // finished the last level: new game
