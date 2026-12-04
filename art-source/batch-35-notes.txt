@@ -1,0 +1,4 @@
+Rotline art batch 35: ten directly authored editor marker icons.
+Manifest hand job, no image_gen. Order in previews: player_start arrow, spawner skull, item_spawn crate, trigger lightning, script angle brackets/slash; light bulb, sound speaker/waves, secret keyhole, exit doorway/arrow, waypoint pin.
+Shared dark badge with selective role-colour trim, distinct pictograms, no letters or numbers. Fixed16x16 canvases, alpha0/255, exact Rotline palette, no fullbright colours. Original full pixel-index grids retained in art-source/ed_icons/pixel-source.json. Reproducible drawing source included in bundle.
+Validation: npm run check:assets passes; 132/151 tier-one images. Ten unique pixel buffers checked; light and dark background readability reviewed. Editor only, never world sprites. Existing filenames/state IDs unchanged. No editor or game code changes.
