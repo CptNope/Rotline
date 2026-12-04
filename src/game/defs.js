@@ -4,7 +4,8 @@
 export const AMMO_MAX = { '9mm': 200, shells: 50, rifle: 240, nails: 300, fuel: 200, bombs: 20 };
 
 export const WEAPONS = [
-  { id: 'wpn_axe', slot: 1, name: 'Fire axe', type: 'melee', damage: [25, 45], range: 1.3, time: 0.5, hitFrame: 2 },
+  // `drop`: pixels the art is lowered on screen so it doesn't cover the crosshair (default 22).
+  { id: 'wpn_axe', slot: 1, name: 'Fire axe', type: 'melee', damage: [25, 45], range: 1.3, time: 0.5, hitFrame: 2, drop: 34 },
   { id: 'wpn_pistol', slot: 2, name: 'Service pistol', type: 'hitscan', ammo: '9mm', mag: 12, damage: [10, 16], spread: 0.01, pellets: 1, time: 0.32, reload: 1.1 },
   { id: 'wpn_shotgun', slot: 3, name: 'Pump shotgun', type: 'hitscan', ammo: 'shells', mag: 6, damage: [6, 10], spread: 0.09, pellets: 7, time: 0.3, after: 'pump', afterTime: 0.45, reload: 1.4, reloadState: 'load' },
   { id: 'wpn_dbl', slot: 4, name: 'Sawn-off', type: 'hitscan', ammo: 'shells', mag: 2, perShot: 2, damage: [6, 10], spread: 0.16, pellets: 16, time: 0.35, reload: 1.6 },

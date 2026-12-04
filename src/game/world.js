@@ -1,7 +1,7 @@
 // World: one running level. Owns the level, the player, every thing in it,
 // the trigger runner and the rules that connect them (damage, pickups, use).
 
-import { USE_RANGE } from '../config.js';
+import { EYE, PROJ, USE_RANGE } from '../config.js';
 import { Level } from '../engine/level.js';
 import { castRay, lineOfSight } from '../engine/raycast.js';
 import { PICKUPS, WEAPONS, rollDamage } from './defs.js';
@@ -256,8 +256,14 @@ export class World {
     if (handled && id && /^int_(switch|keypad)/.test(id)) this.level.wallFrame[this.level.idx(hit.cellX, hit.cellY)] = 1;
   }
 
-  /** The nearest enemy or shootable prop along a ray, before the wall. */
-  traceShot(x, y, ang, maxRange = 64) {
+  /**
+   * The nearest enemy or shootable prop along a shot, before the wall.
+   * Pixel-accurate: the shot must cross an opaque pixel of the target's
+   * current sprite at the height it's aimed (slope = world units of rise per
+   * unit of distance; 0 = level with the eye). `assist` widens the vertical
+   * window in proportion to distance, like Doom's vertical autoaim.
+   */
+  traceShot(x, y, ang, { maxRange = 64, slope = 0, assist = 0.12 } = {}) {
     const dx = Math.cos(ang), dy = Math.sin(ang);
     const wall = castRay(this.level, x, y, dx, dy, maxRange);
     const wallDist = wall ? wall.dist : maxRange;
@@ -268,23 +274,51 @@ export class World {
       const rx = t.x - x, ry = t.y - y;
       const along = rx * dx + ry * dy;
       if (along <= 0 || along >= bestT) continue;
-      const off = Math.abs(rx * dy - ry * dx);
-      if (off < t.radius) { best = t; bestT = along; }
+      const s = t.sprite(this);
+      const tex = s?.tex;
+      if (!tex) continue;
+      const scale = s.scale || 1;
+      const wWorld = (tex.w / 64) * scale, hWorld = (tex.h / 64) * scale;
+      const right = -rx * dy + ry * dx; // offset to the right of the shot, as seen on screen
+      const u = Math.floor((0.5 + right / wWorld) * tex.w);
+      if (u < 0 || u >= tex.w) continue;
+      // Take the widest opaque span of the column and its neighbours, so thin gaps don't eat shots.
+      let span = null;
+      for (const cu of [u - 1, u, u + 1]) {
+        const sp = cu >= 0 && cu < tex.w ? tex.span(cu) : null;
+        if (sp) span = span ? [Math.min(span[0], sp[0]), Math.max(span[1], sp[1])] : sp;
+      }
+      if (!span) continue;
+      const z0 = s.z || 0;
+      const topZ = z0 + hWorld - (span[0] / tex.h) * hWorld;
+      const botZ = z0 + hWorld - ((span[1] + 1) / tex.h) * hWorld;
+      const h = EYE + slope * along;
+      const tol = assist * along + 0.04;
+      if (h > topZ + tol || h < botZ - tol) continue;
+      best = t;
+      bestT = along;
     }
     return { thing: best, dist: bestT, wallHit: !best && wall ? wall : null, x: x + dx * bestT, y: y + dy * bestT };
+  }
+
+  /** Vertical aim of the crosshair, from how far the player is looking up or down. */
+  aimSlope() {
+    return this.player.pitch / PROJ;
   }
 
   playerHitscan(d) {
     const p = this.player;
     for (let i = 0; i < d.pellets; i++) {
       const ang = p.angle + (this.rand() - 0.5) * 2 * d.spread;
-      const shot = this.traceShot(p.x, p.y, ang);
+      const shot = this.traceShot(p.x, p.y, ang, { slope: this.aimSlope() });
       if (shot.thing) {
         shot.thing.damage(rollDamage(d.damage, this.rand), this);
-        if (shot.thing instanceof Enemy) this.spawnEffect('fx_blood', shot.x, shot.y, { z: 0.45 });
+        const z = Math.max(0.1, Math.min(0.9, EYE + this.aimSlope() * shot.dist));
+        if (shot.thing instanceof Enemy) this.spawnEffect('fx_blood', shot.x, shot.y, { z });
       } else if (shot.wallHit) {
         const back = Math.max(0, shot.dist - 0.05);
-        this.spawnEffect('fx_puff', p.x + Math.cos(ang) * back, p.y + Math.sin(ang) * back, { z: 0.5 });
+        const z = Math.max(0.05, Math.min(0.95, EYE + this.aimSlope() * shot.dist));
+        this.spawnEffect('fx_puff', p.x + Math.cos(ang) * back, p.y + Math.sin(ang) * back, { z });
       }
     }
     this.noise(p.x, p.y, 14);

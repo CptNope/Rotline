@@ -1,17 +1,20 @@
 // The player: movement, collision, health and armour, weapons and power-ups.
 
-import { PLAYER_RADIUS } from '../config.js';
+import { MAX_PITCH, PLAYER_RADIUS } from '../config.js';
 import { AMMO_MAX, WEAPONS, WEAPON_BY_ID } from './defs.js';
 
 const MOVE_SPEED = 4.2; // cells per second
 const TURN_SPEED = 2.6; // radians per second, keyboard
 const SWITCH_TIME = 0.18; // lower or raise
+const WEAPON_DROP = 22; // default pixels to lower weapon art below the bottom-aligned position
 
 export class Player {
   constructor(start) {
     this.x = start.x;
     this.y = start.y;
     this.angle = start.angle;
+    this.pitch = 0; // + looks up, - looks down; screen pixels the horizon moves
+    this.invertY = false;
     this.radius = PLAYER_RADIUS;
     this.health = 100;
     this.armor = 0;
@@ -57,6 +60,9 @@ export class Player {
 
     // Look
     this.angle += input.turn * TURN_SPEED * dt + input.mouseX * 0.0025;
+    this.pitch += (input.look || 0) * 90 * dt - (input.mouseY || 0) * 0.45 * (this.invertY ? -1 : 1);
+    if (input.lookCenter) this.pitch = 0;
+    this.pitch = Math.max(-MAX_PITCH, Math.min(MAX_PITCH, this.pitch));
     // Move
     const speed = MOVE_SPEED * (this.power.adrenaline > 0 ? 1.35 : 1) * (input.walk ? 0.5 : 1);
     const fx = Math.cos(this.angle), fy = Math.sin(this.angle);
@@ -218,7 +224,8 @@ export class Player {
     const d = this.def;
     const ws = this.ws;
     const bx = Math.sin(this.bob) * 7 * this.moving;
-    const by = Math.abs(Math.cos(this.bob)) * 5 * this.moving + this.switchT * 130 + (this.dead ? 200 : 0);
+    // `drop` lowers the art so its sights sit just under the crosshair instead of on it.
+    const by = (d.drop ?? WEAPON_DROP) + Math.abs(Math.cos(this.bob)) * 5 * this.moving + this.switchT * 130 + (this.dead ? 200 : 0);
     const states = assets.states(d.id);
     let state = 'idle', frame = 0;
     const progress = ws.len ? Math.min(0.999, ws.t / ws.len) : 0;
@@ -230,10 +237,22 @@ export class Player {
     if (ws.state === 'reload' && state === 'load') frame = Math.floor(progress * n * 3) % n; // loop shells in
     else if (ws.state !== 'idle') frame = Math.floor(progress * n);
     else if (n > 1) frame = Math.floor(world.time * 4) % n;
-    const layers = [{ tex: assets.frame(d.id, state, frame), dx: bx, dy: by }];
+    let tex = assets.frame(d.id, state, frame);
+    let fx = 0, fy = 0;
+    // A state with no art yet (say, the pistol reload) falls back to the real idle frame,
+    // moved to suggest the action, rather than flashing a placeholder over finished art.
+    const idle = assets.frame(d.id, 'idle', 0);
+    if (tex.placeholder && !idle.placeholder) {
+      tex = idle;
+      const arc = Math.sin(progress * Math.PI);
+      if (ws.state === 'reload') { fy = arc * 48; fx = arc * 14; }
+      else if (ws.state === 'after') fy = arc * 8;
+      else if (ws.state === 'fire') fy = d.type === 'melee' ? arc * 30 : -(1 - progress) * 8;
+    }
+    const layers = [{ tex, dx: bx + fx, dy: by + fy }];
     if (ws.state === 'fire' && states.includes('flash') && progress < 0.5 && d.type === 'hitscan') {
       const fn = assets.frameCount(d.id, 'flash');
-      layers.push({ tex: assets.frame(d.id, 'flash', Math.min(fn - 1, Math.floor(progress * 2 * fn))), dx: bx, dy: by, fullbright: true });
+      layers.push({ tex: assets.frame(d.id, 'flash', Math.min(fn - 1, Math.floor(progress * 2 * fn))), dx: bx + fx, dy: by + fy, fullbright: true });
     }
     return layers;
   }

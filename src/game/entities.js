@@ -37,6 +37,9 @@ export class Anim {
 
 let nextUid = 1;
 
+/** Pickup art fills its whole canvas, so it's drawn at 3/4 size to sit at a believable scale. */
+export const PICKUP_SCALE = 0.75;
+
 export class Thing {
   constructor(spec) {
     this.uid = nextUid++;
@@ -199,7 +202,13 @@ export class Enemy extends Thing {
   }
 
   sprite(world) {
-    return { x: this.x, y: this.y, tex: this.anim.tex(world.assets) };
+    const { assets } = world;
+    let tex = this.anim.tex(assets);
+    if (tex.placeholder && this.type !== 'enm_gib') {
+      const idle = assets.frame(this.type, this.idleState(assets), 0);
+      if (!idle.placeholder) tex = idle;
+    }
+    return { x: this.x, y: this.y, tex };
   }
 }
 
@@ -216,7 +225,7 @@ export class Pickup extends Thing {
   }
 
   sprite(world) {
-    return { x: this.x, y: this.y, tex: world.assets.frame(this.type) };
+    return { x: this.x, y: this.y, tex: world.assets.frame(this.type), scale: PICKUP_SCALE };
   }
 }
 

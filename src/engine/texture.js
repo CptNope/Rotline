@@ -27,6 +27,25 @@ export class Texture {
     return this;
   }
 
+  /**
+   * Opaque vertical span of column x: [top, bottom] in texels, or null if the
+   * column is empty. Cached; used for pixel-accurate hit tests.
+   */
+  span(x) {
+    if (!this.spans) {
+      this.spans = new Int16Array(this.w * 2).fill(-1);
+      for (let cx = 0; cx < this.w; cx++) {
+        for (let y = 0; y < this.h; y++) {
+          if ((this.data[y * this.w + cx] >>> 24) < 128) continue;
+          if (this.spans[cx * 2] < 0) this.spans[cx * 2] = y;
+          this.spans[cx * 2 + 1] = y;
+        }
+      }
+    }
+    const top = this.spans[x * 2];
+    return top < 0 ? null : [top, this.spans[x * 2 + 1]];
+  }
+
   // ------------------------------------------------------------ drawing helpers
   set(x, y, c) {
     x |= 0; y |= 0;

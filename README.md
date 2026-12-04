@@ -14,7 +14,8 @@ npm start          # http://localhost:8080
 | Key | Action |
 | --- | --- |
 | W A S D / arrows | Move and strafe / turn |
-| Mouse (click to capture) | Look |
+| Mouse (click to capture) | Look around, up and down |
+| Page Up / Page Down, Home or C | Look up / down, recentre |
 | Left click / Ctrl | Fire |
 | E / Space | Use: doors, switches, the exit |
 | R | Reload |

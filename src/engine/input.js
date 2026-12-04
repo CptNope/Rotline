@@ -7,6 +7,9 @@ const BIND = {
   right: ['KeyD'],
   turnLeft: ['ArrowLeft', 'KeyQ'],
   turnRight: ['ArrowRight'],
+  lookUp: ['PageUp'],
+  lookDown: ['PageDown'],
+  lookCenter: ['Home', 'KeyC'],
   fire: ['ControlLeft', 'ControlRight'],
   use: ['KeyE', 'Space'],
   reload: ['KeyR'],
@@ -20,6 +23,7 @@ export class Input {
     this.down = new Set();
     this.pressed = new Set();
     this.mouseX = 0;
+    this.mouseY = 0;
     this.mouseDown = false;
     this.mousePressed = false;
     this.wheel = 0;
@@ -37,7 +41,11 @@ export class Input {
       if (e.button === 0) { this.mouseDown = true; this.mousePressed = true; }
     });
     addEventListener('mouseup', (e) => { if (e.button === 0) this.mouseDown = false; });
-    addEventListener('mousemove', (e) => { if (this.locked) this.mouseX += e.movementX; });
+    addEventListener('mousemove', (e) => {
+      if (!this.locked) return;
+      this.mouseX += e.movementX;
+      this.mouseY += e.movementY;
+    });
     target.addEventListener('wheel', (e) => { this.wheel += Math.sign(e.deltaY); e.preventDefault(); }, { passive: false });
     document.addEventListener('pointerlockchange', () => { this.locked = document.pointerLockElement === target; });
   }
@@ -63,6 +71,9 @@ export class Input {
       strafe: (this.is('right') ? 1 : 0) - (this.is('left') ? 1 : 0),
       turn: (this.is('turnRight') ? 1 : 0) - (this.is('turnLeft') ? 1 : 0),
       mouseX: this.mouseX,
+      mouseY: this.mouseY,
+      look: (this.is('lookUp') ? 1 : 0) - (this.is('lookDown') ? 1 : 0),
+      lookCenter: this.was('lookCenter'),
       fire: this.is('fire') || this.mouseDown,
       firePressed: this.was('fire') || this.mousePressed,
       use: this.was('use'),
@@ -75,6 +86,7 @@ export class Input {
     };
     this.pressed.clear();
     this.mouseX = 0;
+    this.mouseY = 0;
     this.mousePressed = false;
     this.wheel = 0;
     return s;

@@ -57,6 +57,11 @@ Every cell has a light level (0–255) from the level's `ambient`, `light` and `
 - **Enemies** wake on sight, on hearing gunfire within about 14 cells (unless flagged `ambush`), or when hit. They chase in a straight line when they can see you, and otherwise follow a breadth-first flow field to your cell. They open plain doors.
 - **Armour** absorbs a third of incoming damage.
 - **Overkill** (damage past −30 hp, or explosions) gibs humanoid enemies with the shared `enm_gib` animation.
+- **Looking up and down** shears the view (Build-engine style): the horizon moves by `player.pitch` pixels, up to ±60. Walls stay vertical, the weapon stays put, and the crosshair stays centred.
+- **Aiming** is pixel-accurate. A shot hits only if it crosses an opaque pixel of the target's current sprite at the height it's aimed, set by `pitch`. A small vertical aim assist that grows with distance, like Doom's, keeps low targets hittable without perfect aim (`World.traceShot`).
+- **Weapon placement:** weapon art is bottom-aligned, then lowered by `drop` pixels (22 by default, 34 for the axe, set in `defs.js`) so the sights sit just under the crosshair.
+- **Missing states fall back to real art:** if a weapon or enemy has finished art but one state is still a placeholder (the pistol reload, say), the engine shows the real idle frame, moved to suggest the action, instead of mixing in placeholder art.
+- **Pickups** are drawn at 3/4 scale because their art fills the whole 32 px canvas.
 - **Weapons** read their animation states from the manifest: `idle`, `fire`, `flash`, `reload` / `load`, `pump`, `swing`, `light`, `throw`. Numbers are in `src/game/defs.js`.
 
 ## Known limits (version 1)
@@ -64,7 +69,6 @@ Every cell has a light level (0–255) from the level's `ambient`, `light` and `
 - See-through wall textures (`tex_z2_fence`) draw as solid.
 - Decals (`dcl_*`) aren't drawn; the engine has no flat sprites yet.
 - No audio. The `sound` action is accepted and ignored.
-- Mouse look is horizontal only, like the originals.
 - One sprite angle per enemy ([ADR 0004](adr/0004-front-only-enemy-sprites.md)).
 
 ## URL options
