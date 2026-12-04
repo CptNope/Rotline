@@ -1,0 +1,9 @@
+{
+  "job": "wpn_dbl:idle",
+  "status": "pending",
+  "stage": "output",
+  "category": "illicit",
+  "request_id": "acf51f89-a7e7-4c28-a53e-631bd467add4",
+  "message": "Your request was rejected by the safety system.",
+  "retry": false
+}

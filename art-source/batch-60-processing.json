@@ -1,0 +1,98 @@
+[
+  {
+    "file": "assets/sprites/enemies/enm_crawler_idle_a1_f1.png",
+    "sourceBox": {
+      "x0": 15,
+      "x1": 872,
+      "y0": 262,
+      "y1": 886
+    },
+    "scale": 0.0512,
+    "placedSize": [
+      44,
+      32
+    ],
+    "glowingEyePixels": 3,
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_idle_a1_f2.png",
+    "sourceBox": {
+      "x0": 15,
+      "x1": 872,
+      "y0": 269,
+      "y1": 886
+    },
+    "scale": 0.0512,
+    "placedSize": [
+      44,
+      32
+    ],
+    "glowingEyePixels": 4,
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_crawl_a1_f1.png",
+    "sourceBox": {
+      "x0": 9,
+      "x1": 528,
+      "y0": 290,
+      "y1": 719
+    },
+    "scale": 0.07373271889400922,
+    "placedSize": [
+      38,
+      32
+    ],
+    "glowingEyePixels": 4,
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_crawl_a1_f2.png",
+    "sourceBox": {
+      "x0": 30,
+      "x1": 527,
+      "y0": 290,
+      "y1": 723
+    },
+    "scale": 0.07373271889400922,
+    "placedSize": [
+      37,
+      32
+    ],
+    "glowingEyePixels": 4,
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_crawl_a1_f3.png",
+    "sourceBox": {
+      "x0": 15,
+      "x1": 531,
+      "y0": 290,
+      "y1": 723
+    },
+    "scale": 0.07373271889400922,
+    "placedSize": [
+      38,
+      32
+    ],
+    "glowingEyePixels": 4,
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_crawl_a1_f4.png",
+    "sourceBox": {
+      "x0": 15,
+      "x1": 523,
+      "y0": 290,
+      "y1": 719
+    },
+    "scale": 0.07373271889400922,
+    "placedSize": [
+      38,
+      32
+    ],
+    "glowingEyePixels": 3,
+    "bottomAnchored": true
+  }
+]
