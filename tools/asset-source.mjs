@@ -139,7 +139,7 @@ const FLATS = [
   flat('flr_flesh', 'fleshy floor with pulsing veins', 2, { frames: 2, note: ANIM_TEX_NOTE }),
   flat('cel_drop', 'water-stained drop-ceiling tiles', 1),
   flat('cel_drop_light', 'drop-ceiling with a fluorescent light panel', 1, {
-    frames: 2, glow: true, anim: 'flicker', note: `${ANIM_TEX_NOTE} Frame 2 is the light flickered off.`,
+    frames: 2, glow: true, note: `${ANIM_TEX_NOTE} Frame 2 is the light flickered off.`,
   }),
   flat('cel_conc', 'cracked concrete ceiling', 1),
   flat('cel_pipes', 'ceiling of pipes and ducts', 2),
@@ -445,7 +445,9 @@ const LEVELS = [
 export const REFERENCES = [
   ...['enm_shambler', 'enm_runner', 'enm_crawler', 'enm_bloater', 'enm_spitter', 'enm_screamer',
     'enm_brute', 'enm_hazmat', 'enm_dog', 'enm_raider_gun', 'enm_raider_fire',
-    'bos_abomination', 'bos_warden', 'bos_hiveheart'].map((id) => ({ id: `${id}_ref`, for: id })),
+    'bos_abomination', 'bos_warden', 'bos_hiveheart', 'bos_tendril'].map((id) => ({ id: `${id}_ref`, for: id })),
+  { id: 'enm_gib_ref', for: 'enm_gib', template: 'reference',
+    subject: 'generic humanoid zombie in a torn grey work shirt and brown trousers, worn boots, muted green skin and glowing green eyes, intact neutral standing figure for the shared cartoon gib animation' },
   { id: 'wpn_hands_ref', for: 'wpn_*', template: 'hands',
     subject: 'two hands in black fingerless gloves with grey duct tape around the wrists, scarred knuckles, holding nothing' },
   { id: 'ui_face_ref', for: 'ui_face_*', template: 'portrait_ref',

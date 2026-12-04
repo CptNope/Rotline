@@ -340,6 +340,20 @@
       "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
     },
     {
+      "id": "bos_tendril_ref",
+      "for": "bos_tendril",
+      "file": "art-source/references/bos_tendril_ref.png",
+      "prompt": "character reference sheet of thick fleshy tendril with a fungal tip, bursting up out of the floor, neutral standing pose, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+    },
+    {
+      "id": "enm_gib_ref",
+      "for": "enm_gib",
+      "file": "art-source/references/enm_gib_ref.png",
+      "prompt": "character reference sheet of generic humanoid zombie in a torn grey work shirt and brown trousers, worn boots, muted green skin and glowing green eyes, intact neutral standing figure for the shared cartoon gib animation, neutral standing pose, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+      "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+    },
+    {
       "id": "wpn_hands_ref",
       "for": "wpn_*",
       "file": "art-source/references/wpn_hands_ref.png",
@@ -911,7 +925,6 @@
       "source": "ai",
       "subject": "drop-ceiling with a fluorescent light panel",
       "glow": true,
-      "anim": "flicker",
       "note": "Generate frame 1 from the prompt. Make the other frames by hand from it: change only the glowing or moving pixels. Frame 2 is the light flickered off.",
       "images": 2,
       "tags": {

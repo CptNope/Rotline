@@ -138,6 +138,22 @@ Save to `art-source/references/bos_hiveheart_ref.png`.
 character reference sheet of giant pulsing fungal heart grown into a collapsed building, armoured with bony plates, thick tendrils, a cluster of glowing green eyes, neutral standing pose, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery
 ```
 
+### `bos_tendril_ref`
+
+Save to `art-source/references/bos_tendril_ref.png`.
+
+```text
+character reference sheet of thick fleshy tendril with a fungal tip, bursting up out of the floor, neutral standing pose, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery
+```
+
+### `enm_gib_ref`
+
+Save to `art-source/references/enm_gib_ref.png`.
+
+```text
+character reference sheet of generic humanoid zombie in a torn grey work shirt and brown trousers, worn boots, muted green skin and glowing green eyes, intact neutral standing figure for the shared cartoon gib animation, neutral standing pose, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery
+```
+
 ### `wpn_hands_ref`
 
 Save to `art-source/references/wpn_hands_ref.png`.

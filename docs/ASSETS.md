@@ -41,6 +41,8 @@ Make these first. Attach each one as the image or character reference when gener
 | `bos_abomination_ref` | `bos_abomination` | `art-source/references/bos_abomination_ref.png` |
 | `bos_warden_ref` | `bos_warden` | `art-source/references/bos_warden_ref.png` |
 | `bos_hiveheart_ref` | `bos_hiveheart` | `art-source/references/bos_hiveheart_ref.png` |
+| `bos_tendril_ref` | `bos_tendril` | `art-source/references/bos_tendril_ref.png` |
+| `enm_gib_ref` | `enm_gib` | `art-source/references/enm_gib_ref.png` |
 | `wpn_hands_ref` | `wpn_*` | `art-source/references/wpn_hands_ref.png` |
 | `ui_face_ref` | `ui_face_*` | `art-source/references/ui_face_ref.png` |
 
