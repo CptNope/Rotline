@@ -182,11 +182,24 @@ export class Menu {
         return b;
       }));
     const help = { arcade: 'Sharp pixels that fill the screen, glow on lights and fire, scanlines.', clean: 'Sharp pixels that fill the screen, nothing else.', off: 'Whole-number scaling with black borders, the original look.' };
+    const scales = ['auto', 1, 2, 3, 4];
+    const res = (n) => `${384 * n}×${216 * n}`;
+    const scaleRow = el('div', { class: 'segmented', role: 'radiogroup', 'aria-label': 'Render resolution' },
+      scales.map((v) => this.button(v === 'auto' ? 'Auto' : `${v}×`, () => { set('renderScale', v); this.render(); },
+        { role: 'radio', 'aria-checked': String(s.renderScale === v), class: s.renderScale === v ? 'on' : '', title: v === 'auto' ? 'Pick the highest that runs smoothly' : res(v) })));
+    const now = g.renderer.scale;
+    const scaleHint = s.renderScale === 'auto'
+      ? `Auto picks the sharpest the computer can draw at full speed, up to your screen's resolution. Right now: ${now}× (${res(now)}).`
+      : `${res(s.renderScale)}. ${{ 1: 'The original look: chunky, and distant walls and sprites lose detail.', 2: 'Clearer at a distance; light on any computer.', 3: 'Sharp; wants a reasonably fast computer.', 4: 'Sharpest; can drop below 60 fps on slower computers.' }[s.renderScale]}`;
     return el('div', { class: 'panel wide' },
       el('h2', {}, 'Settings'),
       el('h3', {}, 'Video'),
+      el('p', { class: 'label' }, 'Look'),
       video,
       el('p', { class: 'hint' }, help[s.video] || ''),
+      el('p', { class: 'label' }, 'Render resolution'),
+      scaleRow,
+      el('p', { class: 'hint' }, scaleHint, ' The status bar and weapon keep their pixel-art size.', g.presenter.webgl ? '' : ' (This browser has no WebGL, so the picture is shown at 1×.)'),
       el('h3', {}, 'Sound'),
       g.audio.ctx ? null : el('p', { class: 'hint' }, 'Sound starts after your first click or key press.'),
       slider('Master volume', 'master', 0, 1, 0.05, pct),

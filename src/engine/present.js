@@ -1,14 +1,16 @@
-// Presenter: puts the 384 x 216 framebuffer on screen at full resolution.
+// Presenter: puts the game on screen at full resolution. It combines two layers
+// from the renderer: the 3D view (384 x 184 times the render scale) and the
+// 384 x 216 HUD layer on top of it (transparent where the view shows through).
 //
 // WebGL path (one quad, a few tiny shaders):
-//   - sharp-bilinear scaling: fills the screen at any size while keeping pixels
-//     crisp; only the one-pixel seams between source pixels are blended
+//   - sharp-bilinear scaling of both layers: fills the screen at any size while
+//     keeping pixels crisp; only the one-pixel seams between source pixels are blended
 //   - bloom from the renderer's emissive layer (fullbright pixels only), blurred
 //     at half resolution in two separable passes
 //   - optional CRT scanlines and vignette
 // Falls back to a plain 2D canvas with whole-number scaling if WebGL is missing.
 
-import { SCREEN_H, SCREEN_W } from '../config.js';
+import { SCREEN_H, SCREEN_W, VIEW_H, VIEW_W } from '../config.js';
 
 export const PRESETS = {
   off: { label: 'OFF', sharp: false, integer: true, bloom: 0, scan: 0, vignette: 0 },
@@ -42,32 +44,47 @@ void main() {
 }`;
 
 const FINAL = `
+#ifdef GL_FRAGMENT_PRECISION_HIGH
+precision highp float;
+#else
 precision mediump float;
+#endif
 varying vec2 vUv;
-uniform sampler2D uFrame;
-uniform sampler2D uBloom;
-uniform vec2 uTex;
-uniform vec2 uOut;
+uniform sampler2D uView;   // 3D view, top row first
+uniform sampler2D uUi;     // HUD layer, top row first, premultiplied alpha
+uniform sampler2D uBloom;  // blurred glow, bottom row first
+uniform vec2 uViewTex;     // view size in pixels
+uniform vec2 uTex;         // HUD layer size (384 x 216)
+uniform vec2 uOut;         // on-screen size in device pixels
+uniform float uViewFrac;   // share of the height the view covers (184 / 216)
 uniform float uSharp;
 uniform float uBloomAmt;
 uniform float uScan;
 uniform float uVig;
 
-vec2 sharpUv(vec2 uv) {
-  vec2 texel = uv * uTex;
-  vec2 scale = uOut / uTex;
+vec2 sharpUv(vec2 uv, vec2 tex, vec2 outSize) {
+  vec2 texel = uv * tex;
+  vec2 scale = outSize / tex;
   vec2 fl = floor(texel);
   vec2 cd = fract(texel) - 0.5;
   vec2 rr = 0.5 - 0.5 / scale;
   vec2 f = (cd - clamp(cd, -rr, rr)) * scale + 0.5;
-  return (fl + f) / uTex;
+  return (fl + f) / tex;
+}
+vec2 pick(vec2 uv, vec2 tex, vec2 outSize) {
+  return uSharp > 0.5 ? sharpUv(uv, tex, outSize) : (floor(uv * tex) + 0.5) / tex;
 }
 
 void main() {
   vec2 uv = vec2(vUv.x, 1.0 - vUv.y);
-  vec2 suv = uSharp > 0.5 ? sharpUv(uv) : (floor(uv * uTex) + 0.5) / uTex;
-  vec3 c = texture2D(uFrame, suv).rgb;
-  if (uBloomAmt > 0.0) c += texture2D(uBloom, vUv).rgb * uBloomAmt;
+  vec3 c = vec3(0.043, 0.039, 0.047);
+  if (uv.y < uViewFrac) {
+    vec2 vuv = vec2(uv.x, uv.y / uViewFrac);
+    c = texture2D(uView, pick(vuv, uViewTex, vec2(uOut.x, uOut.y * uViewFrac))).rgb;
+    if (uBloomAmt > 0.0) c += texture2D(uBloom, vec2(vuv.x, 1.0 - vuv.y)).rgb * uBloomAmt;
+  }
+  vec4 ui = texture2D(uUi, pick(uv, uTex, uOut));
+  c = c * (1.0 - ui.a) + ui.rgb;
   if (uScan > 0.0) {
     float beam = sin(fract(uv.y * uTex.y) * 3.14159265);
     c *= mix(1.0 - uScan, 1.0, beam) * (1.0 + uScan * 0.35);
@@ -84,7 +101,7 @@ export class Presenter {
     this.canvas = canvas;
     this.preset = PRESETS[preset] ? preset : 'arcade';
     this.gl = canvas.getContext('webgl', { antialias: false, alpha: false, preserveDrawingBuffer: false });
-    this.frameBytes = new Uint8Array(SCREEN_W * SCREEN_H * 4);
+    this.viewSize = { w: 0, h: 0 };
     if (this.gl) this.initGl();
     else this.initFallback();
     this.resize();
@@ -119,6 +136,20 @@ export class Presenter {
     this.canvas.height = SCREEN_H;
     this.image = this.ctx.createImageData(SCREEN_W, SCREEN_H);
     this.pixels = new Uint32Array(this.image.data.buffer);
+  }
+
+  /** Without WebGL: combine the layers on the CPU at 384 x 216 (the view is sampled down). */
+  presentFallback(r) {
+    const out = this.pixels, ui = r.buf, view = r.view, s = r.scale, vw = r.vw;
+    for (let y = 0; y < SCREEN_H; y++) {
+      const vrow = y < VIEW_H ? (y * s + (s >> 1)) * vw : -1;
+      for (let x = 0; x < SCREEN_W; x++) {
+        const i = y * SCREEN_W + x;
+        const u = ui[i];
+        out[i] = u ? u : vrow >= 0 ? view[vrow + x * s + (s >> 1)] : 0xff0c0a0b;
+      }
+    }
+    this.ctx.putImageData(this.image, 0, 0);
   }
 
   // ---------------------------------------------------------------- webgl setup
@@ -165,10 +196,13 @@ export class Presenter {
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
       return t;
     };
-    this.frameTex = texture(SCREEN_W, SCREEN_H, gl.LINEAR);
-    this.glowTex = texture(SCREEN_W, SCREEN_H, gl.LINEAR);
-    this.bw = SCREEN_W / 2;
-    this.bh = SCREEN_H / 2;
+    this.texture = texture;
+    this.uiTex = texture(SCREEN_W, SCREEN_H, gl.LINEAR);
+    this.viewTex = texture(1, 1, gl.LINEAR);
+    this.glowTex = texture(1, 1, gl.LINEAR);
+    // Bloom is blurred at half the view's base size, whatever the render scale.
+    this.bw = VIEW_W / 2;
+    this.bh = VIEW_H / 2;
     this.fbos = [0, 1].map(() => {
       const tex = texture(this.bw, this.bh, gl.LINEAR);
       const fb = gl.createFramebuffer();
@@ -185,9 +219,11 @@ export class Presenter {
     const gl = this.gl;
     if (!gl) return;
     const f = PRESETS[this.preset].sharp ? gl.LINEAR : gl.NEAREST;
-    gl.bindTexture(gl.TEXTURE_2D, this.frameTex);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, f);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, f);
+    for (const t of [this.viewTex, this.uiTex]) {
+      gl.bindTexture(gl.TEXTURE_2D, t);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, f);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, f);
+    }
   }
 
   // ---------------------------------------------------------------- sizing
@@ -213,33 +249,39 @@ export class Presenter {
 
   // ---------------------------------------------------------------- draw
   /**
-   * @param {Uint32Array} frame  384 x 216 packed pixels
-   * @param {Uint32Array} glow   384 x 216 emissive pixels (0 = none)
+   * @param r       the Renderer: `view` (vw x vh), `glow` (same size) and `buf` (384 x 216 HUD layer)
+   * @param bloom   false to skip bloom (title screen)
    */
-  present(frame, glow) {
-    if (!this.gl) {
-      this.pixels.set(frame);
-      this.ctx.putImageData(this.image, 0, 0);
-      return;
-    }
+  present(r, { bloom: wantBloom = true } = {}) {
+    if (!this.gl) { this.presentFallback(r); return; }
     const gl = this.gl;
     const cfg = PRESETS[this.preset];
-    const upload = (tex, src) => {
+    if (this.viewSize.w !== r.vw || this.viewSize.h !== r.vh) {
+      // Render scale changed: resize the view and glow textures.
+      for (const t of [this.viewTex, this.glowTex]) {
+        gl.bindTexture(gl.TEXTURE_2D, t);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, r.vw, r.vh, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+      }
+      this.viewSize = { w: r.vw, h: r.vh };
+    }
+    const upload = (tex, src, w, h) => {
       gl.bindTexture(gl.TEXTURE_2D, tex);
-      gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, SCREEN_W, SCREEN_H, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(src.buffer));
+      gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, w, h, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(src.buffer));
     };
-    upload(this.frameTex, frame);
+    upload(this.viewTex, r.view, r.vw, r.vh);
+    upload(this.uiTex, r.buf, SCREEN_W, SCREEN_H);
+    const glow = r.glow;
 
-    const bloom = cfg.bloom > 0 && glow;
+    const bloom = cfg.bloom > 0 && wantBloom;
     if (bloom) {
-      upload(this.glowTex, glow);
+      upload(this.glowTex, glow, r.vw, r.vh);
       gl.useProgram(this.blur.p);
       gl.uniform1i(this.blur.u.uSrc, 0);
       gl.viewport(0, 0, this.bw, this.bh);
       gl.activeTexture(gl.TEXTURE0);
       // Two rounds of horizontal + vertical blur for a soft, wide glow.
       const passes = [
-        [this.glowTex, 0, [1.5 / SCREEN_W, 0], 1],
+        [this.glowTex, 0, [1.5 / VIEW_W, 0], 1],
         [this.fbos[0].tex, 1, [0, 1.5 / this.bh], 0],
         [this.fbos[1].tex, 0, [2.5 / this.bw, 0], 0],
         [this.fbos[0].tex, 1, [0, 2.5 / this.bh], 0],
@@ -254,24 +296,29 @@ export class Presenter {
       gl.bindFramebuffer(gl.FRAMEBUFFER, null);
     }
 
-    const r = this.rect;
+    const rect = this.rect;
     gl.viewport(0, 0, this.canvas.width, this.canvas.height);
     gl.clearColor(0.043, 0.039, 0.047, 1);
     gl.clear(gl.COLOR_BUFFER_BIT);
-    gl.viewport(r.x, this.canvas.height - r.y - r.h, r.w, r.h);
+    gl.viewport(rect.x, this.canvas.height - rect.y - rect.h, rect.w, rect.h);
     gl.useProgram(this.final.p);
     gl.activeTexture(gl.TEXTURE0);
-    gl.bindTexture(gl.TEXTURE_2D, this.frameTex);
+    gl.bindTexture(gl.TEXTURE_2D, this.viewTex);
     gl.activeTexture(gl.TEXTURE1);
     gl.bindTexture(gl.TEXTURE_2D, this.fbos[1].tex);
-    gl.uniform1i(this.final.u.uFrame, 0);
+    gl.activeTexture(gl.TEXTURE2);
+    gl.bindTexture(gl.TEXTURE_2D, this.uiTex);
+    gl.uniform1i(this.final.u.uView, 0);
     gl.uniform1i(this.final.u.uBloom, 1);
+    gl.uniform1i(this.final.u.uUi, 2);
+    gl.uniform2f(this.final.u.uViewTex, r.vw, r.vh);
+    gl.uniform1f(this.final.u.uViewFrac, VIEW_H / SCREEN_H);
     gl.uniform2f(this.final.u.uTex, SCREEN_W, SCREEN_H);
-    gl.uniform2f(this.final.u.uOut, r.w, r.h);
+    gl.uniform2f(this.final.u.uOut, rect.w, rect.h);
     gl.uniform1f(this.final.u.uSharp, cfg.sharp ? 1 : 0);
     gl.uniform1f(this.final.u.uBloomAmt, bloom ? cfg.bloom : 0);
     // Scanlines need at least 3 screen pixels per game pixel to read as lines, not moire.
-    gl.uniform1f(this.final.u.uScan, r.scale >= 3 ? cfg.scan : 0);
+    gl.uniform1f(this.final.u.uScan, rect.scale >= 3 ? cfg.scan : 0);
     gl.uniform1f(this.final.u.uVig, cfg.vignette);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     gl.activeTexture(gl.TEXTURE0);

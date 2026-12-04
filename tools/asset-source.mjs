@@ -139,7 +139,7 @@ const FLATS = [
   flat('flr_flesh', 'fleshy floor with pulsing veins', 2, { frames: 2, note: ANIM_TEX_NOTE }),
   flat('cel_drop', 'water-stained drop-ceiling tiles', 1),
   flat('cel_drop_light', 'drop-ceiling with a fluorescent light panel', 1, {
-    frames: 2, glow: true, note: `${ANIM_TEX_NOTE} Frame 2 is the light flickered off.`,
+    frames: 2, glow: true, anim: 'flicker', note: `${ANIM_TEX_NOTE} Frame 2 is the light flickered off.`,
   }),
   flat('cel_conc', 'cracked concrete ceiling', 1),
   flat('cel_pipes', 'ceiling of pipes and ducts', 2),

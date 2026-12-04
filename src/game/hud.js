@@ -26,7 +26,7 @@ export class Hud {
     const buf = r.buf;
 
     if (p.power.gasmask > 0) r.blit(assets.frame('ui_overlay_gasmask'), 0, 0);
-    if (this.showMap) this.drawMap(buf, world);
+    if (this.showMap) this.drawMap(r, world);
 
     // Crosshair
     const ch = assets.frame('ui_crosshair', null, 1);
@@ -75,7 +75,7 @@ export class Hud {
     label('KEYS', 352);
 
     // Centre prints
-    if (world.state !== 'playing') this.dim(buf);
+    if (world.state !== 'playing') r.tint({ r: 0, g: 0, b: 0, a: 0.5 });
     if (world.state === 'dead') {
       this.center(buf, 'YOU DIED', 70, P('b3'), 3);
       this.center(buf, 'PRESS ENTER TO TRY AGAIN', 96, P('n7'));
@@ -88,13 +88,6 @@ export class Hud {
       this.center(buf, `SECRETS  ${s.secrets} / ${s.totalSecrets}`, 92, P('n7'));
       this.center(buf, `TIME  ${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`, 102, P('n7'));
       this.center(buf, 'PRESS ENTER', 120, P('x1'));
-    }
-  }
-
-  dim(buf) {
-    for (let i = 0; i < VIEW_W * VIEW_H; i++) {
-      const c = buf[i];
-      buf[i] = ((255 << 24) | ((((c >>> 16) & 255) >> 1) << 16) | ((((c >>> 8) & 255) >> 1) << 8) | ((c & 255) >> 1)) >>> 0;
     }
   }
 
@@ -113,15 +106,13 @@ export class Hud {
     return assets.frame(`ui_face_hp_${this.lookDir}`, null, stage);
   }
 
-  drawMap(buf, world) {
+  drawMap(r, world) {
+    const buf = r.buf;
     const { level, player: p } = world;
     const S = 4; // pixels per cell
     const ox = Math.round(VIEW_W / 2 - p.x * S), oy = Math.round(VIEW_H / 2 - p.y * S);
     const put = (x, y, c) => { if (x >= 0 && y >= 0 && x < VIEW_W && y < VIEW_H) buf[y * SCREEN_W + x] = c; };
-    for (let i = 0; i < VIEW_W * VIEW_H; i++) {
-      const c = buf[i];
-      buf[i] = ((255 << 24) | ((((c >>> 16) & 255) >> 2) << 16) | ((((c >>> 8) & 255) >> 2) << 8) | ((c & 255) >> 2)) >>> 0;
-    }
+    r.tint({ r: 0, g: 0, b: 0, a: 0.75 });
     for (let cy = 0; cy < level.h; cy++) {
       for (let cx = 0; cx < level.w; cx++) {
         const wall = level.walls[cy * level.w + cx];

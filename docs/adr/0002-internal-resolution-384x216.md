@@ -1,6 +1,6 @@
 # 0002. Render at 384 × 216, scaled ×5
 
-- **Status:** Accepted
+- **Status:** Accepted; amended by [ADR 0016](0016-render-scale-for-the-3d-view.md) (the 3D view can render at up to 4×)
 - **Date:** 2026-12-03
 
 ## Context

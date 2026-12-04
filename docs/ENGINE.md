@@ -57,11 +57,22 @@ flowchart TD
 ## A frame
 
 1. `main.js` collects input and runs the simulation in fixed 1/60 s ticks (`World.update`): doors slide, the player moves and fires, every thing updates, triggers run, collapsing walls advance.
-2. `Renderer.render` draws the 3D view into a 384 × 216 `Uint32Array`: floors and ceilings by row casting (open ceilings show the sky panorama), walls by DDA per column with a depth buffer, billboard sprites sorted far to near, then the weapon and its muzzle flash.
-3. `Hud.draw` adds the status bar, face, messages, automap and overlays.
+2. `Renderer.render` draws the 3D view into `Renderer.view`, 384 × 184 times the render scale: floors and ceilings by row casting (open ceilings show the sky panorama), walls by DDA per column with a depth buffer, billboard sprites sorted far to near, then the weapon and its muzzle flash at their pixel-art size.
+3. `Hud.draw` draws the status bar, face, messages, crosshair, automap and overlays into `Renderer.buf`, a 384 × 216 layer that's transparent over the view.
 4. `Presenter.present` puts the frame on screen ([Video](#video)).
 
 ## Video
+
+**Render resolution.** The 3D view renders at 1× to 4× of 384 × 184 (Settings → Render resolution; [ADR 0016](adr/0016-render-scale-for-the-3d-view.md)). Higher scales give distant walls, floors and sprites the screen pixels to show their detail; the HUD and the weapon keep their pixel-art size. Auto (the default) measures frame time every 1.5 s and picks the highest scale that draws in under about 8 ms, never past the screen's own resolution and never climbing back above a scale it had to leave. Rough cost per frame on the development machine:
+
+| Scale | View | ms per frame |
+| --- | --- | --- |
+| 1× | 384 × 184 | 1.5 |
+| 2× | 768 × 368 | 5 |
+| 3× | 1152 × 552 | 11 |
+| 4× | 1536 × 736 | 21 |
+
+The presenter samples the view and the HUD layer each at its own resolution and puts the HUD on top. Without WebGL, the game renders at 1×.
 
 The renderer also writes an emissive layer, `Renderer.glow`: the colour of every fullbright pixel, black elsewhere. The presenter uploads the frame and that layer to WebGL, then:
 
@@ -97,6 +108,10 @@ Browser storage (`src/engine/storage.js`) keeps:
 | `rotline.editor.autosave`, `rotline.editor.playtest` | The editor's work in progress and its playtest level |
 
 Without storage (some private windows) everything still works; nothing is kept.
+
+## Animation
+
+Animated walls and flats loop through their frames. An asset whose manifest entry has `"anim": "flicker"` (the fluorescent ceiling panel) instead shows frame 0 about 95% of the time and blinks to its other frames briefly and irregularly, with each cell out of step with its neighbours (`flickerFrame` in `src/engine/assets.js`). Set it with `anim: 'flicker'` in `tools/asset-source.mjs`.
 
 ## Lighting
 
@@ -140,6 +155,7 @@ For testing. Everything a player needs is in the menus.
 | `?placeholders=1` | Skip PNGs; draw everything as placeholders |
 | `?god=1` | No damage, and the automap shows enemies (same as Settings → Invincible) |
 | `?video=arcade` | Video preset for this visit: `arcade`, `clean` or `off` |
+| `?scale=3` | Render resolution for this visit: `1` to `4`, or `auto` |
 
 The editor page takes `?level=<id>` to open a campaign level and `?custom=<id>` to open one of your levels.
 
