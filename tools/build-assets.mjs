@@ -222,6 +222,8 @@ const assets = ASSETS.map((a) => {
     subject: a.subject,
     ...(a.effect ? { effect: a.effect } : {}),
     glow: Boolean(a.glow),
+    // 'flicker': frame 0 most of the time, the other frames in brief, irregular blips.
+    ...(a.anim ? { anim: a.anim } : {}),
     ...(a.note ? { note: a.note } : {}),
     images,
     tags: tagsFor(a),

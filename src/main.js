@@ -7,11 +7,13 @@
 //   ?placeholders=1         skip PNG loading and draw every asset as a placeholder
 //   ?god=1                  the player takes no damage (same as Settings → Invincible)
 //   ?video=arcade|clean|off  screen filter preset for this visit
+//   ?scale=1..4|auto        render resolution for this visit
 
 import { AudioSystem } from './audio/audio.js';
 import { ASSET_ROOT, TICK } from './config.js';
 import { AssetStore, browserImageLoader } from './engine/assets.js';
 import { P } from './engine/color.js';
+import { textWidth } from './engine/font.js';
 import { Input } from './engine/input.js';
 import { PRESETS, Presenter } from './engine/present.js';
 import { Renderer } from './engine/renderer.js';
@@ -44,7 +46,9 @@ class Game {
     if (params.get('video') && PRESETS[params.get('video')]) this.settings.video = params.get('video');
     this.presenter = new Presenter(canvas, PRESETS[this.settings.video] ? this.settings.video : 'arcade');
     this.audio = new AudioSystem({ root: ASSET_ROOT });
-    this.renderer = new Renderer();
+    if (params.get('scale')) this.settings.renderScale = params.get('scale') === 'auto' ? 'auto' : Number(params.get('scale'));
+    this.renderer = new Renderer(this.settings.renderScale === 'auto' ? 2 : this.settings.renderScale);
+    this.auto = { ms: 0, n: 0, t: 0, ceiling: 4 };
     this.hud = new Hud();
     this.input = new Input(canvas);
     this.menu = new Menu(this, document.getElementById('menu'));
@@ -87,6 +91,9 @@ class Game {
   applySettings(save = true) {
     const s = this.settings;
     if (this.presenter.preset !== s.video) this.presenter.setPreset(s.video);
+    if (!this.presenter.webgl) this.renderer.setScale(1); // the 2D fallback shows 384 x 216 only
+    else if (s.renderScale !== 'auto') this.renderer.setScale(s.renderScale);
+    else { this.auto.ceiling = 4; this.renderer.setScale(Math.min(this.renderer.scale, this.maxUsefulScale())); }
     this.audio.setVolumes({ master: s.master, sfx: s.sfx, music: s.music });
     this.input.sensitivity = s.sensitivity;
     if (this.world) this.applyToWorld();
@@ -249,7 +256,7 @@ class Game {
       this.drawTitle();
     }
     this.countFps(dt);
-    this.presenter.present(this.renderer.buf, this.mode === 'title' ? null : this.renderer.glow);
+    this.presenter.present(this.renderer, { bloom: this.mode !== 'title' });
     requestAnimationFrame((t) => this.frame(t));
   }
 
@@ -284,12 +291,41 @@ class Game {
     f.frames++;
     f.t += dt;
     if (f.t >= 0.5) { f.value = Math.round(f.frames / f.t); f.frames = 0; f.t = 0; }
-    if (this.settings.showFps) this.hud.text(this.renderer.buf, `${f.value} FPS`, 3, 3, P('n6'));
+    if (this.settings.showFps) {
+      const s = `${f.value} FPS  ${this.renderer.scale}X`;
+      this.hud.text(this.renderer.buf, s, 384 - textWidth(s) - 4, 184 - 10, P('n6')); // bottom right of the view
+    }
   }
 
   drawWorld(dt) {
+    const t0 = performance.now();
     this.renderer.render(this.world);
     this.hud.draw(this.renderer, this.world, dt);
+    if (this.mode === 'playing') this.autoScale(performance.now() - t0, dt);
+  }
+
+  /** Past this, the view has more pixels than the screen shows: no sharper, just slower. */
+  maxUsefulScale() {
+    const h = (this.presenter.rect?.h || innerHeight * (devicePixelRatio || 1));
+    return Math.max(1, Math.min(4, Math.ceil(h / 216 - 0.25)));
+  }
+
+  /**
+   * Render resolution "Auto": every 1.5 s, step down if drawing a frame takes
+   * over 10 ms, or up if the next scale should still fit in 8 ms. Once it has had
+   * to step down, it doesn't climb back past that point, so it can't flicker.
+   */
+  autoScale(ms, dt) {
+    if (this.settings.renderScale !== 'auto' || !this.presenter.webgl) return;
+    const a = this.auto;
+    a.ms += ms; a.n++; a.t += dt;
+    if (a.t < 1.5) return;
+    const avg = a.ms / a.n, s = this.renderer.scale;
+    a.ms = a.n = a.t = 0;
+    const cap = Math.min(a.ceiling, this.maxUsefulScale());
+    if (avg > 10 && s > 1) { a.ceiling = s - 1; this.renderer.setScale(s - 1); }
+    else if (s > cap) this.renderer.setScale(cap);
+    else if (s < cap && avg * ((s + 1) / s) ** 2 < 8) this.renderer.setScale(s + 1);
   }
 
   drawTitle() {

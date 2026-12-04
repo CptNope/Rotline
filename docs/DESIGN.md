@@ -75,7 +75,7 @@ Health (canned food, bandage, first-aid tin, trauma bag, adrenaline), armour (sc
 
 ## Presentation
 
-- 384 × 216 internal resolution ([ADR 0002](adr/0002-internal-resolution-384x216.md)), scaled to fill the screen with sharp pixels. Video presets add bloom on glowing colours and scanlines ([ADR 0012](adr/0012-webgl-presenter-with-fallback.md)).
+- 384 × 216 pixel-art HUD ([ADR 0002](adr/0002-internal-resolution-384x216.md)), with the 3D view at up to 4× that for sharper distant art ([ADR 0016](adr/0016-render-scale-for-the-3d-view.md)), scaled to fill the screen with sharp pixels. Video presets add bloom on glowing colours and scanlines ([ADR 0012](adr/0012-webgl-presenter-with-fallback.md)).
 - Free look up and down, Build-engine style, with a small Doom-style vertical aim assist.
 - Sound: positional effects for every weapon, enemy and door, and a music loop per zone whose drums and guitar come in when enemies close in. A heartbeat at low health.
 - Menus for settings, levels (with import and export) and controls, usable with keyboard or mouse.

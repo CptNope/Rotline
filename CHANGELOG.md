@@ -8,6 +8,7 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- Render resolution setting (Settings → Video): Auto, 1×, 2×, 3× or 4×. The 3D view renders at up to 1536 × 864 so distant walls, floors and sprites keep their detail; the status bar, text and weapon keep their pixel-art size. Auto picks the sharpest the computer can draw at full speed, up to the screen's resolution. `?scale=` for testing (ADR 0016).
 - Sound: about 80 synthesized effects (every weapon, reload, impact, door, switch, pickup, explosion, alarm, and a voice per enemy type) placed in the world by distance and direction, and synthesized music for the title and each zone, with a combat layer that fades in when enemies close in. Any sound can be replaced by a recording listed in `assets/audio/sounds.json` (ADR 0014).
 - Menus: title (Continue, New game, Levels, Level editor, Settings, Controls) and pause (Resume, Restart level, Levels, Settings, Controls, Level editor, Quit to title), usable with keyboard or mouse (ADR 0015).
 - Settings, saved in the browser: video preset, master, effects and music volume, mouse sensitivity, invert mouse, view bob, invincible and an FPS counter.
@@ -52,6 +53,8 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Fixed
 
+- Fluorescent ceiling lights strobed on and off twice a second; they now stay lit and flicker briefly and irregularly, each on its own (`"anim": "flicker"` in the manifest).
+- The FPS counter no longer overlaps messages; it sits at the bottom right of the view.
 - Crosshair no longer sits on the gun: weapons are lowered so the sights sit just under it (per-weapon `drop`).
 - Shots no longer miss what's under the crosshair: hit tests use the sprite's actual pixels instead of a 0.6-cell circle.
 - Pickups drawn at 3/4 size, since their art fills the whole canvas.

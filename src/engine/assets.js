@@ -104,8 +104,28 @@ export class AssetStore {
   }
 
   /** Frame of a looping animation at time `t` seconds. */
-  animated(id, t, fps = 6, state = null) {
+  animated(id, t, fps = 6, state = null, seed = 0) {
     const n = this.frameCount(id, state);
-    return this.frame(id, state, n > 1 ? Math.floor(t * fps) % n : 0);
+    if (n < 2) return this.frame(id, state, 0);
+    if (this.anim(id) === 'flicker') return this.frame(id, state, flickerFrame(t, seed, n));
+    return this.frame(id, state, Math.floor(t * fps) % n);
   }
+
+  /** The asset's animation style from the manifest ('flicker'), or null for a plain loop. */
+  anim(id) {
+    return this.byId?.get(id)?.anim || null;
+  }
+}
+
+/**
+ * Fluorescent-tube flicker: lit (frame 0) about 95% of the time, with short,
+ * irregular blips to the other frames. `seed` (a cell index) keeps neighbouring
+ * lights out of step.
+ */
+export function flickerFrame(t, seed, n) {
+  const slot = Math.floor(t * 12);
+  let h = Math.imul(slot ^ Math.imul(seed + 1, 0x9e3779b1), 0x85ebca6b);
+  h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); h ^= h >>> 16;
+  const r = (h >>> 0) / 4294967296;
+  return r < 0.05 ? 1 + Math.floor(r * 20 * (n - 1)) % (n - 1) : 0;
 }

@@ -27,9 +27,9 @@ npm start          # http://localhost:8080
 | V | Video preset: Arcade, Clean, Off |
 | Esc | Pause menu: settings, levels, restart, editor |
 
-**Settings** (title or pause menu): video preset, master, effects and music volume, mouse sensitivity, invert mouse, view bob, invincible, FPS counter. They're saved in your browser. **Levels** lists the campaign and your own levels, and imports and exports level files.
+**Settings** (title or pause menu): video preset, render resolution (Auto, or 1× to 4× for sharper distant walls and sprites), master, effects and music volume, mouse sensitivity, invert mouse, view bob, invincible, FPS counter. They're saved in your browser. **Levels** lists the campaign and your own levels, and imports and exports level files.
 
-URL options for testing: `?level=<id>`, `?god=1`, `?placeholders=1`, `?video=arcade|clean|off`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
+URL options for testing: `?level=<id>`, `?god=1`, `?placeholders=1`, `?video=arcade|clean|off`, `?scale=1..4|auto`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
 
 ## Build levels
 
@@ -48,7 +48,7 @@ The game is plain ES modules with no build step, so edit and reload.
 | | |
 | --- | --- |
 | Engine | Grid raycaster with floor and ceiling casting, HTML5 canvas ([ADR 0001](docs/adr/0001-raycaster-engine.md)) |
-| Resolution | 384 × 216 internal ([ADR 0002](docs/adr/0002-internal-resolution-384x216.md)), shown through a WebGL filter pass: sharp pixel scaling to any screen, bloom on glowing colours, optional scanlines ([ADR 0012](docs/adr/0012-webgl-presenter-with-fallback.md)) |
+| Resolution | 384 × 216 pixel-art HUD ([ADR 0002](docs/adr/0002-internal-resolution-384x216.md)); the 3D view renders at 1× to 4× of that, chosen automatically or in Settings ([ADR 0016](docs/adr/0016-render-scale-for-the-3d-view.md)). Shown through a WebGL filter pass: sharp pixel scaling to any screen, bloom on glowing colours, optional scanlines ([ADR 0012](docs/adr/0012-webgl-presenter-with-fallback.md)) |
 | Art | AI-generated, hand-finished pixel art in one 40-colour palette ([ADR 0003](docs/adr/0003-fixed-40-colour-palette.md), [ADR 0005](docs/adr/0005-ai-art-with-cleanup-pipeline.md)) |
 | Assets | 649 images in 242 assets; 151 for the vertical slice |
 | Levels | Hand-built scripted campaign plus procedural Scavenge runs, one level format ([ADR 0007](docs/adr/0007-shared-level-file-format.md), [ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md)) |
