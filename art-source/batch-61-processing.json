@@ -1,0 +1,200 @@
+[
+  {
+    "file": "assets/sprites/enemies/enm_crawler_atk_a1_f1.png",
+    "sourceBox": {
+      "x0": 18,
+      "x1": 708,
+      "y0": 228,
+      "y1": 722
+    },
+    "scale": 0.06464646464646465,
+    "placedSize": [
+      45,
+      32
+    ],
+    "glowingEyePixels": 2,
+    "eyeFixes": [
+      [
+        30,
+        39
+      ],
+      [
+        34,
+        39
+      ]
+    ],
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_atk_a1_f2.png",
+    "sourceBox": {
+      "x0": 19,
+      "x1": 640,
+      "y0": 244,
+      "y1": 722
+    },
+    "scale": 0.06464646464646465,
+    "placedSize": [
+      40,
+      31
+    ],
+    "glowingEyePixels": 4,
+    "eyeFixes": [
+      [
+        28,
+        41
+      ],
+      [
+        33,
+        41
+      ]
+    ],
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_atk_a1_f3.png",
+    "sourceBox": {
+      "x0": 18,
+      "x1": 709,
+      "y0": 228,
+      "y1": 722
+    },
+    "scale": 0.06464646464646465,
+    "placedSize": [
+      45,
+      32
+    ],
+    "glowingEyePixels": 3,
+    "eyeFixes": [
+      [
+        29,
+        39
+      ],
+      [
+        34,
+        39
+      ]
+    ],
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_pain_a1_f1.png",
+    "sourceBox": {
+      "x0": 37,
+      "x1": 1214,
+      "y0": 370,
+      "y1": 1253
+    },
+    "scale": 0.03619909502262444,
+    "placedSize": [
+      43,
+      32
+    ],
+    "glowingEyePixels": 4,
+    "eyeFixes": [
+      [
+        36,
+        37
+      ],
+      [
+        40,
+        38
+      ]
+    ],
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_die_a1_f1.png",
+    "sourceBox": {
+      "x0": 14,
+      "x1": 420,
+      "y0": 343,
+      "y1": 714
+    },
+    "scale": 0.08602150537634409,
+    "placedSize": [
+      35,
+      32
+    ],
+    "glowingEyePixels": 3,
+    "eyeFixes": [
+      [
+        30,
+        38
+      ],
+      [
+        34,
+        38
+      ]
+    ],
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_die_a1_f2.png",
+    "sourceBox": {
+      "x0": 14,
+      "x1": 421,
+      "y0": 383,
+      "y1": 714
+    },
+    "scale": 0.08602150537634409,
+    "placedSize": [
+      35,
+      29
+    ],
+    "glowingEyePixels": 0,
+    "eyeFixes": [],
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_die_a1_f3.png",
+    "sourceBox": {
+      "x0": 15,
+      "x1": 420,
+      "y0": 437,
+      "y1": 714
+    },
+    "scale": 0.08602150537634409,
+    "placedSize": [
+      35,
+      24
+    ],
+    "glowingEyePixels": 0,
+    "eyeFixes": [],
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_die_a1_f4.png",
+    "sourceBox": {
+      "x0": 5,
+      "x1": 433,
+      "y0": 502,
+      "y1": 715
+    },
+    "scale": 0.08602150537634409,
+    "placedSize": [
+      37,
+      18
+    ],
+    "glowingEyePixels": 0,
+    "eyeFixes": [],
+    "bottomAnchored": true
+  },
+  {
+    "file": "assets/sprites/enemies/enm_crawler_die_a1_f5.png",
+    "sourceBox": {
+      "x0": 0,
+      "x1": 426,
+      "y0": 567,
+      "y1": 715
+    },
+    "scale": 0.08602150537634409,
+    "placedSize": [
+      37,
+      13
+    ],
+    "glowingEyePixels": 0,
+    "eyeFixes": [],
+    "bottomAnchored": true
+  }
+]
