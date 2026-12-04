@@ -152,6 +152,7 @@ export const SOUNDS = {
   player_pain: { layers: [{ type: 'saw', f: [175, 135], dur: 0.26, a: 0.01, d: 0.22, wob: [14, 0.04], bp: 750, q: 2, amp: 1 }, breath(0.22, 1300, 0.25)], vary: 0.1 },
   player_death: { layers: [{ type: 'saw', f: [210, 70], dur: 1.1, a: 0.02, d: 1, wob: [10, 0.05], trem: [18, 0.4], bp: [950, 380], q: 2, amp: 1 }, breath(1, 900, 0.3), ...thud(0.95, 0.8)] },
   use_fail: { layers: [{ type: 'saw', f: [160, 130], dur: 0.12, d: 0.1, bp: 600, q: 2, amp: 0.6 }, { type: 'noise', dur: 0.06, d: 0.05, lp: 500, amp: 0.5 }] },
+  splash: { layers: [{ type: 'noise', dur: 0.22, a: 0.01, d: 0.18, bp: [900, 2200], q: 1.2, amp: 0.7 }, { type: 'noise', dur: 0.15, d: 0.12, lp: 600, amp: 0.4 }, { type: 'sine', f: [600, 1400], dur: 0.06, amp: 0.15 }], vary: 0.15, variants: 3 },
   heartbeat: { layers: [{ type: 'sine', f: [70, 45], dur: 0.15, d: 0.12, amp: 1 }, { at: 0.2, type: 'sine', f: [60, 40], dur: 0.15, d: 0.12, amp: 0.7 }] },
 
   // pickups

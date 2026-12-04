@@ -39,12 +39,14 @@ export const ENEMIES = {
     attack: { type: 'hitscan', state: 'shoot', damage: [5, 10], spread: 0.06, range: 14, cooldown: 1.4 } },
   enm_raider_fire: { hp: 40, speed: 1.3, radius: 0.3, walk: 'walk', human: true, keepAway: 4,
     attack: { type: 'projectile', state: 'throw', fx: 'fx_firebomb_fly', hitFx: 'fx_fire_loop', damage: [12, 20], speed: 4.5, range: 8, cooldown: 2.6, fire: 3 } },
-  bos_abomination: { hp: 1200, speed: 0.8, radius: 0.9, walk: 'walk', boss: true,
+  // Bosses: `name` shows on the health bar; `enrage` kicks in below `at` of full health.
+  bos_abomination: { hp: 1200, speed: 0.8, radius: 0.9, walk: 'walk', boss: true, name: 'THE ABOMINATION',
+    enrage: { at: 0.5, speed: 1.45, cooldown: 0.6 },
     attack: { type: 'melee', state: 'slam', damage: [25, 40], range: 1.6, cooldown: 1.5 },
     alt: { type: 'projectile', state: 'vomit', fx: 'fx_acid_spit', hitFx: 'fx_acid_splash', damage: [12, 18], speed: 5, range: 10, cooldown: 3 } },
-  bos_warden: { hp: 1500, speed: 1.0, radius: 0.8, walk: 'walk', boss: true, keepAway: 5,
+  bos_warden: { hp: 1500, speed: 1.0, radius: 0.8, walk: 'walk', boss: true, keepAway: 5, name: 'THE WARDEN',
     attack: { type: 'hitscan', state: 'fire', damage: [4, 8], spread: 0.08, pellets: 3, range: 18, cooldown: 0.5 } },
-  bos_hiveheart: { hp: 3000, speed: 0, radius: 1.2, boss: true, still: true,
+  bos_hiveheart: { hp: 3000, speed: 0, radius: 1.2, boss: true, still: true, name: 'THE HIVE HEART',
     attack: { type: 'projectile', state: 'lash', fx: 'fx_spore', hitFx: 'fx_acid_splash', damage: [10, 16], speed: 4, range: 16, cooldown: 1.4 } },
   bos_tendril: { hp: 150, speed: 0, radius: 0.3, still: true, walk: 'sway', idle: 'sway',
     attack: { type: 'melee', state: 'lash', damage: [10, 16], range: 1.5, cooldown: 1.2 } },
@@ -56,6 +58,18 @@ const VOICES = {
   enm_dog: 'dog', enm_raider_gun: 'raider', enm_raider_fire: 'raider',
 };
 export const voiceOf = (type) => (type.startsWith('bos_') ? 'boss' : VOICES[type] || 'zombie');
+
+/**
+ * Floors that do something when the player stands on them. `speed` scales movement,
+ * `step` is a sound played every `stepEvery` seconds while moving, `damage` hurts
+ * every `every` seconds (armour applies; the gas mask doesn't help).
+ */
+export const FLOORS = {
+  flr_water: { speed: 0.7, step: 'splash', stepEvery: 0.38 },
+  flr_mud: { speed: 0.8 },
+  flr_acid: { speed: 0.75, damage: 6, every: 0.5, sound: 'acid', tint: { r: 59, g: 255, b: 106, a: 0.22 } },
+  flr_flesh: { speed: 0.85 },
+};
 
 // Pickup effects, keyed by asset ID.
 export const PICKUPS = {

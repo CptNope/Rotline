@@ -2,7 +2,7 @@
 // enters its rect, uses its switch cell, or another action calls it; then its
 // actions run in order. `wait` pauses that script without blocking others.
 
-export const ACTIONS = ['open', 'close', 'lock', 'unlock', 'spawn', 'collapse', 'light', 'sound', 'message', 'alarm', 'wait', 'trigger', 'end'];
+export const ACTIONS = ['open', 'close', 'lock', 'unlock', 'spawn', 'collapse', 'light', 'floor', 'sound', 'message', 'alarm', 'wait', 'trigger', 'end'];
 
 export class TriggerRunner {
   constructor(world, triggers) {
@@ -88,6 +88,7 @@ export class TriggerRunner {
       case 'spawn': w.spawnEnemies(a.what, a.at, a.count || 1); break;
       case 'collapse': w.collapse(a.target[0], a.target[1]); break;
       case 'light': w.level.setLight(a.area, a.level); break;
+      case 'floor': w.level.setFloor(a.area, a.id); break;
       case 'sound': w.sound(a.id); break;
       case 'message': w.message(a.text, a.seconds || 3); break;
       case 'alarm': w.setAlarm(a.on !== false); break;

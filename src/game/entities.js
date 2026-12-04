@@ -67,6 +67,11 @@ export class Enemy extends Thing {
     super(spec);
     this.def = ENEMIES[spec.type] || ENEMIES.enm_shambler;
     this.voice = voiceOf(spec.type);
+    // Level hooks: trigger ids fired when this enemy dies, or first drops below half health.
+    this.onDeath = spec.onDeath || null;
+    this.onHalf = spec.onHalf || null;
+    this.speedMul = 1;
+    this.cooldownMul = 1;
     this.hp = this.def.hp;
     this.radius = this.def.radius;
     this.blocks = true;
@@ -153,7 +158,7 @@ export class Enemy extends Thing {
         this.mode = 'attack';
         this.current = atk;
         this.attackDone = false;
-        this.cooldown = atk.cooldown * (0.8 + Math.random() * 0.4);
+        this.cooldown = atk.cooldown * this.cooldownMul * (0.8 + Math.random() * 0.4);
         this.play(atk.state, 10, false);
         return;
       }
@@ -169,7 +174,7 @@ export class Enemy extends Thing {
     if (this.def.keepAway && sees && dist < this.def.keepAway) { tx = -tx; ty = -ty; }
     if (this.def.keepAway && sees && Math.abs(dist - this.def.keepAway) < 0.7) return;
     const len = Math.hypot(tx, ty) || 1;
-    const sp = this.def.speed * dt;
+    const sp = this.def.speed * this.speedMul * dt;
     world.moveThing(this, (tx / len) * sp, (ty / len) * sp);
   }
 
@@ -180,6 +185,19 @@ export class Enemy extends Thing {
     world.events.push({ type: 'hit', thing: this, amount });
     world.sfx('flesh_hit', this.x, this.y);
     if (this.hp <= 0) { this.die(world, explosive || this.hp < -30); return; }
+    if (!this.halved && this.hp <= this.def.hp / 2) {
+      this.halved = true;
+      if (this.onHalf) world.triggers.fire(this.onHalf);
+    }
+    const rage = this.def.enrage;
+    if (rage && !this.enraged && this.hp <= this.def.hp * rage.at) {
+      this.enraged = true;
+      this.speedMul = rage.speed;
+      this.cooldownMul = rage.cooldown;
+      this.cooldown = 0;
+      world.sfx(`${this.voice}_wake`, this.x, this.y);
+      world.events.push({ type: 'enrage', thing: this });
+    }
     this.wake(world);
     if (this.mode !== 'attack' && Math.random() < (this.def.boss ? 0.05 : 0.35)) {
       this.mode = 'pain';
@@ -204,6 +222,7 @@ export class Enemy extends Thing {
     if (od?.burst) world.explode(this.x, this.y, od.burst.damage, od.burst.radius, { fx: od.burst.fx, acid: true, source: this });
     if (od?.cloud) world.spawnEffect(od.cloud.fx, this.x, this.y, { loopFor: od.cloud.seconds, hurt: { damage: od.cloud.damage, radius: od.cloud.radius, toxic: true } });
     if (this.def.drop) world.spawnPickup(this.def.drop, this.x, this.y);
+    if (this.onDeath) world.triggers.fire(this.onDeath);
   }
 
   sprite(world) {

@@ -254,7 +254,12 @@ function inspectThing(box, t) {
     if (on) t.flags.push(name);
     if (!t.flags.length) delete t.flags;
   }, label);
-  if (/^(enm|bos)_/.test(t.type)) box.append(field('flags', flag('ambush', 'ambush (wakes on sight only)')));
+  if (/^(enm|bos)_/.test(t.type)) {
+    box.append(field('flags', flag('ambush', 'ambush (wakes on sight only)')));
+    const trig = [['', '(none)'], ...S.level.triggers.map((x) => x.id).filter(Boolean).map((x) => [x])];
+    box.append(field('on death', select(trig, t.onDeath || '', (v) => { if (v) t.onDeath = v; else delete t.onDeath; })));
+    box.append(field('at half health', select(trig, t.onHalf || '', (v) => { if (v) t.onHalf = v; else delete t.onHalf; })));
+  }
   if (isDoor(t.type)) {
     box.append(field('flags', el('div', {}, flag('locked', 'locked until a script unlocks it'), flag('secret', 'secret (counts toward secrets)'))));
     const walls = S.manifest.assets.map((a) => a.id).filter((id) => id.startsWith('tex_'));
@@ -267,12 +272,12 @@ function inspectThing(box, t) {
 
 const ACTION_FIELDS = {
   open: ['door'], close: ['door'], lock: ['door'], unlock: ['door'],
-  spawn: ['what', 'at', 'count'], collapse: ['cell'], light: ['area', 'level'], sound: ['sound'],
+  spawn: ['what', 'at', 'count'], collapse: ['cell'], light: ['area', 'level'], floor: ['area', 'flat'], sound: ['sound'],
   message: ['text', 'seconds'], alarm: ['on'], wait: ['seconds'], trigger: ['trigger'], end: ['next'],
 };
 const ACTION_DEFAULTS = {
   open: { target: '' }, close: { target: '' }, lock: { target: '' }, unlock: { target: '' },
-  spawn: { what: 'enm_shambler', at: '', count: 1 }, collapse: { target: [1, 1] }, light: { area: [0, 0, 1, 1], level: 60 },
+  spawn: { what: 'enm_shambler', at: '', count: 1 }, collapse: { target: [1, 1] }, light: { area: [0, 0, 1, 1], level: 60 }, floor: { area: [0, 0, 1, 1], id: 'flr_water' },
   sound: { id: '' }, message: { text: 'Something stirs.' }, alarm: { on: true }, wait: { seconds: 1 }, trigger: { target: '' }, end: {},
 };
 
@@ -322,6 +327,7 @@ function inspectTrigger(box, t) {
       if (f === 'count') row.append('×', input(a.count ?? 1, (v) => { a.count = v; }, { type: 'number', min: 1 }));
       if (f === 'cell') { a.target = a.target || [1, 1]; row.append('cell', ...[0, 1].map((k) => input(a.target[k], (v) => { a.target[k] = v; }, { type: 'number' }))); }
       if (f === 'area') { a.area = a.area || [0, 0, 1, 1]; row.append('area', ...[0, 1, 2, 3].map((k) => input(a.area[k], (v) => { a.area[k] = v; }, { type: 'number' }))); }
+      if (f === 'flat') row.append('to', select(S.manifest.assets.filter((x) => x.id.startsWith('flr_')).map((x) => [x.id]), a.id, (v) => { a.id = v; }));
       if (f === 'level') row.append('level', input(a.level ?? 60, (v) => { a.level = v; }, { type: 'number', min: 0, max: 255 }));
       if (f === 'sound') {
         row.append(input(a.id, (v) => { a.id = v; }, { placeholder: 'sound id', list: datalist('dl-sounds', [...Object.keys(SOUND_ALIASES), ...Object.keys(SOUNDS)]) }));
