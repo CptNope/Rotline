@@ -1,0 +1,4 @@
+Rotline art batch48: faded orange shipping-container corrugation and packed-earth wire gabion.
+Built-in image_gen; exact prompts and unmodified raw sources retained. Nearest-neighbour reduction to64x64, fixed neutral/rust/concrete palette, no dithering or fullbright. Fully opaque wall materials, including all soil-filled mesh openings. No lettering, logos, labels or military insignia.
+Container maintains8px corrugation rhythm, muted earth/rust orange and sparse exposed steel chips. Gabion uses packed brown/khaki soil behind registered8px square wire grid and small weld highlights. Periodic3px edge cleanup, palette requantised. Both3x3 tiling and32px wrap-offset previews reviewed.
+Validation: npm run check:assets passes. Tier1 151/151; tier2 22/422. No manifest or game code changes.
