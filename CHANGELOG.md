@@ -6,6 +6,9 @@ All notable changes to Rotline are recorded here. The format follows [Keep a Cha
 
 ### Added
 
+- Second level, The Overpass (`levels/z2_overpass.json`): a pileup forces a detour through a maintenance tunnel, then a breaker powers the service lift up to a raider camp at the toll plaza, a blue-keycard barricade, a hound pack and the exit. Two disguised secrets. It introduces crawlers, hounds, raider gunners, a spitter and a bloater, and the sawn-off, assault rifle and pipe bombs.
+- Gear carries between levels (health, armour, weapons, ammo). Dying restarts a level with the gear you entered it with, and `startKit` covers direct starts.
+- Doors can wear any wall texture (`"texture"`) and be flagged `"secret"`.
 - Video presets through a WebGL presenter: sharp-bilinear scaling that fills any screen, bloom from fullbright pixels only, CRT scanlines and vignette. V cycles Arcade / Clean / Off, the choice is remembered, and there's a 2D fallback without WebGL (ADR 0012).
 - Look up and down: mouse Y, Page Up / Page Down, Home or C to recentre, with Build-engine-style y-shearing.
 - Pixel-accurate, height-aware aiming with a small Doom-style vertical aim assist.

@@ -34,9 +34,11 @@ export function decodeGrid(grid, w, h, name = 'grid') {
 }
 
 export class Door {
-  constructor({ id, type, x, y, orient, locked }) {
+  constructor({ id, type, x, y, orient, locked, secret, texture }) {
     this.id = id || null;
     this.type = type;
+    // What the door looks like. A secret door usually borrows the wall texture around it.
+    this.tex = texture || type;
     this.x = x;
     this.y = y;
     this.orient = orient; // 'ns': plane at x+0.5 (blocks east-west travel); 'ew': plane at y+0.5
@@ -44,7 +46,7 @@ export class Door {
     this.target = 0;
     this.key = KEY_DOORS[type] || null;
     this.locked = locked || false; // locked by script, separate from needing a key
-    this.secret = type === 'int_secret_crack';
+    this.secret = type === 'int_secret_crack' || Boolean(secret);
     this.found = false;
     this.speed = 1.6; // fraction per second
   }
@@ -81,7 +83,11 @@ export class Level {
       } else if (t.type.startsWith('int_door_') && t.type !== 'int_door_jamb' && t.type !== 'int_door_exit' || t.type === 'int_secret_crack') {
         const x = Math.floor(t.x), y = Math.floor(t.y);
         const orient = this.isWall(x - 1, y) && this.isWall(x + 1, y) ? 'ew' : 'ns';
-        this.doors.set(y * w + x, new Door({ id: t.id, type: t.type, x, y, orient, locked: (t.flags || []).includes('locked') }));
+        const flags = t.flags || [];
+        this.doors.set(y * w + x, new Door({
+          id: t.id, type: t.type, x, y, orient, texture: t.texture,
+          locked: flags.includes('locked'), secret: flags.includes('secret'),
+        }));
       } else {
         this.things.push(t);
       }
@@ -145,7 +151,7 @@ export class Level {
   assetIds() {
     const ids = new Set([this.sky]);
     for (const g of [this.walls, this.floors, this.ceilings]) for (const v of g) if (v) ids.add(v);
-    for (const d of this.doors.values()) ids.add(d.type);
+    for (const d of this.doors.values()) { ids.add(d.type); ids.add(d.tex); }
     for (const t of this.things) if (!t.type.startsWith('ed_')) ids.add(t.type);
     for (const trig of this.triggers) for (const a of trig.actions || []) if (a.what) ids.add(a.what);
     return [...ids];

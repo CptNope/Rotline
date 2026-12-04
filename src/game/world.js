@@ -23,6 +23,8 @@ export class World {
     this.assets = assets;
     this.level = new Level(levelJson);
     this.player = new Player(this.level.start);
+    // Carried gear from the last level wins; otherwise the level's own starting kit.
+    this.player.applyKit(opts.kit || levelJson.startKit || null);
     this.time = 0;
     this.kills = 0;
     this.secrets = 0;

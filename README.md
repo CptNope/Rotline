@@ -38,7 +38,7 @@ Eleven years ago a fungal plague, **the Rot**, started raising the dead. The mil
 | Art | AI-generated, hand-finished pixel art in one 40-colour palette ([ADR 0003](docs/adr/0003-fixed-40-colour-palette.md), [ADR 0005](docs/adr/0005-ai-art-with-cleanup-pipeline.md)) |
 | Assets | 649 images in 242 assets; 151 for the vertical slice |
 | Levels | Hand-built scripted campaign plus procedural Scavenge runs, one level format ([ADR 0007](docs/adr/0007-shared-level-file-format.md), [ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md)) |
-| Content | 7 zones, 8 weapons, 11 enemy types, 3 bosses |
+| Content | 7 zones, 8 weapons, 11 enemy types, 3 bosses; levels built so far: Main Street, The Overpass |
 | License | [MIT](LICENSE) |
 
 ## How it fits together

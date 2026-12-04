@@ -30,7 +30,7 @@ export function castRay(level, ox, oy, dx, dy, maxDist = 64) {
       const hit = doorHit(door, ox, oy, dx, dy);
       const exit = Math.min(sideX, sideY);
       if (hit && hit.t <= exit + 1e-9 && hit.t >= 0) {
-        return { dist: hit.t, side: door.orient === 'ns' ? 0 : 1, cellX: mapX, cellY: mapY, u: hit.u, id: door.type, door, jamb: false };
+        return { dist: hit.t, side: door.orient === 'ns' ? 0 : 1, cellX: mapX, cellY: mapY, u: hit.u, id: door.tex, door, jamb: false };
       }
     }
     prevDoor = door;

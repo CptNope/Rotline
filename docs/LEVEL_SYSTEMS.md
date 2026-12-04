@@ -56,8 +56,9 @@ Other fields:
 | `ambient` | Default light level for every cell, 0–255 (default 200) |
 | `lights` | `[{ "area": [x, y, w, h], "level": 0-255 }]`, applied over `ambient` |
 | `sky` | Sky panorama shown wherever a ceiling cell is `null` |
+| `startKit` | Gear when a player starts on this level directly: `{ "weapons": [...], "ammo": { "shells": 16 }, "health": 100, "armor": 25 }`. Arriving from the previous level, the player keeps their own weapons, ammo, health and armour instead; keys and power-ups don't carry over. Dying restarts the level with the gear you entered it with. |
 
-**Things:** doors (`int_door_*`, `int_secret_crack`) go on an empty cell with walls on two opposite sides; the engine works out which way they slide. Add `"flags": ["locked"]` to lock one until a script unlocks it. Enemies take `"flags": ["ambush"]` to ignore gunfire and wake only on sight. Editor markers are `ed_player_start`, `ed_spawner`, `ed_item_spawn`, `ed_trigger`, `ed_script`, `ed_light`, `ed_sound`, `ed_secret`, `ed_exit` and `ed_waypoint`. They're invisible in the game, and spawn actions refer to them by `id`.
+**Things:** doors (`int_door_*`, `int_secret_crack`) go on an empty cell with walls on two opposite sides; the engine works out which way they slide. Add `"flags": ["locked"]` to lock one until a script unlocks it. `int_secret_crack`, or any door with `"flags": ["secret"]`, is a secret: opening it counts toward the level's secrets. Give a door `"texture": "<wall ID>"` to draw it as that wall, so a secret on a concrete overpass looks like concrete. Enemies take `"flags": ["ambush"]` to ignore gunfire and wake only on sight. Editor markers are `ed_player_start`, `ed_spawner`, `ed_item_spawn`, `ed_trigger`, `ed_script`, `ed_light`, `ed_sound`, `ed_secret`, `ed_exit` and `ed_waypoint`. They're invisible in the game, and spawn actions refer to them by `id`.
 
 **Switches and the exit** are walls (`int_switch_*`, `int_keypad`, `int_door_exit`) with a trigger whose `use` is that cell. Using one fires the trigger and flips the switch to its second frame.
 
