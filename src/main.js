@@ -4,30 +4,27 @@
 //   ?level=z1_main_street   which level file in levels/ to start on
 //   ?placeholders=1         skip PNG loading and draw every asset as a placeholder
 //   ?god=1                  the player takes no damage (testing)
+//   ?video=arcade|clean|off  screen filter preset (V cycles it in game; the choice is remembered)
 
-import { ASSET_ROOT, SCREEN_H, SCREEN_W, TICK } from './config.js';
+import { ASSET_ROOT, TICK } from './config.js';
 import { AssetStore, browserImageLoader } from './engine/assets.js';
 import { P } from './engine/color.js';
 import { Input } from './engine/input.js';
+import { PRESETS, Presenter } from './engine/present.js';
 import { Renderer } from './engine/renderer.js';
 import { Hud } from './game/hud.js';
 import { World } from './game/world.js';
 
 const params = new URLSearchParams(location.search);
 const canvas = document.getElementById('screen');
-const ctx = canvas.getContext('2d');
-canvas.width = SCREEN_W;
-canvas.height = SCREEN_H;
-const image = ctx.createImageData(SCREEN_W, SCREEN_H);
-const pixels = new Uint32Array(image.data.buffer);
 
-function fit() {
-  const scale = Math.max(1, Math.floor(Math.min(innerWidth / SCREEN_W, innerHeight / SCREEN_H)));
-  canvas.style.width = `${SCREEN_W * scale}px`;
-  canvas.style.height = `${SCREEN_H * scale}px`;
-}
-addEventListener('resize', fit);
-fit();
+// Video preset: URL first, then the last choice (browser storage can be unavailable; that's fine).
+const store = {
+  get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
+  set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* not saved */ } },
+};
+const savedVideo = params.get('video') || store.get('rotline.video') || 'arcade';
+const presenter = new Presenter(canvas, PRESETS[savedVideo] ? savedVideo : 'arcade');
 
 const fetchJson = async (path) => {
   const res = await fetch(ASSET_ROOT + path);
@@ -70,6 +67,11 @@ class Game {
   frame(now) {
     const dt = Math.min(0.1, (now - this.last) / 1000);
     this.last = now;
+    if (this.input.was('video')) {
+      store.set('rotline.video', presenter.cycle());
+      this.world?.message(`Video: ${presenter.label}`, 1.5);
+      this.input.pressed.delete('KeyV');
+    }
     if (this.mode === 'title') {
       this.drawTitle();
       if (this.input.locked && this.world) this.mode = 'playing';
@@ -92,8 +94,7 @@ class Game {
       }
       this.drawWorld(dt);
     }
-    pixels.set(this.renderer.buf);
-    ctx.putImageData(image, 0, 0);
+    presenter.present(this.renderer.buf, this.mode === 'title' ? null : this.renderer.glow);
     requestAnimationFrame((t) => this.frame(t));
   }
 
@@ -115,7 +116,7 @@ class Game {
     r.blit(this.assets.frame('ui_title_bg'), 0, 0);
     const h = this.hud;
     h.center(r.buf, 'CLICK TO START', 120, P('x1'));
-    const help = ['WASD MOVE   MOUSE LOOK   CLICK FIRE', 'E USE   R RELOAD   1-8 WEAPONS   TAB MAP'];
+    const help = ['WASD MOVE   MOUSE LOOK   CLICK FIRE', 'E USE   R RELOAD   1-8 WEAPONS   TAB MAP', `V VIDEO: ${presenter.label}`];
     help.forEach((s, i) => h.center(r.buf, s, 150 + i * 9, P('n6')));
     const st = this.assets.stats;
     h.center(r.buf, `${st.real} PNGS   ${st.placeholder} PLACEHOLDERS`, 200, P('n4'));

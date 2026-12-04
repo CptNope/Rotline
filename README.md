@@ -22,9 +22,10 @@ npm start          # http://localhost:8080
 | 1–8, mouse wheel | Weapons |
 | Shift | Walk |
 | Tab | Automap |
+| V | Video preset: Arcade, Clean, Off |
 | Esc | Pause |
 
-URL options: `?god=1` (no damage), `?placeholders=1` (ignore PNGs), `?level=<id>`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
+URL options: `?god=1` (no damage), `?placeholders=1` (ignore PNGs), `?level=<id>`, `?video=arcade|clean|off`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
 
 Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Rotline**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
 

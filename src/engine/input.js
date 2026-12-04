@@ -16,6 +16,7 @@ const BIND = {
   walk: ['ShiftLeft', 'ShiftRight'],
   map: ['Tab'],
   enter: ['Enter'],
+  video: ['KeyV'],
 };
 
 export class Input {

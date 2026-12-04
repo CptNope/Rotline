@@ -15,3 +15,4 @@ Each ADR records one decision: the context, what was decided, and what it costs.
 | [0009](0009-campaign-handbuilt-scavenge-procedural.md) | Hand-built campaign, procedural Scavenge mode | Accepted | 2026-12-03 |
 | [0010](0010-placeholder-art.md) | Draw placeholder art for any missing PNG | Accepted | 2026-12-03 |
 | [0011](0011-vanilla-es-modules-no-build.md) | Vanilla ES modules, no build step | Accepted | 2026-12-03 |
+| [0012](0012-webgl-presenter-with-fallback.md) | WebGL filter pass (sharp scaling, bloom, scanlines) with a 2D fallback | Accepted | 2026-12-03 |
