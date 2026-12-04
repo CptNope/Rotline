@@ -1,0 +1,9 @@
+Rotline art batch 22: environment props
+
+Finished: prp_car_burnt (128x64), prp_trash (64x64), prp_dumpster (64x64). All are front-facing, centred and bottom-anchored, fixed Rotline palette, binary alpha and no fullbright pixels. Headlights are dark, car has no tyres, dumpster lid is half open, paper scraps are blank.
+
+Built-in image_gen used; prompts.json records exact final prompts. Unmodified raw outputs are in art-source/<id>/raw.png. Processing: magenta key removal, silhouette crop, proportional nearest-neighbour fit, palette quantisation without dithering. Canvas sizes and manifest paths unchanged.
+
+Validation: npm run check:assets passes; 75/151 tier-one images present. Bottom-edge contact checked programmatically, full-size pixel silhouettes visually inspected. Preview columns car, trash pile, dumpster, dark background above and light below, all at a common 3x nearest-neighbour scale.
+
+Earlier pending first-person weapon and missing shared-gib reference jobs remain documented in prior batches.
