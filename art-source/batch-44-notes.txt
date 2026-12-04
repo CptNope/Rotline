@@ -1,0 +1,4 @@
+Rotline art batch44: cream subway tiles with maroon band and cracked water-stained variant.
+Built-in image_gen; exact prompts and unmodified raw sources retained. Variant B uses generated A as a material reference. Nearest-neighbour course-aware cropping/resizing creates32x16 rectangular tile courses, stagger16px, native grout registration at16px grid. Warm cream/bone and neutral highlights, concrete/khaki grime, blood ramp for maroon glaze. Fully opaque64x64, nondithered fixed-palette quantisation, no fullbright or rot-green colours.
+Subway A has second-course maroon band; B has all-cream courses with cracks and water damage. Repeat boundaries receive3px periodic cleanup, palette requantised; no smooth image interpolation.
+Validation: npm run check:assets passes. Tier1 151/151; tier2 14/422.3x3 repetition and32px offset previews reviewed. No manifest or game code changes.
