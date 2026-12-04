@@ -1,0 +1,3 @@
+Reload arm correction: user-supplied rotline-tier1-reloads (1).zip.
+Imported supplied finished PNGs and raw strips without image modification. Eight changed frames: pistol reload f1-f3, shotgun pump f1-f3, shotgun load f1-f2. Pistol reload f4, pistol reload source and shotgun pump source are byte-identical to previous versions. Shotgun load source replaced with supplied revised strip.
+Visual comparison confirms forearms now reach the bottom edge without the old side cutoffs; shotgun loading poses are revised. Every finished frame remains192x128, exact Rotline palette, alpha0/255 and bottom-anchored. Full asset checker passes; tier1 151/151, tier2 30/422. No game code or manifest changes. Prior versions remain in Git history.
