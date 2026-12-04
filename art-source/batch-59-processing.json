@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sky_night",
+    "source": [
+      2172,
+      724
+    ],
+    "crop": [
+      0,
+      134,
+      2172,
+      591
+    ],
+    "fullbright": 196,
+    "wrapEdgePixelsIdentical": true
+  },
+  {
+    "id": "sky_toxic",
+    "source": [
+      2243,
+      701
+    ],
+    "crop": [
+      0,
+      0,
+      2243,
+      580
+    ],
+    "fullbright": 0,
+    "wrapEdgePixelsIdentical": true
+  }
+]

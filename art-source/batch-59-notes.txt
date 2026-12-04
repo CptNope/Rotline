@@ -1,0 +1,6 @@
+Rotline art batch59: rainy night and toxic dawn360-degree sky panoramas.
+Built-in image_gen produced two original sources using approved sky_dusk for style/horizon scale and Rotline swatch for colour reference. Exact augmented prompts and unmodified raws retained. Finished1024x160 PNGs, nearest-neighbour sampling, nondithered palette quantization, fully opaque.
+Night: rain/clouds in neutral/cold ramps, low ruined skyline and distant fires. Source letterbox removed using crop [0,134,2172,591] from2172x724.196 fullbright flame pixels, restricted to bottom32px; no emissive clouds.
+Toxic: muted green/khaki dawn haze and spore clouds over layered ruins, with dim rust accents. Source bottom empty band removed using crop [0,0,2243,580] from2243x701. No fullbright colours.
+48px horizontal edge cleanup and requantization; left/right edge pixels are identical on all160 rows. No vertical tiling applied, preserving zenith and horizon. Processing bounds and emission counts retained in batch-59-processing.json.
+Validation: npm run check:assets passes; tier1 151/151, tier2 111/422, tier3 29/76. Two-copy horizontal wraps and enlarged join previews visually reviewed. No game code or manifest changes.
