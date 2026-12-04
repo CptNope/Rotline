@@ -1,0 +1,5 @@
+Rotline art batch57: pipe/duct ceiling and exposed wooden roof joists.
+Built-in image_gen, two original sources generated separately with Rotline palette reference. Exact augmented prompts and unmodified raw outputs retained. Finished textures64x64, nearest-neighbour sampled, nondithered fixed palette, fully opaque, no fullbright or rot-green colours.
+Pipes: two rusted vertical services, steel collars and horizontal duct over dark backing.2px periodic edge cleanup in both directions.
+Wood: source joist periods sampled onto four regular16px intervals; incomplete last source period replaced by first complete source period, preserving source grain. Beam face earth colours darkened one palette step for readability.2px top/bottom periodic cleanup; horizontal boundaries retain the natural transition from backing to next joist rather than averaging across a structural edge.
+Validation: npm run check:assets passes. Tier1 151/151; tier2 107/422; tier3 29/76. Both3x3 repeats and32px wrap-offset previews visually reviewed. No game code or manifest changes.
