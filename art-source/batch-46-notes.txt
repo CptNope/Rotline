@@ -1,0 +1,4 @@
+Rotline art batch46: subway tunnel cable wall and dead generator machinery wall.
+Built-in image_gen; exact prompts and unmodified raw sources retained. Nearest-neighbour reduction to64x64, fixed neutral/rust/concrete/bone palette without dithering, fully opaque, no fullbright or rot-green. Tunnel source rows remapped to register three cable runs on16/32/48 grid, preserving clamps and flat concrete. Machinery has louvred vent, riveted cabinets, dead cable coils and two blank gauge discs with simple pointers; no lettering, numbers or lights.
+Periodic3px edge cleanup with palette requantisation. Both3x3 repeats and32px wrap-offset previews reviewed for cable joins, material continuity and small-feature readability.
+Validation: npm run check:assets passes. Tier1 151/151; tier2 18/422. No game code or manifest changes.
