@@ -1,0 +1,5 @@
+Rotline art batch 34: original hand-lettered ROTLINE wordmark.
+Manifest hand asset, no image_gen used. Original seven-column/nine-row title glyphs, chunky capitals with stepped grey faces, rot-green lower edges and attached uneven drips. Native dark outline and small wear marks. No external typeface or copied logo. Directly authored as requested by ui_logo instructions.
+Canvas256x64, transparent alpha0/255, all opaque pixels exact Rotline palette. Rot green g0-g3 and neutral n0/n3/n5/n6/n7 only, no fullbright colours. Outline/drip margins checked; no clipped edges. Original glyphs, placement, drip lengths and wear marks retained in lettering-source.json; reproducible processing source included in bundle.
+Validation: npm run check:assets passes; 122/151 tier-one images. Spelling ROTLINE and light/dark background readability reviewed.
+Runtime note: art only. Current title/menu paths do not reference ui_logo directly; wiring it into a title screen remains separate. No game code changes.
