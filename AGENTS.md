@@ -47,6 +47,14 @@ One commit per finished asset or per small batch, for example `art: enm_shambler
 
 The game itself is vanilla ES modules with no build step ([docs/ENGINE.md](docs/ENGINE.md)). Before committing code changes, run `npm test`. The game must stay playable with zero PNGs, because placeholders stand in for anything missing. Don't hard-code art; refer to assets by manifest ID. Build and change levels in the editor (`/editor/`) or by editing `levels/*.json`; `npm test` runs the same level checks the editor shows.
 
+## Levels
+
+Levels are JSON in `levels/`, listed in `levels/index.json`. The format is in [docs/LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md). People build them in the editor; an agent can edit the JSON directly. Either way:
+
+- Keep the legend-and-rows layout and the existing legend characters, so diffs stay readable.
+- Run `npm test`. `tests/levels.test.mjs` runs `src/engine/validate.js` on every level and fails on any error (missing floor, open map edge, door without walls, broken trigger target, unknown asset ID).
+- Every level needs a player start and a use trigger on an exit wall with an `end` action.
+
 ## Setup
 
 ```sh

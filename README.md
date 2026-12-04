@@ -2,7 +2,9 @@
 
 A retro first-person zombie-survival shooter for the browser, in the style of 1990s boomer shooters. A 2.5D raycaster, palette-locked pixel art, a hand-built scripted campaign and a procedural Scavenge mode.
 
-> **Status: engine playable, art in progress.** The raycaster, weapons, enemies, scripting and a full Main Street level work today, drawn with placeholder art. Real sprites replace the placeholders as they're added, with no code changes. See the [roadmap](ROADMAP.md).
+> **Status: two levels playable, level editor working, art in progress.** The engine, all 8 weapons, every enemy type, scripting and two campaign levels (Main Street and The Overpass) work today. Tier 1 art is 72 of 151 images done; anything not drawn yet shows as placeholder art, and real sprites replace it with no code changes. See the [roadmap](ROADMAP.md).
+
+Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Rotline**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
 
 ## Play
 
@@ -25,22 +27,32 @@ npm start          # http://localhost:8080
 | V | Video preset: Arcade, Clean, Off |
 | Esc | Pause |
 
-Level editor: run `npm start` and open http://localhost:8080/editor/. See [the editor guide](docs/LEVEL_SYSTEMS.md#the-editor).
-
 URL options: `?god=1` (no damage), `?placeholders=1` (ignore PNGs), `?level=<id>`, `?video=arcade|clean|off`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
 
-Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Rotline**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
+## Build levels
+
+Run `npm start` and open http://localhost:8080/editor/. Paint walls, floors and ceilings, place things, script triggers, and press P to playtest from the cell under the cursor. See [the editor guide](docs/LEVEL_SYSTEMS.md#the-editor).
+
+## Develop
+
+```sh
+npm test           # level checks, ray casting, aiming, progression, editor model, placeholders
+```
+
+The game is plain ES modules with no build step, so edit and reload.
 
 ## At a glance
 
 | | |
 | --- | --- |
 | Engine | Grid raycaster with floor and ceiling casting, HTML5 canvas ([ADR 0001](docs/adr/0001-raycaster-engine.md)) |
-| Resolution | 384 × 216, integer-scaled ×5 to 1080p ([ADR 0002](docs/adr/0002-internal-resolution-384x216.md)) |
+| Resolution | 384 × 216 internal ([ADR 0002](docs/adr/0002-internal-resolution-384x216.md)), shown through a WebGL filter pass: sharp pixel scaling to any screen, bloom on glowing colours, optional scanlines ([ADR 0012](docs/adr/0012-webgl-presenter-with-fallback.md)) |
 | Art | AI-generated, hand-finished pixel art in one 40-colour palette ([ADR 0003](docs/adr/0003-fixed-40-colour-palette.md), [ADR 0005](docs/adr/0005-ai-art-with-cleanup-pipeline.md)) |
 | Assets | 649 images in 242 assets; 151 for the vertical slice |
 | Levels | Hand-built scripted campaign plus procedural Scavenge runs, one level format ([ADR 0007](docs/adr/0007-shared-level-file-format.md), [ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md)) |
-| Content | 7 zones, 8 weapons, 11 enemy types, 3 bosses; levels built so far: Main Street, The Overpass |
+| Content | 7 zones, 8 weapons, 11 enemy types, 3 bosses |
+| Levels built | Z1 Main Street, Z2 The Overpass (gear carries over between them) |
+| Tools | Browser level editor with live problem checks and one-key playtest ([ADR 0013](docs/adr/0013-browser-level-editor.md)) |
 | License | [MIT](LICENSE) |
 
 ## How it fits together
@@ -87,7 +99,7 @@ pie showData
 
 | Tier | Images | What it gets you |
 | --- | ---: | --- |
-| 1 | 151 | A playable, scripted Main Street level: 3 weapons, Shambler and Runner, Z1 textures, HUD |
+| 1 | 151 | A playable, scripted Main Street level: 3 weapons, Shambler and Runner, Z1 textures, HUD. **72 done** |
 | 2 | 422 | The full campaign: zones Z2–Z7, every weapon, enemy and boss, and the Scavenge kits |
 | 3 | 76 | Polish: extra textures, decals, two more enemies, small FX |
 
@@ -123,8 +135,8 @@ An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A perso
 | [docs/ART_BIBLE.md](docs/ART_BIBLE.md) | Palette, rules, sizes, animation states, naming, pipeline, prompt templates |
 | [docs/ASSETS.md](docs/ASSETS.md) | Every asset, by category (generated) |
 | [docs/PROMPTS.md](docs/PROMPTS.md) | Every generation prompt in work order (generated) |
-| [docs/LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md) | Level file format, triggers, editor, procedural generator |
-| [docs/ENGINE.md](docs/ENGINE.md) | Code layout, the frame, lighting, placeholders, gameplay rules |
+| [docs/LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md) | Level file format, triggers, the editor guide, procedural generator |
+| [docs/ENGINE.md](docs/ENGINE.md) | Code layout, the frame, video presets, lighting, placeholders, gameplay rules |
 | [docs/adr/](docs/adr/README.md) | Architecture decision records |
 | [ROADMAP.md](ROADMAP.md) | Phases and gates |
 | [CHANGELOG.md](CHANGELOG.md) | What changed |
@@ -134,7 +146,7 @@ An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A perso
 
 ```text
 index.html       the game page
-src/engine/      renderer, ray casting, level loading, assets, placeholders, input
+src/engine/      renderer, ray casting, level loading and validation, assets, placeholders, video, input
 src/game/        world rules, player and weapons, enemies, triggers, HUD
 levels/          level files + index.json
 assets/          finished PNGs + manifest.json + present.json + palette/
@@ -142,7 +154,8 @@ art-source/      raw AI outputs and reference sheets (never shipped)
 docs/            design, art bible, engine, generated asset list and prompts, ADRs
 tools/           asset build, asset checker, dev server
 tests/           node:test suite (npm test)
-editor/          the level editor page (code in src/editor/)
+editor/          the level editor page
+src/editor/      editor UI and level model
 ```
 
 Deploy: GitHub Pages from `main`, repo root. There's no build step ([ADR 0011](docs/adr/0011-vanilla-es-modules-no-build.md)).
