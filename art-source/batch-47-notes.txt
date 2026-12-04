@@ -1,0 +1,4 @@
+Rotline art batch47: soot-black industrial brick and stacked sandbag wall.
+Built-in image_gen; exact prompts and unmodified raw sources retained. Nearest-neighbour reduction to64x64, fixed-palette nondithered quantisation, fully opaque. Industrial brick uses neutral n0-n5 plus sparse dark-earth chips; mortar registered as16x8 courses staggered8px. Sandbags use concrete/khaki, earth and dull tan highlights; alternate16px-high rows shifted16px into a stable overlapping stack. Woven cloth/stitch patches contain no branding or lettering.
+Periodic3px edge cleanup with palette requantisation. No fullbright or rot-green wall colours. Both3x3 repeated previews and32px wrap offsets reviewed for seam continuity and native-size readability.
+Validation: npm run check:assets passes. Tier1 151/151; tier2 20/422. No game code or manifest changes.
