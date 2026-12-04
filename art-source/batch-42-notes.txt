@@ -1,0 +1,4 @@
+Rotline art batch42: crushed-car barricade wall and grimy hospital tiles.
+Built-in image_gen; exact prompts and unmodified raw images retained. Nearest-neighbour reduction to64x64, nondithered fixed-palette quantisation, opaque alpha255. Wreckwall uses neutral/rust/blood/cold-dark ramps; no real vehicle brands, labels, license plates or copied designs. Hospital uses neutral pale tile and concrete/khaki olive band, avoiding rot-green wall colours outside Bloom. No fullbright colours.
+Native cleanup: periodic four-texel edge correction with palette requantisation. Hospital grout registered at0/16/32/48 in both axes; stripe occupies second tile row. Entire image remains flat material, no scenery or lighting spotlight.
+Validation: npm run check:assets passes; tier1 151/151, tier2 10/422.3x3 tile and32px wrap-offset previews reviewed. No game code or manifest changes.
