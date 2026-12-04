@@ -143,8 +143,17 @@
  "assets/weapons/wpn_pistol_fire_f2.png",
  "assets/weapons/wpn_pistol_flash_f1.png",
  "assets/weapons/wpn_pistol_idle_f1.png",
+ "assets/weapons/wpn_pistol_reload_f1.png",
+ "assets/weapons/wpn_pistol_reload_f2.png",
+ "assets/weapons/wpn_pistol_reload_f3.png",
+ "assets/weapons/wpn_pistol_reload_f4.png",
  "assets/weapons/wpn_shotgun_fire_f1.png",
  "assets/weapons/wpn_shotgun_fire_f2.png",
  "assets/weapons/wpn_shotgun_flash_f1.png",
- "assets/weapons/wpn_shotgun_idle_f1.png"
+ "assets/weapons/wpn_shotgun_idle_f1.png",
+ "assets/weapons/wpn_shotgun_load_f1.png",
+ "assets/weapons/wpn_shotgun_load_f2.png",
+ "assets/weapons/wpn_shotgun_pump_f1.png",
+ "assets/weapons/wpn_shotgun_pump_f2.png",
+ "assets/weapons/wpn_shotgun_pump_f3.png"
 ]

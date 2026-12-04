@@ -1,0 +1,4 @@
+Imported user-provided rotline-tier1-reloads.zip.
+Nine finished192x128 PNGs: four pistol reload, three shotgun pump, two shotgun load. Three original raw strips included. User files copied unchanged; no regeneration or image edits. Source archive README preserved under art-source/imports/tier1-reloads/README-INSTALL.txt as provenance, not repository instructions.
+Validation: every imported PNG exactly matches manifest dimensions and Rotline palette, alpha0/255. npm run check:assets passes; tier1 151/151 (100%), tier2 6/422. Preview reviewed. No game code changes.
+Earlier moderation notes retained as historical records; the nine missing frames are now supplied and present.
