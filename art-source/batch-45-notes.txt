@@ -1,0 +1,4 @@
+Rotline art batch45: slimy sewer brick and rusty utility-pipe wall.
+Built-in image_gen; exact prompts and unmodified raw outputs retained. Nearest-neighbour sampling, fixed-palette nondithered quantisation, opaque64x64 PNGs, no fullbright. Sewer brick uses neutral/rust/concrete ramps; slime stays muted khaki, no rot-green outside Bloom. Source crop registered as16x8 courses staggered8px, native mortar cleanup. Pipes shifted onto16/48 grid with horizontal run near32; gauge discs contain only plain pointer, no generated lettering/numbers.
+Periodic3px edge cleanup, palette requantised. Tiling, readable valves/gauges, drip marks, flat lighting and32px wrap-offset previews visually reviewed.
+Validation: npm run check:assets passes. Tier1 151/151; tier2 16/422. No game code or manifest changes.
