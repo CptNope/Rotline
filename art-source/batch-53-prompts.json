@@ -1,0 +1,20 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "flr_lino_blood",
+      "prompt": "Use case: stylized-concept.\nPrimary request: seamless tileable chequered linoleum with blood drag marks texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime.\nInput image1: approved hospital linoleum material and exact checker grid reference. Image2: Rotline colour palette only.\nProduction: ONE opaque square1024x1024 pixel-art floor texture for64x64 final. Preserve the reference's4x4 grey-beige/charcoal checker grid with dark1px seams at final0/16/32/48. Add a small number of irregular flat dried dark-red blood drag streaks over the tile surface, diagonally sweeping across the middle with a few scattered short smudges. Large exposed floor areas remain visible. Stains stay inside the image, taper naturally before the outermost8% margin so the perimeter can join clean floor tiles. Graphic nonrealistic 1990s red pixel stains only; no bodies, body parts, organs, wounds, weapons, footprints, writing, gore piles or objects. Stains use only dark maroon #2E0A0C #5A1014 #8C1C1E and a little #C03028, not glowing. Keep the existing flat neutral/khaki floor colours. Crisp coarse pixels, no gradients or dithering, no cast shadows, no directional spotlight, no perspective.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects.",
+      "reference_images": [
+        "assets/textures/flats/flr_lino.png",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "flr_dirt",
+      "prompt": "Use case: stylized-concept.\nPrimary request: seamless tileable packed dirt with gravel texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime.\nInput image1: Rotline colour palette reference only, do not reproduce swatch layout.\nProduction: ONE opaque square1024x1024 original coarse pixel-art floor material for64x64 final. Flat compacted dry earth in medium dark muted brown, irregular subtle patches of darker soil, scattered small embedded charcoal/khaki/grey gravel chips, few larger flat pebbles. Packed dirt remains dominant, gravel sparse and readable. Evenly distributed texture that repeats seamlessly on all four sides, no central object or focal mound. Strictly directly overhead, no horizon or relief shadows, flat uniform material lighting. Large hard pixel clusters, no tiny photographic noise. Earth #4A2617 #6E3A1F #9A5A2C; gravel #45434D #6B6873 #3B382C #5C5843 #827C5E. No rot green, no fullbright.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects, plants, footprints, tire tracks.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}

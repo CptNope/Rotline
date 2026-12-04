@@ -1,0 +1,5 @@
+Rotline art batch53: blood-drag hospital linoleum and packed dirt/gravel.
+Built-in image_gen, two original source images retained unmodified with exact augmented prompts. Blood variant uses approved clean linoleum and palette references; dirt uses palette reference. Nearest-neighbour reduction to64x64, nondithered exact-palette quantization, fully opaque, no fullbright.
+Blood variant:147 generated red stain texels isolated and palette-locked to blood ramp, composited over unchanged approved flr_lino. Other texels, including the5px perimeter and original checker grid, remain byte-identical to clean tile. This preserves compatibility with adjacent clean hospital flooring.
+Dirt: muted rust/earth ground with scattered neutral/khaki gravel,3px periodic edge cleanup and requantization.
+Validation: npm run check:assets passes. Tier1 151/151; tier2 92/422. Both3x3 repeats and32px wrap-offset previews visually reviewed. No game code or manifest changes.
