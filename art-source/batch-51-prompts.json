@@ -1,0 +1,21 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "tex_z7_trans_brick",
+      "prompt": "Use case: stylized-concept.\nseamless tileable red brick half overgrown by flesh and fungus texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects.\nProduction: ONE square1024x1024 material texture for64x64 final, coarse hard pixels, opaque, no gradients/dithering or fullbright. Uniform material lighting, no spotlight/vignette/cast shadow, fills whole image edge to edge. No text/logos/objects/scene perspective. Image1 is approved street brick material; image2 is fungus material; image3 is organic membrane material. Match these original game textures. Flat FRONT wall view, not top-down. Red-brown brick remains exposed over about half the surface, while irregular dusty pink-grey fleshy membrane, a few scalloped shelf-fungus growths and pale mycelium threads creep over the other half. A convincing uneven transition between masonry and organic growth, no hard geometric divider. Broad readable clumps instead of many tiny details. Keep original brick/mortar course rhythm readable where exposed. Nonrealistic fictional environment: no human bodies, organs, realistic wounds, eyes or gore. Palette rust #4A2617 #6E3A1F #9A5A2C, mortar #2B2A33 #45434D, organic #5E3D33 #8F6450 #C4987A #6B6873, muted fungus #34452A #52663B #827C5E, pale threads #CFCBD0 #E6CFAE. Repeat-safe boundaries, no empty holes or floating objects.",
+      "reference_images": [
+        "assets/textures/walls/tex_z1_brick_a.png",
+        "assets/textures/walls/tex_z7_fungus.png",
+        "assets/textures/walls/tex_z7_flesh_a_f1.png"
+      ]
+    },
+    {
+      "id": "flr_asphalt_weeds",
+      "prompt": "Use case: stylized-concept.\nseamless tileable asphalt with dead weeds pushing through cracks texture, 1990s boomer-shooter floor texture, retro pixel art, seen from directly above, top-down, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects.\nProduction: ONE square1024x1024 material texture for64x64 final, coarse hard pixels, opaque, no gradients/dithering or fullbright. Uniform material lighting, no spotlight/vignette/cast shadow, fills whole image edge to edge. No text/logos/objects/scene perspective. Strictly TOP-DOWN asphalt ground surface. Weathered dark-grey road aggregate, a few irregular deep cracks with small dried weed tufts pushing through them. Dead straw-coloured grass blades form a handful of compact clusters viewed from directly above, not side-view plants. Asphalt remains dominant with large quiet areas, sparse small gravel chips. No road paint, tire tracks, litter, vehicles, standing objects, horizon, floor perspective or cast shadows. Cracks and ground grain connect seamlessly on all four edges. Palette asphalt #1A1820 #2B2A33 #45434D #6B6873, cracks #0B0A0C, dead weeds #5C5843 #827C5E #AAA37F #C4853F #E0B46A, no bright green.\nInput image role: approved plain asphalt material reference; match its grey aggregate grain and dark crack colours, adding only sparse dead weed tufts.",
+      "reference_images": [
+        "assets/textures/flats/flr_asphalt.png"
+      ]
+    }
+  ]
+}

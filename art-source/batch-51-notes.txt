@@ -1,0 +1,5 @@
+Rotline art batch51: organic brick transition and weed-cracked asphalt.
+Two original built-in image_gen sources retained unmodified with exact prompts. Finished textures are64x64, fully opaque, nearest-neighbour reduced and palette quantized without dithering.
+Transition wall: native-pixel organic material mask composited over approved street brick; irregular growth covers the central region and original brick is preserved around the4px perimeter for repeat compatibility. No fullbright colours.
+Asphalt: top-down cracked grey aggregate with sparse dead weed tufts, restricted neutral/earth/khaki palette. Three-pixel opposite-edge blending and requantization for periodic boundaries. No fullbright colours.
+Validation: npm run check:assets passes; tier1 151/151, tier2 30/422. Both3x3 repeats and32px wrap-offset previews visually reviewed. No manifest or game-code changes.
