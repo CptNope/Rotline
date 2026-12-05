@@ -1294,7 +1294,15 @@
    256,
    256
   ],
+  "assets/sprites/props/prp_hydrant.png": [
+   256,
+   256
+  ],
   "assets/sprites/props/prp_lamp.png": [
+   256,
+   512
+  ],
+  "assets/sprites/props/prp_lamp_broken.png": [
    256,
    512
   ],

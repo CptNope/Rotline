@@ -1,0 +1,20 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "prp_lamp_broken",
+      "prompt": "Use case: stylized-concept. Primary request: street lamp snapped and bent over, dark, single sprite for a1990s boomer-shooter first-person game, retro pixel art, front view facing camera, complete prop centred, bottom touching bottom edge, chunky hard-edged pixels, selective1-pixel dark outline, muted rust brown, concrete grey, khaki and dried-blood red palette, flat upper-left lighting, solid flat magenta #FF00FF background, no ground shadow, no scenery. Image1 is the approved street-lamp STYLE and original-design reference; Image2 palette. Create ONE damaged counterpart of this municipal street lamp: its rusty charcoal metal shaft is buckled/snapped partway up and bends over to the viewer-right, with the lamp arm/head drooping downward but still visibly attached by bent metal and a short hanging cable. Strong clearly broken silhouette, broad stable metal foot/base. Keep every part including the hanging head and cable inside a tall narrow64x128 sprite silhouette, generous side/top magenta margins, base on baseline. Lamp lens is dirty dark grey and completely UNLIT, no yellow panel, no bright lamp glow, no light pool. Match original lamp materials and design family. Large coarse clusters readable after reduction, restrained rust/chips. No text, letters, numbers, symbols, logos, brands, labels, insignia, people, extra props, floor line, floor perspective, cast shadow, spotlight or vignette. No fullbright colours or glow. Avoid blurry, gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,watermark,borders,cropped,cut off,duplicate objects.",
+      "reference_images": [
+        "art-source/prp_lamp/raw.png (style and original design)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "prp_hydrant",
+      "prompt": "Use case: stylized-concept. Primary request: red fire hydrant, paint peeling, single sprite for a1990s boomer-shooter first-person game, retro pixel art, front view facing camera, complete prop centred, bottom touching bottom edge, chunky hard-edged pixels, selective1-pixel dark outline, muted rust brown, concrete grey, khaki and dried-blood red palette, flat upper-left lighting, solid flat magenta #FF00FF background, no ground shadow, no scenery. ONE squat old municipal hydrant, cylindrical centre body with domed cap, two short capped side outlets and one large round front cap, broad bolted base. Worn muted dried-red paint peeling in a few large chips to dark iron and dull rust, grey metal rim highlights. Front-facing symmetrical arrangement, complete cap, side outlets and base inside generous magenta margins, fits64x64. No water spray, hose, signage or other objects. All surfaces non-emissive. Broad chunky clusters and clear simple cap shapes; no tiny noisy texture. Palette swatch colour reference only. No text, letters, numbers, symbols, logos, brands, labels, insignia, people, extra props, floor line, floor perspective, cast shadow, spotlight or vignette. No fullbright colours or glow. Avoid blurry, gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,watermark,borders,cropped,cut off,duplicate objects.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}

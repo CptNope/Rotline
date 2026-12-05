@@ -4929,6 +4929,23 @@
   "score": 0.137,
   "status": "ok"
  },
+ "assets/sprites/props/prp_hydrant.png": {
+  "raw": "art-source/prp_hydrant/raw.png",
+  "box": [
+   162,
+   10.3,
+   1083.9,
+   1254
+  ],
+  "at": [
+   9,
+   4,
+   45,
+   60
+  ],
+  "score": 0.124,
+  "status": "ok"
+ },
  "assets/sprites/props/prp_lamp.png": {
   "raw": "art-source/prp_lamp/raw.png",
   "box": [
@@ -4944,6 +4961,23 @@
    126
   ],
   "score": 0.153,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_lamp_broken.png": {
+  "raw": "art-source/prp_lamp_broken/raw.png",
+  "box": [
+   200,
+   526,
+   799,
+   1774
+  ],
+  "at": [
+   2,
+   4,
+   60,
+   124
+  ],
+  "score": 0.136,
   "status": "ok"
  },
  "assets/sprites/props/prp_sandbags.png": {

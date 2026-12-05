@@ -1,0 +1,78 @@
+[
+  {
+    "file": "assets/sprites/props/prp_lamp_broken.png",
+    "canvas": [
+      64,
+      128
+    ],
+    "sourceBox": {
+      "x0": 199,
+      "x1": 798,
+      "y0": 526,
+      "y1": 1773
+    },
+    "scale": 0.09935897435897435,
+    "placedSize": [
+      60,
+      124
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 0,
+    "bottomPixels": 30,
+    "hdMatch": {
+      "raw": "art-source/prp_lamp_broken/raw.png",
+      "box": [
+        200,
+        526,
+        799,
+        1774
+      ],
+      "at": [
+        2,
+        4,
+        60,
+        124
+      ],
+      "score": 0.136,
+      "status": "ok"
+    }
+  },
+  {
+    "file": "assets/sprites/props/prp_hydrant.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": {
+      "x0": 161,
+      "x1": 1088,
+      "y0": 9,
+      "y1": 1253
+    },
+    "scale": 0.04819277108433735,
+    "placedSize": [
+      45,
+      60
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 0,
+    "bottomPixels": 35,
+    "hdMatch": {
+      "raw": "art-source/prp_hydrant/raw.png",
+      "box": [
+        162,
+        10.3,
+        1083.9,
+        1254
+      ],
+      "at": [
+        9,
+        4,
+        45,
+        60
+      ],
+      "score": 0.124,
+      "status": "ok"
+    }
+  }
+]
