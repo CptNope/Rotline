@@ -1,0 +1,162 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_tendril_rise_a1_f1.png",
+    "sourceBox": {
+      "x0": 167,
+      "x1": 550,
+      "y0": 364,
+      "y1": 723,
+      "rootCentre": 358.5
+    },
+    "sourceHeightNormalization": 1,
+    "sharedScale": 0.1447013529386175,
+    "scale": 0.1447013529386175,
+    "placedSize": [
+      56,
+      52
+    ],
+    "rootAnchorX": 32,
+    "bottomPixels": 28,
+    "fullbrightPixels": 0
+  },
+  {
+    "file": "assets/sprites/bosses/bos_tendril_rise_a1_f2.png",
+    "sourceBox": {
+      "x0": 164,
+      "x1": 540,
+      "y0": 202,
+      "y1": 723,
+      "rootCentre": 352
+    },
+    "sourceHeightNormalization": 1,
+    "sharedScale": 0.1447013529386175,
+    "scale": 0.1447013529386175,
+    "placedSize": [
+      55,
+      76
+    ],
+    "rootAnchorX": 32,
+    "bottomPixels": 27,
+    "fullbrightPixels": 0
+  },
+  {
+    "file": "assets/sprites/bosses/bos_tendril_rise_a1_f3.png",
+    "sourceBox": {
+      "x0": 154,
+      "x1": 539,
+      "y0": 13,
+      "y1": 723,
+      "rootCentre": 346.5
+    },
+    "sourceHeightNormalization": 1,
+    "sharedScale": 0.1447013529386175,
+    "scale": 0.1447013529386175,
+    "placedSize": [
+      56,
+      103
+    ],
+    "rootAnchorX": 32,
+    "bottomPixels": 28,
+    "fullbrightPixels": 0
+  },
+  {
+    "file": "assets/sprites/bosses/bos_tendril_sway_a1_f1.png",
+    "sourceBox": {
+      "x0": 218,
+      "x1": 725,
+      "y0": 17,
+      "y1": 886,
+      "rootCentre": 471.5
+    },
+    "sourceHeightNormalization": 0.8162344983089064,
+    "sharedScale": 0.1447013529386175,
+    "scale": 0.11811023622047244,
+    "placedSize": [
+      60,
+      103
+    ],
+    "rootAnchorX": 32,
+    "bottomPixels": 34,
+    "fullbrightPixels": 0
+  },
+  {
+    "file": "assets/sprites/bosses/bos_tendril_sway_a1_f2.png",
+    "sourceBox": {
+      "x0": 171,
+      "x1": 676,
+      "y0": 17,
+      "y1": 886,
+      "rootCentre": 423.5
+    },
+    "sourceHeightNormalization": 0.8162344983089064,
+    "sharedScale": 0.1447013529386175,
+    "scale": 0.11811023622047244,
+    "placedSize": [
+      60,
+      103
+    ],
+    "rootAnchorX": 32,
+    "bottomPixels": 36,
+    "fullbrightPixels": 0
+  },
+  {
+    "file": "assets/sprites/bosses/bos_tendril_lash_a1_f1.png",
+    "sourceBox": {
+      "x0": 168,
+      "x1": 557,
+      "y0": 13,
+      "y1": 723,
+      "rootCentre": 362.5
+    },
+    "sourceHeightNormalization": 1,
+    "sharedScale": 0.1447013529386175,
+    "scale": 0.1447013529386175,
+    "placedSize": [
+      56,
+      103
+    ],
+    "rootAnchorX": 32,
+    "bottomPixels": 32,
+    "fullbrightPixels": 0
+  },
+  {
+    "file": "assets/sprites/bosses/bos_tendril_lash_a1_f2.png",
+    "sourceBox": {
+      "x0": 163,
+      "x1": 564,
+      "y0": 200,
+      "y1": 723,
+      "rootCentre": 357
+    },
+    "sourceHeightNormalization": 1,
+    "sharedScale": 0.1447013529386175,
+    "scale": 0.1447013529386175,
+    "placedSize": [
+      58,
+      76
+    ],
+    "rootAnchorX": 32,
+    "bottomPixels": 34,
+    "fullbrightPixels": 0
+  },
+  {
+    "file": "assets/sprites/bosses/bos_tendril_lash_a1_f3.png",
+    "sourceBox": {
+      "x0": 164,
+      "x1": 556,
+      "y0": 74,
+      "y1": 723,
+      "rootCentre": 360
+    },
+    "sourceHeightNormalization": 1,
+    "sharedScale": 0.1447013529386175,
+    "scale": 0.1447013529386175,
+    "placedSize": [
+      57,
+      94
+    ],
+    "rootAnchorX": 32,
+    "bottomPixels": 32,
+    "fullbrightPixels": 0
+  }
+]
