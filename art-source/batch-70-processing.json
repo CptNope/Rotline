@@ -1,0 +1,813 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_abomination_idle_a1_f1.png",
+    "sourceBox": {
+      "x0": 20,
+      "x1": 867,
+      "y0": 8,
+      "y1": 886
+    },
+    "scale": 0.17292377701934017,
+    "placedSize": [
+      147,
+      152
+    ],
+    "bottomSupportPixels": [
+      9,
+      18
+    ],
+    "eyeGroups": 18,
+    "glowingPixels": 30,
+    "eyeFixes": [
+      {
+        "at": [
+          74,
+          16
+        ],
+        "sourcePixels": 26
+      },
+      {
+        "at": [
+          82,
+          16
+        ],
+        "sourcePixels": 30
+      },
+      {
+        "at": [
+          84,
+          16
+        ],
+        "sourcePixels": 33
+      },
+      {
+        "at": [
+          110,
+          26
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          111,
+          27
+        ],
+        "sourcePixels": 25
+      },
+      {
+        "at": [
+          55,
+          33
+        ],
+        "sourcePixels": 6
+      },
+      {
+        "at": [
+          56,
+          33
+        ],
+        "sourcePixels": 12
+      },
+      {
+        "at": [
+          49,
+          36
+        ],
+        "sourcePixels": 64
+      },
+      {
+        "at": [
+          95,
+          44
+        ],
+        "sourcePixels": 13
+      },
+      {
+        "at": [
+          49,
+          58
+        ],
+        "sourcePixels": 30
+      },
+      {
+        "at": [
+          43,
+          61
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          44,
+          61
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          75,
+          64
+        ],
+        "sourcePixels": 123
+      },
+      {
+        "at": [
+          84,
+          64
+        ],
+        "sourcePixels": 67
+      },
+      {
+        "at": [
+          49,
+          86
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          44,
+          88
+        ],
+        "sourcePixels": 6
+      },
+      {
+        "at": [
+          104,
+          98
+        ],
+        "sourcePixels": 42
+      },
+      {
+        "at": [
+          110,
+          100
+        ],
+        "sourcePixels": 62
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_idle_a1_f2.png",
+    "sourceBox": {
+      "x0": 25,
+      "x1": 871,
+      "y0": 17,
+      "y1": 886
+    },
+    "scale": 0.17292377701934017,
+    "placedSize": [
+      146,
+      150
+    ],
+    "bottomSupportPixels": [
+      11,
+      19
+    ],
+    "eyeGroups": 17,
+    "glowingPixels": 20,
+    "eyeFixes": [
+      {
+        "at": [
+          82,
+          18
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          90,
+          18
+        ],
+        "sourcePixels": 34
+      },
+      {
+        "at": [
+          117,
+          30
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          61,
+          33
+        ],
+        "sourcePixels": 10
+      },
+      {
+        "at": [
+          62,
+          34
+        ],
+        "sourcePixels": 12
+      },
+      {
+        "at": [
+          55,
+          36
+        ],
+        "sourcePixels": 13
+      },
+      {
+        "at": [
+          102,
+          46
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          108,
+          46
+        ],
+        "sourcePixels": 30
+      },
+      {
+        "at": [
+          54,
+          58
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          52,
+          58
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          46,
+          61
+        ],
+        "sourcePixels": 6
+      },
+      {
+        "at": [
+          48,
+          61
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          88,
+          63
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          86,
+          63
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          78,
+          64
+        ],
+        "sourcePixels": 6
+      },
+      {
+        "at": [
+          52,
+          86
+        ],
+        "sourcePixels": 15
+      },
+      {
+        "at": [
+          109,
+          98
+        ],
+        "sourcePixels": 11
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_walk_a1_f1.png",
+    "sourceBox": {
+      "x0": 8,
+      "x1": 531,
+      "y0": 175,
+      "y1": 723
+    },
+    "scale": 0.2768670309653916,
+    "placedSize": [
+      145,
+      152
+    ],
+    "bottomSupportPixels": [
+      10,
+      0
+    ],
+    "eyeGroups": 15,
+    "glowingPixels": 24,
+    "eyeFixes": [
+      {
+        "at": [
+          84,
+          17
+        ],
+        "sourcePixels": 26
+      },
+      {
+        "at": [
+          75,
+          17
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          113,
+          26
+        ],
+        "sourcePixels": 31
+      },
+      {
+        "at": [
+          55,
+          33
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          48,
+          36
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          97,
+          44
+        ],
+        "sourcePixels": 23
+      },
+      {
+        "at": [
+          104,
+          44
+        ],
+        "sourcePixels": 10
+      },
+      {
+        "at": [
+          49,
+          58
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          43,
+          60
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          76,
+          62
+        ],
+        "sourcePixels": 12
+      },
+      {
+        "at": [
+          85,
+          63
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          48,
+          85
+        ],
+        "sourcePixels": 23
+      },
+      {
+        "at": [
+          43,
+          87
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          104,
+          97
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          110,
+          100
+        ],
+        "sourcePixels": 17
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_walk_a1_f2.png",
+    "sourceBox": {
+      "x0": 8,
+      "x1": 531,
+      "y0": 175,
+      "y1": 723
+    },
+    "scale": 0.2768670309653916,
+    "placedSize": [
+      145,
+      152
+    ],
+    "bottomSupportPixels": [
+      0,
+      10
+    ],
+    "eyeGroups": 16,
+    "glowingPixels": 28,
+    "eyeFixes": [
+      {
+        "at": [
+          75,
+          17
+        ],
+        "sourcePixels": 25
+      },
+      {
+        "at": [
+          84,
+          17
+        ],
+        "sourcePixels": 29
+      },
+      {
+        "at": [
+          113,
+          26
+        ],
+        "sourcePixels": 34
+      },
+      {
+        "at": [
+          55,
+          33
+        ],
+        "sourcePixels": 27
+      },
+      {
+        "at": [
+          48,
+          36
+        ],
+        "sourcePixels": 33
+      },
+      {
+        "at": [
+          96,
+          44
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          104,
+          44
+        ],
+        "sourcePixels": 10
+      },
+      {
+        "at": [
+          49,
+          57
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          49,
+          58
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          42,
+          60
+        ],
+        "sourcePixels": 6
+      },
+      {
+        "at": [
+          85,
+          63
+        ],
+        "sourcePixels": 29
+      },
+      {
+        "at": [
+          75,
+          63
+        ],
+        "sourcePixels": 54
+      },
+      {
+        "at": [
+          48,
+          85
+        ],
+        "sourcePixels": 23
+      },
+      {
+        "at": [
+          42,
+          87
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          104,
+          97
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          110,
+          100
+        ],
+        "sourcePixels": 10
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_walk_a1_f3.png",
+    "sourceBox": {
+      "x0": 8,
+      "x1": 531,
+      "y0": 175,
+      "y1": 723
+    },
+    "scale": 0.2768670309653916,
+    "placedSize": [
+      145,
+      152
+    ],
+    "bottomSupportPixels": [
+      0,
+      11
+    ],
+    "eyeGroups": 16,
+    "glowingPixels": 32,
+    "eyeFixes": [
+      {
+        "at": [
+          75,
+          17
+        ],
+        "sourcePixels": 31
+      },
+      {
+        "at": [
+          84,
+          17
+        ],
+        "sourcePixels": 36
+      },
+      {
+        "at": [
+          114,
+          26
+        ],
+        "sourcePixels": 35
+      },
+      {
+        "at": [
+          55,
+          33
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          48,
+          36
+        ],
+        "sourcePixels": 15
+      },
+      {
+        "at": [
+          97,
+          44
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          104,
+          44
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          49,
+          58
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          42,
+          60
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          43,
+          60
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          74,
+          62
+        ],
+        "sourcePixels": 16
+      },
+      {
+        "at": [
+          84,
+          63
+        ],
+        "sourcePixels": 16
+      },
+      {
+        "at": [
+          48,
+          85
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          43,
+          87
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          104,
+          97
+        ],
+        "sourcePixels": 25
+      },
+      {
+        "at": [
+          110,
+          100
+        ],
+        "sourcePixels": 12
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_walk_a1_f4.png",
+    "sourceBox": {
+      "x0": 7,
+      "x1": 532,
+      "y0": 175,
+      "y1": 723
+    },
+    "scale": 0.2768670309653916,
+    "placedSize": [
+      146,
+      152
+    ],
+    "bottomSupportPixels": [
+      9,
+      0
+    ],
+    "eyeGroups": 15,
+    "glowingPixels": 26,
+    "eyeFixes": [
+      {
+        "at": [
+          76,
+          17
+        ],
+        "sourcePixels": 23
+      },
+      {
+        "at": [
+          85,
+          17
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          114,
+          27
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          55,
+          33
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          48,
+          36
+        ],
+        "sourcePixels": 25
+      },
+      {
+        "at": [
+          97,
+          44
+        ],
+        "sourcePixels": 6
+      },
+      {
+        "at": [
+          98,
+          44
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          105,
+          44
+        ],
+        "sourcePixels": 28
+      },
+      {
+        "at": [
+          49,
+          58
+        ],
+        "sourcePixels": 8
+      },
+      {
+        "at": [
+          43,
+          60
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          74,
+          62
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          84,
+          62
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          48,
+          85
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          42,
+          87
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          104,
+          97
+        ],
+        "sourcePixels": 21
+      }
+    ]
+  }
+]
