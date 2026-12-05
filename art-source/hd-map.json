@@ -4844,6 +4844,23 @@
   "score": 0.104,
   "status": "ok"
  },
+ "assets/sprites/props/prp_corpse_pile.png": {
+  "raw": "art-source/prp_corpse_pile/raw.png",
+  "box": [
+   149.4,
+   243.8,
+   1616.6,
+   668
+  ],
+  "at": [
+   2,
+   28,
+   124,
+   36
+  ],
+  "score": 0.135,
+  "status": "ok"
+ },
  "assets/sprites/props/prp_dumpster.png": {
   "raw": "art-source/prp_dumpster/raw.png",
   "box": [
@@ -5012,6 +5029,23 @@
    38
   ],
   "score": 0.086,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_tree_dead.png": {
+  "raw": "art-source/prp_tree_dead/raw.png",
+  "box": [
+   81,
+   18,
+   1047,
+   1393
+  ],
+  "at": [
+   2,
+   43,
+   60,
+   85
+  ],
+  "score": 0.138,
   "status": "ok"
  },
  "assets/sprites/props/prp_van.png": {

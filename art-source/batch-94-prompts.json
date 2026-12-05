@@ -1,0 +1,26 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "prp_tree_dead",
+      "prompt": "Use case: stylized-concept. Primary request: leafless dead tree with twisted branches, single sprite for a1990s boomer-shooter first-person game, retro pixel art, straight-on front view facing camera, complete prop centred, bottom touching bottom edge, chunky hard-edged pixels, selective1-pixel dark outline, limited muted rust brown, concrete grey, khaki and dried-blood red palette, flat upper-left lighting, solid flat magenta #FF00FF background, no ground shadow, no scenery. ONE original leafless dead tree: gnarled narrow trunk, angular twisted bare branches reaching upward and outward, a few broken stubs and broad visible roots resting on the baseline. Worn dark brown/charcoal bark with muted grey upper-left edge highlights, broad coarse clusters, branching silhouette readable at64x128. All branch tips and roots completely inside generous magenta margins. Several sturdy main branches with only a few short offshoots, no fine web of twigs. No leaves, fruit, flowers, faces in bark, creatures, hanging objects, soil mound or extra objects. Palette swatch colour reference only. No text, letters, numbers, symbols, logos, brands, labels, insignia, floor line, floor perspective, cast shadow, spotlight, vignette or fullbright colours. Avoid blurry, gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,watermark,borders,cropped,cut off,duplicate props.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "prp_corpse_pile",
+      "prompt": "Use case: stylized-concept. Primary request: heap of bodies under a stained tarp, single sprite for a1990s boomer-shooter first-person game, retro pixel art, straight-on front view facing camera, complete prop centred, bottom touching bottom edge, chunky hard-edged pixels, selective1-pixel dark outline, limited muted rust brown, concrete grey, khaki and dried-blood red palette, flat upper-left lighting, solid flat magenta #FF00FF background, no ground shadow, no scenery. ONE low broad heap completely covered by a heavy dirty khaki-grey tarpaulin, an environmental background prop. Only an uneven arrangement of rounded covered forms is suggested beneath the folded fabric; all bodies fully concealed, no faces, skin, hands, feet, exposed injuries or anatomical details. Restrained dark brown and dull dried-red stains on the tarp, torn/frayed fabric edge, heavy readable folds and a few dull metal eyelets. Wide low silhouette designed for128x64 canvas. Complete tarp edges inside generous magenta margins; lowest folded cloth edge touches baseline. Non-graphic stylized1990s game prop, no active violence, people, extra objects or scenery. Broad simple hard-edged clusters, no fine fabric noise. Palette swatch colour reference only. No text, letters, numbers, symbols, logos, brands, labels, insignia, floor line, floor perspective, cast shadow, spotlight, vignette or fullbright colours. Avoid blurry, gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,watermark,borders,cropped,cut off,duplicate props.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "prp_corpse_pile_framing",
+      "prompt": "Use case: precise-object-edit. Edit the supplied generated game prop image. Change ONLY framing: zoom the entire existing tarp-covered heap out to85% of its current size, preserving its proportions, original design, folds, stains, colours, hard-edged pixel art and front view exactly. Put it centred on the same pure flat magenta #FF00FF background, with clear magenta margins at LEFT, RIGHT, TOP AND BOTTOM so the full cloth outline is inside the image. Complete previously edge-clipped cloth corners naturally. Preserve one low wide silhouette, all bodies fully concealed, no exposed anatomy or new details. No text, logos, symbols, shadows, scenery or extra objects. Keep the same image aspect ratio. The required change is solely complete framing.",
+      "reference_images": [
+        "art-source/prp_corpse_pile/raw-attempt1.png (framing edit target)"
+      ]
+    }
+  ]
+}
