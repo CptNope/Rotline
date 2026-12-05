@@ -4062,6 +4062,23 @@
   "score": 0.14,
   "status": "ok"
  },
+ "assets/sprites/pickups/pkp_tape.png": {
+  "raw": "art-source/pkp_tape/raw.png",
+  "box": [
+   134,
+   590.8,
+   1124,
+   1245.2
+  ],
+  "at": [
+   2,
+   13,
+   28,
+   19
+  ],
+  "score": 0.187,
+  "status": "ok"
+ },
  "assets/sprites/pickups/pkp_vest.png": {
   "raw": "art-source/pkp_vest/raw.png",
   "box": [
@@ -4096,6 +4113,23 @@
   "score": 0.132,
   "status": "ok"
  },
+ "assets/sprites/pickups/wpk_dbl.png": {
+  "raw": "art-source/wpk_dbl/raw.png",
+  "box": [
+   294,
+   555.5,
+   1480,
+   887
+  ],
+  "at": [
+   2,
+   15,
+   60,
+   17
+  ],
+  "score": 0.126,
+  "status": "ok"
+ },
  "assets/sprites/pickups/wpk_pistol.png": {
   "raw": "art-source/wpk_pistol/raw.png",
   "box": [
@@ -4111,6 +4145,23 @@
    18
   ],
   "score": 0.106,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/wpk_rifle.png": {
+  "raw": "art-source/wpk_rifle/raw.png",
+  "box": [
+   21,
+   434.6,
+   1753,
+   887
+  ],
+  "at": [
+   2,
+   16,
+   60,
+   16
+  ],
+  "score": 0.159,
   "status": "ok"
  },
  "assets/sprites/pickups/wpk_shotgun.png": {

@@ -1,5 +1,5 @@
 {
- "built": 375,
+ "built": 378,
  "recoloured": 33,
  "kept": [
   "assets/weapons/wpn_pistol_reload_f3.png",
@@ -279,7 +279,7 @@
    4
   ]
  ],
- "bytes": 5598912,
+ "bytes": 5607440,
  "variants": [
   [
    "assets/sprites/doors/int_switch_lever_f2.png",

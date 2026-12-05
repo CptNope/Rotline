@@ -1090,6 +1090,10 @@
    128,
    128
   ],
+  "assets/sprites/pickups/pkp_tape.png": [
+   128,
+   128
+  ],
   "assets/sprites/pickups/pkp_vest.png": [
    128,
    128
@@ -1098,7 +1102,15 @@
    256,
    128
   ],
+  "assets/sprites/pickups/wpk_dbl.png": [
+   256,
+   128
+  ],
   "assets/sprites/pickups/wpk_pistol.png": [
+   256,
+   128
+  ],
+  "assets/sprites/pickups/wpk_rifle.png": [
    256,
    128
   ],
