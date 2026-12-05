@@ -1,0 +1,176 @@
+[
+  {
+    "file": "assets/sprites/enemies/enm_bloater_idle_a1_f1.png",
+    "sourceBox": {
+      "x0": 94,
+      "x1": 779,
+      "y0": 10,
+      "y1": 878
+    },
+    "scale": 0.10126582278481013,
+    "placedSize": [
+      69,
+      88
+    ],
+    "glowingPixels": 125,
+    "eyeFixes": [
+      [
+        44,
+        16
+      ],
+      [
+        51,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      9,
+      10
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_idle_a1_f2.png",
+    "sourceBox": {
+      "x0": 107,
+      "x1": 788,
+      "y0": 11,
+      "y1": 878
+    },
+    "scale": 0.10126582278481013,
+    "placedSize": [
+      69,
+      88
+    ],
+    "glowingPixels": 146,
+    "eyeFixes": [
+      [
+        48,
+        16
+      ],
+      [
+        54,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      10,
+      10
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_walk_a1_f1.png",
+    "sourceBox": {
+      "x0": 14,
+      "x1": 517,
+      "y0": 18,
+      "y1": 723
+    },
+    "scale": 0.12464589235127478,
+    "placedSize": [
+      63,
+      88
+    ],
+    "glowingPixels": 58,
+    "eyeFixes": [
+      [
+        45,
+        16
+      ],
+      [
+        51,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      13,
+      0
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_walk_a1_f2.png",
+    "sourceBox": {
+      "x0": 9,
+      "x1": 525,
+      "y0": 18,
+      "y1": 718
+    },
+    "scale": 0.12464589235127478,
+    "placedSize": [
+      64,
+      87
+    ],
+    "glowingPixels": 52,
+    "eyeFixes": [
+      [
+        44,
+        17
+      ],
+      [
+        50,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      11,
+      0
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_walk_a1_f3.png",
+    "sourceBox": {
+      "x0": 25,
+      "x1": 532,
+      "y0": 34,
+      "y1": 723
+    },
+    "scale": 0.12464589235127478,
+    "placedSize": [
+      63,
+      86
+    ],
+    "glowingPixels": 59,
+    "eyeFixes": [
+      [
+        45,
+        18
+      ],
+      [
+        52,
+        18
+      ]
+    ],
+    "bottomSupportPixels": [
+      0,
+      15
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_walk_a1_f4.png",
+    "sourceBox": {
+      "x0": 21,
+      "x1": 523,
+      "y0": 15,
+      "y1": 717
+    },
+    "scale": 0.12464589235127478,
+    "placedSize": [
+      63,
+      88
+    ],
+    "glowingPixels": 63,
+    "eyeFixes": [
+      [
+        45,
+        16
+      ],
+      [
+        52,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      0,
+      12
+    ]
+  }
+]
