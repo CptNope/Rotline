@@ -1,0 +1,256 @@
+[
+  {
+    "file": "assets/sprites/enemies/enm_brute_block_a1_f1.png",
+    "sourceBox": {
+      "x0": 71,
+      "x1": 1179,
+      "y0": 23,
+      "y1": 1249
+    },
+    "scale": 0.06193969030154849,
+    "placedSize": [
+      69,
+      76
+    ],
+    "glowingPixels": 4,
+    "eyeFixes": [
+      [
+        46,
+        29
+      ],
+      [
+        51,
+        29
+      ]
+    ],
+    "bottomSupportPixels": [
+      17,
+      18
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_atk_a1_f1.png",
+    "sourceBox": {
+      "x0": 36,
+      "x1": 659,
+      "y0": 15,
+      "y1": 718
+    },
+    "scale": 0.125,
+    "placedSize": [
+      78,
+      88
+    ],
+    "glowingPixels": 4,
+    "eyeFixes": [
+      [
+        45,
+        17
+      ],
+      [
+        50,
+        17
+      ]
+    ],
+    "bottomSupportPixels": [
+      15,
+      14
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_atk_a1_f2.png",
+    "sourceBox": {
+      "x0": 66,
+      "x1": 679,
+      "y0": 28,
+      "y1": 718
+    },
+    "scale": 0.125,
+    "placedSize": [
+      77,
+      86
+    ],
+    "glowingPixels": 4,
+    "eyeFixes": [
+      [
+        45,
+        22
+      ],
+      [
+        51,
+        22
+      ]
+    ],
+    "bottomSupportPixels": [
+      15,
+      15
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_atk_a1_f3.png",
+    "sourceBox": {
+      "x0": 61,
+      "x1": 672,
+      "y0": 15,
+      "y1": 718
+    },
+    "scale": 0.125,
+    "placedSize": [
+      77,
+      88
+    ],
+    "glowingPixels": 3,
+    "eyeFixes": [
+      [
+        45,
+        17
+      ],
+      [
+        50,
+        17
+      ]
+    ],
+    "bottomSupportPixels": [
+      14,
+      14
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_pain_a1_f1.png",
+    "sourceBox": {
+      "x0": 148,
+      "x1": 1114,
+      "y0": 10,
+      "y1": 1243
+    },
+    "scale": 0.0713128038897893,
+    "placedSize": [
+      69,
+      88
+    ],
+    "glowingPixels": 5,
+    "eyeFixes": [
+      [
+        48,
+        16
+      ],
+      [
+        53,
+        17
+      ]
+    ],
+    "bottomSupportPixels": [
+      12,
+      12
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_die_a1_f1.png",
+    "sourceBox": {
+      "x0": 7,
+      "x1": 433,
+      "y0": 149,
+      "y1": 697
+    },
+    "scale": 0.16029143897996356,
+    "placedSize": [
+      68,
+      88
+    ],
+    "glowingPixels": 2,
+    "eyeFixes": [
+      [
+        42,
+        17
+      ],
+      [
+        47,
+        17
+      ]
+    ],
+    "bottomSupportPixels": [
+      12,
+      12
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_die_a1_f2.png",
+    "sourceBox": {
+      "x0": 0,
+      "x1": 433,
+      "y0": 190,
+      "y1": 698
+    },
+    "scale": 0.16029143897996356,
+    "placedSize": [
+      70,
+      82
+    ],
+    "glowingPixels": 0,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      12,
+      12
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_die_a1_f3.png",
+    "sourceBox": {
+      "x0": 0,
+      "x1": 433,
+      "y0": 259,
+      "y1": 698
+    },
+    "scale": 0.16029143897996356,
+    "placedSize": [
+      70,
+      71
+    ],
+    "glowingPixels": 0,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      14,
+      11
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_die_a1_f4.png",
+    "sourceBox": {
+      "x0": 0,
+      "x1": 433,
+      "y0": 421,
+      "y1": 697
+    },
+    "scale": 0.16029143897996356,
+    "placedSize": [
+      70,
+      44
+    ],
+    "glowingPixels": 0,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      30,
+      20
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_die_a1_f5.png",
+    "sourceBox": {
+      "x0": 0,
+      "x1": 426,
+      "y0": 481,
+      "y1": 697
+    },
+    "scale": 0.16029143897996356,
+    "placedSize": [
+      68,
+      35
+    ],
+    "glowingPixels": 0,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      30,
+      33
+    ]
+  }
+]
