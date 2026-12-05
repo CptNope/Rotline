@@ -1,0 +1,386 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_core_a1_f1.png",
+    "sourceBox": {
+      "x0": 9,
+      "x1": 533,
+      "y0": 26,
+      "y1": 706
+    },
+    "scale": 0.2701908957415565,
+    "placedSize": [
+      142,
+      184
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      18,
+      12
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 357,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          56
+        ],
+        "sourcePixels": 515
+      },
+      {
+        "at": [
+          111,
+          56
+        ],
+        "sourcePixels": 66
+      },
+      {
+        "at": [
+          88,
+          58
+        ],
+        "sourcePixels": 141
+      },
+      {
+        "at": [
+          105,
+          61
+        ],
+        "sourcePixels": 358
+      },
+      {
+        "at": [
+          80,
+          61
+        ],
+        "sourcePixels": 93
+      },
+      {
+        "at": [
+          113,
+          63
+        ],
+        "sourcePixels": 269
+      },
+      {
+        "at": [
+          91,
+          62
+        ],
+        "sourcePixels": 28
+      },
+      {
+        "at": [
+          86,
+          65
+        ],
+        "sourcePixels": 379
+      },
+      {
+        "at": [
+          98,
+          68
+        ],
+        "sourcePixels": 591
+      },
+      {
+        "at": [
+          108,
+          68
+        ],
+        "sourcePixels": 26
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_core_a1_f2.png",
+    "sourceBox": {
+      "x0": 10,
+      "x1": 533,
+      "y0": 26,
+      "y1": 706
+    },
+    "scale": 0.2701908957415565,
+    "placedSize": [
+      142,
+      184
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      18,
+      12
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 396,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          56
+        ],
+        "sourcePixels": 471
+      },
+      {
+        "at": [
+          111,
+          56
+        ],
+        "sourcePixels": 55
+      },
+      {
+        "at": [
+          87,
+          58
+        ],
+        "sourcePixels": 129
+      },
+      {
+        "at": [
+          105,
+          61
+        ],
+        "sourcePixels": 352
+      },
+      {
+        "at": [
+          80,
+          61
+        ],
+        "sourcePixels": 86
+      },
+      {
+        "at": [
+          113,
+          63
+        ],
+        "sourcePixels": 279
+      },
+      {
+        "at": [
+          91,
+          62
+        ],
+        "sourcePixels": 28
+      },
+      {
+        "at": [
+          86,
+          65
+        ],
+        "sourcePixels": 369
+      },
+      {
+        "at": [
+          98,
+          68
+        ],
+        "sourcePixels": 597
+      },
+      {
+        "at": [
+          108,
+          67
+        ],
+        "sourcePixels": 24
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_core_a1_f3.png",
+    "sourceBox": {
+      "x0": 10,
+      "x1": 533,
+      "y0": 26,
+      "y1": 706
+    },
+    "scale": 0.2701908957415565,
+    "placedSize": [
+      142,
+      184
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      17,
+      12
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 545,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          56
+        ],
+        "sourcePixels": 525
+      },
+      {
+        "at": [
+          110,
+          56
+        ],
+        "sourcePixels": 60
+      },
+      {
+        "at": [
+          87,
+          58
+        ],
+        "sourcePixels": 143
+      },
+      {
+        "at": [
+          105,
+          61
+        ],
+        "sourcePixels": 369
+      },
+      {
+        "at": [
+          80,
+          61
+        ],
+        "sourcePixels": 81
+      },
+      {
+        "at": [
+          113,
+          63
+        ],
+        "sourcePixels": 300
+      },
+      {
+        "at": [
+          91,
+          62
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          86,
+          65
+        ],
+        "sourcePixels": 359
+      },
+      {
+        "at": [
+          98,
+          68
+        ],
+        "sourcePixels": 593
+      },
+      {
+        "at": [
+          108,
+          67
+        ],
+        "sourcePixels": 27
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_core_a1_f4.png",
+    "sourceBox": {
+      "x0": 10,
+      "x1": 533,
+      "y0": 26,
+      "y1": 706
+    },
+    "scale": 0.2701908957415565,
+    "placedSize": [
+      142,
+      184
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      17,
+      12
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 345,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          56
+        ],
+        "sourcePixels": 527
+      },
+      {
+        "at": [
+          110,
+          56
+        ],
+        "sourcePixels": 68
+      },
+      {
+        "at": [
+          87,
+          58
+        ],
+        "sourcePixels": 138
+      },
+      {
+        "at": [
+          105,
+          61
+        ],
+        "sourcePixels": 352
+      },
+      {
+        "at": [
+          80,
+          61
+        ],
+        "sourcePixels": 92
+      },
+      {
+        "at": [
+          91,
+          62
+        ],
+        "sourcePixels": 31
+      },
+      {
+        "at": [
+          113,
+          63
+        ],
+        "sourcePixels": 294
+      },
+      {
+        "at": [
+          86,
+          65
+        ],
+        "sourcePixels": 349
+      },
+      {
+        "at": [
+          98,
+          68
+        ],
+        "sourcePixels": 574
+      },
+      {
+        "at": [
+          108,
+          67
+        ],
+        "sourcePixels": 27
+      }
+    ]
+  }
+]
