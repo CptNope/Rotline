@@ -4,5 +4,6 @@
   {"id": "z3_st_agnes", "file": "levels/z3_st_agnes.json", "name": "St. Agnes Hospital"},
   {"id": "z4_underline", "file": "levels/z4_underline.json", "name": "The Underline"},
   {"id": "z5_foundry", "file": "levels/z5_foundry.json", "name": "The Foundry"},
-  {"id": "z6_rotline", "file": "levels/z6_rotline.json", "name": "The Rotline"}
+  {"id": "z6_rotline", "file": "levels/z6_rotline.json", "name": "The Rotline"},
+  {"id": "z7_bloom", "file": "levels/z7_bloom.json", "name": "The Bloom"}
 ]

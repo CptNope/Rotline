@@ -100,10 +100,38 @@ test('the wake action wakes one enemy by id', () => {
     things: [{ id: 'boss', type: 'bos_warden', x: 7.5, y: 2.0, flags: ['ambush'] }, { type: 'enm_shambler', x: 5.5, y: 2.0 }],
     triggers: [{ id: 'reveal', rect: [1, 1, 1, 1], actions: [{ do: 'wake', target: 'boss' }] }],
   });
-  w.update(TICK, NO_INPUT);
   const [boss, other] = [w.things.find((t) => t.id === 'boss'), w.things.find((t) => t.type === 'enm_shambler')];
+  other.lookTimer = boss.lookTimer = 1e9; // no waking by sight during the test
+  w.update(TICK, NO_INPUT);
   assert.ok(boss.awake);
   assert.ok(!other.awake, 'only the named enemy wakes');
   const bad = miniLevel(ROWS, { things: [{ type: 'ed_player_start', x: 1.5, y: 1.5 }], triggers: [{ id: 't', rect: [1, 1, 1, 1], actions: [{ do: 'wake', target: 'ghost' }, { do: 'end' }] }] });
   assert.match(validateLevel(bad, ids).map((p) => p.message).join('\n'), /"wake" needs the id of an enemy/);
+});
+
+test('the Hive Heart: shielded until lifted, then shows its core, summons crawlers, and tendrils rise and burst', () => {
+  const w = world({
+    things: [{ id: 'heart', type: 'bos_hiveheart', x: 7.0, y: 1.5, flags: ['shielded'] }, { type: 'bos_tendril', x: 4.5, y: 2.5 }],
+    triggers: [{ id: 'open', actions: [{ do: 'shield', target: 'heart', on: false }] }],
+  });
+  const heart = w.things.find((t) => t.id === 'heart');
+  const tendril = w.things.find((t) => t.type === 'bos_tendril');
+  tendril.wake(w);
+  assert.equal(tendril.mode, w.assets.states('bos_tendril').includes('rise') ? 'rise' : 'chase');
+  heart.damage(500, w);
+  assert.equal(heart.hp, heart.def.hp, 'armour takes no damage');
+  assert.ok(heart.awake);
+  w.triggers.fire('open');
+  w.update(TICK, NO_INPUT);
+  assert.equal(heart.shielded, false);
+  if (w.assets.states('bos_hiveheart').includes('core')) assert.equal(heart.idleState(w.assets), 'core');
+  heart.damage(100, w);
+  assert.equal(heart.hp, heart.def.hp - 100);
+  const before = w.things.length;
+  for (let i = 0; i < 12 / TICK; i++) w.update(TICK, NO_INPUT);
+  const crawlers = w.things.filter((t) => t.type === 'enm_crawler');
+  assert.ok(crawlers.length >= 1 && crawlers.length <= 3, `summoned ${crawlers.length}`);
+  assert.ok(w.things.length > before);
+  tendril.damage(999, w);
+  if (!w.assets.states('bos_tendril').includes('die')) assert.ok(tendril.removed, 'no death frames: it bursts instead of standing there');
 });

@@ -47,18 +47,22 @@ export const ENEMIES = {
   bos_warden: { hp: 1500, speed: 1.0, radius: 0.8, walk: 'walk', boss: true, keepAway: 5, name: 'THE WARDEN',
     enrage: { at: 0.5, speed: 1.3, cooldown: 0.7 },
     attack: { type: 'hitscan', state: 'fire', damage: [4, 7], spread: 0.08, pellets: 3, range: 18, cooldown: 0.8 } },
-  bos_hiveheart: { hp: 3000, speed: 0, radius: 1.2, boss: true, still: true, name: 'THE HIVE HEART',
+  // The Hive Heart: armoured while its level gives it the "shielded" flag (lifted by the `shield` action),
+  // shows its `core` frames once exposed, and grows crawlers from its body every few seconds.
+  bos_hiveheart: { hp: 3000, speed: 0, radius: 1.2, boss: true, still: true, name: 'THE HIVE HEART', coreState: 'core',
+    summon: { what: 'enm_crawler', state: 'spawn', every: 9, max: 3, count: 1 },
+    enrage: { at: 0.5, speed: 1, cooldown: 0.6 },
     attack: { type: 'projectile', state: 'lash', fx: 'fx_spore', hitFx: 'fx_acid_splash', damage: [10, 16], speed: 4, range: 16, cooldown: 1.4 } },
-  bos_tendril: { hp: 150, speed: 0, radius: 0.3, still: true, walk: 'sway', idle: 'sway',
+  bos_tendril: { hp: 150, speed: 0, radius: 0.3, still: true, walk: 'sway', idle: 'sway', wakeState: 'rise',
     attack: { type: 'melee', state: 'lash', damage: [10, 16], range: 1.5, cooldown: 1.2 } },
 };
 
 /** Which voice an enemy uses: sounds are named `<voice>_wake`, `_pain`, `_die` and `_attack`. */
 const VOICES = {
   enm_runner: 'runner', enm_crawler: 'crawler', enm_bloater: 'bloater', enm_spitter: 'spitter', enm_brute: 'brute',
-  enm_dog: 'dog', enm_raider_gun: 'raider', enm_raider_fire: 'raider',
+  enm_dog: 'dog', enm_raider_gun: 'raider', enm_raider_fire: 'raider', bos_tendril: 'crawler',
 };
-export const voiceOf = (type) => (type.startsWith('bos_') ? 'boss' : VOICES[type] || 'zombie');
+export const voiceOf = (type) => VOICES[type] || (type.startsWith('bos_') ? 'boss' : 'zombie');
 
 /**
  * Floors that do something when the player stands on them. `speed` scales movement,
