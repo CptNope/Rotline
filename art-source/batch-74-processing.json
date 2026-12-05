@@ -1,0 +1,150 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_warden_fire_a1_f1.png",
+    "sourceBox": {
+      "x0": 50,
+      "x1": 568,
+      "y0": 27,
+      "y1": 886
+    },
+    "scale": 0.17674418604651163,
+    "placedSize": [
+      92,
+      152
+    ],
+    "bottomSupportPixels": [
+      16,
+      16
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 8,
+    "flashPixels": 0,
+    "eyeFixes": [
+      {
+        "at": [
+          77,
+          26
+        ],
+        "sourcePixels": 149
+      },
+      {
+        "at": [
+          84,
+          26
+        ],
+        "sourcePixels": 155
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_fire_a1_f2.png",
+    "sourceBox": {
+      "x0": 55,
+      "x1": 564,
+      "y0": 27,
+      "y1": 886
+    },
+    "scale": 0.17674418604651163,
+    "placedSize": [
+      90,
+      152
+    ],
+    "bottomSupportPixels": [
+      15,
+      15
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 10,
+    "flashPixels": 49,
+    "eyeFixes": [
+      {
+        "at": [
+          76,
+          26
+        ],
+        "sourcePixels": 173
+      },
+      {
+        "at": [
+          83,
+          26
+        ],
+        "sourcePixels": 162
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_fire_a1_f3.png",
+    "sourceBox": {
+      "x0": 56,
+      "x1": 568,
+      "y0": 27,
+      "y1": 886
+    },
+    "scale": 0.17674418604651163,
+    "placedSize": [
+      91,
+      152
+    ],
+    "bottomSupportPixels": [
+      16,
+      16
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 14,
+    "flashPixels": 51,
+    "eyeFixes": [
+      {
+        "at": [
+          77,
+          26
+        ],
+        "sourcePixels": 158
+      },
+      {
+        "at": [
+          84,
+          26
+        ],
+        "sourcePixels": 161
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_pain_a1_f1.png",
+    "sourceBox": {
+      "x0": 252,
+      "x1": 968,
+      "y0": 12,
+      "y1": 1236
+    },
+    "scale": 0.12408163265306123,
+    "placedSize": [
+      89,
+      152
+    ],
+    "bottomSupportPixels": [
+      16,
+      15
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 10,
+    "flashPixels": 0,
+    "eyeFixes": [
+      {
+        "at": [
+          65,
+          24
+        ],
+        "sourcePixels": 304
+      },
+      {
+        "at": [
+          58,
+          27
+        ],
+        "sourcePixels": 294
+      }
+    ]
+  }
+]
