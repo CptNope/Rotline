@@ -1138,6 +1138,10 @@
    128,
    128
   ],
+  "assets/sprites/pickups/pkp_ammo_fuel.png": [
+   128,
+   128
+  ],
   "assets/sprites/pickups/pkp_ammo_nails.png": [
    128,
    128
@@ -1158,11 +1162,19 @@
    128,
    128
   ],
+  "assets/sprites/pickups/pkp_backpack.png": [
+   128,
+   128
+  ],
   "assets/sprites/pickups/pkp_bandage.png": [
    128,
    128
   ],
   "assets/sprites/pickups/pkp_canned.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_gasmask.png": [
    128,
    128
   ],
@@ -1174,7 +1186,15 @@
    128,
    128
   ],
+  "assets/sprites/pickups/pkp_key_yellow.png": [
+   128,
+   128
+  ],
   "assets/sprites/pickups/pkp_medkit.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_rage.png": [
    128,
    128
   ],

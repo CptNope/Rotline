@@ -1,0 +1,123 @@
+[
+  {
+    "file": "assets/sprites/pickups/pkp_ammo_fuel.png",
+    "sourceBox": {
+      "x0": 298,
+      "x1": 946,
+      "y0": 253,
+      "y1": 1253
+    },
+    "scale": 0.027972027972027972,
+    "placedSize": [
+      18,
+      28
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      383,
+      558
+    ],
+    "glintPixel": [
+      9,
+      12
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 12,
+    "removedStrayPixels": 0,
+    "hd": {
+      "file": "assets-hd/sprites/pickups/pkp_ammo_fuel.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "match": {
+        "raw": "art-source/pkp_ammo_fuel/raw.png",
+        "box": [
+          289,
+          253,
+          955,
+          1254
+        ],
+        "at": [
+          7,
+          4,
+          18,
+          28
+        ],
+        "score": 0.158,
+        "status": "ok"
+      },
+      "derivedFrom": null
+    }
+  },
+  {
+    "file": "assets/sprites/pickups/pkp_gasmask.png",
+    "sourceBox": {
+      "x0": 99,
+      "x1": 1153,
+      "y0": 389,
+      "y1": 1253
+    },
+    "scale": 0.02843601895734597,
+    "placedSize": [
+      30,
+      25
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      378,
+      650
+    ],
+    "glintPixel": [
+      8,
+      14
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 19,
+    "removedStrayPixels": 0,
+    "hd": {
+      "file": "assets-hd/sprites/pickups/pkp_gasmask.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "match": {
+        "raw": "art-source/pkp_gasmask/raw.png",
+        "box": [
+          99,
+          380,
+          1154,
+          1254
+        ],
+        "at": [
+          1,
+          7,
+          30,
+          25
+        ],
+        "score": 0.153,
+        "status": "ok"
+      },
+      "derivedFrom": null
+    }
+  },
+  {
+    "file": "assets/sprites/pickups/pkp_key_yellow.png",
+    "type": "recolour",
+    "sourceFile": "assets/sprites/pickups/pkp_key_red.png",
+    "paletteMap": {
+      "25": 13
+    },
+    "recolouredPixels": 139,
+    "geometry": "all pixel positions and alpha preserved",
+    "hd": {
+      "file": "assets-hd/sprites/pickups/pkp_key_yellow.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "match": null,
+      "derivedFrom": "assets-hd/sprites/pickups/pkp_key_red.png"
+    }
+  }
+]

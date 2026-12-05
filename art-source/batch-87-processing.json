@@ -1,0 +1,100 @@
+[
+  {
+    "file": "assets/sprites/pickups/pkp_rage.png",
+    "sourceBox": {
+      "x0": 361,
+      "x1": 891,
+      "y0": 260,
+      "y1": 1253
+    },
+    "scale": 0.028169014084507043,
+    "placedSize": [
+      15,
+      28
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      440,
+      602
+    ],
+    "glintPixel": [
+      10,
+      13
+    ],
+    "fullbrightPixels": 2,
+    "bottomPixels": 13,
+    "hd": {
+      "file": "assets-hd/sprites/pickups/pkp_rage.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "match": {
+        "raw": "art-source/pkp_rage/raw.png",
+        "box": [
+          365.7,
+          257.7,
+          887.7,
+          1254
+        ],
+        "at": [
+          8,
+          4,
+          15,
+          28
+        ],
+        "score": 0.14,
+        "status": "ok"
+      }
+    }
+  },
+  {
+    "file": "assets/sprites/pickups/pkp_backpack.png",
+    "sourceBox": {
+      "x0": 147,
+      "x1": 1106,
+      "y0": 147,
+      "y1": 1253
+    },
+    "scale": 0.025293586269196026,
+    "placedSize": [
+      24,
+      28
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      311,
+      683
+    ],
+    "glintPixel": [
+      8,
+      17
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 19,
+    "hd": {
+      "file": "assets-hd/sprites/pickups/pkp_backpack.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "match": {
+        "raw": "art-source/pkp_backpack/raw.png",
+        "box": [
+          147,
+          147,
+          1107,
+          1254
+        ],
+        "at": [
+          4,
+          4,
+          24,
+          28
+        ],
+        "score": 0.153,
+        "status": "ok"
+      }
+    }
+  }
+]
