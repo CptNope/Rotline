@@ -4725,6 +4725,40 @@
   "score": 0.1,
   "status": "ok"
  },
+ "assets/sprites/props/prp_barrel_toxic_f1.png": {
+  "raw": "art-source/prp_barrel_toxic/raw.png",
+  "box": [
+   182,
+   20,
+   706,
+   883.1
+  ],
+  "at": [
+   15,
+   8,
+   34,
+   56
+  ],
+  "score": 0.123,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_barrel_toxic_f2.png": {
+  "raw": "art-source/prp_barrel_toxic/raw.png",
+  "box": [
+   1069,
+   20,
+   1593,
+   883.1
+  ],
+  "at": [
+   15,
+   8,
+   34,
+   56
+  ],
+  "score": 0.122,
+  "status": "ok"
+ },
  "assets/sprites/props/prp_car_burnt.png": {
   "raw": "art-source/prp_car_burnt/raw.png",
   "box": [
@@ -4757,6 +4791,23 @@
    40
   ],
   "score": 0.215,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_cone.png": {
+  "raw": "art-source/prp_cone/raw.png",
+  "box": [
+   177.1,
+   64,
+   1074.9,
+   1254
+  ],
+  "at": [
+   9,
+   4,
+   45,
+   60
+  ],
+  "score": 0.139,
   "status": "ok"
  },
  "assets/sprites/props/prp_corpse_a.png": {

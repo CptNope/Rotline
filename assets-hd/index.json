@@ -1246,11 +1246,23 @@
    256,
    256
   ],
+  "assets/sprites/props/prp_barrel_toxic_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_barrel_toxic_f2.png": [
+   256,
+   256
+  ],
   "assets/sprites/props/prp_car_burnt.png": [
    512,
    256
   ],
   "assets/sprites/props/prp_cart.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_cone.png": [
    256,
    256
   ],

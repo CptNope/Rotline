@@ -1,0 +1,127 @@
+[
+  {
+    "file": "assets/sprites/props/prp_barrel_toxic_f1.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceCell": 0,
+    "cellWidth": 887,
+    "sourceBox": {
+      "x0": 182,
+      "x1": 705,
+      "y0": 20,
+      "y1": 882
+    },
+    "scale": 0.06488991888760139,
+    "placedSize": [
+      34,
+      56
+    ],
+    "fullbrightPixels": 24,
+    "bottomPixels": 11,
+    "stabilizedNonOozePixels": 0,
+    "hdMatch": {
+      "raw": "art-source/prp_barrel_toxic/raw.png",
+      "box": [
+        182,
+        20,
+        706,
+        883.1
+      ],
+      "at": [
+        15,
+        8,
+        34,
+        56
+      ],
+      "score": 0.123,
+      "status": "ok"
+    }
+  },
+  {
+    "file": "assets/sprites/props/prp_barrel_toxic_f2.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceCell": 1,
+    "cellWidth": 887,
+    "sourceBox": {
+      "x0": 1069,
+      "x1": 1592,
+      "y0": 20,
+      "y1": 882
+    },
+    "scale": 0.06488991888760139,
+    "placedSize": [
+      34,
+      56
+    ],
+    "fullbrightPixels": 11,
+    "bottomPixels": 11,
+    "stabilizedNonOozePixels": 217,
+    "hdMatch": {
+      "raw": "art-source/prp_barrel_toxic/raw.png",
+      "box": [
+        1069,
+        20,
+        1593,
+        883.1
+      ],
+      "at": [
+        15,
+        8,
+        34,
+        56
+      ],
+      "score": 0.122,
+      "status": "ok"
+    }
+  },
+  {
+    "asset": "prp_barrel_toxic",
+    "changedPixels": 26,
+    "changedAboveOoze": 0
+  },
+  {
+    "file": "assets/sprites/props/prp_cone.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceCell": 0,
+    "cellWidth": 1254,
+    "sourceBox": {
+      "x0": 182,
+      "x1": 1069,
+      "y0": 64,
+      "y1": 1253
+    },
+    "scale": 0.05042016806722689,
+    "placedSize": [
+      45,
+      60
+    ],
+    "fullbrightPixels": 0,
+    "bottomPixels": 43,
+    "stabilizedNonOozePixels": 0,
+    "hdMatch": {
+      "raw": "art-source/prp_cone/raw.png",
+      "box": [
+        177.1,
+        64,
+        1074.9,
+        1254
+      ],
+      "at": [
+        9,
+        4,
+        45,
+        60
+      ],
+      "score": 0.139,
+      "status": "ok"
+    }
+  }
+]

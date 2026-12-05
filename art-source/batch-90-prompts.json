@@ -1,0 +1,20 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "prp_barrel_toxic",
+      "prompt": "Use case: stylized-concept.\nPrimary request: dented barrel leaking glowing green ooze, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of figure touching bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, exact same object at same size and colours in every frame, frames do not overlap.\nImage1 is a STYLE/SHAPE reference for an existing plain metal barrel. Image2 colour palette. Create TWO equal-width cells side by side. Each cell contains the SAME original dented rusty charcoal/olive metal barrel, same silhouette, dents, horizontal hoops and rust patches, standing squarely facing camera. Each barrel fits64x64 after processing, about56px tall, complete with magenta side/top margins. Small glowing green ooze leak down lower front into a compact puddle integral to the base. ONLY the little ooze drip and bright green puddle ripple change between frames: frame1 short drip/broad ripple; frame2 slightly longer drip/narrow ripple, so it loops quietly. Keep barrel itself perfectly stationary, same baseline, same scale, no rocking or jumping. Ooze uses luminous green #3BFF6A and #B6FF3A; barrel remains non-emissive. Clear coarse hard-edged pixel clusters, not tiny texture noise. No radiation symbols, hazard icons, lettering, labels, logos, numbers or markings. No people, extra props, floor line, shadows, scene or light halo.\nAvoid blurry, gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,text,watermark,borders,cropped,cut off,inconsistent frames,overlapping frames.",
+      "reference_images": [
+        "art-source/prp_barrel/raw.png (style and barrel proportions)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "prp_cone",
+      "prompt": "Use case: stylized-concept. Primary request: faded orange traffic cone, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing camera, full figure, bottom touching bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery. ONE worn faded burnt-orange traffic cone on a broad square charcoal rubber base, one dirty cream reflective stripe. Simple tapered silhouette with blunt small top, large clean pixel clusters readable at64x64. Muted rust-orange plastic with restrained scuffs and dirt, non-emissive cream stripe, no fullbright orange/yellow/glowing colours. Full prop including all base corners inside generous magenta margins, lowest base edge on baseline. Camera squarely in front, slight base thickness only, no floor perspective. No text, letters, digits, symbols, logos, brands, labels, people, other props, floor line, cast shadow, spotlight or vignette. Palette swatch is colour reference only. Avoid blurry,smooth gradients,anti-aliasing,soft edges,3D render,photorealistic,painterly,high detail,watermark,border,cropped,cut off,duplicate objects.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
