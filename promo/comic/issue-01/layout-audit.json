@@ -1,0 +1,1199 @@
+{
+  "pageSize": [
+    2063,
+    3131
+  ],
+  "dpi": 300,
+  "pages": 10,
+  "lettering": [
+    {
+      "panel": "i01_p01_1",
+      "kind": "caption",
+      "box": [
+        112,
+        112,
+        1951,
+        336
+      ],
+      "canvas": [
+        2063,
+        3131
+      ],
+      "text": [
+        "ELEVEN YEARS AGO.",
+        "THE NIGHT THE CITY STOPPED BREATHING."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p01_2",
+      "kind": "radio",
+      "box": [
+        26,
+        26,
+        1813,
+        140
+      ],
+      "canvas": [
+        1839,
+        1000
+      ],
+      "text": [
+        "ALL UNITS, ST. AGNES. MASS CASUALTY. RESPIRATORY. UNKNOWN CAUSE."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p01_2",
+      "kind": "dialogue",
+      "box": [
+        1067,
+        161,
+        1801,
+        276
+      ],
+      "canvas": [
+        1839,
+        1000
+      ],
+      "text": [
+        "THIRD CALL THERE TONIGHT."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p01_2",
+      "kind": "dialogue",
+      "box": [
+        26,
+        297,
+        949,
+        412
+      ],
+      "canvas": [
+        1839,
+        1000
+      ],
+      "text": [
+        "THEN WE'RE THE CAVALRY. HOLD ON."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p02_1",
+      "kind": "caption",
+      "box": [
+        26,
+        26,
+        1813,
+        100
+      ],
+      "canvas": [
+        1839,
+        1160
+      ],
+      "text": [
+        "ST. AGNES. EVERY BED FULL BY TEN."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p02_2",
+      "kind": "dialogue",
+      "box": [
+        26,
+        26,
+        437,
+        224
+      ],
+      "canvas": [
+        901,
+        900
+      ],
+      "text": [
+        "THAT'S NOT A",
+        "RASH."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p02_2",
+      "kind": "dialogue",
+      "box": [
+        463,
+        26,
+        875,
+        224
+      ],
+      "canvas": [
+        901,
+        900
+      ],
+      "text": [
+        "GLOVES. MASKS.",
+        "DON'T TOUCH",
+        "THE GROWTHS."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p02_3",
+      "kind": "dialogue",
+      "box": [
+        158,
+        26,
+        742,
+        182
+      ],
+      "canvas": [
+        901,
+        900
+      ],
+      "text": [
+        "...DANA. THE VENTS ARE",
+        "GLOWING."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p02_4",
+      "kind": "sfx",
+      "box": [
+        1525,
+        561,
+        1807,
+        677
+      ],
+      "canvas": [
+        1839,
+        715
+      ],
+      "text": [
+        "AAAAH!"
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p03_1",
+      "kind": "caption",
+      "box": [
+        26,
+        26,
+        875,
+        142
+      ],
+      "canvas": [
+        901,
+        1790
+      ],
+      "text": [
+        "UNDER THE HOSPITAL, SOMETHING HAD",
+        "BEEN GROWING FOR A LONG TIME."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p03_3",
+      "kind": "dialogue",
+      "box": [
+        240,
+        26,
+        660,
+        140
+      ],
+      "canvas": [
+        901,
+        1022
+      ],
+      "text": [
+        "IT'S BREATHING."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p03_4",
+      "kind": "sfx",
+      "box": [
+        543,
+        868,
+        869,
+        984
+      ],
+      "canvas": [
+        901,
+        1022
+      ],
+      "text": [
+        "PFFSSHH"
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p04_1",
+      "kind": "dialogue",
+      "box": [
+        496,
+        26,
+        1526,
+        140
+      ],
+      "canvas": [
+        1839,
+        1160
+      ],
+      "text": [
+        "WE NEED TO CLEAR THE BUILDING. NOW."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p04_3",
+      "kind": "sfx",
+      "box": [
+        611,
+        746,
+        869,
+        862
+      ],
+      "canvas": [
+        901,
+        900
+      ],
+      "text": [
+        "KRNCH"
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p04_4",
+      "kind": "dialogue",
+      "box": [
+        428,
+        26,
+        1410,
+        140
+      ],
+      "canvas": [
+        1839,
+        715
+      ],
+      "text": [
+        "HE WAS DEAD! I BAGGED HIM MYSELF!"
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p05_1",
+      "kind": "caption",
+      "box": [
+        26,
+        26,
+        1813,
+        100
+      ],
+      "canvas": [
+        1839,
+        1020
+      ],
+      "text": [
+        "BY MIDNIGHT THE ER BELONGED TO THE DEAD."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p05_2",
+      "kind": "sfx",
+      "box": [
+        664,
+        746,
+        869,
+        862
+      ],
+      "canvas": [
+        901,
+        900
+      ],
+      "text": [
+        "KSSH"
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p05_3",
+      "kind": "sfx",
+      "box": [
+        620,
+        1638,
+        869,
+        1754
+      ],
+      "canvas": [
+        901,
+        1792
+      ],
+      "text": [
+        "THUNK"
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p05_4",
+      "kind": "dialogue",
+      "box": [
+        26,
+        26,
+        437,
+        182
+      ],
+      "canvas": [
+        901,
+        855
+      ],
+      "text": [
+        "WHERE DID YOU",
+        "LEARN THAT?"
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p05_4",
+      "kind": "dialogue",
+      "box": [
+        463,
+        26,
+        875,
+        182
+      ],
+      "canvas": [
+        901,
+        855
+      ],
+      "text": [
+        "JUST NOW."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p06_1",
+      "kind": "dialogue",
+      "box": [
+        1103,
+        26,
+        1544,
+        140
+      ],
+      "canvas": [
+        1839,
+        1160
+      ],
+      "text": [
+        "RUN!"
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p06_3",
+      "kind": "sfx",
+      "box": [
+        662,
+        746,
+        869,
+        862
+      ],
+      "canvas": [
+        901,
+        900
+      ],
+      "text": [
+        "SLAM"
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p06_4",
+      "kind": "caption",
+      "box": [
+        26,
+        26,
+        1813,
+        100
+      ],
+      "canvas": [
+        1839,
+        715
+      ],
+      "text": [
+        "MAIN STREET WAS ALREADY BURNING."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p07_1",
+      "kind": "dialogue",
+      "box": [
+        26,
+        26,
+        906,
+        140
+      ],
+      "canvas": [
+        1839,
+        955
+      ],
+      "text": [
+        "YOU KNOW WHAT THIS MEANS."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p07_1",
+      "kind": "dialogue",
+      "box": [
+        932,
+        26,
+        1813,
+        140
+      ],
+      "canvas": [
+        1839,
+        955
+      ],
+      "text": [
+        "IT MEANS YOU NEED A HOSPITAL."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p07_1",
+      "kind": "dialogue",
+      "box": [
+        26,
+        161,
+        1021,
+        276
+      ],
+      "canvas": [
+        1839,
+        955
+      ],
+      "text": [
+        "WE JUST LEFT THE HOSPITAL, MORROW."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p07_2",
+      "kind": "dialogue",
+      "box": [
+        26,
+        26,
+        625,
+        182
+      ],
+      "canvas": [
+        901,
+        900
+      ],
+      "text": [
+        "KEEP IT. FIND THE WAY",
+        "OUT."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p07_4",
+      "kind": "caption",
+      "box": [
+        26,
+        26,
+        1813,
+        142
+      ],
+      "canvas": [
+        1839,
+        920
+      ],
+      "text": [
+        "SHE ASKED ME NOT TO WAIT.",
+        "I WAITED ANYWAY."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p08_1",
+      "kind": "caption",
+      "box": [
+        26,
+        26,
+        1813,
+        100
+      ],
+      "canvas": [
+        1839,
+        940
+      ],
+      "text": [
+        "BY DAWN, THE ARMY HAD COME."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p08_2",
+      "kind": "caption",
+      "box": [
+        26,
+        26,
+        1813,
+        142
+      ],
+      "canvas": [
+        1839,
+        940
+      ],
+      "text": [
+        "NOT TO GET US OUT.",
+        "TO KEEP US IN."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p08_3",
+      "kind": "caption",
+      "box": [
+        26,
+        26,
+        875,
+        100
+      ],
+      "canvas": [
+        901,
+        895
+      ],
+      "text": [
+        "BY NIGHTFALL THEY HAD A NAME FOR IT."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p08_4",
+      "kind": "caption",
+      "box": [
+        26,
+        26,
+        875,
+        142
+      ],
+      "canvas": [
+        901,
+        895
+      ],
+      "text": [
+        "THE ROTLINE.",
+        "NEXT: THE WALL."
+      ],
+      "phone": false
+    },
+    {
+      "panel": "i01_p01_1",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        201
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "ELEVEN YEARS AGO.",
+        "THE NIGHT THE CITY STOPPED",
+        "BREATHING."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p01_2",
+      "kind": "radio",
+      "box": [
+        24,
+        24,
+        936,
+        238
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "ALL UNITS, ST. AGNES. MASS",
+        "CASUALTY. RESPIRATORY.",
+        "UNKNOWN CAUSE."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p01_2",
+      "kind": "dialogue",
+      "box": [
+        382,
+        257,
+        936,
+        422
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "THIRD CALL THERE",
+        "TONIGHT."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p01_2",
+      "kind": "dialogue",
+      "box": [
+        24,
+        441,
+        580,
+        607
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "THEN WE'RE THE",
+        "CAVALRY. HOLD ON."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p02_1",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        103
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "ST. AGNES. EVERY BED FULL BY TEN."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p02_2",
+      "kind": "dialogue",
+      "box": [
+        24,
+        24,
+        468,
+        287
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "THAT'S NOT A",
+        "RASH."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p02_2",
+      "kind": "dialogue",
+      "box": [
+        492,
+        24,
+        936,
+        287
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "GLOVES.",
+        "MASKS. DON'T",
+        "TOUCH THE",
+        "GROWTHS."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p02_3",
+      "kind": "dialogue",
+      "box": [
+        146,
+        24,
+        813,
+        189
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "...DANA. THE VENTS ARE",
+        "GLOWING."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p02_4",
+      "kind": "sfx",
+      "box": [
+        686,
+        1002,
+        928,
+        1102
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "AAAAH!"
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p03_1",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        152
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "UNDER THE HOSPITAL, SOMETHING HAD",
+        "BEEN GROWING FOR A LONG TIME."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p03_3",
+      "kind": "dialogue",
+      "box": [
+        239,
+        24,
+        720,
+        140
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "IT'S BREATHING."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p03_4",
+      "kind": "sfx",
+      "box": [
+        648,
+        1002,
+        928,
+        1102
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "PFFSSHH"
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p04_1",
+      "kind": "dialogue",
+      "box": [
+        182,
+        24,
+        873,
+        189
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "WE NEED TO CLEAR THE",
+        "BUILDING. NOW."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p04_3",
+      "kind": "sfx",
+      "box": [
+        708,
+        1002,
+        928,
+        1102
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "KRNCH"
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p04_4",
+      "kind": "dialogue",
+      "box": [
+        155,
+        24,
+        804,
+        189
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "HE WAS DEAD! I",
+        "BAGGED HIM MYSELF!"
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p05_1",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        152
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "BY MIDNIGHT THE ER BELONGED TO THE",
+        "DEAD."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p05_2",
+      "kind": "sfx",
+      "box": [
+        752,
+        1002,
+        928,
+        1102
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "KSSH"
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p05_3",
+      "kind": "sfx",
+      "box": [
+        715,
+        1002,
+        928,
+        1102
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "THUNK"
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p05_4",
+      "kind": "dialogue",
+      "box": [
+        24,
+        24,
+        468,
+        238
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "WHERE DID",
+        "YOU LEARN",
+        "THAT?"
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p05_4",
+      "kind": "dialogue",
+      "box": [
+        492,
+        24,
+        936,
+        238
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "JUST NOW."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p06_1",
+      "kind": "dialogue",
+      "box": [
+        576,
+        24,
+        806,
+        140
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "RUN!"
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p06_3",
+      "kind": "sfx",
+      "box": [
+        750,
+        1002,
+        928,
+        1102
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "SLAM"
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p06_4",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        103
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "MAIN STREET WAS ALREADY BURNING."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p07_1",
+      "kind": "dialogue",
+      "box": [
+        24,
+        24,
+        468,
+        238
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "YOU KNOW",
+        "WHAT THIS",
+        "MEANS."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p07_1",
+      "kind": "dialogue",
+      "box": [
+        492,
+        24,
+        936,
+        238
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "IT MEANS YOU",
+        "NEED A",
+        "HOSPITAL."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p07_1",
+      "kind": "dialogue",
+      "box": [
+        24,
+        257,
+        608,
+        422
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "WE JUST LEFT THE",
+        "HOSPITAL, MORROW."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p07_2",
+      "kind": "dialogue",
+      "box": [
+        24,
+        24,
+        711,
+        189
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "KEEP IT. FIND THE WAY",
+        "OUT."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p07_4",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        152
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "SHE ASKED ME NOT TO WAIT.",
+        "I WAITED ANYWAY."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p08_1",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        103
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "BY DAWN, THE ARMY HAD COME."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p08_2",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        152
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "NOT TO GET US OUT.",
+        "TO KEEP US IN."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p08_3",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        103
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "BY NIGHTFALL THEY HAD A NAME FOR IT."
+      ],
+      "phone": true
+    },
+    {
+      "panel": "i01_p08_4",
+      "kind": "caption",
+      "box": [
+        24,
+        24,
+        936,
+        152
+      ],
+      "canvas": [
+        960,
+        1140
+      ],
+      "text": [
+        "THE ROTLINE.",
+        "NEXT: THE WALL."
+      ],
+      "phone": true
+    }
+  ]
+}

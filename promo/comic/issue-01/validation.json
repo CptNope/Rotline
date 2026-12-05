@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "unletteredArt": 31,
+  "references": 12,
+  "printPages": 10,
+  "printCanvas": [
+    2063,
+    3131
+  ],
+  "trimInches": [
+    6.625,
+    10.1875
+  ],
+  "bleedInches": 0.125,
+  "panelSlides": 30,
+  "carouselSlides": [
+    16,
+    18
+  ],
+  "scriptText": "all captions, dialogue and SFX match source in print and phone layouts",
+  "letteringBounds": "all within panel bounds",
+  "pdfPagesRendered": 10,
+  "pdfBytes": 47561045,
+  "note": "RGB artwork at300dpi page dimensions; native generated panels are resampled for print."
+}

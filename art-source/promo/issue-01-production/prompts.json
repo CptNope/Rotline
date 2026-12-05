@@ -1,0 +1,590 @@
+{
+  "mode": "built-in image_gen",
+  "policy": "One candidate per remaining panel, corrections as needed; user override of four-candidate default.",
+  "attempts": [
+    {
+      "id": "ref_morrow_then",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "character reference sheet of a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_dana",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "character reference sheet of a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_shambler",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "character reference sheet of a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_runner",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "character reference sheet of an emaciated zombie in a ripped tracksuit, hunched forward mid-sprint, jaw hanging open, glowing green eyes, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_place_ambulance",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "location reference, wide establishing view with no people: inside a city ambulance cab at night, dashboard lights, rain on the windscreen, siren light flashing red across the cab, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_place_ambulance_back",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "location reference, wide establishing view with no people: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_place_st_agnes",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "location reference, wide establishing view with no people: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_place_st_agnes_out",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "location reference, wide establishing view with no people: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_place_st_agnes_basement",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "location reference, wide establishing view with no people: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_place_main_street",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "location reference, wide establishing view with no people: Main Street: a run-down city high street of sooty red-brick shopfronts with steel shutters, burnt-out cars, street lamps, overflowing dumpsters, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_place_rooftop",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "location reference, wide establishing view with no people: a flat city rooftop with water tanks and air vents at dawn, the whole city spread out below, smoke rising from many fires, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_place_rotline",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "location reference, wide establishing view with no people: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "ref_place_st_agnes",
+      "candidate": 2,
+      "chosen": false,
+      "status": "moderation_blocked",
+      "prompt": "location reference, wide establishing view with no people: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nRequired location framing: INSIDE the hospital corridor only. White tiled corridor walls with a horizontal green stripe, flickering fluorescent ceiling lights, linoleum floor, gurneys and IV stands. No building exterior, facade, street, vehicles, windows showing the facade, people or sky. Wide3:2 interior establishing view. Avoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": []
+    },
+    {
+      "id": "cover_01",
+      "candidate": 1,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, Morrow and Dana back to back in the ambulance bay, Morrow gripping a fire axe, Dana holding a trauma bag, the dead with glowing green eyes closing in from every side, a pale green spore cloud rising from the hospital behind them. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "cover_01",
+      "candidate": 2,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, Morrow and Dana back to back in the ambulance bay, Morrow gripping a fire axe, Dana holding a trauma bag, the dead with glowing green eyes closing in from every side, a pale green spore cloud rising from the hospital behind them. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "cover_01",
+      "candidate": 3,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, Morrow and Dana back to back in the ambulance bay, Morrow gripping a fire axe, Dana holding a trauma bag, the dead with glowing green eyes closing in from every side, a pale green spore cloud rising from the hospital behind them. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "cover_01",
+      "candidate": 4,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, Morrow and Dana back to back in the ambulance bay, Morrow gripping a fire axe, Dana holding a trauma bag, the dead with glowing green eyes closing in from every side, a pale green spore cloud rising from the hospital behind them. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "i01_p01_1",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "full-page splash panel, tall vertical composition, wide establishing shot: an ambulance races through rain-soaked city streets toward St. Agnes Hospital, its lights streaking; a faint pale green haze rises from the hospital roof. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: tense, rain, night, red siren light against green haze. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "i01_p01_1",
+      "candidate": 4,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "full-page splash panel, tall vertical composition, wide establishing shot: an ambulance races through rain-soaked city streets toward St. Agnes Hospital, its lights streaking; a faint pale green haze rises from the hospital roof. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: tense, rain, night, red siren light against green haze. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "i01_p01_1",
+      "candidate": 2,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "full-page splash panel, tall vertical composition, wide establishing shot: an ambulance races through rain-soaked city streets toward St. Agnes Hospital, its lights streaking; a faint pale green haze rises from the hospital roof. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: tense, rain, night, red siren light against green haze. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "i01_p01_1",
+      "candidate": 3,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "full-page splash panel, tall vertical composition, wide establishing shot: an ambulance races through rain-soaked city streets toward St. Agnes Hospital, its lights streaking; a faint pale green haze rises from the hospital roof. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: tense, rain, night, red siren light against green haze. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "i01_p01_2",
+      "candidate": 2,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "wide landscape panel, medium shot: Dana drives one-handed with a crooked grin; Morrow in the passenger seat holds the radio handset, frowning. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: inside a city ambulance cab at night, dashboard lights, rain on the windscreen, siren light flashing red across the cab. Mood and light: warm cab light, rain on glass. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_ambulance.png"
+      ]
+    },
+    {
+      "id": "i01_p01_2",
+      "candidate": 3,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "wide landscape panel, medium shot: Dana drives one-handed with a crooked grin; Morrow in the passenger seat holds the radio handset, frowning. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: inside a city ambulance cab at night, dashboard lights, rain on the windscreen, siren light flashing red across the cab. Mood and light: warm cab light, rain on glass. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_ambulance.png"
+      ]
+    },
+    {
+      "id": "i01_p01_2",
+      "candidate": 1,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "wide landscape panel, medium shot: Dana drives one-handed with a crooked grin; Morrow in the passenger seat holds the radio handset, frowning. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: inside a city ambulance cab at night, dashboard lights, rain on the windscreen, siren light flashing red across the cab. Mood and light: warm cab light, rain on glass. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_ambulance.png"
+      ]
+    },
+    {
+      "id": "i01_p01_2",
+      "candidate": 4,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "wide landscape panel, medium shot: Dana drives one-handed with a crooked grin; Morrow in the passenger seat holds the radio handset, frowning. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: inside a city ambulance cab at night, dashboard lights, rain on the windscreen, siren light flashing red across the cab. Mood and light: warm cab light, rain on glass. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_ambulance.png"
+      ]
+    },
+    {
+      "id": "i01_p02_4",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "very wide letterbox panel, wide shot: a long corridor; at the far end an orderly backs out of a stairwell door marked only by a yellow hazard stripe, screaming. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: sudden alarm. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:1 if your tool allows it, else 3:2 cropped.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p02_2",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, medium shot: Dana and Morrow wheel a gurney through a crowded corridor; the patient on it has grey skin and pale threads growing on his neck. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: flickering fluorescent light, grim. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p02_3",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, close-up: Morrow stops and stares down at a floor vent: faint green light pulses up through the grille. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: green underglow on the face, unease. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p02_1",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "wide landscape panel, wide establishing shot: the ambulance bay is chaos: coughing people on the kerb, nurses running, an ambulance with its doors open. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: harsh white floodlight and red emergency light. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "i01_p03_1",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "tall narrow vertical panel, high-angle shot looking down: Morrow and Dana descend a narrow stairwell into the basement with torches; pale fungus creeps up the walls toward them. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air. Mood and light: torch beams cutting through spore haze. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_st_agnes_basement.png"
+      ]
+    },
+    {
+      "id": "i01_p03_3",
+      "candidate": 1,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "square panel, close-up: Dana pulls her red bandana down over her nose and mouth, eyes wide above it. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air. Mood and light: green glow, spores drifting. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_st_agnes_basement.png"
+      ]
+    },
+    {
+      "id": "i01_p03_2",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "wide landscape panel, wide establishing shot: the boiler room: a huge pulsing mass of pale fungus wrapped around the boilers like a beating heart, veins running into the walls, glowing faint green. Setting: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air. Mood and light: awe and dread, the heart is enormous. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_st_agnes_basement.png"
+      ]
+    },
+    {
+      "id": "i01_p03_4",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, extreme close-up: a pod on the fungus mass bursts, releasing a cloud of glowing green spores straight at the viewer. Setting: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air. Mood and light: violent, sudden. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_st_agnes_basement.png"
+      ]
+    },
+    {
+      "id": "i01_p04_3",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, medium shot: the dead man lunges and bites the shoulder of a fleeing orderly. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: chaos, blood. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/shambler.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p04_1",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "wide landscape panel, medium shot: back in the corridor, coughing; behind them a body under a sheet on a gurney sits up. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: calm before the horror, the sheet slipping. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p03_3",
+      "candidate": 2,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "Edit only the bandana continuity in this comic panel. Dana has ONE red bandana: it has been pulled DOWN from her hair to cover her nose and mouth. REMOVE the red bandana HEADBAND at her forehead completely and reveal her natural curly black hair there. Keep the existing red fabric over nose/mouth and in her hands exactly unchanged. Keep her warm brown skin, frightened eyes, face, navy paramedic uniform, hands, pose, fungus boiler-room background, lighting, composition and ink/halftone style unchanged. No second piece of red fabric on the head. No text, letters, speech balloons or captions.",
+      "references": [
+        "art-source/promo/i01_p03_3/candidate-01.png (edit input)"
+      ]
+    },
+    {
+      "id": "i01_p04_4",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "very wide letterbox panel, wide shot: Morrow drags Dana backward down the corridor as more covered bodies sit up on gurneys behind. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: mounting panic. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:1 if your tool allows it, else 3:2 cropped.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/shambler.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p04_2",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, close-up: the sheet falls away: a dead man in a torn office shirt and tie, his eyes snapping open and glowing green. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: cold fluorescent light, the eyes are the only colour. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/shambler.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p05_2",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, close-up: Morrow smashes the glass of a wall-mounted fire-axe case with an elbow. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: decisive, glass flying. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p05_4",
+      "candidate": 1,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "square panel, medium shot: Dana stares at Morrow, axe still raised, both breathing hard. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: shock, a beat of silence. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p05_3",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "tall narrow vertical panel, low-angle shot looking up: Morrow swings the red-headed fire axe two-handed into a lunging zombie nurse in scrubs. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: raw, brutal, motion lines. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 2:3 (for example 1024 \u00c3\u2014 1536).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/shambler.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p05_1",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "wide landscape panel, wide establishing shot: the emergency room overrun: dead patients and a dead nurse in blood-stained scrubs attacking staff, overturned trolleys. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: red emergency light, carnage. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/shambler.png",
+        "promo/comic/references/place_st_agnes.png"
+      ]
+    },
+    {
+      "id": "i01_p07_2",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, close-up: Dana unties the red bandana from her hair and presses it into Morrow's gloved hand. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: tender, heartbreaking. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nContinuity: Dana's LEFT forearm is bandaged. Exactly ONE red bandana, now completely untied and OFF her head, passing into Morrow's blue-gloved hand. Dana's curly hair is uncovered; do not retain a duplicate red headband.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_ambulance_back.png"
+      ]
+    },
+    {
+      "id": "i01_p06_2",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, close-up: Dana holds the ambulance back door shut against the dead as a runner's hand grabs her forearm and teeth sink in. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Runner: an emaciated zombie in a ripped tracksuit, hunched forward mid-sprint, jaw hanging open, glowing green eyes. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: pain, rain, the moment everything changes. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nContinuity: the runner bites Dana's LEFT forearm. No injury on the other arm.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/runner.png",
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "i01_p06_3",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, medium shot: Morrow hauls Dana into the back of the ambulance and slams the doors; her forearm is bleeding. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: cramped, red light. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nContinuity: Dana's LEFT forearm is bleeding from the bite; no wound on her right arm.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_ambulance_back.png"
+      ]
+    },
+    {
+      "id": "i01_p07_4",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "wide landscape panel, medium shot: Dana lies still, eyes closed, a faint green glow beginning under her eyelids. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: dread, stillness. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nContinuity after the bandana handoff: Dana's curly hair is uncovered, NO red headband or other bandana anywhere on Dana. Her LEFT forearm remains bandaged. Red interior lighting is not red fabric on her head.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_ambulance_back.png"
+      ]
+    },
+    {
+      "id": "i01_p07_3",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, extreme close-up: Morrow's hand closing around the red bandana. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: the bandana is the only bright colour. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\nContinuity: just ONE loose red bandana, gripped in Morrow's blue latex glove.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_ambulance_back.png"
+      ]
+    },
+    {
+      "id": "i01_p07_1",
+      "candidate": 1,
+      "chosen": false,
+      "status": "generated",
+      "prompt": "wide landscape panel, medium shot: in the back of the parked ambulance, Morrow bandages Dana's forearm; she is pale and sweating. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: quiet, dim red light, rain on the roof. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\nContinuity: Morrow is bandaging Dana's LEFT forearm. Keep Dana's red bandana headband on her hair for this panel.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/place_ambulance_back.png"
+      ]
+    },
+    {
+      "id": "i01_p08_1",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "wide landscape panel, wide establishing shot: dawn: Morrow alone on a rooftop, the red bandana knotted around their neck, looking out over the smoking city. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: a flat city rooftop with water tanks and air vents at dawn, the whole city spread out below, smoke rising from many fires. Mood and light: cold dawn light, grief, smoke. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\n\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_rooftop.png"
+      ]
+    },
+    {
+      "id": "i01_p08_2",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "wide landscape panel, wide establishing shot: far below, military trucks and cranes lower the first concrete slabs of a wall across the city streets; soldiers in gas masks. Setting: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences. Mood and light: grey morning, machinery, scale. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\n\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_rotline.png"
+      ]
+    },
+    {
+      "id": "i01_p08_4",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "square panel, close-up: Morrow's face lit by the distant floodlight, the red bandana at the throat, eyes hard. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: a flat city rooftop with water tanks and air vents at dawn, the whole city spread out below, smoke rising from many fires. Mood and light: resolve. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 \u00c3\u2014 1024).\n\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/place_rooftop.png"
+      ]
+    },
+    {
+      "id": "i01_p05_4",
+      "candidate": 2,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "Edit this comic panel to correct who holds the axe. Morrow is the short-dark-haired, clean-shaven male-presenting paramedic on the RIGHT, with BLUE LATEX GLOVES and no scar. Morrow must hold the single red-headed fire axe raised in BOTH of their blue-gloved hands, looking shaken and breathing hard. Dana is the curly-haired brown-skinned woman on the LEFT wearing a red bandana headband. Dana has EMPTY HANDS held slightly apart and looks at Morrow with startled disbelief. Remove the axe from Dana's hands entirely; exactly ONE axe in the picture, held only by Morrow. Preserve both characters' identity, clothing, hair, red bandana headband, hospital corridor, lighting, framing, empty upper lettering area, gritty black-ink flat-colour halftone style. No letters, captions, balloons, logos, additional people or new injuries.",
+      "references": [
+        "art-source/promo/i01_p05_4/candidate-01.png (edit input)"
+      ]
+    },
+    {
+      "id": "i01_p06_1",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "wide landscape panel, wide shot: the two burst out into the ambulance bay; runners in tracksuits sprint toward them across the car park. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Runner: an emaciated zombie in a ripped tracksuit, hunched forward mid-sprint, jaw hanging open, glowing green eyes. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: night, rain, floodlight glare. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 \u00c3\u2014 1024).\n\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/morrow_then.png",
+        "promo/comic/references/dana.png",
+        "promo/comic/references/runner.png",
+        "promo/comic/references/place_st_agnes_out.png"
+      ]
+    },
+    {
+      "id": "i01_p06_4",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "very wide letterbox panel, wide shot: the ambulance tears out of the bay and down Main Street past burning cars and running people. Setting: Main Street: a run-down city high street of sooty red-brick shopfronts with steel shutters, burnt-out cars, street lamps, overflowing dumpsters. Mood and light: speed, fire, rain. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:1 if your tool allows it, else 3:2 cropped.\n\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_main_street.png"
+      ]
+    },
+    {
+      "id": "i01_p08_3",
+      "candidate": 1,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "very wide letterbox panel, low-angle shot looking up: the first floodlight tower switches on against the dawn sky, its beam stabbing over the city. Setting: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences. Mood and light: cold white light, ominous. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:1 if your tool allows it, else 3:2 cropped.\n\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+      "references": [
+        "promo/comic/references/place_rotline.png"
+      ]
+    },
+    {
+      "id": "i01_p07_1",
+      "candidate": 2,
+      "chosen": true,
+      "status": "generated",
+      "prompt": "Mirror this entire existing comic panel horizontally, left to right. Preserve every element, facial identity, pose, hand anatomy, uniform, bandana, bandage, rain, ambulance, colours, ink and halftone exactly as a clean horizontal reflection, with NO new objects or story changes. The final reflected arrangement has Dana on the LEFT and Morrow on the RIGHT. This makes the bandage be on Dana's anatomical LEFT forearm, consistent with the adjacent panels. Morrow is still wrapping that bandage with blue-gloved hands, Dana's opposite hand still rests on the seat, and the single red bandana remains on her head. Preserve image aspect and size. No letters, text, captions, speech balloons or logos.",
+      "references": [
+        "art-source/promo/i01_p07_1/candidate-01.png (edit input)"
+      ]
+    }
+  ]
+}

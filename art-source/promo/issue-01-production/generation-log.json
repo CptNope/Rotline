@@ -1,0 +1,407 @@
+[
+  {
+    "id": "ref_morrow_then",
+    "candidate": 1,
+    "path": "art-source/promo/ref_morrow_then/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-709fd790-4bf1-4a36-b7e8-7a59c52a127e.png"
+  },
+  {
+    "id": "ref_dana",
+    "candidate": 1,
+    "path": "art-source/promo/ref_dana/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-7a3ad2d9-3b1d-47ac-a7aa-ad8c1e25aa8e.png"
+  },
+  {
+    "id": "ref_shambler",
+    "candidate": 1,
+    "path": "art-source/promo/ref_shambler/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-689f5f1d-8ae8-41b3-b1c5-0b36a64c6453.png"
+  },
+  {
+    "id": "ref_runner",
+    "candidate": 1,
+    "path": "art-source/promo/ref_runner/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-39e83a07-03a2-49c7-86fe-a953c19ae24c.png"
+  },
+  {
+    "id": "ref_place_ambulance",
+    "candidate": 1,
+    "path": "art-source/promo/ref_place_ambulance/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-7de73d3a-4ee5-47a9-a2d4-b2674b8cfec1.png"
+  },
+  {
+    "id": "ref_place_ambulance_back",
+    "candidate": 1,
+    "path": "art-source/promo/ref_place_ambulance_back/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-f72ea9b9-aebe-4e43-b80a-625dd7401b21.png"
+  },
+  {
+    "id": "ref_place_st_agnes",
+    "candidate": 1,
+    "path": "art-source/promo/ref_place_st_agnes/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-ff83f01b-cd7d-444b-b126-42195df7392b.png"
+  },
+  {
+    "id": "ref_place_st_agnes_out",
+    "candidate": 1,
+    "path": "art-source/promo/ref_place_st_agnes_out/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-8cb20c0e-6dbc-4ae9-b48a-24e60bc7b042.png"
+  },
+  {
+    "id": "ref_place_st_agnes_basement",
+    "candidate": 1,
+    "path": "art-source/promo/ref_place_st_agnes_basement/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-a681e763-66fd-4822-bb74-f2544e6fc174.png"
+  },
+  {
+    "id": "ref_place_main_street",
+    "candidate": 1,
+    "path": "art-source/promo/ref_place_main_street/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-4cc5b4ff-aed7-4402-81ca-c1b1000be207.png"
+  },
+  {
+    "id": "ref_place_rooftop",
+    "candidate": 1,
+    "path": "art-source/promo/ref_place_rooftop/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-7fb16263-0b01-41e1-9747-c1712fc295fc.png"
+  },
+  {
+    "id": "ref_place_rotline",
+    "candidate": 1,
+    "path": "art-source/promo/ref_place_rotline/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-0b8f3416-91ff-4795-a40a-9c5ef2612d9b.png"
+  },
+  {
+    "id": "ref_place_st_agnes",
+    "candidate": 2,
+    "chosen": false,
+    "status": "moderation_blocked",
+    "stage": "input",
+    "category": "violence",
+    "requestId": "97ff746d-812f-4a99-8aec-7ceb5a2af7bd",
+    "imageProduced": false,
+    "prompt": "location reference, wide establishing view with no people: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nRequired location framing: INSIDE the hospital corridor only. White tiled corridor walls with a horizontal green stripe, flickering fluorescent ceiling lights, linoleum floor, gurneys and IV stands. No building exterior, facade, street, vehicles, windows showing the facade, people or sky. Wide3:2 interior establishing view. Avoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+    "id": "cover_01",
+    "candidate": 1,
+    "path": "art-source/promo/cover_01/candidate-01.png",
+    "chosen": false,
+    "generatedFilename": "exec-426ffbcf-585f-4404-a67a-3bbf167c3a3c.png"
+  },
+  {
+    "id": "cover_01",
+    "candidate": 2,
+    "path": "art-source/promo/cover_01/candidate-02.png",
+    "chosen": true,
+    "generatedFilename": "exec-f272ceda-ccd0-48ff-86c3-79489e04232d.png"
+  },
+  {
+    "id": "cover_01",
+    "candidate": 3,
+    "path": "art-source/promo/cover_01/candidate-03.png",
+    "chosen": false,
+    "generatedFilename": "exec-4d90519d-37bc-4552-b8e8-4c0386ee23ea.png"
+  },
+  {
+    "id": "cover_01",
+    "candidate": 4,
+    "path": "art-source/promo/cover_01/candidate-04.png",
+    "chosen": false,
+    "generatedFilename": "exec-30cb6b8d-2fd7-4a70-8b1d-8a3a71a51885.png"
+  },
+  {
+    "id": "i01_p01_1",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p01_1/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-a6406218-8f2a-4ac3-913d-96413eeb5200.png"
+  },
+  {
+    "id": "i01_p01_1",
+    "candidate": 4,
+    "path": "art-source/promo/i01_p01_1/candidate-04.png",
+    "chosen": false,
+    "generatedFilename": "exec-5f7c0d90-0410-4588-a02e-c91779238792.png"
+  },
+  {
+    "id": "i01_p01_1",
+    "candidate": 2,
+    "path": "art-source/promo/i01_p01_1/candidate-02.png",
+    "chosen": false,
+    "generatedFilename": "exec-300cea11-b92d-4e9a-b5a5-efb8216a1ab1.png"
+  },
+  {
+    "id": "i01_p01_1",
+    "candidate": 3,
+    "path": "art-source/promo/i01_p01_1/candidate-03.png",
+    "chosen": false,
+    "generatedFilename": "exec-2a83914d-6ec6-4dde-9a12-3d6c91c60b9d.png"
+  },
+  {
+    "id": "i01_p01_2",
+    "candidate": 2,
+    "path": "art-source/promo/i01_p01_2/candidate-02.png",
+    "chosen": false,
+    "generatedFilename": "exec-ca2d355a-c768-4932-991e-4d70cb775aeb.png"
+  },
+  {
+    "id": "i01_p01_2",
+    "candidate": 3,
+    "path": "art-source/promo/i01_p01_2/candidate-03.png",
+    "chosen": false,
+    "generatedFilename": "exec-308968cb-3600-406e-8f04-aa57472c35b7.png"
+  },
+  {
+    "id": "i01_p01_2",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p01_2/candidate-01.png",
+    "chosen": false,
+    "generatedFilename": "exec-6451ff07-ed40-49f0-a261-cb0f2f485d48.png"
+  },
+  {
+    "id": "i01_p01_2",
+    "candidate": 4,
+    "path": "art-source/promo/i01_p01_2/candidate-04.png",
+    "chosen": true,
+    "generatedFilename": "exec-b32ece58-78dc-4b9d-99c1-237ef7f7ea25.png"
+  },
+  {
+    "id": "i01_p02_4",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p02_4/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-0f53b154-4440-47f2-a12e-aad5c828f148.png"
+  },
+  {
+    "id": "i01_p02_2",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p02_2/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-f57e14f1-ffcf-45c7-9535-bbeead08653c.png"
+  },
+  {
+    "id": "i01_p02_3",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p02_3/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-193468dc-76a9-4ca9-8ad4-e994dd469a5f.png"
+  },
+  {
+    "id": "i01_p02_1",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p02_1/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-aad8741f-b5eb-454e-b63c-aa077b286ff8.png"
+  },
+  {
+    "id": "i01_p03_1",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p03_1/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-00cc1e82-011c-4147-b95d-deec8783c0e7.png"
+  },
+  {
+    "id": "i01_p03_3",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p03_3/candidate-01.png",
+    "chosen": false,
+    "generatedFilename": "exec-f44d494b-00e5-4a13-a269-4181ca3fd377.png"
+  },
+  {
+    "id": "i01_p03_2",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p03_2/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-6c178984-ac67-4c9b-9976-8ede7a49d974.png"
+  },
+  {
+    "id": "i01_p03_4",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p03_4/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-dab60088-aaca-4000-9608-9b0f75896e8b.png"
+  },
+  {
+    "id": "i01_p04_3",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p04_3/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-11559018-bf7a-4751-b9fe-b92fb22af2cd.png"
+  },
+  {
+    "id": "i01_p04_1",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p04_1/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-a1967782-8aeb-4901-a902-35b37319d3ba.png"
+  },
+  {
+    "id": "i01_p03_3",
+    "candidate": 2,
+    "path": "art-source/promo/i01_p03_3/candidate-02.png",
+    "chosen": true,
+    "prompt": "Edit only the bandana continuity in this comic panel. Dana has ONE red bandana: it has been pulled DOWN from her hair to cover her nose and mouth. REMOVE the red bandana HEADBAND at her forehead completely and reveal her natural curly black hair there. Keep the existing red fabric over nose/mouth and in her hands exactly unchanged. Keep her warm brown skin, frightened eyes, face, navy paramedic uniform, hands, pose, fungus boiler-room background, lighting, composition and ink/halftone style unchanged. No second piece of red fabric on the head. No text, letters, speech balloons or captions.",
+    "generatedFilename": "exec-3f52a890-d5ae-4348-8a74-a05cbb28d12a.png"
+  },
+  {
+    "id": "i01_p04_4",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p04_4/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-fbd28066-4209-4afe-b381-22e67638f0c5.png"
+  },
+  {
+    "id": "i01_p04_2",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p04_2/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-9db2b099-4545-4a6e-a1a1-4bcb224a77e9.png"
+  },
+  {
+    "id": "i01_p05_2",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p05_2/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-9b0c66ae-95db-4c8e-8374-771651f2934a.png"
+  },
+  {
+    "id": "i01_p05_4",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p05_4/candidate-01.png",
+    "chosen": false,
+    "generatedFilename": "exec-1f0cb72f-a14c-4b36-94e6-e44df498fb30.png"
+  },
+  {
+    "id": "i01_p05_3",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p05_3/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-8557c98c-335b-4335-916d-63a3632977c4.png"
+  },
+  {
+    "id": "i01_p05_1",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p05_1/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-00366c2b-d1e2-41f6-8709-9a1786ccce88.png"
+  },
+  {
+    "id": "i01_p07_2",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p07_2/candidate-01.png",
+    "chosen": true,
+    "prompt": "square panel, close-up: Dana unties the red bandana from her hair and presses it into Morrow's gloved hand. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: tender, heartbreaking. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 × 1024).\nContinuity: Dana's LEFT forearm is bandaged. Exactly ONE red bandana, now completely untied and OFF her head, passing into Morrow's blue-gloved hand. Dana's curly hair is uncovered; do not retain a duplicate red headband.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+    "generatedFilename": "exec-93695b69-de43-496c-9934-042193e96b11.png"
+  },
+  {
+    "id": "i01_p06_2",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p06_2/candidate-01.png",
+    "chosen": true,
+    "prompt": "square panel, close-up: Dana holds the ambulance back door shut against the dead as a runner's hand grabs her forearm and teeth sink in. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Runner: an emaciated zombie in a ripped tracksuit, hunched forward mid-sprint, jaw hanging open, glowing green eyes. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: pain, rain, the moment everything changes. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 × 1024).\nContinuity: the runner bites Dana's LEFT forearm. No injury on the other arm.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+    "generatedFilename": "exec-2e34629c-21cc-4880-82c2-a17320b22e4e.png"
+  },
+  {
+    "id": "i01_p06_3",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p06_3/candidate-01.png",
+    "chosen": true,
+    "prompt": "square panel, medium shot: Morrow hauls Dana into the back of the ambulance and slams the doors; her forearm is bleeding. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: cramped, red light. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 × 1024).\nContinuity: Dana's LEFT forearm is bleeding from the bite; no wound on her right arm.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+    "generatedFilename": "exec-47b28687-edd2-476e-aa53-94385687a0a9.png"
+  },
+  {
+    "id": "i01_p07_4",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p07_4/candidate-01.png",
+    "chosen": true,
+    "prompt": "wide landscape panel, medium shot: Dana lies still, eyes closed, a faint green glow beginning under her eyelids. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: dread, stillness. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 × 1024).\nContinuity after the bandana handoff: Dana's curly hair is uncovered, NO red headband or other bandana anywhere on Dana. Her LEFT forearm remains bandaged. Red interior lighting is not red fabric on her head.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+    "generatedFilename": "exec-7e790967-140a-434d-8f0a-7f14966ee6eb.png"
+  },
+  {
+    "id": "i01_p07_3",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p07_3/candidate-01.png",
+    "chosen": true,
+    "prompt": "square panel, extreme close-up: Morrow's hand closing around the red bandana. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: the bandana is the only bright colour. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 1:1 (for example 1024 × 1024).\nContinuity: just ONE loose red bandana, gripped in Morrow's blue latex glove.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+    "generatedFilename": "exec-dab58e56-aad6-4ff7-b2c6-d6cdbda08cd5.png"
+  },
+  {
+    "id": "i01_p07_1",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p07_1/candidate-01.png",
+    "chosen": false,
+    "prompt": "wide landscape panel, medium shot: in the back of the parked ambulance, Morrow bandages Dana's forearm; she is pale and sweating. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: quiet, dim red light, rain on the roof. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders\nGeneration aspect: 3:2 or wider (for example 1536 × 1024).\nContinuity: Morrow is bandaging Dana's LEFT forearm. Keep Dana's red bandana headband on her hair for this panel.\nAvoid: text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+    "generatedFilename": "exec-67d50658-74fc-4386-94eb-9341f902254f.png"
+  },
+  {
+    "id": "i01_p08_1",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p08_1/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-d4d20535-6891-4a38-a2d7-438fb7d886a4.png"
+  },
+  {
+    "id": "i01_p08_2",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p08_2/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-a74cac89-506e-463e-a75e-644dd2998535.png"
+  },
+  {
+    "id": "i01_p08_4",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p08_4/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-a8942bbd-749e-40ee-ab93-7dc72a690ee5.png"
+  },
+  {
+    "id": "i01_p05_4",
+    "candidate": 2,
+    "path": "art-source/promo/i01_p05_4/candidate-02.png",
+    "chosen": true,
+    "prompt": "Edit this comic panel to correct who holds the axe. Morrow is the short-dark-haired, clean-shaven male-presenting paramedic on the RIGHT, with BLUE LATEX GLOVES and no scar. Morrow must hold the single red-headed fire axe raised in BOTH of their blue-gloved hands, looking shaken and breathing hard. Dana is the curly-haired brown-skinned woman on the LEFT wearing a red bandana headband. Dana has EMPTY HANDS held slightly apart and looks at Morrow with startled disbelief. Remove the axe from Dana's hands entirely; exactly ONE axe in the picture, held only by Morrow. Preserve both characters' identity, clothing, hair, red bandana headband, hospital corridor, lighting, framing, empty upper lettering area, gritty black-ink flat-colour halftone style. No letters, captions, balloons, logos, additional people or new injuries.",
+    "generatedFilename": "exec-c5e12a4c-40c2-4686-a362-97342bfbd422.png"
+  },
+  {
+    "id": "i01_p06_1",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p06_1/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-3bdcf597-70ae-4b12-9b2b-41d8c51f7d3c.png"
+  },
+  {
+    "id": "i01_p06_4",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p06_4/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-83f7fcab-56d7-4c09-ab2c-4a858886af5a.png"
+  },
+  {
+    "id": "i01_p08_3",
+    "candidate": 1,
+    "path": "art-source/promo/i01_p08_3/candidate-01.png",
+    "chosen": true,
+    "generatedFilename": "exec-3fb78016-caf8-4c83-960c-30948df55cc8.png"
+  },
+  {
+    "id": "i01_p07_1",
+    "candidate": 2,
+    "path": "art-source/promo/i01_p07_1/candidate-02.png",
+    "chosen": true,
+    "prompt": "Mirror this entire existing comic panel horizontally, left to right. Preserve every element, facial identity, pose, hand anatomy, uniform, bandana, bandage, rain, ambulance, colours, ink and halftone exactly as a clean horizontal reflection, with NO new objects or story changes. The final reflected arrangement has Dana on the LEFT and Morrow on the RIGHT. This makes the bandage be on Dana's anatomical LEFT forearm, consistent with the adjacent panels. Morrow is still wrapping that bandage with blue-gloved hands, Dana's opposite hand still rests on the seat, and the single red bandana remains on her head. Preserve image aspect and size. No letters, text, captions, speech balloons or logos.",
+    "generatedFilename": "exec-ce916052-5927-4fae-87db-42b1b3b39619.png"
+  }
+]

@@ -1,0 +1,25 @@
+# ROTLINE #1: Day Zero — production sources
+
+The issue follows the existing30-panel script in promo/manifest.json and tools/promo-source.mjs. plan.json snapshots all exact issue and reference jobs. No game-code changes are required.
+
+Chosen unlettered art is in promo/comic/issue-01/panels/ and cover.png. All generated source candidates are retained unmodified in art-source/promo/<job>/candidate-NN.png. Character/location sheets are in promo/comic/references/. Font files and SIL Open Font Licenses are in promo/comic/fonts/.
+
+The user explicitly chose one candidate per panel with corrections as needed. The cover and page-one four-candidate requests were already underway before that instruction; all are retained. The final selection is documented in generation-log.json. Targeted edits correct bandana duplication and axe ownership. Morrow is the young, unscarred, dark-haired paramedic throughout this issue; Dana has one red bandana and hands it to Morrow near the end.
+
+One additional hospital-corridor reference attempt was rejected by the image service at input (violence), request97ff746d-812f-4a99-8aec-7ceb5a2af7bd. No image was returned. The accepted hospital building/entrance reference remains in use; completed corridor panels were checked against the script's white tiles, green stripe and fluorescent lights.
+
+## Rebuild
+
+Requirements: Python3, Pillow, ReportLab, pypdf and pypdfium2.
+
+Run from any directory:
+
+    python art-source/promo/issue-01-production/build.py
+    python art-source/promo/issue-01-production/validate.py
+
+build.py creates10 page images at2063x3131 (300dpi comic size including bleed), the PDF,30 individual1080x1440 lettered panel slides and two carousel folders (pages1–4 and5–8). All lettering is drawn from the script, separately from the AI art, using Comic Neue Bold; sound effects use Bangers. The logo is the existing native pixel wordmark at a whole-number scale.
+
+validate.py checks all required art, dimensions, script-text coverage and text-box bounds, preflights the10-page PDF with0.125-inch trim/bleed boxes, and renders every PDF page to qa/. validation.json records the result. Generated panels are resampled with Lanczos to print dimensions; the PDF embeds high-quality JPEG page composites. RGB artwork; no CMYK separations or printer-specific ICC profile is claimed.
+
+This delivery is the first comic issue and its reading slides. The separate motion-comic Reel job remains a promotional capture/editing task.
+
