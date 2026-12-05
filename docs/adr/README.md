@@ -20,3 +20,4 @@ Each ADR records one decision: the context, what was decided, and what it costs.
 | [0014](0014-synthesized-audio-with-overrides.md) | Synthesize every sound in code; recordings can replace any of them | Accepted | 2026-12-03 |
 | [0015](0015-html-menus-over-the-canvas.md) | Menus are HTML over the game canvas | Accepted | 2026-12-03 |
 | [0016](0016-render-scale-for-the-3d-view.md) | Render the 3D view at 1× to 4×; the HUD stays 384 × 216 | Accepted | 2026-12-03 |
+| [0017](0017-high-res-art-from-raw-sources.md) | Cut a 4× high-res art set from the raw AI generations | Accepted | 2026-12-05 |

@@ -110,6 +110,18 @@ Starts after the slice, on the finished Z1 kit. Each later zone adds its kit whe
 - [x] Level import and export in the game
 - [ ] Save games mid-level, key rebinding, more accessibility options (subtitles for sounds, flash reduction)
 
+## High-res art (alongside phases 4 to 7)
+
+[ADR 0017](docs/adr/0017-high-res-art-from-raw-sources.md). Optional in the game: a setting, with today's art as the default on slower devices.
+
+- [x] Match every shipped frame to its raw and box (`npm run match:hd`)
+- [x] Build the 4× palette-locked set (`npm run build:hd`): 371 frames and 32 recolours, 5.3 MB
+- [x] Review page (`/tools/hd-review.html`)
+- [ ] Review the set; mark any frame that should stay 1×
+- [ ] Engine: a logical size per image separate from its pixel size, mipmapped sampling for walls, floors and sprites, high-res weapon
+- [ ] Settings → Art detail: Classic, High, Auto (High from render scale 3× with enough memory)
+- [ ] Better 1× frames: shrink the raws with averaging instead of nearest-neighbour, keeping hand-made glow
+
 ## Phase 8: Optional
 
 - [ ] 5-angle idle and walk for every enemy, about 260 frames ([ADR 0004](docs/adr/0004-front-only-enemy-sprites.md))

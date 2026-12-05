@@ -114,6 +114,8 @@ pie showData
 npm run check:assets            # progress by tier, a rule check of every PNG, and updates assets/present.json
 npm run check:assets -- --tier 1
 npm run build:assets            # after editing tools/asset-source.mjs
+npm run match:hd                # find where each shipped frame was cut from its raw
+npm run build:hd                # cut the 4× high-res art set into assets-hd/ (review at /tools/hd-review.html)
 ```
 
 An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A person should start with the [art bible](docs/ART_BIBLE.md) and the [prompt book](docs/PROMPTS.md).
@@ -155,7 +157,8 @@ src/audio/       synthesized sound effects and music, Web Audio playback
 src/ui/          menus: title, pause, settings, levels, controls
 levels/          level files + index.json
 assets/          finished PNGs + manifest.json + present.json + palette/
-art-source/      raw AI outputs and reference sheets (never shipped)
+art-source/      raw AI outputs and reference sheets (never loaded by the game) + hd-map.json
+assets-hd/       the same frames at 4×, cut from the raws (npm run build:hd)
 docs/            design, art bible, engine, generated asset list and prompts, ADRs
 tools/           asset build, asset checker, dev server
 tests/           node:test suite (npm test)

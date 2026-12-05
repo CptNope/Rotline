@@ -1,0 +1,6601 @@
+{
+ "assets/sprites/bosses/bos_abomination_die_a1_f1.png": {
+  "raw": "art-source/bos_abomination/die-raw.png",
+  "box": [
+   8,
+   168,
+   364,
+   626.8
+  ],
+  "at": [
+   22,
+   8,
+   118,
+   152
+  ],
+  "score": 0.131,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_die_a1_f2.png": {
+  "raw": "art-source/bos_abomination/die-initial-raw.png",
+  "box": [
+   370.8,
+   187,
+   727.5,
+   627.8
+  ],
+  "at": [
+   21,
+   14,
+   118,
+   146
+  ],
+  "score": 0.119,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_die_a1_f3.png": {
+  "raw": "art-source/bos_abomination/die-initial-raw.png",
+  "box": [
+   729.4,
+   233,
+   1086.8,
+   626.8
+  ],
+  "at": [
+   20,
+   30,
+   118,
+   130
+  ],
+  "score": 0.119,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_die_a1_f4.png": {
+  "raw": "art-source/bos_abomination/die-initial-raw.png",
+  "box": [
+   1095,
+   304,
+   1445.3,
+   625
+  ],
+  "at": [
+   22,
+   53,
+   116,
+   107
+  ],
+  "score": 0.118,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_die_a1_f5.png": {
+  "raw": "art-source/bos_abomination/die-initial-raw.png",
+  "box": [
+   1451.2,
+   359.2,
+   1805.8,
+   625.8
+  ],
+  "at": [
+   22,
+   72,
+   117,
+   88
+  ],
+  "score": 0.121,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_die_a1_f6.png": {
+  "raw": "art-source/bos_abomination/die-initial-raw.png",
+  "box": [
+   1809.5,
+   396.8,
+   2170.5,
+   625.5
+  ],
+  "at": [
+   20,
+   84,
+   120,
+   76
+  ],
+  "score": 0.121,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_idle_a1_f1.png": {
+  "raw": "art-source/bos_abomination/idle-initial-raw.png",
+  "box": [
+   21.4,
+   8,
+   868,
+   887
+  ],
+  "at": [
+   7,
+   8,
+   147,
+   152
+  ],
+  "score": 0.11,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_idle_a1_f2.png": {
+  "raw": "art-source/bos_abomination/idle-raw.png",
+  "box": [
+   913.5,
+   17,
+   1759,
+   887
+  ],
+  "at": [
+   8,
+   10,
+   146,
+   150
+  ],
+  "score": 0.11,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_pain_a1_f1.png": {
+  "raw": "art-source/bos_abomination/pain-raw.png",
+  "box": [
+   32,
+   17,
+   1215,
+   1253
+  ],
+  "at": [
+   7,
+   8,
+   146,
+   152
+  ],
+  "score": 0.114,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_slam_a1_f1.png": {
+  "raw": "art-source/bos_abomination/slam-raw.png",
+  "box": [
+   12,
+   16.2,
+   703.2,
+   712.2
+  ],
+  "at": [
+   5,
+   11,
+   148,
+   149
+  ],
+  "score": 0.128,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_slam_a1_f2.png": {
+  "raw": "art-source/bos_abomination/slam-initial-raw.png",
+  "box": [
+   733.2,
+   45.2,
+   1441,
+   724
+  ],
+  "at": [
+   4,
+   14,
+   152,
+   146
+  ],
+  "score": 0.117,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_slam_a1_f3.png": {
+  "raw": "art-source/bos_abomination/slam-initial-raw.png",
+  "box": [
+   1461.2,
+   13.2,
+   2162,
+   722
+  ],
+  "at": [
+   5,
+   8,
+   150,
+   152
+  ],
+  "score": 0.117,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_vomit_a1_f1.png": {
+  "raw": "art-source/bos_abomination/vomit-raw.png",
+  "box": [
+   20.4,
+   10,
+   868,
+   884
+  ],
+  "at": [
+   6,
+   8,
+   148,
+   152
+  ],
+  "score": 0.111,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_vomit_a1_f2.png": {
+  "raw": "art-source/bos_abomination/vomit-raw.png",
+  "box": [
+   912.4,
+   15,
+   1759,
+   884
+  ],
+  "at": [
+   7,
+   9,
+   147,
+   151
+  ],
+  "score": 0.117,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_walk_a1_f1.png": {
+  "raw": "art-source/bos_abomination/walk-raw.png",
+  "box": [
+   8.9,
+   175.9,
+   532,
+   724
+  ],
+  "at": [
+   7,
+   8,
+   145,
+   152
+  ],
+  "score": 0.116,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_walk_a1_f2.png": {
+  "raw": "art-source/bos_abomination/walk-raw.png",
+  "box": [
+   551,
+   175.9,
+   1075.9,
+   724
+  ],
+  "at": [
+   7,
+   8,
+   145,
+   152
+  ],
+  "score": 0.116,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_walk_a1_f3.png": {
+  "raw": "art-source/bos_abomination/walk-raw.png",
+  "box": [
+   1094,
+   175.9,
+   1618.9,
+   724
+  ],
+  "at": [
+   7,
+   8,
+   145,
+   152
+  ],
+  "score": 0.117,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_abomination_walk_a1_f4.png": {
+  "raw": "art-source/bos_abomination/walk-raw.png",
+  "box": [
+   1636.9,
+   175.9,
+   2162,
+   724
+  ],
+  "at": [
+   7,
+   8,
+   146,
+   152
+  ],
+  "score": 0.118,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_idle_a1_f1.png": {
+  "raw": "art-source/bos_hiveheart/idle-initial-raw.png",
+  "box": [
+   13,
+   46.9,
+   529.9,
+   678
+  ],
+  "at": [
+   21,
+   8,
+   150,
+   184
+  ],
+  "score": 0.1,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_idle_a1_f2.png": {
+  "raw": "art-source/bos_hiveheart/idle-initial-raw.png",
+  "box": [
+   556,
+   46.9,
+   1072.9,
+   678
+  ],
+  "at": [
+   21,
+   8,
+   150,
+   184
+  ],
+  "score": 0.1,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_idle_a1_f3.png": {
+  "raw": "art-source/bos_hiveheart/idle-initial-raw.png",
+  "box": [
+   1099.9,
+   46.9,
+   1615,
+   678
+  ],
+  "at": [
+   21,
+   8,
+   150,
+   184
+  ],
+  "score": 0.1,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_idle_a1_f4.png": {
+  "raw": "art-source/bos_hiveheart/idle-initial-raw.png",
+  "box": [
+   1642.9,
+   46,
+   2158,
+   678.9
+  ],
+  "at": [
+   21,
+   8,
+   150,
+   184
+  ],
+  "score": 0.1,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_lash_a1_f1.png": {
+  "raw": "art-source/bos_hiveheart/lash-raw.png",
+  "box": [
+   42,
+   12,
+   683,
+   719.8
+  ],
+  "at": [
+   13,
+   8,
+   167,
+   184
+  ],
+  "score": 0.113,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_lash_a1_f2.png": {
+  "raw": "art-source/bos_hiveheart/lash-raw.png",
+  "box": [
+   767,
+   13,
+   1442,
+   719
+  ],
+  "at": [
+   13,
+   8,
+   176,
+   184
+  ],
+  "score": 0.113,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_lash_a1_f3.png": {
+  "raw": "art-source/bos_hiveheart/lash-raw.png",
+  "box": [
+   1490.7,
+   12,
+   2130,
+   720
+  ],
+  "at": [
+   13,
+   8,
+   167,
+   184
+  ],
+  "score": 0.114,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_spawn_a1_f1.png": {
+  "raw": "art-source/bos_hiveheart/spawn-initial-raw.png",
+  "box": [
+   55,
+   8,
+   675,
+   721.8
+  ],
+  "at": [
+   17,
+   8,
+   160,
+   184
+  ],
+  "score": 0.103,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_spawn_a1_f2.png": {
+  "raw": "art-source/bos_hiveheart/spawn-initial-raw.png",
+  "box": [
+   777,
+   8,
+   1398,
+   721.8
+  ],
+  "at": [
+   16,
+   8,
+   160,
+   184
+  ],
+  "score": 0.103,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_hiveheart_spawn_a1_f3.png": {
+  "raw": "art-source/bos_hiveheart/spawn-raw.png",
+  "box": [
+   1500,
+   10,
+   2160,
+   718.9
+  ],
+  "at": [
+   16,
+   8,
+   170,
+   184
+  ],
+  "score": 0.109,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_die_a1_f1.png": {
+  "raw": "art-source/bos_warden/die-raw.png",
+  "box": [
+   17.9,
+   171.9,
+   341.9,
+   719
+  ],
+  "at": [
+   35,
+   8,
+   90,
+   152
+  ],
+  "score": 0.11,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_die_a1_f2.png": {
+  "raw": "art-source/bos_warden/die-raw.png",
+  "box": [
+   351.9,
+   225,
+   670.7,
+   719
+  ],
+  "at": [
+   36,
+   23,
+   88,
+   137
+  ],
+  "score": 0.11,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_die_a1_f3.png": {
+  "raw": "art-source/bos_warden/die-raw.png",
+  "box": [
+   664.4,
+   293.4,
+   983.9,
+   719.5
+  ],
+  "at": [
+   35,
+   42,
+   89,
+   118
+  ],
+  "score": 0.105,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_die_a1_f4.png": {
+  "raw": "art-source/bos_warden/die-raw.png",
+  "box": [
+   1014.5,
+   365.5,
+   1334.9,
+   713.8
+  ],
+  "at": [
+   35,
+   63,
+   89,
+   97
+  ],
+  "score": 0.103,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_die_a1_f5.png": {
+  "raw": "art-source/bos_warden/die-raw.png",
+  "box": [
+   1346.7,
+   496,
+   1721,
+   714
+  ],
+  "at": [
+   28,
+   100,
+   104,
+   60
+  ],
+  "score": 0.102,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_die_a1_f6.png": {
+  "raw": "art-source/bos_warden/die-raw.png",
+  "box": [
+   1737.6,
+   539,
+   2155,
+   713.9
+  ],
+  "at": [
+   22,
+   112,
+   116,
+   48
+  ],
+  "score": 0.104,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_fire_a1_f1.png": {
+  "raw": "art-source/bos_warden/fire-raw.png",
+  "box": [
+   51.4,
+   27,
+   569,
+   887
+  ],
+  "at": [
+   37,
+   8,
+   92,
+   152
+  ],
+  "score": 0.114,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_fire_a1_f2.png": {
+  "raw": "art-source/bos_warden/fire-raw.png",
+  "box": [
+   646,
+   27,
+   1156,
+   887
+  ],
+  "at": [
+   37,
+   8,
+   90,
+   152
+  ],
+  "score": 0.117,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_fire_a1_f3.png": {
+  "raw": "art-source/bos_warden/fire-raw.png",
+  "box": [
+   1237.6,
+   28.4,
+   1752.4,
+   887
+  ],
+  "at": [
+   38,
+   8,
+   91,
+   152
+  ],
+  "score": 0.116,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_idle_a1_f1.png": {
+  "raw": "art-source/bos_warden/idle-raw.png",
+  "box": [
+   205,
+   23,
+   729,
+   887
+  ],
+  "at": [
+   38,
+   8,
+   92,
+   152
+  ],
+  "score": 0.111,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_idle_a1_f2.png": {
+  "raw": "art-source/bos_warden/idle-raw.png",
+  "box": [
+   1093.1,
+   29.4,
+   1626.4,
+   887
+  ],
+  "at": [
+   38,
+   9,
+   94,
+   151
+  ],
+  "score": 0.109,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_pain_a1_f1.png": {
+  "raw": "art-source/bos_warden/pain-raw.png",
+  "box": [
+   252,
+   13,
+   971,
+   1237
+  ],
+  "at": [
+   33,
+   8,
+   89,
+   152
+  ],
+  "score": 0.112,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_walk_a1_f1.png": {
+  "raw": "art-source/bos_warden/walk-initial-raw.png",
+  "box": [
+   73.2,
+   18.2,
+   486,
+   724
+  ],
+  "at": [
+   37,
+   8,
+   89,
+   152
+  ],
+  "score": 0.108,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_walk_a1_f2.png": {
+  "raw": "art-source/bos_warden/walk-initial-raw.png",
+  "box": [
+   612,
+   18.2,
+   1027.2,
+   722.8
+  ],
+  "at": [
+   36,
+   8,
+   89,
+   152
+  ],
+  "score": 0.111,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_walk_a1_f3.png": {
+  "raw": "art-source/bos_warden/walk-initial-raw.png",
+  "box": [
+   1173.2,
+   18.2,
+   1572,
+   724
+  ],
+  "at": [
+   40,
+   8,
+   86,
+   152
+  ],
+  "score": 0.109,
+  "status": "ok"
+ },
+ "assets/sprites/bosses/bos_warden_walk_a1_f4.png": {
+  "raw": "art-source/bos_warden/walk-raw.png",
+  "box": [
+   1700.2,
+   19.2,
+   2115,
+   718.5
+  ],
+  "at": [
+   37,
+   10,
+   89,
+   150
+  ],
+  "score": 0.115,
+  "status": "ok"
+ },
+ "assets/sprites/doors/int_door_exit.png": {
+  "raw": "art-source/int_door_exit/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.117,
+  "status": "ok"
+ },
+ "assets/sprites/doors/int_door_jamb.png": {
+  "raw": "art-source/int_door_jamb/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.09,
+  "status": "ok"
+ },
+ "assets/sprites/doors/int_door_metal.png": {
+  "raw": "art-source/int_door_metal/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.107,
+  "status": "ok"
+ },
+ "assets/sprites/doors/int_door_red.png": {
+  "raw": "art-source/int_door_red/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.107,
+  "status": "ok"
+ },
+ "assets/sprites/doors/int_door_wood.png": {
+  "raw": "art-source/int_door_wood/raw.png",
+  "box": [
+   0,
+   4.9,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.091,
+  "status": "ok"
+ },
+ "assets/sprites/doors/int_keypad_f1.png": {
+  "raw": "art-source/int_keypad/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.096,
+  "status": "ok"
+ },
+ "assets/sprites/doors/int_keypad_f2.png": {
+  "raw": "art-source/int_keypad/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.119,
+  "status": "ok"
+ },
+ "assets/sprites/doors/int_switch_lever_f1.png": {
+  "raw": "art-source/int_switch_lever/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.121,
+  "status": "ok"
+ },
+ "assets/sprites/doors/int_switch_lever_f2.png": {
+  "raw": "art-source/int_switch_lever/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.129,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_atk_a1_f1.png": {
+  "raw": "art-source/enm_bloater/atk-raw.png",
+  "box": [
+   45,
+   13,
+   681,
+   719
+  ],
+  "at": [
+   8,
+   8,
+   79,
+   88
+  ],
+  "score": 0.156,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_atk_a1_f2.png": {
+  "raw": "art-source/enm_bloater/atk-raw.png",
+  "box": [
+   808.7,
+   60,
+   1363.3,
+   721
+  ],
+  "at": [
+   13,
+   14,
+   69,
+   82
+  ],
+  "score": 0.156,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_atk_a1_f3.png": {
+  "raw": "art-source/enm_bloater/atk-raw.png",
+  "box": [
+   1502,
+   13,
+   2117,
+   719
+  ],
+  "at": [
+   9,
+   8,
+   77,
+   88
+  ],
+  "score": 0.155,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_burst_a1_f1.png": {
+  "raw": "art-source/enm_bloater/burst-raw.png",
+  "box": [
+   12.3,
+   178,
+   358.2,
+   689
+  ],
+  "at": [
+   19,
+   8,
+   60,
+   88
+  ],
+  "score": 0.155,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_burst_a1_f2.png": {
+  "raw": "art-source/enm_bloater/burst-raw.png",
+  "box": [
+   373,
+   178,
+   721,
+   689
+  ],
+  "at": [
+   19,
+   8,
+   60,
+   88
+  ],
+  "score": 0.159,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_burst_a1_f3.png": {
+  "raw": "art-source/enm_bloater/burst-raw.png",
+  "box": [
+   728,
+   228,
+   1086.4,
+   689
+  ],
+  "at": [
+   18,
+   17,
+   62,
+   79
+  ],
+  "score": 0.172,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_burst_a1_f4.png": {
+  "raw": "art-source/enm_bloater/burst-raw.png",
+  "box": [
+   1089,
+   306.6,
+   1445,
+   689
+  ],
+  "at": [
+   17,
+   30,
+   61,
+   66
+  ],
+  "score": 0.189,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_burst_a1_f5.png": {
+  "raw": "art-source/enm_bloater/burst-raw.png",
+  "box": [
+   1453,
+   402,
+   1801,
+   693
+  ],
+  "at": [
+   18,
+   46,
+   60,
+   50
+  ],
+  "score": 0.161,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_burst_a1_f6.png": {
+  "raw": "art-source/enm_bloater/burst-raw.png",
+  "box": [
+   1815.3,
+   473,
+   2166.7,
+   693
+  ],
+  "at": [
+   18,
+   58,
+   60,
+   38
+  ],
+  "score": 0.161,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_idle_a1_f1.png": {
+  "raw": "art-source/enm_bloater/idle-raw.png",
+  "box": [
+   94,
+   11,
+   780,
+   878.5
+  ],
+  "at": [
+   13,
+   8,
+   69,
+   88
+  ],
+  "score": 0.153,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_idle_a1_f2.png": {
+  "raw": "art-source/enm_bloater/idle-raw.png",
+  "box": [
+   995.6,
+   11,
+   1676,
+   879
+  ],
+  "at": [
+   14,
+   8,
+   69,
+   88
+  ],
+  "score": 0.15,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_pain_a1_f1.png": {
+  "raw": "art-source/enm_bloater/pain-raw.png",
+  "box": [
+   190,
+   15,
+   1153,
+   1246
+  ],
+  "at": [
+   17,
+   8,
+   69,
+   88
+  ],
+  "score": 0.15,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_walk_a1_f1.png": {
+  "raw": "art-source/enm_bloater/walk-raw.png",
+  "box": [
+   14,
+   18,
+   518,
+   724
+  ],
+  "at": [
+   16,
+   8,
+   63,
+   88
+  ],
+  "score": 0.152,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_walk_a1_f2.png": {
+  "raw": "art-source/enm_bloater/walk-raw.png",
+  "box": [
+   552,
+   18,
+   1069,
+   719
+  ],
+  "at": [
+   15,
+   9,
+   64,
+   87
+  ],
+  "score": 0.154,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_walk_a1_f3.png": {
+  "raw": "art-source/enm_bloater/walk-raw.png",
+  "box": [
+   1112,
+   35,
+   1619,
+   724
+  ],
+  "at": [
+   17,
+   10,
+   63,
+   86
+  ],
+  "score": 0.154,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_bloater_walk_a1_f4.png": {
+  "raw": "art-source/enm_bloater/walk-frame4-correction-raw.png",
+  "box": [
+   1650,
+   15,
+   2155,
+   718
+  ],
+  "at": [
+   17,
+   8,
+   63,
+   88
+  ],
+  "score": 0.16,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_atk_a1_f1.png": {
+  "raw": "art-source/enm_brute/atk-raw.png",
+  "box": [
+   36,
+   17,
+   660,
+   720
+  ],
+  "at": [
+   7,
+   8,
+   78,
+   88
+  ],
+  "score": 0.105,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_atk_a1_f2.png": {
+  "raw": "art-source/enm_brute/atk-raw.png",
+  "box": [
+   790,
+   28,
+   1406,
+   720
+  ],
+  "at": [
+   11,
+   10,
+   77,
+   86
+  ],
+  "score": 0.104,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_atk_a1_f3.png": {
+  "raw": "art-source/enm_brute/atk-raw.png",
+  "box": [
+   1509,
+   17,
+   2121,
+   720
+  ],
+  "at": [
+   10,
+   8,
+   77,
+   88
+  ],
+  "score": 0.109,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_block_a1_f1.png": {
+  "raw": "art-source/enm_brute/block-raw.png",
+  "box": [
+   71,
+   23,
+   1180,
+   1250
+  ],
+  "at": [
+   14,
+   20,
+   69,
+   76
+  ],
+  "score": 0.111,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_die_a1_f1.png": {
+  "raw": "art-source/enm_brute/die-raw.png",
+  "box": [
+   7,
+   149,
+   434,
+   698
+  ],
+  "at": [
+   14,
+   8,
+   68,
+   88
+  ],
+  "score": 0.103,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_die_a1_f2.png": {
+  "raw": "art-source/enm_brute/die-raw.png",
+  "box": [
+   435.4,
+   190,
+   868.6,
+   699.5
+  ],
+  "at": [
+   13,
+   14,
+   70,
+   82
+  ],
+  "score": 0.107,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_die_a1_f3.png": {
+  "raw": "art-source/enm_brute/die-raw.png",
+  "box": [
+   867.9,
+   258.5,
+   1302.5,
+   699.5
+  ],
+  "at": [
+   13,
+   25,
+   70,
+   71
+  ],
+  "score": 0.102,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_die_a1_f4.png": {
+  "raw": "art-source/enm_brute/die-raw.png",
+  "box": [
+   1304.1,
+   421,
+   1737.3,
+   699.6
+  ],
+  "at": [
+   13,
+   52,
+   70,
+   44
+  ],
+  "score": 0.105,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_die_a1_f5.png": {
+  "raw": "art-source/enm_brute/die-raw.png",
+  "box": [
+   1736.9,
+   482.1,
+   2164.2,
+   698
+  ],
+  "at": [
+   13,
+   61,
+   68,
+   35
+  ],
+  "score": 0.104,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_idle_a1_f1.png": {
+  "raw": "art-source/enm_brute/idle-raw.png",
+  "box": [
+   100,
+   12,
+   786,
+   882
+  ],
+  "at": [
+   13,
+   8,
+   69,
+   88
+  ],
+  "score": 0.103,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_idle_a1_f2.png": {
+  "raw": "art-source/enm_brute/idle-raw.png",
+  "box": [
+   992.8,
+   18,
+   1690.5,
+   882.1
+  ],
+  "at": [
+   14,
+   9,
+   70,
+   87
+  ],
+  "score": 0.102,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_pain_a1_f1.png": {
+  "raw": "art-source/enm_brute/pain-raw.png",
+  "box": [
+   148,
+   8,
+   1115,
+   1246
+  ],
+  "at": [
+   14,
+   8,
+   69,
+   88
+  ],
+  "score": 0.112,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_atk_a1_f1.png": {
+  "raw": "art-source/enm_crawler/atk-raw.png",
+  "box": [
+   18,
+   228,
+   709,
+   724
+  ],
+  "at": [
+   10,
+   32,
+   45,
+   32
+  ],
+  "score": 0.165,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_atk_a1_f2.png": {
+  "raw": "art-source/enm_crawler/atk-raw.png",
+  "box": [
+   743,
+   244,
+   1365,
+   724
+  ],
+  "at": [
+   10,
+   33,
+   40,
+   31
+  ],
+  "score": 0.188,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_atk_a1_f3.png": {
+  "raw": "art-source/enm_crawler/atk-raw.png",
+  "box": [
+   1466,
+   227.4,
+   2158,
+   724
+  ],
+  "at": [
+   10,
+   32,
+   45,
+   32
+  ],
+  "score": 0.169,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_crawl_a1_f1.png": {
+  "raw": "art-source/enm_crawler/crawl-raw.png",
+  "box": [
+   9,
+   290,
+   529,
+   719
+  ],
+  "at": [
+   13,
+   32,
+   38,
+   32
+  ],
+  "score": 0.194,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_crawl_a1_f2.png": {
+  "raw": "art-source/enm_crawler/crawl-raw.png",
+  "box": [
+   576.4,
+   290,
+   1071,
+   724
+  ],
+  "at": [
+   14,
+   32,
+   37,
+   32
+  ],
+  "score": 0.199,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_crawl_a1_f3.png": {
+  "raw": "art-source/enm_crawler/crawl-raw.png",
+  "box": [
+   1101,
+   290.6,
+   1618,
+   724
+  ],
+  "at": [
+   13,
+   32,
+   38,
+   32
+  ],
+  "score": 0.206,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_crawl_a1_f4.png": {
+  "raw": "art-source/enm_crawler/crawl-raw.png",
+  "box": [
+   1644,
+   290,
+   2153,
+   720.7
+  ],
+  "at": [
+   13,
+   32,
+   38,
+   32
+  ],
+  "score": 0.19,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_die_a1_f1.png": {
+  "raw": "art-source/enm_crawler/die-raw.png",
+  "box": [
+   14,
+   345.7,
+   421,
+   715
+  ],
+  "at": [
+   15,
+   32,
+   35,
+   32
+  ],
+  "score": 0.19,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_die_a1_f2.png": {
+  "raw": "art-source/enm_crawler/die-raw.png",
+  "box": [
+   449,
+   383,
+   856,
+   715
+  ],
+  "at": [
+   15,
+   35,
+   35,
+   29
+  ],
+  "score": 0.202,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_die_a1_f3.png": {
+  "raw": "art-source/enm_crawler/die-raw.png",
+  "box": [
+   883,
+   437,
+   1289,
+   715
+  ],
+  "at": [
+   15,
+   40,
+   35,
+   24
+  ],
+  "score": 0.181,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_die_a1_f4.png": {
+  "raw": "art-source/enm_crawler/die-raw.png",
+  "box": [
+   1308,
+   505.1,
+   1713.4,
+   715
+  ],
+  "at": [
+   14,
+   46,
+   35,
+   18
+  ],
+  "score": 0.196,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_die_a1_f5.png": {
+  "raw": "art-source/enm_crawler/die-raw.png",
+  "box": [
+   1739.5,
+   567,
+   2164,
+   716
+  ],
+  "at": [
+   13,
+   51,
+   37,
+   13
+  ],
+  "score": 0.183,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_idle_a1_f1.png": {
+  "raw": "art-source/enm_crawler/idle-raw.png",
+  "box": [
+   15,
+   263.8,
+   873,
+   887
+  ],
+  "at": [
+   10,
+   32,
+   44,
+   32
+  ],
+  "score": 0.183,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_idle_a1_f2.png": {
+  "raw": "art-source/enm_crawler/idle-raw.png",
+  "box": [
+   902,
+   268.5,
+   1760,
+   887
+  ],
+  "at": [
+   10,
+   32,
+   44,
+   32
+  ],
+  "score": 0.182,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_crawler_pain_a1_f1.png": {
+  "raw": "art-source/enm_crawler/pain-raw.png",
+  "box": [
+   37,
+   370,
+   1215,
+   1254
+  ],
+  "at": [
+   11,
+   32,
+   43,
+   32
+  ],
+  "score": 0.195,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_bite_a1_f1.png": {
+  "raw": "art-source/enm_dog/combat-raw.png",
+  "box": [
+   292.4,
+   308.6,
+   579.2,
+   726.6
+  ],
+  "at": [
+   20,
+   29,
+   25,
+   35
+  ],
+  "score": 0.136,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_bite_a1_f2.png": {
+  "raw": "art-source/enm_dog/combat-raw.png",
+  "box": [
+   580.8,
+   38,
+   808.6,
+   695.8
+  ],
+  "at": [
+   22,
+   4,
+   20,
+   55
+  ],
+  "score": 0.129,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_bite_a1_f3.png": {
+  "raw": "art-source/enm_dog/combat-raw.png",
+  "box": [
+   839.8,
+   66,
+   1066.6,
+   723.9
+  ],
+  "at": [
+   22,
+   9,
+   20,
+   55
+  ],
+  "score": 0.14,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_die_a1_f1.png": {
+  "raw": "art-source/enm_dog/die-raw.png",
+  "box": [
+   11.2,
+   210,
+   347.3,
+   548.5
+  ],
+  "at": [
+   7,
+   16,
+   50,
+   48
+  ],
+  "score": 0.116,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_die_a1_f2.png": {
+  "raw": "art-source/enm_dog/die-raw.png",
+  "box": [
+   362,
+   335.6,
+   677.7,
+   554.7
+  ],
+  "at": [
+   9,
+   33,
+   47,
+   31
+  ],
+  "score": 0.121,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_die_a1_f3.png": {
+  "raw": "art-source/enm_dog/die-raw.png",
+  "box": [
+   692.7,
+   290.8,
+   976.9,
+   550.6
+  ],
+  "at": [
+   11,
+   27,
+   42,
+   37
+  ],
+  "score": 0.123,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_die_a1_f4.png": {
+  "raw": "art-source/enm_dog/die-raw.png",
+  "box": [
+   958.1,
+   456,
+   1364,
+   554.7
+  ],
+  "at": [
+   2,
+   50,
+   60,
+   14
+  ],
+  "score": 0.115,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_idle_a1_f1.png": {
+  "raw": "art-source/enm_dog/combat-raw.png",
+  "box": [
+   16,
+   78,
+   289.7,
+   764.8
+  ],
+  "at": [
+   19,
+   10,
+   26,
+   54
+  ],
+  "score": 0.155,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_idle_a1_f2.png": {
+  "raw": "art-source/enm_dog/combat-raw.png",
+  "box": [
+   13.1,
+   78,
+   297.4,
+   724.5
+  ],
+  "at": [
+   20,
+   10,
+   25,
+   54
+  ],
+  "score": 0.147,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_pain_a1_f1.png": {
+  "raw": "art-source/enm_dog/combat-raw.png",
+  "box": [
+   1085.1,
+   81.3,
+   1369.4,
+   722.7
+  ],
+  "at": [
+   20,
+   10,
+   25,
+   54
+  ],
+  "score": 0.124,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_run_a1_f1.png": {
+  "raw": "art-source/enm_dog/run-raw.png",
+  "box": [
+   52,
+   210,
+   289.5,
+   748
+  ],
+  "at": [
+   20,
+   10,
+   25,
+   54
+  ],
+  "score": 0.137,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_run_a1_f2.png": {
+  "raw": "art-source/enm_dog/run-raw.png",
+  "box": [
+   402,
+   38,
+   630,
+   616
+  ],
+  "at": [
+   20,
+   1,
+   24,
+   58
+  ],
+  "score": 0.133,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_run_a1_f3.png": {
+  "raw": "art-source/enm_dog/run-raw.png",
+  "box": [
+   734,
+   221,
+   971.5,
+   750.5
+  ],
+  "at": [
+   20,
+   11,
+   25,
+   53
+  ],
+  "score": 0.146,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_dog_run_a1_f4.png": {
+  "raw": "art-source/enm_dog/run-raw.png",
+  "box": [
+   1086.1,
+   148.5,
+   1330,
+   744.5
+  ],
+  "at": [
+   19,
+   4,
+   26,
+   60
+  ],
+  "score": 0.144,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_gib_gib_a1_f1.png": {
+  "raw": "art-source/enm_gib/raw.png",
+  "box": [
+   11,
+   65,
+   349.9,
+   724
+  ],
+  "at": [
+   17,
+   8,
+   29,
+   56
+  ],
+  "score": 0.119,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_gib_gib_a1_f2.png": {
+  "raw": "art-source/enm_gib/raw.png",
+  "box": [
+   374.8,
+   79,
+   712.8,
+   724
+  ],
+  "at": [
+   17,
+   9,
+   29,
+   55
+  ],
+  "score": 0.119,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_gib_gib_a1_f3.png": {
+  "raw": "art-source/enm_gib/raw.png",
+  "box": [
+   737.9,
+   76,
+   1061,
+   724
+  ],
+  "at": [
+   17,
+   9,
+   28,
+   55
+  ],
+  "score": 0.134,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_gib_gib_a1_f4.png": {
+  "raw": "art-source/enm_gib/raw.png",
+  "box": [
+   1088.1,
+   160.1,
+   1424.9,
+   722
+  ],
+  "at": [
+   16,
+   16,
+   29,
+   48
+  ],
+  "score": 0.137,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_gib_gib_a1_f5.png": {
+  "raw": "art-source/enm_gib/raw.png",
+  "box": [
+   1460,
+   407,
+   1786,
+   724
+  ],
+  "at": [
+   17,
+   37,
+   28,
+   27
+  ],
+  "score": 0.135,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_gib_gib_a1_f6.png": {
+  "raw": "art-source/enm_gib/raw.png",
+  "box": [
+   1812.7,
+   590.5,
+   2158.1,
+   724
+  ],
+  "at": [
+   16,
+   53,
+   30,
+   11
+  ],
+  "score": 0.132,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_atk_a1_f1.png": {
+  "raw": "art-source/enm_hazmat/atk-raw.png",
+  "box": [
+   163,
+   9,
+   590,
+   724
+  ],
+  "at": [
+   16,
+   8,
+   33,
+   56
+  ],
+  "score": 0.207,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_atk_a1_f2.png": {
+  "raw": "art-source/enm_hazmat/atk-raw.png",
+  "box": [
+   836.2,
+   47,
+   1351.6,
+   724
+  ],
+  "at": [
+   12,
+   11,
+   41,
+   53
+  ],
+  "score": 0.201,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_atk_a1_f3.png": {
+  "raw": "art-source/enm_hazmat/atk-raw.png",
+  "box": [
+   1579,
+   9,
+   2018,
+   724
+  ],
+  "at": [
+   14,
+   8,
+   34,
+   56
+  ],
+  "score": 0.212,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_die_a1_f1.png": {
+  "raw": "art-source/enm_hazmat/die-raw.png",
+  "box": [
+   40,
+   44,
+   371,
+   703
+  ],
+  "at": [
+   18,
+   8,
+   28,
+   56
+  ],
+  "score": 0.204,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_die_a1_f2.png": {
+  "raw": "art-source/enm_hazmat/die-raw.png",
+  "box": [
+   440,
+   105,
+   774,
+   703
+  ],
+  "at": [
+   18,
+   13,
+   28,
+   51
+  ],
+  "score": 0.206,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_die_a1_f3.png": {
+  "raw": "art-source/enm_hazmat/die-raw.png",
+  "box": [
+   815,
+   225.9,
+   1168,
+   702
+  ],
+  "at": [
+   17,
+   23,
+   30,
+   41
+  ],
+  "score": 0.192,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_die_a1_f4.png": {
+  "raw": "art-source/enm_hazmat/die-raw.png",
+  "box": [
+   1219,
+   427,
+   1679,
+   705
+  ],
+  "at": [
+   13,
+   41,
+   39,
+   23
+  ],
+  "score": 0.189,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_die_a1_f5.png": {
+  "raw": "art-source/enm_hazmat/die-raw.png",
+  "box": [
+   1703.9,
+   472.8,
+   2203.3,
+   702
+  ],
+  "at": [
+   11,
+   44,
+   42,
+   20
+  ],
+  "score": 0.177,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_idle_a1_f1.png": {
+  "raw": "art-source/enm_hazmat/idle-raw.png",
+  "box": [
+   210,
+   13,
+   659,
+   887
+  ],
+  "at": [
+   17,
+   8,
+   29,
+   56
+  ],
+  "score": 0.181,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_idle_a1_f2.png": {
+  "raw": "art-source/enm_hazmat/idle-raw.png",
+  "box": [
+   1084,
+   13,
+   1539,
+   887
+  ],
+  "at": [
+   16,
+   8,
+   29,
+   56
+  ],
+  "score": 0.189,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_pain_a1_f1.png": {
+  "raw": "art-source/enm_hazmat/pain-raw.png",
+  "box": [
+   275,
+   18,
+   1048,
+   1248
+  ],
+  "at": [
+   16,
+   8,
+   35,
+   56
+  ],
+  "score": 0.228,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_walk_a1_f1.png": {
+  "raw": "art-source/enm_hazmat/walk-raw.png",
+  "box": [
+   109,
+   16,
+   463.3,
+   724
+  ],
+  "at": [
+   19,
+   8,
+   28,
+   56
+  ],
+  "score": 0.207,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_walk_a1_f2.png": {
+  "raw": "art-source/enm_hazmat/walk-raw.png",
+  "box": [
+   639,
+   16,
+   1009,
+   724
+  ],
+  "at": [
+   18,
+   8,
+   29,
+   56
+  ],
+  "score": 0.205,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_walk_a1_f3.png": {
+  "raw": "art-source/enm_hazmat/walk-raw.png",
+  "box": [
+   1172,
+   16,
+   1529,
+   724
+  ],
+  "at": [
+   17,
+   8,
+   28,
+   56
+  ],
+  "score": 0.206,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_hazmat_walk_a1_f4.png": {
+  "raw": "art-source/enm_hazmat/walk-raw.png",
+  "box": [
+   1723,
+   16,
+   2087,
+   724
+  ],
+  "at": [
+   18,
+   8,
+   29,
+   56
+  ],
+  "score": 0.194,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_die_a1_f1.png": {
+  "raw": "art-source/enm_raider_fire/die-raw.png",
+  "box": [
+   10.6,
+   17.6,
+   360.2,
+   501
+  ],
+  "at": [
+   14,
+   12,
+   37,
+   52
+  ],
+  "score": 0.136,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_die_a1_f2.png": {
+  "raw": "art-source/enm_raider_fire/die-raw.png",
+  "box": [
+   370,
+   89,
+   677.3,
+   503.4
+  ],
+  "at": [
+   16,
+   20,
+   33,
+   44
+  ],
+  "score": 0.132,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_die_a1_f3.png": {
+  "raw": "art-source/enm_raider_fire/die-raw.png",
+  "box": [
+   692,
+   159.6,
+   1087.6,
+   504
+  ],
+  "at": [
+   11,
+   27,
+   42,
+   37
+  ],
+  "score": 0.125,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_die_a1_f4.png": {
+  "raw": "art-source/enm_raider_fire/die-raw.png",
+  "box": [
+   31.5,
+   542,
+   630,
+   748
+  ],
+  "at": [
+   2,
+   42,
+   60,
+   22
+  ],
+  "score": 0.122,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_die_a1_f5.png": {
+  "raw": "art-source/enm_raider_fire/die-raw.png",
+  "box": [
+   757,
+   601.5,
+   1357.8,
+   748.9
+  ],
+  "at": [
+   2,
+   48,
+   60,
+   16
+  ],
+  "score": 0.135,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_idle_a1_f1.png": {
+  "raw": "art-source/enm_raider_fire/walk-raw.png",
+  "box": [
+   0,
+   20,
+   388.7,
+   748.8
+  ],
+  "at": [
+   16,
+   8,
+   33,
+   56
+  ],
+  "score": 0.215,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_idle_a1_f2.png": {
+  "raw": "art-source/enm_raider_fire/combat-raw.png",
+  "box": [
+   12,
+   90,
+   299.6,
+   708
+  ],
+  "at": [
+   19,
+   8,
+   26,
+   56
+  ],
+  "score": 0.151,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_pain_a1_f1.png": {
+  "raw": "art-source/enm_raider_fire/combat-raw.png",
+  "box": [
+   1090.2,
+   124,
+   1343.6,
+   708.8
+  ],
+  "at": [
+   21,
+   11,
+   23,
+   53
+  ],
+  "score": 0.143,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_throw_a1_f1.png": {
+  "raw": "art-source/enm_raider_fire/combat-raw.png",
+  "box": [
+   273.4,
+   54.9,
+   617.3,
+   704.8
+  ],
+  "at": [
+   17,
+   5,
+   31,
+   59
+  ],
+  "score": 0.16,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_throw_a1_f2.png": {
+  "raw": "art-source/enm_raider_fire/combat-raw.png",
+  "box": [
+   534.1,
+   38,
+   888.4,
+   702
+  ],
+  "at": [
+   16,
+   4,
+   32,
+   60
+  ],
+  "score": 0.204,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_throw_a1_f3.png": {
+  "raw": "art-source/enm_raider_fire/combat-raw.png",
+  "box": [
+   837.3,
+   95,
+   1143.9,
+   702
+  ],
+  "at": [
+   18,
+   9,
+   28,
+   55
+  ],
+  "score": 0.152,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_walk_a1_f1.png": {
+  "raw": "art-source/enm_raider_fire/walk-raw.png",
+  "box": [
+   6.4,
+   20,
+   381.9,
+   742
+  ],
+  "at": [
+   18,
+   8,
+   29,
+   56
+  ],
+  "score": 0.15,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_walk_a1_f2.png": {
+  "raw": "art-source/enm_raider_fire/walk-raw.png",
+  "box": [
+   350.5,
+   20,
+   701,
+   748
+  ],
+  "at": [
+   19,
+   8,
+   27,
+   56
+  ],
+  "score": 0.155,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_walk_a1_f3.png": {
+  "raw": "art-source/enm_raider_fire/walk-raw.png",
+  "box": [
+   710.4,
+   23.7,
+   1009.6,
+   742
+  ],
+  "at": [
+   21,
+   8,
+   23,
+   56
+  ],
+  "score": 0.152,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_fire_walk_a1_f4.png": {
+  "raw": "art-source/enm_raider_fire/walk-raw.png",
+  "box": [
+   978.4,
+   19,
+   1364.9,
+   748
+  ],
+  "at": [
+   17,
+   8,
+   30,
+   56
+  ],
+  "score": 0.164,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_die_a1_f1.png": {
+  "raw": "art-source/enm_raider_gun/die-raw.png",
+  "box": [
+   51,
+   94,
+   351,
+   715
+  ],
+  "at": [
+   19,
+   8,
+   27,
+   56
+  ],
+  "score": 0.167,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_die_a1_f2.png": {
+  "raw": "art-source/enm_raider_gun/die-raw.png",
+  "box": [
+   418,
+   157,
+   698.3,
+   715
+  ],
+  "at": [
+   19,
+   14,
+   25,
+   50
+  ],
+  "score": 0.163,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_die_a1_f3.png": {
+  "raw": "art-source/enm_raider_gun/die-raw.png",
+  "box": [
+   765,
+   231,
+   1078,
+   715
+  ],
+  "at": [
+   18,
+   20,
+   28,
+   44
+  ],
+  "score": 0.154,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_die_a1_f4.png": {
+  "raw": "art-source/enm_raider_gun/die-raw.png",
+  "box": [
+   1120,
+   420,
+   1576,
+   711
+  ],
+  "at": [
+   12,
+   38,
+   41,
+   26
+  ],
+  "score": 0.155,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_die_a1_f5.png": {
+  "raw": "art-source/enm_raider_gun/die-raw.png",
+  "box": [
+   1591.8,
+   523,
+   2146,
+   711
+  ],
+  "at": [
+   7,
+   47,
+   50,
+   17
+  ],
+  "score": 0.152,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_idle_a1_f1.png": {
+  "raw": "art-source/enm_raider_gun/idle-raw.png",
+  "box": [
+   253.4,
+   19,
+   660.8,
+   887
+  ],
+  "at": [
+   20,
+   8,
+   27,
+   56
+  ],
+  "score": 0.165,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_idle_a1_f2.png": {
+  "raw": "art-source/enm_raider_gun/idle-raw.png",
+  "box": [
+   1125.1,
+   24,
+   1543.5,
+   887
+  ],
+  "at": [
+   19,
+   8,
+   27,
+   56
+  ],
+  "score": 0.178,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_pain_a1_f1.png": {
+  "raw": "art-source/enm_raider_gun/pain-raw.png",
+  "box": [
+   302,
+   28,
+   941,
+   1244.5
+  ],
+  "at": [
+   17,
+   8,
+   29,
+   56
+  ],
+  "score": 0.175,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_shoot_a1_f1.png": {
+  "raw": "art-source/enm_raider_gun/shoot-raw.png",
+  "box": [
+   252.9,
+   16,
+   660.9,
+   887
+  ],
+  "at": [
+   20,
+   8,
+   26,
+   56
+  ],
+  "score": 0.169,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_shoot_a1_f2.png": {
+  "raw": "art-source/enm_raider_gun/shoot-raw.png",
+  "box": [
+   1108.9,
+   13,
+   1532,
+   887
+  ],
+  "at": [
+   18,
+   8,
+   27,
+   56
+  ],
+  "score": 0.175,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_walk_a1_f1.png": {
+  "raw": "art-source/enm_raider_gun/walk-raw.png",
+  "box": [
+   113.1,
+   19,
+   446,
+   724
+  ],
+  "at": [
+   19,
+   8,
+   27,
+   56
+  ],
+  "score": 0.165,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_walk_a1_f2.png": {
+  "raw": "art-source/enm_raider_gun/walk-raw.png",
+  "box": [
+   653,
+   22,
+   988,
+   721
+  ],
+  "at": [
+   19,
+   8,
+   27,
+   56
+  ],
+  "score": 0.165,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_walk_a1_f3.png": {
+  "raw": "art-source/enm_raider_gun/walk-raw.png",
+  "box": [
+   1197,
+   24,
+   1531,
+   724
+  ],
+  "at": [
+   19,
+   8,
+   27,
+   56
+  ],
+  "score": 0.166,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_raider_gun_walk_a1_f4.png": {
+  "raw": "art-source/enm_raider_gun/walk-raw.png",
+  "box": [
+   1739.9,
+   20,
+   2075,
+   720.9
+  ],
+  "at": [
+   19,
+   8,
+   27,
+   56
+  ],
+  "score": 0.165,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_atk_a1_f1.png": {
+  "raw": "art-source/enm_runner/atk-grounded-raw.png",
+  "box": [
+   155,
+   89.5,
+   581,
+   724
+  ],
+  "at": [
+   15,
+   14,
+   34,
+   50
+  ],
+  "score": 0.202,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_atk_a1_f2.png": {
+  "raw": "art-source/enm_runner/atk-grounded-raw.png",
+  "box": [
+   779.2,
+   14,
+   1393,
+   724
+  ],
+  "at": [
+   7,
+   8,
+   49,
+   56
+  ],
+  "score": 0.204,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_atk_a1_f3.png": {
+  "raw": "art-source/enm_runner/atk-grounded-raw.png",
+  "box": [
+   1551.2,
+   41.6,
+   2043.8,
+   724
+  ],
+  "at": [
+   11,
+   10,
+   39,
+   54
+  ],
+  "score": 0.207,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_die_a1_f1.png": {
+  "raw": "art-source/enm_runner/die-raw.png",
+  "box": [
+   18,
+   32,
+   423.2,
+   703
+  ],
+  "at": [
+   14,
+   8,
+   34,
+   56
+  ],
+  "score": 0.208,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_die_a1_f2.png": {
+  "raw": "art-source/enm_runner/die-raw.png",
+  "box": [
+   442,
+   122,
+   854.1,
+   701
+  ],
+  "at": [
+   13,
+   16,
+   34,
+   48
+  ],
+  "score": 0.197,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_die_a1_f3.png": {
+  "raw": "art-source/enm_runner/die-raw.png",
+  "box": [
+   888.6,
+   274.6,
+   1270,
+   709
+  ],
+  "at": [
+   13,
+   28,
+   32,
+   36
+  ],
+  "score": 0.203,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_die_a1_f4.png": {
+  "raw": "art-source/enm_runner/die-raw.png",
+  "box": [
+   1331.9,
+   399,
+   1701.3,
+   700.7
+  ],
+  "at": [
+   13,
+   39,
+   31,
+   25
+  ],
+  "score": 0.193,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_die_a1_f5.png": {
+  "raw": "art-source/enm_runner/die-raw.png",
+  "box": [
+   1772.6,
+   518.3,
+   2208.4,
+   709
+  ],
+  "at": [
+   14,
+   48,
+   36,
+   16
+  ],
+  "score": 0.169,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_idle_a1_f1.png": {
+  "raw": "art-source/enm_runner/idle-raw.png",
+  "box": [
+   145,
+   17.8,
+   741.8,
+   887
+  ],
+  "at": [
+   13,
+   8,
+   38,
+   56
+  ],
+  "score": 0.196,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_idle_a1_f2.png": {
+  "raw": "art-source/enm_runner/idle-raw.png",
+  "box": [
+   1033.7,
+   11.8,
+   1619,
+   883.1
+  ],
+  "at": [
+   13,
+   8,
+   37,
+   56
+  ],
+  "score": 0.2,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_pain_a1_f1.png": {
+  "raw": "art-source/enm_runner/pain-raw.png",
+  "box": [
+   212,
+   23,
+   1003.5,
+   1254
+  ],
+  "at": [
+   14,
+   8,
+   36,
+   56
+  ],
+  "score": 0.23,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_run_a1_f1.png": {
+  "raw": "art-source/enm_runner/run-corrected-raw.png",
+  "box": [
+   25,
+   59,
+   477,
+   743
+  ],
+  "at": [
+   13,
+   8,
+   37,
+   56
+  ],
+  "score": 0.219,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_run_a1_f2.png": {
+  "raw": "art-source/enm_runner/run-corrected-raw.png",
+  "box": [
+   532,
+   59,
+   970,
+   740
+  ],
+  "at": [
+   14,
+   8,
+   36,
+   56
+  ],
+  "score": 0.212,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_run_a1_f3.png": {
+  "raw": "art-source/enm_runner/run-corrected-raw.png",
+  "box": [
+   1019,
+   59,
+   1465,
+   740
+  ],
+  "at": [
+   13,
+   8,
+   37,
+   56
+  ],
+  "score": 0.23,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_runner_run_a1_f4.png": {
+  "raw": "art-source/enm_runner/run-corrected-raw.png",
+  "box": [
+   1522,
+   59,
+   1960,
+   740
+  ],
+  "at": [
+   14,
+   8,
+   36,
+   56
+  ],
+  "score": 0.223,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_die_a1_f1.png": {
+  "raw": "art-source/enm_screamer/die-raw.png",
+  "box": [
+   29,
+   56.5,
+   304.6,
+   518
+  ],
+  "at": [
+   16,
+   12,
+   32,
+   52
+  ],
+  "score": 0.154,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_die_a1_f2.png": {
+  "raw": "art-source/enm_screamer/die-raw.png",
+  "box": [
+   293,
+   84,
+   556.8,
+   502.5
+  ],
+  "at": [
+   17,
+   17,
+   31,
+   47
+  ],
+  "score": 0.161,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_die_a1_f3.png": {
+  "raw": "art-source/enm_screamer/die-raw.png",
+  "box": [
+   552.4,
+   187.8,
+   889.8,
+   499.2
+  ],
+  "at": [
+   13,
+   29,
+   39,
+   35
+  ],
+  "score": 0.148,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_die_a1_f4.png": {
+  "raw": "art-source/enm_screamer/die-raw.png",
+  "box": [
+   850.9,
+   376,
+   1342,
+   509.2
+  ],
+  "at": [
+   3,
+   49,
+   58,
+   15
+  ],
+  "score": 0.167,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_die_a1_f5.png": {
+  "raw": "art-source/enm_screamer/die-raw.png",
+  "box": [
+   757,
+   628,
+   1361.5,
+   754
+  ],
+  "at": [
+   2,
+   50,
+   60,
+   14
+  ],
+  "score": 0.185,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_idle_a1_f1.png": {
+  "raw": "art-source/enm_screamer/combat-raw.png",
+  "box": [
+   39.2,
+   0,
+   294.4,
+   764.8
+  ],
+  "at": [
+   21,
+   5,
+   22,
+   59
+  ],
+  "score": 0.244,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_idle_a1_f2.png": {
+  "raw": "art-source/enm_screamer/walk-raw.png",
+  "box": [
+   1091.5,
+   6.4,
+   1347.2,
+   761.6
+  ],
+  "at": [
+   21,
+   5,
+   22,
+   59
+  ],
+  "score": 0.19,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_pain_a1_f1.png": {
+  "raw": "art-source/enm_screamer/combat-raw.png",
+  "box": [
+   1038,
+   60,
+   1358,
+   755.8
+  ],
+  "at": [
+   19,
+   10,
+   27,
+   54
+  ],
+  "score": 0.159,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_scream_a1_f1.png": {
+  "raw": "art-source/enm_screamer/combat-raw.png",
+  "box": [
+   331.1,
+   56,
+   700.9,
+   767.2
+  ],
+  "at": [
+   16,
+   9,
+   32,
+   55
+  ],
+  "score": 0.16,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_scream_a1_f2.png": {
+  "raw": "art-source/enm_screamer/combat-raw.png",
+  "box": [
+   684.8,
+   5.2,
+   1013.8,
+   764.8
+  ],
+  "at": [
+   18,
+   5,
+   28,
+   59
+  ],
+  "score": 0.182,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_walk_a1_f1.png": {
+  "raw": "art-source/enm_screamer/walk-raw.png",
+  "box": [
+   51.2,
+   17.2,
+   302,
+   762
+  ],
+  "at": [
+   21,
+   5,
+   22,
+   59
+  ],
+  "score": 0.187,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_walk_a1_f2.png": {
+  "raw": "art-source/enm_screamer/walk-raw.png",
+  "box": [
+   400,
+   16,
+   654.8,
+   768
+  ],
+  "at": [
+   21,
+   5,
+   22,
+   59
+  ],
+  "score": 0.184,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_walk_a1_f3.png": {
+  "raw": "art-source/enm_screamer/walk-raw.png",
+  "box": [
+   751.2,
+   15,
+   1002,
+   768
+  ],
+  "at": [
+   21,
+   5,
+   22,
+   59
+  ],
+  "score": 0.186,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_screamer_walk_a1_f4.png": {
+  "raw": "art-source/enm_screamer/walk-raw.png",
+  "box": [
+   1094.2,
+   13,
+   1344,
+   763
+  ],
+  "at": [
+   21,
+   5,
+   22,
+   59
+  ],
+  "score": 0.191,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_atk_a1_f1.png": {
+  "raw": "art-source/enm_shambler/atk-raw.png",
+  "box": [
+   114,
+   14,
+   572,
+   724
+  ],
+  "at": [
+   14,
+   8,
+   36,
+   56
+  ],
+  "score": 0.155,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_atk_a1_f2.png": {
+  "raw": "art-source/enm_shambler/atk-raw.png",
+  "box": [
+   854,
+   43,
+   1325,
+   724
+  ],
+  "at": [
+   13,
+   10,
+   37,
+   54
+  ],
+  "score": 0.159,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_atk_a1_f3.png": {
+  "raw": "art-source/enm_shambler/atk-raw.png",
+  "box": [
+   1565.6,
+   14,
+   2048,
+   724
+  ],
+  "at": [
+   12,
+   8,
+   39,
+   56
+  ],
+  "score": 0.157,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_die_a1_f1.png": {
+  "raw": "art-source/enm_shambler/die-raw.png",
+  "box": [
+   13,
+   20,
+   438.3,
+   718.1
+  ],
+  "at": [
+   15,
+   8,
+   34,
+   56
+  ],
+  "score": 0.17,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_die_a1_f2.png": {
+  "raw": "art-source/enm_shambler/die-raw.png",
+  "box": [
+   467,
+   105.9,
+   853.2,
+   720.1
+  ],
+  "at": [
+   16,
+   15,
+   31,
+   49
+  ],
+  "score": 0.169,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_die_a1_f3.png": {
+  "raw": "art-source/enm_shambler/die-raw.png",
+  "box": [
+   897,
+   223.2,
+   1273.2,
+   720.9
+  ],
+  "at": [
+   17,
+   24,
+   30,
+   40
+  ],
+  "score": 0.173,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_die_a1_f4.png": {
+  "raw": "art-source/enm_shambler/die-raw.png",
+  "box": [
+   1305,
+   448,
+   1716,
+   720.9
+  ],
+  "at": [
+   15,
+   42,
+   33,
+   22
+  ],
+  "score": 0.177,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_die_a1_f5.png": {
+  "raw": "art-source/enm_shambler/die-raw.png",
+  "box": [
+   1740.8,
+   563,
+   2155.8,
+   713.8
+  ],
+  "at": [
+   15,
+   52,
+   33,
+   12
+  ],
+  "score": 0.174,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_idle_a1_f1.png": {
+  "raw": "art-source/enm_shambler/idle-raw.png",
+  "box": [
+   162.9,
+   18,
+   730.7,
+   887
+  ],
+  "at": [
+   13,
+   8,
+   37,
+   56
+  ],
+  "score": 0.17,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_idle_a1_f2.png": {
+  "raw": "art-source/enm_shambler/idle-raw.png",
+  "box": [
+   1047.2,
+   18,
+   1610,
+   887
+  ],
+  "at": [
+   14,
+   8,
+   36,
+   56
+  ],
+  "score": 0.17,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_pain_a1_f1.png": {
+  "raw": "art-source/enm_shambler/pain-raw.png",
+  "box": [
+   207,
+   72,
+   963.3,
+   1254
+  ],
+  "at": [
+   14,
+   8,
+   36,
+   56
+  ],
+  "score": 0.17,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_walk_a1_f1.png": {
+  "raw": "art-source/enm_shambler/walk-raw.png",
+  "box": [
+   54.2,
+   17,
+   478.6,
+   724
+  ],
+  "at": [
+   15,
+   8,
+   34,
+   56
+  ],
+  "score": 0.186,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_walk_a1_f2.png": {
+  "raw": "art-source/enm_shambler/walk-raw.png",
+  "box": [
+   595,
+   17,
+   1024.8,
+   724
+  ],
+  "at": [
+   15,
+   8,
+   34,
+   56
+  ],
+  "score": 0.166,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_walk_a1_f3.png": {
+  "raw": "art-source/enm_shambler/walk-raw.png",
+  "box": [
+   1137,
+   17,
+   1579.2,
+   724
+  ],
+  "at": [
+   14,
+   8,
+   35,
+   56
+  ],
+  "score": 0.18,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_shambler_walk_a1_f4.png": {
+  "raw": "art-source/enm_shambler/walk-raw.png",
+  "box": [
+   1685.2,
+   17,
+   2108.6,
+   724
+  ],
+  "at": [
+   15,
+   8,
+   34,
+   56
+  ],
+  "score": 0.178,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_die_a1_f1.png": {
+  "raw": "art-source/enm_spitter/die-raw.png",
+  "box": [
+   3.7,
+   9,
+   292.5,
+   764.3
+  ],
+  "at": [
+   21,
+   8,
+   23,
+   56
+  ],
+  "score": 0.183,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_die_a1_f2.png": {
+  "raw": "art-source/enm_spitter/die-raw.png",
+  "box": [
+   304,
+   124,
+   541.4,
+   748
+  ],
+  "at": [
+   23,
+   18,
+   19,
+   46
+  ],
+  "score": 0.174,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_die_a1_f3.png": {
+  "raw": "art-source/enm_spitter/die-raw.png",
+  "box": [
+   550,
+   370,
+   826,
+   748
+  ],
+  "at": [
+   21,
+   36,
+   22,
+   28
+  ],
+  "score": 0.163,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_die_a1_f4.png": {
+  "raw": "art-source/enm_spitter/die-raw.png",
+  "box": [
+   832.4,
+   336,
+   1083.3,
+   741.1
+  ],
+  "at": [
+   22,
+   34,
+   20,
+   30
+  ],
+  "score": 0.164,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_die_a1_f5.png": {
+  "raw": "art-source/enm_spitter/die-raw.png",
+  "box": [
+   1044.6,
+   611,
+   1363,
+   762.5
+  ],
+  "at": [
+   18,
+   53,
+   28,
+   11
+  ],
+  "score": 0.19,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_idle_a1_f1.png": {
+  "raw": "art-source/enm_spitter/die-raw.png",
+  "box": [
+   7.4,
+   6,
+   291.6,
+   768
+  ],
+  "at": [
+   21,
+   8,
+   23,
+   56
+  ],
+  "score": 0.209,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_idle_a1_f2.png": {
+  "raw": "art-source/enm_spitter/walk-raw.png",
+  "box": [
+   1062,
+   4,
+   1352,
+   765
+  ],
+  "at": [
+   21,
+   8,
+   23,
+   56
+  ],
+  "score": 0.188,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_pain_a1_f1.png": {
+  "raw": "art-source/enm_spitter/combat-raw.png",
+  "box": [
+   1048.3,
+   38,
+   1351.5,
+   764.7
+  ],
+  "at": [
+   19,
+   8,
+   25,
+   56
+  ],
+  "score": 0.167,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_spit_a1_f1.png": {
+  "raw": "art-source/enm_spitter/combat-raw.png",
+  "box": [
+   362,
+   23.3,
+   671.6,
+   764.7
+  ],
+  "at": [
+   20,
+   8,
+   25,
+   56
+  ],
+  "score": 0.198,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_spit_a1_f2.png": {
+  "raw": "art-source/enm_spitter/combat-raw.png",
+  "box": [
+   700,
+   60,
+   1063.5,
+   768
+  ],
+  "at": [
+   17,
+   8,
+   31,
+   56
+  ],
+  "score": 0.183,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_walk_a1_f1.png": {
+  "raw": "art-source/enm_spitter/walk-raw.png",
+  "box": [
+   12,
+   3.3,
+   338,
+   764.7
+  ],
+  "at": [
+   19,
+   8,
+   26,
+   56
+  ],
+  "score": 0.184,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_walk_a1_f2.png": {
+  "raw": "art-source/enm_spitter/walk-raw.png",
+  "box": [
+   378,
+   3.3,
+   669,
+   768
+  ],
+  "at": [
+   21,
+   8,
+   23,
+   56
+  ],
+  "score": 0.188,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_walk_a1_f3.png": {
+  "raw": "art-source/enm_spitter/walk-raw.png",
+  "box": [
+   700,
+   4,
+   1016.6,
+   765
+  ],
+  "at": [
+   20,
+   8,
+   25,
+   56
+  ],
+  "score": 0.181,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_spitter_walk_a1_f4.png": {
+  "raw": "art-source/enm_spitter/walk-raw.png",
+  "box": [
+   1062,
+   4,
+   1352,
+   765
+  ],
+  "at": [
+   21,
+   8,
+   23,
+   56
+  ],
+  "score": 0.187,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_blood_f1.png": {
+  "raw": "art-source/fx_blood/raw.png",
+  "box": [
+   158.2,
+   264.5,
+   374,
+   472
+  ],
+  "at": [
+   9,
+   10,
+   13,
+   13
+  ],
+  "score": 0.097,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_blood_f2.png": {
+  "raw": "art-source/fx_blood/raw.png",
+  "box": [
+   616.1,
+   189,
+   998.4,
+   547.3
+  ],
+  "at": [
+   4,
+   6,
+   23,
+   21
+  ],
+  "score": 0.11,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_blood_f3.png": {
+  "raw": "art-source/fx_blood/raw.png",
+  "box": [
+   1133.8,
+   178.5,
+   1562.2,
+   563.2
+  ],
+  "at": [
+   3,
+   5,
+   25,
+   23
+  ],
+  "score": 0.116,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_blood_f4.png": {
+  "raw": "art-source/fx_blood/raw.png",
+  "box": [
+   1138,
+   197.4,
+   1544.3,
+   559
+  ],
+  "at": [
+   4,
+   5,
+   23,
+   23
+  ],
+  "score": 0.044,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_explosion_f1.png": {
+  "raw": "art-source/fx_explosion/raw.png",
+  "box": [
+   126,
+   323.1,
+   212.9,
+   407
+  ],
+  "at": [
+   37,
+   38,
+   22,
+   21
+  ],
+  "score": 0.111,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_explosion_f2.png": {
+  "raw": "art-source/fx_explosion/raw.png",
+  "box": [
+   374.1,
+   263.1,
+   586.1,
+   467
+  ],
+  "at": [
+   23,
+   24,
+   51,
+   49
+  ],
+  "score": 0.118,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_explosion_f3.png": {
+  "raw": "art-source/fx_explosion/raw.png",
+  "box": [
+   657.2,
+   188.1,
+   1024.3,
+   537.5
+  ],
+  "at": [
+   4,
+   6,
+   88,
+   84
+  ],
+  "score": 0.11,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_explosion_f4.png": {
+  "raw": "art-source/fx_explosion/raw.png",
+  "box": [
+   1037.8,
+   188.1,
+   1390.8,
+   541
+  ],
+  "at": [
+   6,
+   6,
+   85,
+   85
+  ],
+  "score": 0.084,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_explosion_f5.png": {
+  "raw": "art-source/fx_explosion/raw.png",
+  "box": [
+   1422,
+   188.1,
+   1773,
+   529
+  ],
+  "at": [
+   6,
+   6,
+   84,
+   82
+  ],
+  "score": 0.058,
+  "status": "ok"
+ },
+ "assets/sprites/fx/fx_explosion_f6.png": {
+  "raw": "art-source/fx_explosion/raw.png",
+  "box": [
+   1820,
+   200,
+   2129,
+   520
+  ],
+  "at": [
+   11,
+   9,
+   74,
+   77
+  ],
+  "score": 0.074,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/pkp_ammo_9mm_box.png": {
+  "raw": "art-source/pkp_ammo_9mm_box/raw.png",
+  "box": [
+   160,
+   432.2,
+   1094,
+   1254
+  ],
+  "at": [
+   1,
+   6,
+   30,
+   26
+  ],
+  "score": 0.118,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/pkp_ammo_9mm_mag.png": {
+  "raw": "art-source/pkp_ammo_9mm_mag/raw.png",
+  "box": [
+   374.8,
+   82,
+   831,
+   1244.4
+  ],
+  "at": [
+   10,
+   2,
+   12,
+   30
+  ],
+  "score": 0.12,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/pkp_ammo_shells.png": {
+  "raw": "art-source/pkp_ammo_shells/raw.png",
+  "box": [
+   70,
+   341.5,
+   1175,
+   1254
+  ],
+  "at": [
+   1,
+   7,
+   30,
+   25
+  ],
+  "score": 0.125,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/pkp_ammo_shells_box.png": {
+  "raw": "art-source/pkp_ammo_shells_box/raw.png",
+  "box": [
+   51.8,
+   361.3,
+   1215,
+   1244.2
+  ],
+  "at": [
+   1,
+   9,
+   30,
+   23
+  ],
+  "score": 0.148,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/pkp_bandage.png": {
+  "raw": "art-source/pkp_bandage/raw.png",
+  "box": [
+   105,
+   474,
+   1131,
+   1254
+  ],
+  "at": [
+   1,
+   9,
+   30,
+   23
+  ],
+  "score": 0.202,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/pkp_key_red.png": {
+  "raw": "art-source/pkp_key_red/raw.png",
+  "box": [
+   185.8,
+   381.5,
+   1076.5,
+   1254
+  ],
+  "at": [
+   1,
+   2,
+   30,
+   30
+  ],
+  "score": 0.176,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/pkp_medkit.png": {
+  "raw": "art-source/pkp_medkit/raw.png",
+  "box": [
+   141,
+   388.8,
+   1109.9,
+   1254
+  ],
+  "at": [
+   1,
+   5,
+   30,
+   27
+  ],
+  "score": 0.127,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/pkp_vest.png": {
+  "raw": "art-source/pkp_vest/raw.png",
+  "box": [
+   98.1,
+   70.9,
+   1146.9,
+   1244.1
+  ],
+  "at": [
+   3,
+   2,
+   26,
+   30
+  ],
+  "score": 0.105,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/wpk_axe.png": {
+  "raw": "art-source/wpk_axe/raw.png",
+  "box": [
+   0,
+   372.2,
+   1767,
+   887
+  ],
+  "at": [
+   1,
+   14,
+   62,
+   18
+  ],
+  "score": 0.132,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/wpk_pistol.png": {
+  "raw": "art-source/wpk_pistol/raw.png",
+  "box": [
+   137,
+   91,
+   1686,
+   864.9
+  ],
+  "at": [
+   14,
+   14,
+   36,
+   18
+  ],
+  "score": 0.106,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/wpk_shotgun.png": {
+  "raw": "art-source/wpk_shotgun/raw.png",
+  "box": [
+   21,
+   581,
+   1753,
+   887
+  ],
+  "at": [
+   1,
+   21,
+   62,
+   11
+  ],
+  "score": 0.163,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_barrel.png": {
+  "raw": "art-source/prp_barrel/raw.png",
+  "box": [
+   234,
+   0,
+   1025.1,
+   1254
+  ],
+  "at": [
+   12,
+   2,
+   39,
+   62
+  ],
+  "score": 0.102,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_barrel_red.png": {
+  "raw": "art-source/prp_barrel_red/raw.png",
+  "box": [
+   204,
+   24,
+   1059.9,
+   1254
+  ],
+  "at": [
+   10,
+   2,
+   43,
+   62
+  ],
+  "score": 0.1,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_car_burnt.png": {
+  "raw": "art-source/prp_car_burnt/raw.png",
+  "box": [
+   27,
+   36,
+   1744.9,
+   887
+  ],
+  "at": [
+   1,
+   2,
+   125,
+   62
+  ],
+  "score": 0.081,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_corpse_a.png": {
+  "raw": "art-source/prp_corpse_a/raw.png",
+  "box": [
+   5.1,
+   931,
+   1248.9,
+   1249.1
+  ],
+  "at": [
+   1,
+   48,
+   62,
+   16
+  ],
+  "score": 0.104,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_dumpster.png": {
+  "raw": "art-source/prp_dumpster/raw.png",
+  "box": [
+   20,
+   69.1,
+   1234,
+   1248.8
+  ],
+  "at": [
+   1,
+   4,
+   62,
+   60
+  ],
+  "score": 0.089,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_firebarrel_f1.png": {
+  "raw": "art-source/prp_firebarrel/raw.png",
+  "box": [
+   62.7,
+   39.2,
+   428.5,
+   793
+  ],
+  "at": [
+   17,
+   4,
+   29,
+   60
+  ],
+  "score": 0.133,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_firebarrel_f2.png": {
+  "raw": "art-source/prp_firebarrel/raw.png",
+  "box": [
+   559.9,
+   11.9,
+   923,
+   793
+  ],
+  "at": [
+   17,
+   2,
+   29,
+   62
+  ],
+  "score": 0.132,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_firebarrel_f3.png": {
+  "raw": "art-source/prp_firebarrel/raw.png",
+  "box": [
+   1054.8,
+   39.2,
+   1419,
+   793
+  ],
+  "at": [
+   17,
+   4,
+   29,
+   60
+  ],
+  "score": 0.136,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_firebarrel_f4.png": {
+  "raw": "art-source/prp_firebarrel/raw.png",
+  "box": [
+   1551.5,
+   11.9,
+   1915,
+   793
+  ],
+  "at": [
+   17,
+   2,
+   29,
+   62
+  ],
+  "score": 0.137,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_lamp.png": {
+  "raw": "art-source/prp_lamp/raw.png",
+  "box": [
+   240.5,
+   8,
+   751.9,
+   1774
+  ],
+  "at": [
+   13,
+   2,
+   37,
+   126
+  ],
+  "score": 0.153,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_trash.png": {
+  "raw": "art-source/prp_trash/raw.png",
+  "box": [
+   0,
+   405.7,
+   1312,
+   1199
+  ],
+  "at": [
+   1,
+   26,
+   62,
+   38
+  ],
+  "score": 0.086,
+  "status": "ok"
+ },
+ "assets/textures/flats/cel_conc.png": {
+  "raw": "art-source/cel_conc/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.111,
+  "status": "ok",
+  "seam": 0.87
+ },
+ "assets/textures/flats/cel_drop.png": {
+  "raw": "art-source/cel_drop/raw.png",
+  "box": [
+   0,
+   10,
+   1254,
+   1244
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.093,
+  "status": "ok",
+  "seam": 0.66
+ },
+ "assets/textures/flats/cel_drop_light_f1.png": {
+  "raw": "art-source/cel_drop_light/raw.png",
+  "box": [
+   5,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.071,
+  "status": "ok",
+  "seam": 0.56
+ },
+ "assets/textures/flats/cel_drop_light_f2.png": {
+  "raw": "art-source/cel_drop_light/raw.png",
+  "box": [
+   853.3,
+   12.1,
+   1241.8,
+   347
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.183,
+  "status": "ok",
+  "seam": 8.02
+ },
+ "assets/textures/flats/cel_fungus.png": {
+  "raw": "art-source/cel_fungus/raw.png",
+  "box": [
+   0,
+   5.1,
+   1254,
+   1244
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.096,
+  "status": "ok",
+  "seam": 1.59
+ },
+ "assets/textures/flats/cel_metal.png": {
+  "raw": "art-source/cel_metal/raw.png",
+  "box": [
+   10,
+   35.1,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.086,
+  "status": "ok",
+  "seam": 0.95
+ },
+ "assets/textures/flats/cel_pipes.png": {
+  "raw": "art-source/cel_pipes/raw.png",
+  "box": [
+   29.8,
+   18.9,
+   1233.9,
+   1124
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.049,
+  "status": "ok",
+  "seam": 1.62
+ },
+ "assets/textures/flats/cel_wood.png": {
+  "raw": "art-source/cel_wood/raw.png",
+  "box": [
+   139.5,
+   70.2,
+   1240,
+   1231.6
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.151,
+  "status": "ok",
+  "seam": 0.99
+ },
+ "assets/textures/flats/flr_acid_f1.png": {
+  "raw": "art-source/flr_acid/raw.png",
+  "box": [
+   5,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.07,
+  "status": "ok",
+  "seam": 1.39
+ },
+ "assets/textures/flats/flr_acid_f2.png": {
+  "raw": "art-source/flr_acid/raw.png",
+  "box": [
+   5,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.069,
+  "status": "ok",
+  "seam": 1.39
+ },
+ "assets/textures/flats/flr_acid_f3.png": {
+  "raw": "art-source/flr_acid/raw.png",
+  "box": [
+   5,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.07,
+  "status": "ok",
+  "seam": 1.39
+ },
+ "assets/textures/flats/flr_acid_f4.png": {
+  "raw": "art-source/flr_acid/raw.png",
+  "box": [
+   5,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.069,
+  "status": "ok",
+  "seam": 1.39
+ },
+ "assets/textures/flats/flr_asphalt.png": {
+  "raw": "art-source/flr_asphalt/raw.png",
+  "box": [
+   0,
+   0,
+   1249,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.09,
+  "status": "ok",
+  "seam": 0.81
+ },
+ "assets/textures/flats/flr_asphalt_line.png": {
+  "raw": "art-source/flr_asphalt_line/raw.png",
+  "box": [
+   5,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.065,
+  "status": "ok",
+  "seam": 1
+ },
+ "assets/textures/flats/flr_asphalt_weeds.png": {
+  "raw": "art-source/flr_asphalt_weeds/raw.png",
+  "box": [
+   10,
+   95.3,
+   1249,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.084,
+  "status": "ok",
+  "seam": 1.22
+ },
+ "assets/textures/flats/flr_carpet.png": {
+  "raw": "art-source/flr_carpet/raw.png",
+  "box": [
+   85.3,
+   146.3,
+   1136.2,
+   1193.8
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.117,
+  "status": "ok",
+  "seam": 0.61
+ },
+ "assets/textures/flats/flr_conc.png": {
+  "raw": "art-source/flr_conc/raw.png",
+  "box": [
+   5,
+   5,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.046,
+  "status": "ok",
+  "seam": 1.41
+ },
+ "assets/textures/flats/flr_diamond.png": {
+  "raw": "art-source/flr_diamond/raw.png",
+  "box": [
+   10,
+   5,
+   1249,
+   1249.1
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.062,
+  "status": "ok",
+  "seam": 0.57
+ },
+ "assets/textures/flats/flr_dirt.png": {
+  "raw": "art-source/flr_dirt/raw.png",
+  "box": [
+   5,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.08,
+  "status": "ok",
+  "seam": 1.53
+ },
+ "assets/textures/flats/flr_flesh_f1.png": {
+  "raw": "art-source/flr_flesh/raw.png",
+  "box": [
+   5,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.11,
+  "status": "ok",
+  "seam": 2.17
+ },
+ "assets/textures/flats/flr_flesh_f2.png": {
+  "raw": "art-source/flr_flesh/raw.png",
+  "box": [
+   5,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.114,
+  "status": "ok",
+  "seam": 2.17
+ },
+ "assets/textures/flats/flr_grass_dead.png": {
+  "raw": "art-source/flr_grass_dead/raw.png",
+  "box": [
+   0,
+   5,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.099,
+  "status": "ok",
+  "seam": 1.63
+ },
+ "assets/textures/flats/flr_grate.png": {
+  "raw": "art-source/flr_grate/raw.png",
+  "box": [
+   64.7,
+   34.7,
+   1175.1,
+   1150.1
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.055,
+  "status": "ok",
+  "seam": 0.14
+ },
+ "assets/textures/flats/flr_lino.png": {
+  "raw": "art-source/flr_lino/raw.png",
+  "box": [
+   0,
+   0,
+   1249.2,
+   1249.2
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.068,
+  "status": "ok",
+  "seam": 11.1
+ },
+ "assets/textures/flats/flr_lino_blood.png": {
+  "raw": "art-source/flr_lino_blood/raw.png",
+  "box": [
+   5,
+   5,
+   1249.2,
+   1249.2
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.048,
+  "status": "ok",
+  "seam": 6.94
+ },
+ "assets/textures/flats/flr_sidewalk.png": {
+  "raw": "art-source/flr_sidewalk/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.077,
+  "status": "ok",
+  "seam": 0.69
+ },
+ "assets/textures/flats/flr_water_f1.png": {
+  "raw": "art-source/flr_water/raw.png",
+  "box": [
+   5,
+   10,
+   1254,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.046,
+  "status": "ok",
+  "seam": 2.14
+ },
+ "assets/textures/flats/flr_water_f2.png": {
+  "raw": "art-source/flr_water/raw.png",
+  "box": [
+   5,
+   10,
+   1249.2,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.045,
+  "status": "ok",
+  "seam": 2.14
+ },
+ "assets/textures/flats/flr_water_f3.png": {
+  "raw": "art-source/flr_water/raw.png",
+  "box": [
+   4.9,
+   10,
+   1249.1,
+   1249.2
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.046,
+  "status": "ok",
+  "seam": 2.16
+ },
+ "assets/textures/flats/flr_water_f4.png": {
+  "raw": "art-source/flr_water/raw.png",
+  "box": [
+   4.9,
+   9.9,
+   1249.1,
+   1249.2
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.046,
+  "status": "ok",
+  "seam": 2.16
+ },
+ "assets/textures/flats/flr_wood.png": {
+  "raw": "art-source/flr_wood/raw.png",
+  "box": [
+   5,
+   0,
+   1254,
+   1149.1
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.09,
+  "status": "ok",
+  "seam": 0.77
+ },
+ "assets/textures/sky/sky_dusk.png": {
+  "raw": "art-source/sky_dusk/raw.png",
+  "box": [
+   0.5,
+   193.5,
+   2172,
+   673.4
+  ],
+  "at": [
+   0,
+   0,
+   1024,
+   160
+  ],
+  "score": 0.174,
+  "status": "ok"
+ },
+ "assets/textures/sky/sky_night.png": {
+  "raw": "art-source/sky_night/raw.png",
+  "box": [
+   0.5,
+   134.5,
+   2172,
+   591.6
+  ],
+  "at": [
+   0,
+   0,
+   1024,
+   160
+  ],
+  "score": 0.055,
+  "status": "ok"
+ },
+ "assets/textures/sky/sky_toxic.png": {
+  "raw": "art-source/sky_toxic/raw.png",
+  "box": [
+   0.5,
+   0,
+   2243,
+   580.5
+  ],
+  "at": [
+   0,
+   0,
+   1024,
+   160
+  ],
+  "score": 0.07,
+  "status": "ok"
+ },
+ "assets/textures/walls/tex_z0_conc_a.png": {
+  "raw": "art-source/tex_z0_conc_a/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.097,
+  "status": "ok",
+  "seam": 1.42
+ },
+ "assets/textures/walls/tex_z0_conc_b.png": {
+  "raw": "art-source/tex_z0_conc_b/raw.png",
+  "box": [
+   0,
+   4.9,
+   1254,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.098,
+  "status": "ok",
+  "seam": 1.35
+ },
+ "assets/textures/walls/tex_z0_hazard.png": {
+  "raw": "art-source/tex_z0_hazard/raw.png",
+  "box": [
+   218.6,
+   0,
+   1160,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.176,
+  "status": "ok",
+  "seam": 0.58
+ },
+ "assets/textures/walls/tex_z0_metal_corr.png": {
+  "raw": "art-source/tex_z0_metal_corr/raw.png",
+  "box": [
+   15,
+   20.1,
+   1168.7,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.109,
+  "status": "ok",
+  "seam": 1.34
+ },
+ "assets/textures/walls/tex_z0_metal_plate.png": {
+  "raw": "art-source/tex_z0_metal_plate/raw.png",
+  "box": [
+   25.1,
+   30.1,
+   1228.9,
+   1228.9
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.112,
+  "status": "ok",
+  "seam": 1.09
+ },
+ "assets/textures/walls/tex_z0_plywood.png": {
+  "raw": "art-source/tex_z0_plywood/raw.png",
+  "box": [
+   5,
+   5,
+   1254,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.097,
+  "status": "ok",
+  "seam": 1.44
+ },
+ "assets/textures/walls/tex_z0_sign_blank.png": {
+  "raw": "art-source/tex_z0_sign_blank/raw.png",
+  "box": [
+   5,
+   5,
+   1254,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.097,
+  "status": "ok",
+  "seam": 0.54
+ },
+ "assets/textures/walls/tex_z1_brick_a.png": {
+  "raw": "art-source/tex_z1_brick_a/raw.png",
+  "box": [
+   5,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.083,
+  "status": "ok",
+  "seam": 0.34
+ },
+ "assets/textures/walls/tex_z1_brick_b.png": {
+  "raw": "art-source/tex_z1_brick_b/raw.png",
+  "box": [
+   5,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.159,
+  "status": "ok",
+  "seam": 0.43
+ },
+ "assets/textures/walls/tex_z1_brick_hole.png": {
+  "raw": "art-source/tex_z1_brick_hole/raw.png",
+  "box": [
+   4.9,
+   9.2,
+   1249.1,
+   1153.7
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.122,
+  "status": "ok",
+  "seam": 0.5
+ },
+ "assets/textures/walls/tex_z1_graffiti.png": {
+  "raw": "art-source/tex_z1_graffiti/raw.png",
+  "box": [
+   0,
+   9.9,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.095,
+  "status": "ok",
+  "seam": 1.26
+ },
+ "assets/textures/walls/tex_z1_shutter.png": {
+  "raw": "art-source/tex_z1_shutter/raw.png",
+  "box": [
+   5,
+   80.3,
+   1249,
+   1118.3
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.111,
+  "status": "ok",
+  "seam": 0.46
+ },
+ "assets/textures/walls/tex_z1_siding.png": {
+  "raw": "art-source/tex_z1_siding/raw.png",
+  "box": [
+   5,
+   180.8,
+   1199.5,
+   1133.8
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.144,
+  "status": "ok",
+  "seam": 1.26
+ },
+ "assets/textures/walls/tex_z1_storefront.png": {
+  "raw": "art-source/tex_z1_storefront/raw.png",
+  "box": [
+   20.1,
+   96,
+   1228.9,
+   1117.4
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.094,
+  "status": "ok",
+  "seam": 1.43
+ },
+ "assets/textures/walls/tex_z1_wallpaper.png": {
+  "raw": "art-source/tex_z1_wallpaper/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.139,
+  "status": "ok",
+  "seam": 0.98
+ },
+ "assets/textures/walls/tex_z1_woodpanel.png": {
+  "raw": "art-source/tex_z1_woodpanel/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.09,
+  "status": "ok",
+  "seam": 2.16
+ },
+ "assets/textures/walls/tex_z2_fence.png": {
+  "raw": "art-source/tex_z2_fence/raw.png",
+  "box": [
+   28.9,
+   3.4,
+   1207.7,
+   1185.1
+  ],
+  "at": [
+   0,
+   1,
+   64,
+   63
+  ],
+  "score": 0.259,
+  "status": "ok",
+  "seam": 0.48
+ },
+ "assets/textures/walls/tex_z2_pillar.png": {
+  "raw": "art-source/tex_z2_pillar/raw.png",
+  "box": [
+   0,
+   5,
+   1254,
+   1249.1
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.084,
+  "status": "ok",
+  "seam": 1.71
+ },
+ "assets/textures/walls/tex_z2_retaining.png": {
+  "raw": "art-source/tex_z2_retaining/raw.png",
+  "box": [
+   0,
+   5,
+   1254,
+   1249.1
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.063,
+  "status": "ok",
+  "seam": 0.69
+ },
+ "assets/textures/walls/tex_z2_wreckwall.png": {
+  "raw": "art-source/tex_z2_wreckwall/raw.png",
+  "box": [
+   5,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.101,
+  "status": "ok",
+  "seam": 2.11
+ },
+ "assets/textures/walls/tex_z3_tarp.png": {
+  "raw": "art-source/tex_z3_tarp/raw.png",
+  "box": [
+   5,
+   15.4,
+   1254,
+   1233.9
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.096,
+  "status": "ok",
+  "seam": 1.06
+ },
+ "assets/textures/walls/tex_z3_tile.png": {
+  "raw": "art-source/tex_z3_tile/raw.png",
+  "box": [
+   89.6,
+   0,
+   1189.4,
+   1249.2
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.193,
+  "status": "ok",
+  "seam": 2.01
+ },
+ "assets/textures/walls/tex_z3_tile_blood.png": {
+  "raw": "art-source/tex_z3_tile_blood/raw.png",
+  "box": [
+   10,
+   10,
+   1249.2,
+   1249.1
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.094,
+  "status": "ok",
+  "seam": 0.17
+ },
+ "assets/textures/walls/tex_z4_pipes.png": {
+  "raw": "art-source/tex_z4_pipes/raw.png",
+  "box": [
+   9.1,
+   20.1,
+   1091.1,
+   1239
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.099,
+  "status": "ok",
+  "seam": 1.68
+ },
+ "assets/textures/walls/tex_z4_sewer_brick.png": {
+  "raw": "art-source/tex_z4_sewer_brick/raw.png",
+  "box": [
+   23.4,
+   70.2,
+   884.5,
+   624.2
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.063,
+  "status": "ok",
+  "seam": 2.26
+ },
+ "assets/textures/walls/tex_z4_subway_a.png": {
+  "raw": "art-source/tex_z4_subway_a/raw.png",
+  "box": [
+   0,
+   10,
+   1254,
+   1253.9
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.19,
+  "status": "ok",
+  "seam": 0.73
+ },
+ "assets/textures/walls/tex_z4_subway_b.png": {
+  "raw": "art-source/tex_z4_subway_b/raw.png",
+  "box": [
+   0,
+   10,
+   1249.2,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.192,
+  "status": "ok",
+  "seam": 0.65
+ },
+ "assets/textures/walls/tex_z4_tunnel.png": {
+  "raw": "art-source/tex_z4_tunnel/raw.png",
+  "box": [
+   9.9,
+   70.2,
+   1254,
+   1141.8
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.097,
+  "status": "ok",
+  "seam": 2.05
+ },
+ "assets/textures/walls/tex_z5_brick_ind.png": {
+  "raw": "art-source/tex_z5_brick_ind/raw.png",
+  "box": [
+   5,
+   0,
+   1249.1,
+   1244
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.042,
+  "status": "ok",
+  "seam": 0.67
+ },
+ "assets/textures/walls/tex_z5_machinery.png": {
+  "raw": "art-source/tex_z5_machinery/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.108,
+  "status": "ok",
+  "seam": 1.81
+ },
+ "assets/textures/walls/tex_z6_bunker.png": {
+  "raw": "art-source/tex_z6_bunker/raw.png",
+  "box": [
+   5,
+   5,
+   1249.1,
+   1249.1
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.081,
+  "status": "ok",
+  "seam": 2.14
+ },
+ "assets/textures/walls/tex_z6_container.png": {
+  "raw": "art-source/tex_z6_container/raw.png",
+  "box": [
+   0.1,
+   65.2,
+   1239.1,
+   1168.7
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.119,
+  "status": "ok",
+  "seam": 0.8
+ },
+ "assets/textures/walls/tex_z6_gabion.png": {
+  "raw": "art-source/tex_z6_gabion/raw.png",
+  "box": [
+   5,
+   10,
+   1249.1,
+   1249.1
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.098,
+  "status": "ok",
+  "seam": 0.57
+ },
+ "assets/textures/walls/tex_z6_sandbag.png": {
+  "raw": "art-source/tex_z6_sandbag/raw.png",
+  "box": [
+   14.9,
+   0,
+   1249.1,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.137,
+  "status": "ok",
+  "seam": 2.43
+ },
+ "assets/textures/walls/tex_z7_flesh_a_f1.png": {
+  "raw": "art-source/tex_z7_flesh_a/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.105,
+  "status": "ok",
+  "seam": 1.32
+ },
+ "assets/textures/walls/tex_z7_flesh_a_f2.png": {
+  "raw": "art-source/tex_z7_flesh_a/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.11,
+  "status": "ok",
+  "seam": 1.32
+ },
+ "assets/textures/walls/tex_z7_fungus.png": {
+  "raw": "art-source/tex_z7_fungus/raw.png",
+  "box": [
+   4.9,
+   0,
+   1249,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.129,
+  "status": "ok",
+  "seam": 1.29
+ },
+ "assets/textures/walls/tex_z7_pustule_f1.png": {
+  "raw": "art-source/tex_z7_pustule/raw.png",
+  "box": [
+   5,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.085,
+  "status": "ok",
+  "seam": 1.25
+ },
+ "assets/textures/walls/tex_z7_pustule_f2.png": {
+  "raw": "art-source/tex_z7_pustule/raw.png",
+  "box": [
+   5,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.09,
+  "status": "ok",
+  "seam": 1.25
+ },
+ "assets/textures/walls/tex_z7_trans_brick.png": {
+  "raw": "art-source/tex_z7_trans_brick/raw.png",
+  "box": [
+   10,
+   10,
+   1254,
+   1144.5
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.134,
+  "status": "ok",
+  "seam": 1.91
+ },
+ "assets/weapons/wpn_axe_idle_f1.png": {
+  "raw": "art-source/wpn_axe/idle-raw.png",
+  "box": [
+   281,
+   16,
+   1154,
+   1024
+  ],
+  "at": [
+   35,
+   2,
+   109,
+   126
+  ],
+  "score": 0.143,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_axe_swing_f1.png": {
+  "raw": "art-source/wpn_axe/swing-raw.png",
+  "box": [
+   1.4,
+   12,
+   543.4,
+   724
+  ],
+  "at": [
+   48,
+   2,
+   96,
+   126
+  ],
+  "score": 0.149,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_axe_swing_f2.png": {
+  "raw": "art-source/wpn_axe/swing-raw.png",
+  "box": [
+   544,
+   119.1,
+   1085.9,
+   724
+  ],
+  "at": [
+   48,
+   21,
+   96,
+   107
+  ],
+  "score": 0.154,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_axe_swing_f3.png": {
+  "raw": "art-source/wpn_axe/swing-raw.png",
+  "box": [
+   1109.8,
+   352.1,
+   1600.4,
+   724
+  ],
+  "at": [
+   52,
+   62,
+   87,
+   66
+  ],
+  "score": 0.157,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_axe_swing_f4.png": {
+  "raw": "art-source/wpn_axe/swing-raw.png",
+  "box": [
+   1630.4,
+   108.6,
+   2172,
+   724
+  ],
+  "at": [
+   48,
+   19,
+   96,
+   109
+  ],
+  "score": 0.151,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_dbl_fire_f1.png": {
+  "raw": "art-source/wpn_dbl/sheet-raw.png",
+  "box": [
+   331.8,
+   56.7,
+   683.3,
+   380.4
+  ],
+  "at": [
+   31,
+   13,
+   125,
+   115
+  ],
+  "score": 0.08,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_dbl_fire_f2.png": {
+  "raw": "art-source/wpn_dbl/sheet-raw.png",
+  "box": [
+   682.1,
+   92.4,
+   1026.6,
+   379.7
+  ],
+  "at": [
+   33,
+   26,
+   123,
+   102
+  ],
+  "score": 0.08,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_dbl_flash_f1.png": {
+  "raw": "art-source/wpn_dbl/sheet-raw.png",
+  "box": [
+   348,
+   323.5,
+   472,
+   328.5
+  ],
+  "at": [
+   83,
+   7,
+   34,
+   32
+  ],
+  "score": 0.678,
+  "status": "check"
+ },
+ "assets/weapons/wpn_dbl_idle_f1.png": {
+  "raw": "art-source/wpn_dbl/sheet-raw.png",
+  "box": [
+   0,
+   92.7,
+   334.4,
+   379
+  ],
+  "at": [
+   33,
+   26,
+   123,
+   102
+  ],
+  "score": 0.088,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_dbl_reload_f1.png": {
+  "raw": "art-source/wpn_dbl/sheet-raw.png",
+  "box": [
+   1013.5,
+   101.4,
+   1372,
+   380.4
+  ],
+  "at": [
+   29,
+   29,
+   127,
+   99
+  ],
+  "score": 0.08,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_dbl_reload_f2.png": {
+  "raw": "art-source/wpn_dbl/sheet-raw.png",
+  "box": [
+   0,
+   471.1,
+   351.4,
+   764.4
+  ],
+  "at": [
+   22,
+   24,
+   145,
+   104
+  ],
+  "score": 0.385,
+  "status": "check"
+ },
+ "assets/weapons/wpn_dbl_reload_f3.png": {
+  "raw": "art-source/wpn_dbl/sheet-raw.png",
+  "box": [
+   331.9,
+   500.3,
+   680.7,
+   765.7
+  ],
+  "at": [
+   31,
+   34,
+   124,
+   94
+  ],
+  "score": 0.089,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_dbl_reload_f4.png": {
+  "raw": "art-source/wpn_dbl/sheet-raw.png",
+  "box": [
+   673.1,
+   430.4,
+   1061.5,
+   765.6
+  ],
+  "at": [
+   30,
+   9,
+   138,
+   119
+  ],
+  "score": 0.089,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_dbl_reload_f5.png": {
+  "raw": "art-source/wpn_dbl/sheet-raw.png",
+  "box": [
+   1049.3,
+   496,
+   1359.4,
+   764.4
+  ],
+  "at": [
+   41,
+   33,
+   110,
+   95
+  ],
+  "score": 0.079,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_flamer_fire_f1.png": {
+  "raw": "art-source/wpn_flamer/sheet-raw.png",
+  "box": [
+   692,
+   4.6,
+   1031.9,
+   375.9
+  ],
+  "at": [
+   42,
+   4,
+   109,
+   124
+  ],
+  "score": 0.447,
+  "status": "check"
+ },
+ "assets/weapons/wpn_flamer_fire_f2.png": {
+  "raw": "art-source/wpn_flamer/sheet-raw.png",
+  "box": [
+   1040.2,
+   3.4,
+   1375.2,
+   385.7
+  ],
+  "at": [
+   41,
+   17,
+   111,
+   111
+  ],
+  "score": 0.476,
+  "status": "check"
+ },
+ "assets/weapons/wpn_flamer_idle_f1.png": {
+  "raw": "art-source/wpn_flamer/sheet-raw.png",
+  "box": [
+   4.8,
+   81.3,
+   341.5,
+   380.5
+  ],
+  "at": [
+   40,
+   28,
+   113,
+   100
+  ],
+  "score": 0.111,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_flamer_idle_f2.png": {
+  "raw": "art-source/wpn_flamer/sheet-raw.png",
+  "box": [
+   348.8,
+   40.7,
+   685.5,
+   380.5
+  ],
+  "at": [
+   40,
+   14,
+   113,
+   114
+  ],
+  "score": 0.122,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_flamer_reload_f1.png": {
+  "raw": "art-source/wpn_flamer/sheet-raw.png",
+  "box": [
+   312.7,
+   405.6,
+   706.4,
+   764.6
+  ],
+  "at": [
+   33,
+   16,
+   126,
+   112
+  ],
+  "score": 0.294,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_flamer_reload_f2.png": {
+  "raw": "art-source/wpn_flamer/sheet-raw.png",
+  "box": [
+   310.3,
+   405.6,
+   703.2,
+   764.6
+  ],
+  "at": [
+   34,
+   16,
+   123,
+   112
+  ],
+  "score": 0.143,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_flamer_reload_f3.png": {
+  "raw": "art-source/wpn_flamer/sheet-raw.png",
+  "box": [
+   645.5,
+   415.8,
+   1060.3,
+   764.5
+  ],
+  "at": [
+   23,
+   11,
+   141,
+   117
+  ],
+  "score": 0.147,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_nailgun_fire_f1.png": {
+  "raw": "art-source/wpn_nailgun/sheet-raw.png",
+  "box": [
+   0,
+   92.7,
+   463.6,
+   391
+  ],
+  "at": [
+   13,
+   20,
+   168,
+   108
+  ],
+  "score": 0.123,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_nailgun_fire_f2.png": {
+  "raw": "art-source/wpn_nailgun/sheet-raw.png",
+  "box": [
+   5.3,
+   66.3,
+   460.5,
+   385.1
+  ],
+  "at": [
+   15,
+   12,
+   165,
+   116
+  ],
+  "score": 0.103,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_nailgun_flash_f1.png": {
+  "raw": "art-source/wpn_nailgun/sheet-raw.png",
+  "box": [
+   461.1,
+   310.7,
+   583.8,
+   405.6
+  ],
+  "at": [
+   83,
+   9,
+   26,
+   24
+  ],
+  "score": 0.67,
+  "status": "check"
+ },
+ "assets/weapons/wpn_nailgun_idle_f1.png": {
+  "raw": "art-source/wpn_nailgun/sheet-raw.png",
+  "box": [
+   7.4,
+   92.7,
+   455.8,
+   380.4
+  ],
+  "at": [
+   16,
+   24,
+   162,
+   104
+  ],
+  "score": 0.098,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_nailgun_reload_f1.png": {
+  "raw": "art-source/wpn_nailgun/sheet-raw.png",
+  "box": [
+   3.7,
+   422,
+   472.8,
+   765
+  ],
+  "at": [
+   23,
+   16,
+   153,
+   112
+  ],
+  "score": 0.106,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_nailgun_reload_f2.png": {
+  "raw": "art-source/wpn_nailgun/sheet-raw.png",
+  "box": [
+   448,
+   422.8,
+   931.8,
+   764.5
+  ],
+  "at": [
+   17,
+   16,
+   159,
+   112
+  ],
+  "score": 0.106,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_nailgun_reload_f3.png": {
+  "raw": "art-source/wpn_nailgun/sheet-raw.png",
+  "box": [
+   935.2,
+   422,
+   1376,
+   763.8
+  ],
+  "at": [
+   23,
+   16,
+   153,
+   112
+  ],
+  "score": 0.162,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pipebomb_idle_f1.png": {
+  "raw": "art-source/wpn_pipebomb/sheet-raw.png",
+  "box": [
+   6.8,
+   60,
+   452.2,
+   379
+  ],
+  "at": [
+   22,
+   22,
+   149,
+   106
+  ],
+  "score": 0.103,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pipebomb_light_f1.png": {
+  "raw": "art-source/wpn_pipebomb/sheet-raw.png",
+  "box": [
+   461.9,
+   84,
+   914.8,
+   379
+  ],
+  "at": [
+   15,
+   22,
+   163,
+   106
+  ],
+  "score": 0.102,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pipebomb_light_f2.png": {
+  "raw": "art-source/wpn_pipebomb/sheet-raw.png",
+  "box": [
+   923.8,
+   35.6,
+   1370,
+   379
+  ],
+  "at": [
+   26,
+   20,
+   141,
+   108
+  ],
+  "score": 0.109,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pipebomb_throw_f1.png": {
+  "raw": "art-source/wpn_pipebomb/sheet-raw.png",
+  "box": [
+   21.5,
+   439.7,
+   446.3,
+   762.3
+  ],
+  "at": [
+   21,
+   17,
+   146,
+   111
+  ],
+  "score": 0.114,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pipebomb_throw_f2.png": {
+  "raw": "art-source/wpn_pipebomb/sheet-raw.png",
+  "box": [
+   462.4,
+   406.9,
+   913.6,
+   761.8
+  ],
+  "at": [
+   25,
+   16,
+   142,
+   112
+  ],
+  "score": 0.13,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pipebomb_throw_f3.png": {
+  "raw": "art-source/wpn_pipebomb/sheet-raw.png",
+  "box": [
+   923,
+   505.4,
+   1370.7,
+   762.3
+  ],
+  "at": [
+   16,
+   36,
+   160,
+   92
+  ],
+  "score": 0.137,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pistol_fire_f1.png": {
+  "raw": "art-source/wpn_pistol/fire-raw.png",
+  "box": [
+   278.3,
+   45,
+   769.8,
+   656.4
+  ],
+  "at": [
+   49,
+   20,
+   87,
+   108
+  ],
+  "score": 0.098,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pistol_fire_f2.png": {
+  "raw": "art-source/wpn_pistol/fire-raw.png",
+  "box": [
+   1337.4,
+   135.6,
+   1899.4,
+   724
+  ],
+  "at": [
+   44,
+   24,
+   100,
+   104
+  ],
+  "score": 0.103,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pistol_flash_f1.png": {
+  "raw": "art-source/wpn_pistol/flash-raw.png",
+  "box": [
+   528.5,
+   81.5,
+   1010,
+   482
+  ],
+  "at": [
+   72,
+   0,
+   48,
+   40
+  ],
+  "score": 0.075,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pistol_idle_f1.png": {
+  "raw": "art-source/wpn_pistol/idle-raw.png",
+  "box": [
+   361.1,
+   169,
+   1120.8,
+   1024
+  ],
+  "at": [
+   45,
+   21,
+   95,
+   107
+  ],
+  "score": 0.107,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pistol_reload_f1.png": {
+  "raw": "art-source/wpn_pistol/reload-raw.png",
+  "box": [
+   20.8,
+   39.6,
+   787.8,
+   768
+  ],
+  "at": [
+   41,
+   16,
+   118,
+   112
+  ],
+  "score": 0.132,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pistol_reload_f2.png": {
+  "raw": "art-source/wpn_pistol/reload-raw.png",
+  "box": [
+   713.8,
+   39.6,
+   1463,
+   768
+  ],
+  "at": [
+   44,
+   16,
+   115,
+   112
+  ],
+  "score": 0.143,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pistol_reload_f3.png": {
+  "raw": "art-source/wpn_pistol/reload-raw.png",
+  "box": [
+   24.3,
+   0,
+   771.5,
+   768
+  ],
+  "at": [
+   41,
+   16,
+   118,
+   112
+  ],
+  "score": 0.278,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_pistol_reload_f4.png": {
+  "raw": "art-source/wpn_pistol/reload-raw.png",
+  "box": [
+   2105.1,
+   55.6,
+   2721.4,
+   768
+  ],
+  "at": [
+   49,
+   19,
+   94,
+   109
+  ],
+  "score": 0.122,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_rifle_fire_f1.png": {
+  "raw": "art-source/wpn_rifle/sheet-raw.png",
+  "box": [
+   0,
+   86.9,
+   337.1,
+   382.3
+  ],
+  "at": [
+   27,
+   12,
+   135,
+   116
+  ],
+  "score": 0.146,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_rifle_fire_f2.png": {
+  "raw": "art-source/wpn_rifle/sheet-raw.png",
+  "box": [
+   0,
+   82.6,
+   338.7,
+   383
+  ],
+  "at": [
+   29,
+   14,
+   132,
+   114
+  ],
+  "score": 0.104,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_rifle_flash_f1.png": {
+  "raw": "art-source/wpn_rifle/sheet-raw.png",
+  "box": [
+   191.2,
+   747.4,
+   857.6,
+   751.2
+  ],
+  "at": [
+   82,
+   0,
+   30,
+   28
+  ],
+  "score": 0.701,
+  "status": "check"
+ },
+ "assets/weapons/wpn_rifle_flash_f2.png": {
+  "raw": "art-source/wpn_rifle/sheet-raw.png",
+  "box": [
+   1019.3,
+   325.8,
+   1098,
+   412.4
+  ],
+  "at": [
+   83,
+   2,
+   26,
+   29
+  ],
+  "score": 0.635,
+  "status": "check"
+ },
+ "assets/weapons/wpn_rifle_idle_f1.png": {
+  "raw": "art-source/wpn_rifle/sheet-raw.png",
+  "box": [
+   0,
+   80.7,
+   335.3,
+   380.3
+  ],
+  "at": [
+   30,
+   16,
+   129,
+   112
+  ],
+  "score": 0.09,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_rifle_reload_f1.png": {
+  "raw": "art-source/wpn_rifle/sheet-raw.png",
+  "box": [
+   1034.9,
+   43.2,
+   1374.9,
+   305
+  ],
+  "at": [
+   6,
+   30,
+   181,
+   98
+  ],
+  "score": 0.421,
+  "status": "check"
+ },
+ "assets/weapons/wpn_rifle_reload_f2.png": {
+  "raw": "art-source/wpn_rifle/sheet-raw.png",
+  "box": [
+   377.3,
+   41,
+   684,
+   296.7
+  ],
+  "at": [
+   5,
+   30,
+   182,
+   98
+  ],
+  "score": 0.458,
+  "status": "check"
+ },
+ "assets/weapons/wpn_rifle_reload_f3.png": {
+  "raw": "art-source/wpn_rifle/sheet-raw.png",
+  "box": [
+   690.4,
+   52,
+   1029.1,
+   315.9
+  ],
+  "at": [
+   5,
+   30,
+   182,
+   98
+  ],
+  "score": 0.42,
+  "status": "check"
+ },
+ "assets/weapons/wpn_rifle_reload_f4.png": {
+  "raw": "art-source/wpn_rifle/sheet-raw.png",
+  "box": [
+   346.3,
+   31.6,
+   682.3,
+   339.9
+  ],
+  "at": [
+   2,
+   30,
+   186,
+   98
+  ],
+  "score": 0.498,
+  "status": "check"
+ },
+ "assets/weapons/wpn_shotgun_fire_f1.png": {
+  "raw": "art-source/wpn_shotgun/fire-raw.png",
+  "box": [
+   175.8,
+   33.6,
+   894.8,
+   657
+  ],
+  "at": [
+   31,
+   18,
+   127,
+   110
+  ],
+  "score": 0.116,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_shotgun_fire_f2.png": {
+  "raw": "art-source/wpn_shotgun/fire-raw.png",
+  "box": [
+   1256.7,
+   107,
+   1980.2,
+   701.3
+  ],
+  "at": [
+   30,
+   23,
+   128,
+   105
+  ],
+  "score": 0.122,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_shotgun_flash_f1.png": {
+  "raw": "art-source/wpn_shotgun/flash-raw.png",
+  "box": [
+   250.8,
+   32,
+   1287.2,
+   980
+  ],
+  "at": [
+   76,
+   2,
+   40,
+   32
+  ],
+  "score": 0.087,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_shotgun_idle_f1.png": {
+  "raw": "art-source/wpn_shotgun/idle-raw.png",
+  "box": [
+   288.1,
+   210,
+   1241.9,
+   1024
+  ],
+  "at": [
+   36,
+   26,
+   119,
+   102
+  ],
+  "score": 0.121,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_shotgun_load_f1.png": {
+  "raw": "art-source/wpn_shotgun/load-raw.png",
+  "box": [
+   40.7,
+   20.7,
+   693.4,
+   768
+  ],
+  "at": [
+   49,
+   16,
+   98,
+   112
+  ],
+  "score": 0.121,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_shotgun_load_f2.png": {
+  "raw": "art-source/wpn_shotgun/load-raw.png",
+  "box": [
+   711.7,
+   19,
+   1358.7,
+   768
+  ],
+  "at": [
+   49,
+   16,
+   97,
+   112
+  ],
+  "score": 0.122,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_shotgun_pump_f1.png": {
+  "raw": "art-source/wpn_shotgun/pump-raw.png",
+  "box": [
+   349.6,
+   66,
+   910.4,
+   768
+  ],
+  "at": [
+   44,
+   22,
+   87,
+   106
+  ],
+  "score": 0.184,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_shotgun_pump_f2.png": {
+  "raw": "art-source/wpn_shotgun/pump-raw.png",
+  "box": [
+   357.8,
+   66,
+   912,
+   766.4
+  ],
+  "at": [
+   46,
+   22,
+   86,
+   106
+  ],
+  "score": 0.171,
+  "status": "ok"
+ },
+ "assets/weapons/wpn_shotgun_pump_f3.png": {
+  "raw": "art-source/wpn_shotgun/pump-raw.png",
+  "box": [
+   811.9,
+   66,
+   1373.3,
+   768
+  ],
+  "at": [
+   45,
+   22,
+   86,
+   106
+  ],
+  "score": 0.174,
+  "status": "ok"
+ }
+}

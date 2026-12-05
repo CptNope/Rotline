@@ -121,6 +121,8 @@ assets/
   ui/                ui_*
   editor/            ed_*   editor only, never shipped
 art-source/          raw AI outputs and reference sheets, never shipped
+  hd-map.json        which raw and box each shipped frame was cut from (npm run match:hd)
+assets-hd/           the same frames at 4×, cut from the raws (npm run build:hd)
 ```
 
 **Export rules:** PNG, alpha either fully on or fully off, every opaque pixel an exact palette colour, lowercase file names. `npm run check:assets` enforces all of these.
@@ -154,6 +156,19 @@ flowchart LR
 7. **Clean up by hand** in Aseprite, Pixelorama or LibreSprite. Remove stray pixels, fix the outline, put the feet on the bottom row, and check frame alignment with onion skin.
 8. **Seam-test textures.** Preview the tile 3 × 3 (Aseprite's tiled mode). Offset it by 32 px with wrap-around, repaint the visible cross, then offset back.
 9. **Check and export.** Run `npm run check:assets`, then commit the PNG to `assets/` and the raw generation to `art-source/`.
+10. **Build the high-res version.** `npm run match:hd` finds where the new frames were cut from their raw, and `npm run build:hd` cuts them again at 4× into `assets-hd/`. Look at them on the review page (`npm start`, then `/tools/hd-review.html`). See [High-res art](#high-res-art).
+
+## High-res art
+
+`assets-hd/` holds every frame drawn in the 3D view again at 4× the pixel density, cut from the same raw generation as the shipped frame ([ADR 0017](adr/0017-high-res-art-from-raw-sources.md)). The rules are the shipped rules: palette colours only, alpha on or off, the same anchor. The tools do the work, but they depend on the raws, so:
+
+- **Save every raw, unmodified, in `art-source/<asset id>/`,** named after its state (`walk-raw.png`). The matcher tries a frame's own state first.
+- **Keep figures in strips evenly spaced** and separated by magenta, as the prompts ask. Grids work too.
+- **Hand edits carry over** when a frame is an edit of another frame of the same asset (a lever moved, a light recoloured): the edited pixels are painted onto the high-res frame as 4 × 4 blocks.
+- **Glow carries over:** a high-res pixel can only glow where the shipped frame glows, and every glowing shipped pixel stays glowing.
+- **Frames that don't match** (drawn by hand, or made from a generation that wasn't saved) stay 1×. So do the HUD, fonts and menus.
+
+On the review page, tick **Keep at 1×** for any frame whose high-res version looks wrong, download the map over `art-source/hd-map.json`, and run `npm run build:hd`. To fix a match by hand, edit its `raw` and `box` in the map and add `"locked": true`.
 
 ## Prompt templates
 

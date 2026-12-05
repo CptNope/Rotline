@@ -8,6 +8,7 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- A high-res art set (`assets-hd/`): 371 frames and 32 recolours drawn in the 3D view, cut again at 4× the pixel density from the raw AI generations, palette-locked and lined up block for block with the shipped frames (5.3 MB). `npm run match:hd` finds where each shipped frame was cut from its raw (`art-source/hd-map.json`); `npm run build:hd` builds the set; `/tools/hd-review.html` compares every frame with its 1× version and raw, worst first, and saves "keep at 1×" choices. The game doesn't use the set yet. See [ADR 0017](docs/adr/0017-high-res-art-from-raw-sources.md).
 - `npm run bench`: render cost per level at 1×–3× and simulation cost per tick; `--save` / `--check` compare every frame's pixels before and after a change.
 - A golden-image render test (`tests/render.test.mjs`): a fixed level from fixed viewpoints must render exactly the reference picture, view, glow and HUD.
 - Seventh and last level, The Bloom (`levels/z7_bloom.json`), with the final boss: through the breach under a toxic sky, an overgrown avenue, spore caverns full of tendrils and digestive pools (yellow keycard), a cocoon gallery whose cocoons split open (blue keycard), and the Hive Heart's chamber. The heart is armoured until its four tendrils are cut ("Tendrils cut: 2 of 4"); then its core is exposed, it grows crawlers from its body, floods the floor with acid at half health, and its death opens the way to the evac helicopter. Two secrets, one with Rage serum.
