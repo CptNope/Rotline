@@ -1,0 +1,278 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_spawn_a1_f1.png",
+    "sourceBox": {
+      "x0": 55,
+      "x1": 673,
+      "y0": 7,
+      "y1": 720
+    },
+    "scale": 0.25770308123249297,
+    "placedSize": [
+      160,
+      184
+    ],
+    "bottomSupportPixels": [
+      23,
+      27
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 169,
+    "eyeFixes": [
+      {
+        "at": [
+          98,
+          56
+        ],
+        "sourcePixels": 631
+      },
+      {
+        "at": [
+          112,
+          56
+        ],
+        "sourcePixels": 44
+      },
+      {
+        "at": [
+          89,
+          59
+        ],
+        "sourcePixels": 110
+      },
+      {
+        "at": [
+          107,
+          61
+        ],
+        "sourcePixels": 441
+      },
+      {
+        "at": [
+          115,
+          63
+        ],
+        "sourcePixels": 443
+      },
+      {
+        "at": [
+          82,
+          62
+        ],
+        "sourcePixels": 152
+      },
+      {
+        "at": [
+          93,
+          62
+        ],
+        "sourcePixels": 41
+      },
+      {
+        "at": [
+          88,
+          66
+        ],
+        "sourcePixels": 131
+      },
+      {
+        "at": [
+          99,
+          69
+        ],
+        "sourcePixels": 560
+      },
+      {
+        "at": [
+          109,
+          67
+        ],
+        "sourcePixels": 23
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_spawn_a1_f2.png",
+    "sourceBox": {
+      "x0": 53,
+      "x1": 672,
+      "y0": 7,
+      "y1": 720
+    },
+    "scale": 0.25770308123249297,
+    "placedSize": [
+      160,
+      184
+    ],
+    "bottomSupportPixels": [
+      22,
+      28
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 165,
+    "eyeFixes": [
+      {
+        "at": [
+          97,
+          56
+        ],
+        "sourcePixels": 637
+      },
+      {
+        "at": [
+          111,
+          56
+        ],
+        "sourcePixels": 44
+      },
+      {
+        "at": [
+          88,
+          59
+        ],
+        "sourcePixels": 100
+      },
+      {
+        "at": [
+          105,
+          61
+        ],
+        "sourcePixels": 425
+      },
+      {
+        "at": [
+          81,
+          62
+        ],
+        "sourcePixels": 169
+      },
+      {
+        "at": [
+          113,
+          63
+        ],
+        "sourcePixels": 426
+      },
+      {
+        "at": [
+          92,
+          62
+        ],
+        "sourcePixels": 38
+      },
+      {
+        "at": [
+          87,
+          66
+        ],
+        "sourcePixels": 129
+      },
+      {
+        "at": [
+          98,
+          69
+        ],
+        "sourcePixels": 545
+      },
+      {
+        "at": [
+          108,
+          68
+        ],
+        "sourcePixels": 20
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_spawn_a1_f3.png",
+    "sourceBox": {
+      "x0": 53,
+      "x1": 712,
+      "y0": 7,
+      "y1": 720
+    },
+    "scale": 0.25770308123249297,
+    "placedSize": [
+      170,
+      184
+    ],
+    "bottomSupportPixels": [
+      22,
+      26
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 174,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          56
+        ],
+        "sourcePixels": 589
+      },
+      {
+        "at": [
+          111,
+          56
+        ],
+        "sourcePixels": 39
+      },
+      {
+        "at": [
+          88,
+          59
+        ],
+        "sourcePixels": 116
+      },
+      {
+        "at": [
+          105,
+          61
+        ],
+        "sourcePixels": 437
+      },
+      {
+        "at": [
+          80,
+          62
+        ],
+        "sourcePixels": 182
+      },
+      {
+        "at": [
+          113,
+          63
+        ],
+        "sourcePixels": 416
+      },
+      {
+        "at": [
+          91,
+          62
+        ],
+        "sourcePixels": 37
+      },
+      {
+        "at": [
+          86,
+          66
+        ],
+        "sourcePixels": 144
+      },
+      {
+        "at": [
+          97,
+          69
+        ],
+        "sourcePixels": 560
+      },
+      {
+        "at": [
+          108,
+          68
+        ],
+        "sourcePixels": 10
+      }
+    ]
+  }
+]
