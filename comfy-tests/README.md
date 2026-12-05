@@ -30,12 +30,27 @@ Each comparison sheet shows the shipped frames on the top row (when they exist) 
 
 Every frame in `frames/` uses only palette colours, has alpha 0 or 255 and touches the bottom edge.
 
+## High-res (4×) versions
+
+[`hd/`](hd) has a 4× version of every frame (256 × 256 for 64 px sprites, 384 × 384 for the Brute), built by Rotline's own `tools/hd-match.mjs` and `tools/build-hd.mjs` exactly as [ADR 0017](../docs/adr/0017-high-res-art-from-raw-sources.md) describes: the same box of the same raw, averaged, palette-locked, glowing only where the 1× frame glows. All 23 frames matched their raw with status `ok` (scores in [`hd/report.json`](hd/report.json)). [`compare/hd-vs-1x.png`](compare/hd-vs-1x.png) shows four of them next to their 1× frames.
+
+`python3 comfy-tests/tools/hd_for_tests.py` rebuilds them. It works in a throwaway git worktree, so the real `assets-hd/` and `art-source/hd-map.json` stay untouched. When a frame is promoted for real, the normal `npm run match:hd` and `npm run build:hd` produce the same result in `assets-hd/`.
+
 ## What this shows
 
 - **Style and consistency are strong.** Same character, size and colours across a strip, with no reference image.
 - **Motion is weak.** Idle sways and walk cycles come out almost identical frame to frame. Walk, attack and death strips will need hand animation or an image-edit model (Qwen-Image-Edit-2511) posing from a key frame.
 - **Glowing eyes are hit or miss** when the face is hidden (visor, helmet). Try a variant prompt that says "glowing green eyes visible through the visor" before changing `tools/asset-source.mjs`.
 - **Small glowing details vanish when shrinking to 64 px** unless the cleanup keeps them; the `x3` keep rule fixes this without lighting up green skin.
+
+## Running it without anyone at the keyboard
+
+[`tools/sprite_queue`](tools/sprite_queue/__init__.py) is a small ComfyUI add-on (copy it to `ComfyUI/custom_nodes/sprite_queue` and restart ComfyUI once). It watches `ComfyUI/sprite-tools/queue/` for `*.job.json` files and runs `comfy.py` for them with the server's own address, writing `<job>.result.json` next to the job. It only runs `generate`, `status` and `check`, and only with paths inside `sprite-tools/`. That lets an assistant with access to the ComfyUI folder start renders and collect the results without controlling the screen:
+
+```json
+{"cmd": "generate", "cwd": "rotline", "bible": "rotline-bible.json", "requests": "requests-enemies.csv",
+ "workflow": "moss-sprite_api.json", "batch": 1, "out": "raw", "only": ["enm_hazmat_idle"], "repeat": 2}
+```
 
 ## Reproduce
 
