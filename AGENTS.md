@@ -22,6 +22,18 @@ Work through `manifest.references` first, then `manifest.assets` in the order li
 
 Jobs with `type: "recolour"` or `type: "hand"` have `instructions` instead of a prompt. Do recolours after the source asset is finished. Leave hand-drawn jobs (fonts, logo, crosshairs, editor icons, tiny FX) for a human unless you can draw pixel art directly.
 
+## Promotional art
+
+Promo art (key art, social media, the comic) has its own job list: [`promo/manifest.json`](promo/manifest.json), readable in [docs/PROMO_PROMPTS.md](docs/PROMO_PROMPTS.md), with direction in [docs/PRESS_KIT.md](docs/PRESS_KIT.md) and [docs/COMIC_BIBLE.md](docs/COMIC_BIBLE.md). Work through its jobs in order, because references come first. By kind:
+
+- **generate:** use `job.prompt` exactly, plus `job.negative`, at the aspect in `job.at`. Attach every file in `job.references`. Save raws to `job.raw`.
+  - **Pixel-art jobs** (they have a `canvas`): downscale to the canvas, quantise to the palette and clean up like a sprite. Save to `job.master` and run `npm run promo:export`, which scales it to `job.file`.
+  - **Comic jobs:** save the chosen image to `job.file`. Check it against the canon (scar on the **left** cheek, red bandana, costume) and generate again if it's wrong.
+- **export:** `npm run promo:export` does these.
+- **capture** (real screenshots and video) and **layout** (slides, comic pages, lettering) are for a human or an agent with a browser. Never generate them.
+- **Never** put text, logos or speech balloons in an image. Every word is in `job.copy` and is added afterwards.
+- `npm run build:promo` after editing `tools/promo-source.mjs`; never edit `promo/manifest.json` or `docs/PROMO_PROMPTS.md` by hand.
+
 ## Hard rules
 
 - **Never change an asset ID, file path or canvas size** to make an image fit. If something can't be done as specified, stop and open an issue.
@@ -74,4 +86,6 @@ npm run check:assets   # progress + rule check; add -- --tier 1 for one tier
 npm run match:hd       # find where each frame was cut from its raw (art-source/hd-map.json)
 npm run build:hd       # cut the 4× high-res set into assets-hd/
 npm run merge:hd       # during a merge that conflicts in the high-res files: combine and rebuild
+npm run build:promo    # after editing tools/promo-source.mjs (promo/manifest.json, docs/PROMO_PROMPTS.md)
+npm run promo:export   # scale finished promo masters and game art to platform sizes into promo/out/
 ```

@@ -2276,6 +2276,116 @@ pixel art face portrait of the player character for a 1990s boomer-shooter statu
 lone survivor silhouette facing the floodlit quarantine wall at dusk, burning city behind, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
 ```
 
+### `ui_intro_bloom`
+
+384×216 · `assets/ui/ui_intro_bloom.png`
+
+Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "Eleven years ago, something bloomed under St. Agnes Hospital."
+
+```text
+night city skyline, a vast pale sickly-green spore cloud billowing up from a hospital building in the middle distance, ambulance lights flashing in the street below, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
+```
+
+### `ui_intro_rise`
+
+384×216 · `assets/ui/ui_intro_rise.png`
+
+Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "We called it the Rot. The dead got up and kept walking."
+
+```text
+city street at night, a crowd of silhouetted shambling dead with glowing green eyes walking toward the viewer past an overturned burning car, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
+```
+
+### `ui_intro_wall`
+
+384×216 · `assets/ui/ui_intro_wall.png`
+
+Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "The army ringed the city with a wall and floodlights. The Rotline."
+
+```text
+a towering concrete quarantine wall with floodlight towers and razor wire across the frame, small soldier silhouettes on top, searchlight beams sweeping over a crowd at its base, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
+```
+
+### `ui_intro_fall`
+
+384×216 · `assets/ui/ui_intro_fall.png`
+
+Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "Then the Rotline fell, and nobody came back for the rest of us."
+
+```text
+a breached quarantine checkpoint: the gate torn open, abandoned military trucks burning, sandbags overgrown with pale fungus, the dead pouring through the gap, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
+```
+
+### `ui_intro_years`
+
+384×216 · `assets/ui/ui_intro_years.png`
+
+Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "Eleven winters of scavenging. Then the radio spoke."
+
+```text
+a scavenger hideout in a ruined apartment at night: a military field radio with a glowing dial on a crate beside a candle, a fire axe leaning on the wall, a blank map pinned above, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
+```
+
+### `ui_intro_road`
+
+384×216 · `assets/ui/ui_intro_road.png`
+
+Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "Evac flies from beyond the wall. Seven zones away." Attach ui_face_ref so the scavenger matches the status-bar portrait.
+
+```text
+the scavenger seen from behind at the start of a ruined main street at dusk: shaved head, red bandana, olive jacket, rucksack, fire axe in one hand, the distant floodlit quarantine wall on the horizon, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
+```
+
+### `ui_title_sky`
+
+384×216 · `assets/ui/ui_title_sky.png`
+
+Note: Title layer 1 of 4 (back). Fully opaque.
+
+```text
+dusk sky only, heavy smoke clouds lit orange and blood-red from below, darker toward the top, no buildings, no ground, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
+```
+
+### `ui_title_city`
+
+384×216 · `assets/ui/ui_title_city.png`
+
+Note: Title layer 2 of 4. Everything above the skyline must key out to transparent.
+
+```text
+a band of burning city skyline silhouettes across the lower half, ruined towers, fires and smoke columns, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters
+```
+
+### `ui_title_wall`
+
+384×216 · `assets/ui/ui_title_wall.png`
+
+Note: Title layer 3 of 4. Leave the top 60% transparent.
+
+```text
+a long concrete quarantine wall across the lower third with two floodlight towers and coils of razor wire, lamps glowing, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters
+```
+
+### `ui_title_survivor`
+
+384×216 · `assets/ui/ui_title_survivor.png`
+
+Note: Title layer 4 of 4 (front). The logo sits in the top third: keep it empty.
+
+```text
+a lone survivor in dark silhouette standing on a heap of rubble in the foreground just left of centre, back to the viewer, red bandana catching the light, fire axe in hand, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters
+```
+
+### `ui_title_beam`
+
+96×216 · `assets/ui/ui_title_beam.png`
+
+Note: The game rotates and sweeps it from the tower lamps. Fullbright colours only.
+
+```text
+one long floodlight beam, a pale yellow cone of light widening from a point at the bottom to the top of the frame, visual effect sprite for a 1990s boomer-shooter first-person game, retro pixel art, centred in the frame, bold simple shapes, chunky hard-edged pixels, limited palette, solid flat magenta #FF00FF background
+```
+
 ### `ui_menu_cursor`
 
 16×16 · 2 frames, `assets/ui/ui_menu_cursor_f1.png` to `ui_menu_cursor_f2.png`

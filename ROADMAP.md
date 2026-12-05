@@ -123,6 +123,23 @@ Seeded runs of generated floors in the zones reached in the campaign ([ADR 0009]
 - [x] Settings → Art detail: Auto, Classic, High (Auto: High unless no WebGL or under 4 GB of memory)
 - [ ] Better 1× frames: shrink the raws with averaging instead of nearest-neighbour, keeping hand-made glow
 
+## Launch: intro, press kit, comic
+
+Art direction in [ART_BIBLE.md](docs/ART_BIBLE.md#intro-and-title-screen), [PRESS_KIT.md](docs/PRESS_KIT.md) and [COMIC_BIBLE.md](docs/COMIC_BIBLE.md); jobs in [PROMO_PROMPTS.md](docs/PROMO_PROMPTS.md).
+
+- [x] Intro (six story cards) and layered title screen: art direction and asset jobs
+- [ ] Intro and title art (`ui_intro_*`, `ui_title_*`)
+- [ ] Game: play the intro before the first New game, and the layered title with sweeping floodlights
+- [x] Press kit: fact sheet, descriptions, brand, formats, social posts and video storyboards
+- [x] Logo and avatar exports (`npm run promo:export`)
+- [ ] Key art (five compositions) and zone backdrops; platform images
+- [ ] Screenshots and the six short videos
+- [ ] Carousels and Stories
+- [x] Comic: series plan, look, cast, Issue #1 script (30 panels)
+- [ ] Comic reference sheets; Issue #1 cover, panels, pages and social cut
+- [ ] Script Issues #2–#6 from their outlines
+- [ ] Press kit page on the site (`/press/`)
+
 ## Phase 8: Optional
 
 - [ ] 5-angle idle and walk for every enemy, about 260 frames ([ADR 0004](docs/adr/0004-front-only-enemy-sprites.md))

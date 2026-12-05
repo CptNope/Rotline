@@ -2,13 +2,16 @@
 
 The rules every sprite and texture follows. The full asset list is in [ASSETS.md](ASSETS.md), every ready-to-paste prompt is in [PROMPTS.md](PROMPTS.md), and both are generated from [`tools/asset-source.mjs`](../tools/asset-source.mjs).
 
-**At a glance:** 649 images, 151 of them in the tier 1 vertical slice. One 40-colour palette. 64 × 64 textures. Billboard sprites anchored bottom-centre. Front-facing enemies only in version 1. Every image starts as an AI generation and is finished by hand.
+**At a glance:** 660 images, 151 of them in the tier 1 vertical slice. One 40-colour palette. 64 × 64 textures. Billboard sprites anchored bottom-centre. Front-facing enemies only in version 1. Every image starts as an AI generation and is finished by hand.
 
 - [Art direction](#art-direction)
 - [Palette](#palette)
 - [Rules every asset follows](#rules-every-asset-follows)
 - [Technical specs](#technical-specs)
 - [Pipeline](#pipeline)
+- [High-res art](#high-res-art)
+- [Intro and title screen](#intro-and-title-screen)
+- [Promotional art](#promotional-art)
 - [Prompt templates](#prompt-templates)
 - [Rules for level systems](#rules-for-level-systems)
 - [Appendix: the brief this bible was written from](#appendix-the-brief-this-bible-was-written-from)
@@ -171,6 +174,41 @@ flowchart LR
 On the review page, tick **Keep at 1×** for any frame whose high-res version looks wrong, download the map over `art-source/hd-map.json`, and run `npm run build:hd`. To fix a match by hand, edit its `raw` and `box` in the map and add `"locked": true`.
 
 Every art batch rewrites `art-source/hd-map.json` and `assets-hd/index.json`, so two branches that both add art conflict there. Don't resolve those by hand: during the merge, run `npm run merge:hd`. It keeps both sides' entries, rebuilds the set and stages it. (`assets-hd/report.json`, which only the review page reads, isn't committed; `npm run build:hd` writes it.)
+
+## Intro and title screen
+
+The first minute of the game: a short story intro, then a title screen that moves. Its art is in the asset list like everything else (`ui_intro_*`, `ui_title_*`).
+
+**Intro.** Six story cards play before the first *New game*, about five seconds each, with a slow push-in and a crossfade. Any key skips the card and Esc skips the intro. *Intro* on the title screen replays it. Each card is a full 384 × 216 scene in the `scene` template, so they read as one sequence with the title. The game types the caption over the bottom fifth in the small font, so that strip stays dark and calm in the art. No text is ever in the image.
+
+| Card | Scene | Caption |
+| --- | --- | --- |
+| `ui_intro_bloom` | A pale green spore cloud billowing from a hospital at night, ambulances below | Eleven years ago, something bloomed under St. Agnes Hospital. |
+| `ui_intro_rise` | The dead walking toward you past a burning car | We called it the Rot. The dead got up and kept walking. |
+| `ui_intro_wall` | The quarantine wall, floodlights sweeping a crowd | The army ringed the city with a wall and floodlights. The Rotline. |
+| `ui_intro_fall` | The checkpoint breached, trucks burning, fungus on the sandbags | Then the Rotline fell, and nobody came back for the rest of us. |
+| `ui_intro_years` | The scavenger's hideout: a field radio glowing beside a candle | Eleven winters of scavenging. Then the radio spoke. |
+| `ui_intro_road` | The scavenger from behind at the start of Main Street, the wall on the horizon | Evac flies from beyond the wall. Seven zones away. |
+
+The last card cuts to the title on the same view, so the intro hands straight over to it. The comic tells the same story at length ([COMIC_BIBLE.md](COMIC_BIBLE.md)), and these captions match it.
+
+**Title screen in layers.** `ui_title_bg` is one flat picture. The layered title splits it into four layers that the game moves at different speeds as the camera drifts slowly sideways, plus one floodlight beam:
+
+| Layer | What | Motion |
+| --- | --- | --- |
+| `ui_title_sky` | Smoky dusk sky, opaque | Drifts slowest; clouds scroll |
+| `ui_title_city` | Burning skyline band, transparent above | Slow; fires flicker |
+| `ui_title_wall` | The wall and two floodlight towers | Medium |
+| `ui_title_survivor` | The survivor on rubble, back to you, front and left of centre | Barely moves; the bandana catches the light |
+| `ui_title_beam` | One floodlight cone (fullbright) | The game sweeps two of them from the tower lamps |
+
+The logo sits over the empty top third. Layers 2–4 are generated on magenta like sprites (the `layer` template) and keyed out. Until all of them exist, the title uses `ui_title_bg`.
+
+*The game doesn't play the intro or the layered title yet; the art comes first. Until then the title shows `ui_title_bg`.*
+
+## Promotional art
+
+Art for outside the game (press kit, storefronts, social media and the comic) has its own direction and job list: [PRESS_KIT.md](PRESS_KIT.md) and [COMIC_BIBLE.md](COMIC_BIBLE.md), with every prompt in [PROMO_PROMPTS.md](PROMO_PROMPTS.md). Promo pixel art follows this bible (palette, pixels, no text) at a fixed ×5 scale. The comic has its own inked look.
 
 ## Prompt templates
 

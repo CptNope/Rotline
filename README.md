@@ -50,7 +50,7 @@ The game is plain ES modules with no build step, so edit and reload.
 | Engine | Grid raycaster with floor and ceiling casting, HTML5 canvas ([ADR 0001](docs/adr/0001-raycaster-engine.md)) |
 | Resolution | 384 × 216 pixel-art HUD ([ADR 0002](docs/adr/0002-internal-resolution-384x216.md)); the 3D view renders at 1× to 4× of that, chosen automatically or in Settings ([ADR 0016](docs/adr/0016-render-scale-for-the-3d-view.md)). Shown through a WebGL filter pass: sharp pixel scaling to any screen, bloom on glowing colours, optional scanlines ([ADR 0012](docs/adr/0012-webgl-presenter-with-fallback.md)) |
 | Art | AI-generated, hand-finished pixel art in one 40-colour palette ([ADR 0003](docs/adr/0003-fixed-40-colour-palette.md), [ADR 0005](docs/adr/0005-ai-art-with-cleanup-pipeline.md)) |
-| Assets | 649 images in 242 assets; 151 for the vertical slice |
+| Assets | 660 images in 253 assets; 151 for the vertical slice |
 | Levels | Hand-built scripted campaign plus procedural Scavenge runs, one level format ([ADR 0007](docs/adr/0007-shared-level-file-format.md), [ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md)) |
 | Content | 7 zones, 8 weapons, 11 enemy types, 3 bosses |
 | Levels built | Z1 Main Street, Z2 The Overpass, Z3 St. Agnes Hospital, Z4 The Underline with the first boss, Z5 The Foundry, Z6 The Rotline with the second boss, Z7 The Bloom with the final boss: the whole campaign, start to ending (gear carries over between levels) |
@@ -86,7 +86,7 @@ Every image has an ID, a size, a frame count and a ready-made prompt.
 
 ```mermaid
 pie showData
-    title Images by category (649)
+    title Images by category (660)
     "Enemies" : 199
     "Bosses" : 66
     "FX" : 63
@@ -95,7 +95,7 @@ pie showData
     "Props and decals" : 52
     "Floors, ceilings, sky" : 35
     "Pickups" : 35
-    "HUD and UI" : 34
+    "HUD and UI" : 45
     "Level systems" : 31
     "Doors and switches" : 21
 ```
@@ -118,6 +118,8 @@ npm run match:hd                # find where each shipped frame was cut from its
 npm run build:hd                # cut the 4× high-res art set into assets-hd/ (review at /tools/hd-review.html)
 npm run merge:hd                # during a merge that conflicts in the high-res files: combine both sides and rebuild
 npm run procgen -- --zone Z1 --seed K7Q2M9   # print a Scavenge floor as a map (--out file.json to save it, --sweep 100 to test seeds)
+npm run build:promo             # after editing tools/promo-source.mjs: promo job list and prompt book
+npm run promo:export            # scale finished promo art to platform sizes (promo/out/)
 ```
 
 An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A person should start with the [art bible](docs/ART_BIBLE.md) and the [prompt book](docs/PROMPTS.md).
@@ -139,7 +141,10 @@ An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A perso
 | Document | What's in it |
 | --- | --- |
 | [docs/DESIGN.md](docs/DESIGN.md) | Setting, zones, modes, weapons, enemies, items |
-| [docs/ART_BIBLE.md](docs/ART_BIBLE.md) | Palette, rules, sizes, animation states, naming, pipeline, prompt templates |
+| [docs/ART_BIBLE.md](docs/ART_BIBLE.md) | Palette, rules, sizes, animation states, naming, pipeline, prompt templates, intro and title screen |
+| [docs/PRESS_KIT.md](docs/PRESS_KIT.md) | Fact sheet, descriptions, brand, social media formats and posts, screenshots and video |
+| [docs/COMIC_BIBLE.md](docs/COMIC_BIBLE.md) | The six-issue prequel comic: story, cast, look, how to make it with the image AI |
+| [docs/PROMO_PROMPTS.md](docs/PROMO_PROMPTS.md) | Every promo job: prompts, sizes, references, copy, comic scripts (generated) |
 | [docs/ASSETS.md](docs/ASSETS.md) | Every asset, by category (generated) |
 | [docs/PROMPTS.md](docs/PROMPTS.md) | Every generation prompt in work order (generated) |
 | [docs/LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md) | Level file format, triggers, the editor guide, procedural generator |
@@ -161,6 +166,7 @@ src/ui/          menus: title, pause, settings, levels, controls
 levels/          level files + index.json
 assets/          finished PNGs + manifest.json + present.json + palette/
 art-source/      raw AI outputs and reference sheets (never loaded by the game) + hd-map.json
+promo/           press kit, social media and comic art: manifest.json, masters, exports
 assets-hd/       the same frames at 4×, cut from the raws (npm run build:hd)
 docs/            design, art bible, engine, generated asset list and prompts, ADRs
 tools/           asset build, asset checker, dev server

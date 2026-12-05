@@ -52,6 +52,8 @@ const TEMPLATES = {
   portrait: (s) => `pixel art face portrait of the player character for a 1990s boomer-shooter status bar, a weathered scavenger with a shaved head, scarred cheek, stubble and a red bandana, head and shoulders, ${s}, chunky hard-edged pixels, ${PALETTE_WORDS}, flat lighting from the upper left, ${MAGENTA}`,
   portrait_ref: (s) => `pixel art portrait reference sheet, ${s}, front view, head and shoulders, retro 1990s game style, chunky hard-edged pixels, ${PALETTE_WORDS}, flat lighting from the upper left, ${MAGENTA}`,
   scene: (s) => `${s}, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, ${PALETTE_WORDS} with orange fire glow, no text, no letters`,
+  // One layer of a layered scene (the title screen): only the described elements, everything else keyed out.
+  layer: (s) => `${s}, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, ${PALETTE_WORDS} with orange fire glow, everything else ${MAGENTA}, no text, no letters`,
 };
 
 const TEXTURE_TEMPLATES = new Set(['wall', 'flat', 'sky']);

@@ -377,6 +377,8 @@ const FX = [
 ];
 
 // ---------------------------------------------------------------- ui
+const INTRO_NOTE = 'Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: ';
+
 const UI = [
   { id: 'ui_statusbar', cat: 'ui', tier: 1, canvas: [384, 32], template: 'ui',
     subject: 'riveted gunmetal status bar with recessed slots for ammo, health, a face portrait, armour and three key slots' },
@@ -401,6 +403,43 @@ const UI = [
     subject: 'ROTLINE wordmark, chunky pixel capitals with dripping rot-green edges', note: 'Hand-lettered: AI cannot spell reliably.' },
   { id: 'ui_title_bg', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene',
     subject: 'lone survivor silhouette facing the floodlit quarantine wall at dusk, burning city behind' },
+  // Intro: six story cards before the first New game (skippable, replayable from the title).
+  // Same scene template as the title, so they read as one sequence; see docs/ART_BIBLE.md#intro-and-title-screen.
+  { id: 'ui_intro_bloom', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene', glow: true,
+    subject: 'night city skyline, a vast pale sickly-green spore cloud billowing up from a hospital building in the middle distance, ambulance lights flashing in the street below',
+    note: `${INTRO_NOTE}"Eleven years ago, something bloomed under St. Agnes Hospital."` },
+  { id: 'ui_intro_rise', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene', glow: true,
+    subject: 'city street at night, a crowd of silhouetted shambling dead with glowing green eyes walking toward the viewer past an overturned burning car',
+    note: `${INTRO_NOTE}"We called it the Rot. The dead got up and kept walking."` },
+  { id: 'ui_intro_wall', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene', glow: true,
+    subject: 'a towering concrete quarantine wall with floodlight towers and razor wire across the frame, small soldier silhouettes on top, searchlight beams sweeping over a crowd at its base',
+    note: `${INTRO_NOTE}"The army ringed the city with a wall and floodlights. The Rotline."` },
+  { id: 'ui_intro_fall', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene', glow: true,
+    subject: 'a breached quarantine checkpoint: the gate torn open, abandoned military trucks burning, sandbags overgrown with pale fungus, the dead pouring through the gap',
+    note: `${INTRO_NOTE}"Then the Rotline fell, and nobody came back for the rest of us."` },
+  { id: 'ui_intro_years', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene', glow: true,
+    subject: 'a scavenger hideout in a ruined apartment at night: a military field radio with a glowing dial on a crate beside a candle, a fire axe leaning on the wall, a blank map pinned above',
+    note: `${INTRO_NOTE}"Eleven winters of scavenging. Then the radio spoke."` },
+  { id: 'ui_intro_road', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene',
+    subject: 'the scavenger seen from behind at the start of a ruined main street at dusk: shaved head, red bandana, olive jacket, rucksack, fire axe in one hand, the distant floodlit quarantine wall on the horizon',
+    note: `${INTRO_NOTE}"Evac flies from beyond the wall. Seven zones away." Attach ui_face_ref so the scavenger matches the status-bar portrait.` },
+  // Title screen in layers: the game drifts them apart for parallax and sweeps the floodlight.
+  // ui_title_bg stays as the single-image version (and the fallback until all layers exist).
+  { id: 'ui_title_sky', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene',
+    subject: 'dusk sky only, heavy smoke clouds lit orange and blood-red from below, darker toward the top, no buildings, no ground',
+    note: 'Title layer 1 of 4 (back). Fully opaque.' },
+  { id: 'ui_title_city', cat: 'ui', tier: 2, canvas: [384, 216], template: 'layer', glow: true,
+    subject: 'a band of burning city skyline silhouettes across the lower half, ruined towers, fires and smoke columns',
+    note: 'Title layer 2 of 4. Everything above the skyline must key out to transparent.' },
+  { id: 'ui_title_wall', cat: 'ui', tier: 2, canvas: [384, 216], template: 'layer', glow: true,
+    subject: 'a long concrete quarantine wall across the lower third with two floodlight towers and coils of razor wire, lamps glowing',
+    note: 'Title layer 3 of 4. Leave the top 60% transparent.' },
+  { id: 'ui_title_survivor', cat: 'ui', tier: 2, canvas: [384, 216], template: 'layer',
+    subject: 'a lone survivor in dark silhouette standing on a heap of rubble in the foreground just left of centre, back to the viewer, red bandana catching the light, fire axe in hand',
+    note: 'Title layer 4 of 4 (front). The logo sits in the top third: keep it empty.' },
+  { id: 'ui_title_beam', cat: 'ui', tier: 2, canvas: [96, 216], template: 'fx', glow: true,
+    subject: 'one long floodlight beam, a pale yellow cone of light widening from a point at the bottom to the top of the frame',
+    note: 'The game rotates and sweeps it from the tower lamps. Fullbright colours only.' },
   { id: 'ui_menu_cursor', cat: 'ui', tier: 2, canvas: [16, 16], template: 'ui',
     subject: 'spinning biohazard-symbol cursor', frames: 2 },
   { id: 'ui_intermission_bg', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene',
@@ -461,10 +500,10 @@ export const ASSETS = [
 
 // Totals the art bible promises. build-assets.mjs fails if the data drifts from these.
 export const EXPECTED = {
-  total: 649,
-  tiers: { 1: 151, 2: 422, 3: 76 },
+  total: 660,
+  tiers: { 1: 151, 2: 433, 3: 76 },
   categories: {
     walls: 53, flats: 35, weapons: 60, enemies: 199, bosses: 66, pickups: 35,
-    props: 52, doors: 21, fx: 63, ui: 34, levels: 31,
+    props: 52, doors: 21, fx: 63, ui: 45, levels: 31,
   },
 };

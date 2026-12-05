@@ -22,7 +22,9 @@
     "match:hd": "node tools/hd-match.mjs",
     "build:hd": "node tools/build-hd.mjs",
     "merge:hd": "node tools/hd-merge.mjs",
-    "procgen": "node tools/procgen.mjs"
+    "procgen": "node tools/procgen.mjs",
+    "build:promo": "node tools/build-promo.mjs",
+    "promo:export": "node tools/promo-export.mjs"
   },
   "devDependencies": {
     "pngjs": "^7.0.0"
