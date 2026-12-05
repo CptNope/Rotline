@@ -1,0 +1,140 @@
+[
+  {
+    "id": "ui_intro_bloom",
+    "file": "assets/ui/ui_intro_bloom.png",
+    "canvas": [
+      384,
+      216
+    ],
+    "rawCanvas": [
+      1672,
+      941
+    ],
+    "sourceFile": "art-source/ui_intro_bloom/raw.png",
+    "resize": "nearest-neighbour full-frame",
+    "palette": "rotline40 no dithering",
+    "opaque": true,
+    "fullbrightPixels": 140,
+    "captionRows": [
+      173,
+      215
+    ],
+    "captionMaxLuminance": 42.86,
+    "captionDarkenedPixels": 278
+  },
+  {
+    "id": "ui_intro_rise",
+    "file": "assets/ui/ui_intro_rise.png",
+    "canvas": [
+      384,
+      216
+    ],
+    "rawCanvas": [
+      1672,
+      941
+    ],
+    "sourceFile": "art-source/ui_intro_rise/raw.png",
+    "resize": "nearest-neighbour full-frame",
+    "palette": "rotline40 no dithering",
+    "opaque": true,
+    "fullbrightPixels": 1320,
+    "captionRows": [
+      173,
+      215
+    ],
+    "captionMaxLuminance": 42.86,
+    "captionDarkenedPixels": 310
+  },
+  {
+    "id": "ui_intro_wall",
+    "file": "assets/ui/ui_intro_wall.png",
+    "canvas": [
+      384,
+      216
+    ],
+    "rawCanvas": [
+      1672,
+      941
+    ],
+    "sourceFile": "art-source/ui_intro_wall/raw.png",
+    "resize": "nearest-neighbour full-frame",
+    "palette": "rotline40 no dithering",
+    "opaque": true,
+    "fullbrightPixels": 319,
+    "captionRows": [
+      173,
+      215
+    ],
+    "captionMaxLuminance": 42.86,
+    "captionDarkenedPixels": 1203
+  },
+  {
+    "id": "ui_intro_fall",
+    "file": "assets/ui/ui_intro_fall.png",
+    "canvas": [
+      384,
+      216
+    ],
+    "rawCanvas": [
+      1672,
+      941
+    ],
+    "sourceFile": "art-source/ui_intro_fall/raw.png",
+    "resize": "nearest-neighbour full-frame",
+    "palette": "rotline40 no dithering",
+    "opaque": true,
+    "fullbrightPixels": 454,
+    "captionRows": [
+      173,
+      215
+    ],
+    "captionMaxLuminance": 42.86,
+    "captionDarkenedPixels": 1920
+  },
+  {
+    "id": "ui_intro_years",
+    "file": "assets/ui/ui_intro_years.png",
+    "canvas": [
+      384,
+      216
+    ],
+    "rawCanvas": [
+      1672,
+      941
+    ],
+    "sourceFile": "art-source/ui_intro_years/raw.png",
+    "resize": "nearest-neighbour full-frame",
+    "palette": "rotline40 no dithering",
+    "opaque": true,
+    "fullbrightPixels": 530,
+    "captionRows": [
+      173,
+      215
+    ],
+    "captionMaxLuminance": 42.86,
+    "captionDarkenedPixels": 1712
+  },
+  {
+    "id": "ui_intro_road",
+    "file": "assets/ui/ui_intro_road.png",
+    "canvas": [
+      384,
+      216
+    ],
+    "rawCanvas": [
+      1672,
+      941
+    ],
+    "sourceFile": "art-source/ui_intro_road/raw.png",
+    "resize": "nearest-neighbour full-frame",
+    "palette": "rotline40 no dithering",
+    "opaque": true,
+    "fullbrightPixels": 0,
+    "captionRows": [
+      173,
+      215
+    ],
+    "captionMaxLuminance": 42.86,
+    "captionDarkenedPixels": 1718
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "caption": [
+    {
+      "id": "ui_intro_bloom",
+      "caption": "Eleven years ago, something bloomed under St. Agnes Hospital.",
+      "lines": [
+        "ELEVEN YEARS AGO, SOMETHING BLOOMED UNDER ST. AGNES HOSPITAL."
+      ],
+      "previewOnly": true
+    },
+    {
+      "id": "ui_intro_rise",
+      "caption": "We called it the Rot. The dead got up and kept walking.",
+      "lines": [
+        "WE CALLED IT THE ROT. THE DEAD GOT UP AND KEPT WALKING."
+      ],
+      "previewOnly": true
+    },
+    {
+      "id": "ui_intro_wall",
+      "caption": "The army ringed the city with a wall and floodlights. The Rotline.",
+      "lines": [
+        "THE ARMY RINGED THE CITY WITH A WALL AND FLOODLIGHTS. THE ROTLINE."
+      ],
+      "previewOnly": true
+    },
+    {
+      "id": "ui_intro_fall",
+      "caption": "Then the Rotline fell, and nobody came back for the rest of us.",
+      "lines": [
+        "THEN THE ROTLINE FELL, AND NOBODY CAME BACK FOR THE REST OF US."
+      ],
+      "previewOnly": true
+    },
+    {
+      "id": "ui_intro_years",
+      "caption": "Eleven winters of scavenging. Then the radio spoke.",
+      "lines": [
+        "ELEVEN WINTERS OF SCAVENGING. THEN THE RADIO SPOKE."
+      ],
+      "previewOnly": true
+    },
+    {
+      "id": "ui_intro_road",
+      "caption": "Evac flies from beyond the wall. Seven zones away.",
+      "lines": [
+        "EVAC FLIES FROM BEYOND THE WALL. SEVEN ZONES AWAY."
+      ],
+      "previewOnly": true
+    }
+  ],
+  "hd": {
+    "passed": true,
+    "changedHDImagesOrIndex": [],
+    "missing": [],
+    "resolution": "UI stays native per ADR0017; generated local report excluded"
+  }
+}
