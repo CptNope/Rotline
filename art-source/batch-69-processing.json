@@ -1,0 +1,207 @@
+[
+  {
+    "file": "assets/sprites/enemies/enm_raider_gun_shoot_a1_f1.png",
+    "sourceBox": {
+      "x0": 250,
+      "x1": 662,
+      "y0": 16,
+      "y1": 886,
+      "left": 0,
+      "cw": 887
+    },
+    "scale": 0.06407322654462243,
+    "placedSize": [
+      26,
+      56
+    ],
+    "bottomSupportPixels": [
+      7,
+      7
+    ],
+    "fullbrightPixels": 7,
+    "emissionCoordinates": [
+      [
+        40,
+        22
+      ],
+      [
+        39,
+        23
+      ],
+      [
+        40,
+        23
+      ],
+      [
+        39,
+        24
+      ],
+      [
+        40,
+        24
+      ],
+      [
+        41,
+        24
+      ],
+      [
+        40,
+        25
+      ]
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_raider_gun_shoot_a1_f2.png",
+    "sourceBox": {
+      "x0": 222,
+      "x1": 644,
+      "y0": 13,
+      "y1": 886,
+      "left": 887,
+      "cw": 887
+    },
+    "scale": 0.06407322654462243,
+    "placedSize": [
+      27,
+      56
+    ],
+    "bottomSupportPixels": [
+      7,
+      7
+    ],
+    "fullbrightPixels": 0,
+    "emissionCoordinates": []
+  },
+  {
+    "file": "assets/sprites/enemies/enm_raider_gun_pain_a1_f1.png",
+    "sourceBox": {
+      "x0": 302,
+      "x1": 941,
+      "y0": 28,
+      "y1": 1244,
+      "left": 0,
+      "cw": 1254
+    },
+    "scale": 0.04601479046836483,
+    "placedSize": [
+      29,
+      56
+    ],
+    "bottomSupportPixels": [
+      7,
+      8
+    ],
+    "fullbrightPixels": 0,
+    "emissionCoordinates": []
+  },
+  {
+    "file": "assets/sprites/enemies/enm_raider_gun_die_a1_f1.png",
+    "sourceBox": {
+      "x0": 51,
+      "x1": 350,
+      "y0": 94,
+      "y1": 714,
+      "left": 0,
+      "cw": 384
+    },
+    "scale": 0.09017713365539452,
+    "placedSize": [
+      27,
+      56
+    ],
+    "bottomSupportPixels": [
+      8,
+      8
+    ],
+    "fullbrightPixels": 0,
+    "emissionCoordinates": []
+  },
+  {
+    "file": "assets/sprites/enemies/enm_raider_gun_die_a1_f2.png",
+    "sourceBox": {
+      "x0": 34,
+      "x1": 325,
+      "y0": 157,
+      "y1": 714,
+      "left": 384,
+      "cw": 353
+    },
+    "scale": 0.09017713365539452,
+    "placedSize": [
+      26,
+      50
+    ],
+    "bottomSupportPixels": [
+      8,
+      9
+    ],
+    "fullbrightPixels": 0,
+    "emissionCoordinates": []
+  },
+  {
+    "file": "assets/sprites/enemies/enm_raider_gun_die_a1_f3.png",
+    "sourceBox": {
+      "x0": 28,
+      "x1": 340,
+      "y0": 231,
+      "y1": 714,
+      "left": 737,
+      "cw": 362
+    },
+    "scale": 0.09017713365539452,
+    "placedSize": [
+      28,
+      44
+    ],
+    "bottomSupportPixels": [
+      8,
+      10
+    ],
+    "fullbrightPixels": 0,
+    "emissionCoordinates": []
+  },
+  {
+    "file": "assets/sprites/enemies/enm_raider_gun_die_a1_f4.png",
+    "sourceBox": {
+      "x0": 21,
+      "x1": 476,
+      "y0": 420,
+      "y1": 710,
+      "left": 1099,
+      "cw": 484
+    },
+    "scale": 0.09017713365539452,
+    "placedSize": [
+      41,
+      26
+    ],
+    "bottomSupportPixels": [
+      2,
+      21
+    ],
+    "fullbrightPixels": 0,
+    "emissionCoordinates": []
+  },
+  {
+    "file": "assets/sprites/enemies/enm_raider_gun_die_a1_f5.png",
+    "sourceBox": {
+      "x0": 7,
+      "x1": 562,
+      "y0": 523,
+      "y1": 710,
+      "left": 1583,
+      "cw": 589
+    },
+    "scale": 0.09017713365539452,
+    "placedSize": [
+      50,
+      17
+    ],
+    "bottomSupportPixels": [
+      20,
+      24
+    ],
+    "fullbrightPixels": 0,
+    "emissionCoordinates": []
+  }
+]
