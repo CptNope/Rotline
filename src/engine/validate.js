@@ -75,6 +75,7 @@ export function validateLevel(json, ids) {
   for (const t of l.triggers) {
     const name = t.id || '(trigger without id)';
     if (!t.rect && !t.use && !calledBy.has(t.id)) warn(`${name} has no rect or use cell, and nothing fires it`);
+    for (const id of t.requires?.fired || []) if (!triggerIds.has(id)) err(`${name}: requires a trigger "${id}" that doesn't exist`);
     if (t.use && !l.isWall(t.use[0], t.use[1])) err(`${name}: its use cell is not a wall`, t.use);
     for (const a of t.actions || []) {
       if (!ACTIONS.includes(a.do)) { err(`${name}: unknown action "${a.do}"`); continue; }

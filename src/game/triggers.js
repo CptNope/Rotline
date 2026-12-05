@@ -55,6 +55,15 @@ export class TriggerRunner {
       return false;
     }
     if (req?.kills && w.kills < req.kills) return false;
+    // `fired`: only after all these triggers have fired, in any order (three breakers, one gate).
+    // `progress` (optional) reports how far along you are each time it's tried too early.
+    if (req?.fired) {
+      const n = req.fired.filter((id) => this.byId(id)?.fired).length;
+      if (n < req.fired.length) {
+        if (req.progress) w.message(req.progress.replace('{n}', n).replace('{total}', req.fired.length), 2.5);
+        return false;
+      }
+    }
     t.fired = true;
     this.scripts.push({ trigger: t.id, actions: t.actions || [], i: 0, wait: 0 });
     this.step(this.scripts[this.scripts.length - 1], 0);

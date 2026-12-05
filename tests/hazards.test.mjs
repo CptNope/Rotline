@@ -77,3 +77,20 @@ test('level checks catch bad hooks and floor actions', () => {
   assert.match(msgs, /onDeath names no trigger "nope"/);
   assert.match(msgs, /"floor" needs a floor ID/);
 });
+
+test('requires.fired: a trigger waits for others in any order, reporting progress', () => {
+  const w = world({
+    triggers: [
+      { id: 'a', use: [0, 1], actions: [{ do: 'trigger', target: 'gate' }] },
+      { id: 'b', use: [9, 1], actions: [{ do: 'trigger', target: 'gate' }] },
+      { id: 'gate', requires: { fired: ['a', 'b'], progress: 'Breakers on: {n} of {total}' }, actions: [{ do: 'message', text: 'OPEN' }] },
+    ],
+  });
+  w.triggers.fire('b');
+  w.update(TICK, NO_INPUT);
+  assert.ok(w.messages.some((m) => m.text === 'Breakers on: 1 of 2'));
+  assert.ok(!w.messages.some((m) => m.text === 'OPEN'));
+  w.triggers.fire('a');
+  w.update(TICK, NO_INPUT);
+  assert.ok(w.messages.some((m) => m.text === 'OPEN'));
+});

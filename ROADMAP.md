@@ -82,8 +82,8 @@ One zone at a time: its textures, then its enemies, then its boss, so every zone
 - [x] Z2 The Overpass, layout and scripting (`levels/z2_overpass.json`). Uses 65 assets, 15 drawn so far
 - [x] Z3 St. Agnes Hospital, layout and scripting (`levels/z3_st_agnes.json`). Uses 104 assets, 24 fully drawn so far
 - [x] Z4 The Underline, plus the Abomination (`levels/z4_underline.json`): floors that slow and burn, a `floor` action, enemy death and half-health hooks, boss health bar and enrage
-- [ ] Z5 The Foundry (next)
-- [ ] Z6 The Rotline, plus the Warden
+- [x] Z5 The Foundry (`levels/z5_foundry.json`): a hub with three breakers in any order (`requires.fired`)
+- [ ] Z6 The Rotline, plus the Warden (next)
 - [ ] Z7 The Bloom, plus the Hive Heart
 - [ ] Remaining weapons: sawn-off, rifle, nail gun, flamethrower, pipe bombs
 
