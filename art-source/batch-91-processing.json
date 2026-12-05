@@ -1,0 +1,254 @@
+[
+  {
+    "file": "assets/ui/ui_face_hp_l_f1.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      0,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 31,
+    "cleanupPixels": 6,
+    "nativeBase": "assets/ui/ui_face_hp_c_f1.png"
+  },
+  {
+    "file": "assets/ui/ui_face_hp_l_f2.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      434.4,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 30,
+    "cleanupPixels": 6,
+    "nativeBase": "assets/ui/ui_face_hp_c_f2.png"
+  },
+  {
+    "file": "assets/ui/ui_face_hp_l_f3.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      868.8,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 31,
+    "cleanupPixels": 6,
+    "nativeBase": "assets/ui/ui_face_hp_c_f3.png"
+  },
+  {
+    "file": "assets/ui/ui_face_hp_l_f4.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      1303.1999999999998,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 31,
+    "cleanupPixels": 3,
+    "nativeBase": "assets/ui/ui_face_hp_c_f4.png"
+  },
+  {
+    "file": "assets/ui/ui_face_hp_l_f5.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      1737.6,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 31,
+    "cleanupPixels": 3,
+    "nativeBase": "assets/ui/ui_face_hp_c_f5.png"
+  },
+  {
+    "file": "assets/ui/ui_face_hp_r_f1.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      0,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 31,
+    "cleanupPixels": 6,
+    "nativeBase": "assets/ui/ui_face_hp_c_f1.png"
+  },
+  {
+    "file": "assets/ui/ui_face_hp_r_f2.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      434.4,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 30,
+    "cleanupPixels": 6,
+    "nativeBase": "assets/ui/ui_face_hp_c_f2.png"
+  },
+  {
+    "file": "assets/ui/ui_face_hp_r_f3.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      868.8,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 31,
+    "cleanupPixels": 6,
+    "nativeBase": "assets/ui/ui_face_hp_c_f3.png"
+  },
+  {
+    "file": "assets/ui/ui_face_hp_r_f4.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      1303.1999999999998,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 31,
+    "cleanupPixels": 3,
+    "nativeBase": "assets/ui/ui_face_hp_c_f4.png"
+  },
+  {
+    "file": "assets/ui/ui_face_hp_r_f5.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      1737.6,
+      70,
+      434.4,
+      434.4
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 31,
+    "cleanupPixels": 3,
+    "nativeBase": "assets/ui/ui_face_hp_c_f5.png"
+  },
+  {
+    "file": "assets/ui/ui_face_special_f1.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      31.5,
+      40,
+      480,
+      480
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 32,
+    "cleanupPixels": 0,
+    "nativeBase": null
+  },
+  {
+    "file": "assets/ui/ui_face_special_f2.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      574.5,
+      40,
+      480,
+      480
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 32,
+    "cleanupPixels": 6,
+    "nativeBase": null
+  },
+  {
+    "file": "assets/ui/ui_face_special_f3.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      1117.5,
+      40,
+      480,
+      480
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 32,
+    "cleanupPixels": 0,
+    "nativeBase": null
+  },
+  {
+    "file": "assets/ui/ui_face_special_f4.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceCrop": [
+      1660.5,
+      40,
+      480,
+      480
+    ],
+    "nearestNeighbour": true,
+    "nonEmissivePalette": true,
+    "bottomPixels": 32,
+    "cleanupPixels": 0,
+    "nativeBase": null
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "hud": {
+    "passed": true,
+    "states": [
+      {
+        "case": "c health 100",
+        "file": "assets/ui/ui_face_hp_c_f1.png"
+      },
+      {
+        "case": "c health 80",
+        "file": "assets/ui/ui_face_hp_c_f2.png"
+      },
+      {
+        "case": "c health 60",
+        "file": "assets/ui/ui_face_hp_c_f3.png"
+      },
+      {
+        "case": "c health 40",
+        "file": "assets/ui/ui_face_hp_c_f4.png"
+      },
+      {
+        "case": "c health 20",
+        "file": "assets/ui/ui_face_hp_c_f5.png"
+      },
+      {
+        "case": "l health 100",
+        "file": "assets/ui/ui_face_hp_l_f1.png"
+      },
+      {
+        "case": "l health 80",
+        "file": "assets/ui/ui_face_hp_l_f2.png"
+      },
+      {
+        "case": "l health 60",
+        "file": "assets/ui/ui_face_hp_l_f3.png"
+      },
+      {
+        "case": "l health 40",
+        "file": "assets/ui/ui_face_hp_l_f4.png"
+      },
+      {
+        "case": "l health 20",
+        "file": "assets/ui/ui_face_hp_l_f5.png"
+      },
+      {
+        "case": "r health 100",
+        "file": "assets/ui/ui_face_hp_r_f1.png"
+      },
+      {
+        "case": "r health 80",
+        "file": "assets/ui/ui_face_hp_r_f2.png"
+      },
+      {
+        "case": "r health 60",
+        "file": "assets/ui/ui_face_hp_r_f3.png"
+      },
+      {
+        "case": "r health 40",
+        "file": "assets/ui/ui_face_hp_r_f4.png"
+      },
+      {
+        "case": "r health 20",
+        "file": "assets/ui/ui_face_hp_r_f5.png"
+      },
+      {
+        "case": "hurt",
+        "file": "assets/ui/ui_face_special_f1.png"
+      },
+      {
+        "case": "grin",
+        "file": "assets/ui/ui_face_special_f2.png"
+      },
+      {
+        "case": "dead",
+        "file": "assets/ui/ui_face_special_f3.png"
+      },
+      {
+        "case": "gasmask",
+        "file": "assets/ui/ui_face_special_f4.png"
+      }
+    ]
+  },
+  "hd": {
+    "passed": true,
+    "changedHD": [],
+    "missing": [],
+    "portraitMode": "native32x32 per ADR0017"
+  }
+}

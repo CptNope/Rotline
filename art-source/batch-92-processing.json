@@ -1,0 +1,78 @@
+[
+  {
+    "file": "assets/sprites/props/prp_barrier.png",
+    "canvas": [
+      128,
+      64
+    ],
+    "sourceBox": {
+      "x0": 52,
+      "x1": 1720,
+      "y0": 394,
+      "y1": 883
+    },
+    "scale": 0.07429598562013182,
+    "placedSize": [
+      124,
+      36
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 0,
+    "bottomPixels": 124,
+    "hdMatch": {
+      "raw": "art-source/prp_barrier/raw.png",
+      "box": [
+        55.4,
+        391.8,
+        1721,
+        880.3
+      ],
+      "at": [
+        2,
+        28,
+        124,
+        36
+      ],
+      "score": 0.194,
+      "status": "ok"
+    }
+  },
+  {
+    "file": "assets/sprites/props/prp_sandbags.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": {
+      "x0": 11,
+      "x1": 1240,
+      "y0": 693,
+      "y1": 1242
+    },
+    "scale": 0.04878048780487805,
+    "placedSize": [
+      60,
+      27
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 0,
+    "bottomPixels": 60,
+    "hdMatch": {
+      "raw": "art-source/prp_sandbags/raw.png",
+      "box": [
+        12,
+        693,
+        1241,
+        1237.9
+      ],
+      "at": [
+        2,
+        37,
+        60,
+        27
+      ],
+      "score": 0.159,
+      "status": "ok"
+    }
+  }
+]
