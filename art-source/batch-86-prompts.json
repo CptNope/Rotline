@@ -1,0 +1,40 @@
+{
+  "mode": "built-in image_gen with native palette recolour",
+  "jobs": [
+    {
+      "id": "pkp_ammo_fuel",
+      "prompt": "Use case: stylized-concept.\nPrimary request: small dented propane tank, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup pixel clusters/material contrast/lighting, not its box/cross/markings. Image2 palette.\nONE compact upright worn grey/olive fuel cylinder, squat rounded steel body, simple top valve under a protective carry collar, sturdy bottom foot ring. Small dents, restrained rust/chipped paint, broad simple readable32x32 silhouette. Full valve/collar/base inside image with generous side margins; bottom ring touches baseline. One small bright upper-left metal glint, all other material muted/non-emissive. Entire tank UNMARKED, no lettering, labels, symbols, numbers, logos, insignia or cross. No hoses, flames, leaks, hands, extra objects, floor plane, scenery, cast shadow or spotlight. Original1990s pixel-art game pickup.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D render, photorealism, painterly detail, watermark, borders, crop, duplicate objects.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "pkp_ammo_pipebomb",
+      "prompt": "Use case: stylized-concept.\nPrimary request: single capped pipe bomb with a fuse, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup coarse pixels/material contrast/lighting, not its box/cross/markings. Image2 palette.\nONE fictional game prop: a short dark grey capped cylinder with a simple loose UNLIT wick, a dull tape band and worn rust edges. Visual inventory icon only, no technical cutaway, internals, dimensions, assembly details or explanatory diagram. Simple chunky silhouette readable at32x32, angled modestly in front three-quarter view. Full wick and both ends contained with generous side margins; lowest edge touches baseline. Exactly one small bright upper-left metal glint, all other parts muted/non-emissive, no flame/sparks or explosion. Plain unmarked surfaces, no text, labels, numbers, insignia, logos or symbols. No hands, person, scene, floor plane, cast shadows, extra props or loose components.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D render, photorealism, painterly detail, watermark, border, crop, duplicate objects.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "pkp_gasmask",
+      "prompt": "Use case: stylized-concept.\nPrimary request: rubber gas mask with twin filters, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup coarse pixels/material contrast/lighting, not its medical-box shape or cross/markings. Image2 palette.\nONE EMPTY charcoal rubber gas mask, two dark round glass eyepieces and two squat side filter canisters, small plain nose bridge/mouthpiece. No person, head, mannequin, body, helmet or hands. Slight three-quarter view with both filters and complete lens rims visible, readable broad silhouette at32x32, large simple pixel clusters and selective1px dark outline. Scuffed rubber and dull grey metal filter rims, modest muted olive/rust wear, majority charcoal-black. One small bright upper-left eyepiece glint; lenses dark/non-glowing and all other surfaces non-emissive. Full filters/straps inside image with generous side margins; lowest mask edge touches bottom baseline. Plain unmarked surface: no lettering, labels, emblems, symbols, crosses, insignia, logos or numbers. No gas cloud, usage scene, floor plane, scenery, shadows, spotlight or extra objects. Original1990s pixel-art pickup.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D, photorealism, painterly detail, text, watermark, borders, crop, duplicate objects.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ],
+  "recolours": [
+    {
+      "id": "pkp_key_yellow",
+      "instructions": "Recolour the finished pkp_key_red frames: recolour of the red keycard with a yellow stripe. Keep every pixel position; change only colours, staying inside the palette.",
+      "source": "assets/sprites/pickups/pkp_key_red.png",
+      "paletteMap": {
+        "25": 13
+      }
+    }
+  ]
+}
+

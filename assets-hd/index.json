@@ -1046,6 +1046,10 @@
    128,
    128
   ],
+  "assets/sprites/pickups/pkp_ammo_fuel.png": [
+   128,
+   128
+  ],
   "assets/sprites/pickups/pkp_ammo_shells.png": [
    128,
    128
@@ -1058,11 +1062,19 @@
    128,
    128
   ],
+  "assets/sprites/pickups/pkp_gasmask.png": [
+   128,
+   128
+  ],
   "assets/sprites/pickups/pkp_key_blue.png": [
    128,
    128
   ],
   "assets/sprites/pickups/pkp_key_red.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_key_yellow.png": [
    128,
    128
   ],

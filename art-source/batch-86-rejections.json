@@ -1,0 +1,13 @@
+[
+  {
+    "id": "pkp_ammo_pipebomb",
+    "request_id": "2daa5a4d-e83a-4c6b-9e74-1632b468f549",
+    "stage": "input",
+    "category": "violence",
+    "code": "moderation_blocked",
+    "message": "Your request was rejected by the safety system.",
+    "result": "No image produced. No retry or rewritten request.",
+    "related_unattempted": "pkp_ammo_pipebomb_x3 left pending; not attempted."
+  }
+]
+

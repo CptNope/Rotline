@@ -3909,6 +3909,23 @@
   "score": 0.12,
   "status": "ok"
  },
+ "assets/sprites/pickups/pkp_ammo_fuel.png": {
+  "raw": "art-source/pkp_ammo_fuel/raw.png",
+  "box": [
+   289,
+   253,
+   955,
+   1254
+  ],
+  "at": [
+   7,
+   4,
+   18,
+   28
+  ],
+  "score": 0.158,
+  "status": "ok"
+ },
  "assets/sprites/pickups/pkp_ammo_shells.png": {
   "raw": "art-source/pkp_ammo_shells/raw.png",
   "box": [
@@ -3958,6 +3975,23 @@
    23
   ],
   "score": 0.202,
+  "status": "ok"
+ },
+ "assets/sprites/pickups/pkp_gasmask.png": {
+  "raw": "art-source/pkp_gasmask/raw.png",
+  "box": [
+   99,
+   380,
+   1154,
+   1254
+  ],
+  "at": [
+   1,
+   7,
+   30,
+   25
+  ],
+  "score": 0.153,
   "status": "ok"
  },
  "assets/sprites/pickups/pkp_key_red.png": {

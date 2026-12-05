@@ -1,6 +1,6 @@
 {
- "built": 371,
- "recoloured": 32,
+ "built": 373,
+ "recoloured": 33,
  "kept": [
   "assets/weapons/wpn_pistol_reload_f3.png",
   "assets/weapons/wpn_dbl_reload_f2.png",
@@ -14,7 +14,37 @@
   "assets/weapons/wpn_nailgun_flash_f1.png",
   "assets/weapons/wpn_flamer_fire_f1.png",
   "assets/weapons/wpn_flamer_fire_f2.png",
-  "assets/weapons/wpn_flamer_reload_f3.png"
+  "assets/weapons/wpn_flamer_reload_f3.png",
+  "assets/sprites/bosses/bos_hiveheart_pain_a1_f1.png",
+  "assets/sprites/bosses/bos_hiveheart_pain_a1_f2.png",
+  "assets/sprites/bosses/bos_hiveheart_core_a1_f1.png",
+  "assets/sprites/bosses/bos_hiveheart_core_a1_f2.png",
+  "assets/sprites/bosses/bos_hiveheart_core_a1_f3.png",
+  "assets/sprites/bosses/bos_hiveheart_core_a1_f4.png",
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f1.png",
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f2.png",
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f3.png",
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f4.png",
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f5.png",
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f6.png",
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f7.png",
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f8.png",
+  "assets/sprites/bosses/bos_tendril_rise_a1_f1.png",
+  "assets/sprites/bosses/bos_tendril_rise_a1_f2.png",
+  "assets/sprites/bosses/bos_tendril_rise_a1_f3.png",
+  "assets/sprites/bosses/bos_tendril_sway_a1_f1.png",
+  "assets/sprites/bosses/bos_tendril_sway_a1_f2.png",
+  "assets/sprites/bosses/bos_tendril_lash_a1_f1.png",
+  "assets/sprites/bosses/bos_tendril_lash_a1_f2.png",
+  "assets/sprites/bosses/bos_tendril_lash_a1_f3.png",
+  "assets/sprites/pickups/pkp_canned.png",
+  "assets/sprites/pickups/pkp_trauma.png",
+  "assets/sprites/pickups/pkp_adrenaline.png",
+  "assets/sprites/pickups/pkp_scrap.png",
+  "assets/sprites/pickups/pkp_riot.png",
+  "assets/sprites/pickups/pkp_ammo_rifle_mag.png",
+  "assets/sprites/pickups/pkp_ammo_rifle_box.png",
+  "assets/sprites/pickups/pkp_ammo_nails.png"
  ],
  "offset": [
   [
@@ -249,7 +279,7 @@
    4
   ]
  ],
- "bytes": 5587622,
+ "bytes": 5594324,
  "variants": [
   [
    "assets/sprites/doors/int_switch_lever_f2.png",
