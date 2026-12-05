@@ -411,6 +411,21 @@ export class World {
         fx: atk.fx, x: e.x, y: e.y, dx: (p.x - e.x) / len, dy: (p.y - e.y) / len, speed: atk.speed,
         damage: atk.damage, owner: 'enemy', hitFx: atk.hitFx, fire: atk.fire, source: e,
       }, this.assets));
+    } else if (atk.type === 'summon') {
+      for (let i = 0; i < (atk.count || 1); i++) {
+        for (let k = 0; k < 8; k++) {
+          const a = this.rand() * Math.PI * 2, r = (e.radius || 0.5) + 0.9;
+          const sx = e.x + Math.cos(a) * r, sy = e.y + Math.sin(a) * r;
+          if (this.level.blocks(Math.floor(sx), Math.floor(sy))) continue;
+          const s = new Enemy({ type: atk.what, x: sx, y: sy }, this.assets);
+          this.things.push(s);
+          this.totalEnemies++;
+          e.summoned.push(s);
+          s.wake(this);
+          this.spawnEffect('fx_spawn_dirt', sx, sy, { z: 0.3 });
+          break;
+        }
+      }
     } else if (atk.type === 'scream') {
       this.spawnEffect(atk.fx, e.x, e.y, { z: 0.5 });
       this.message('A scream echoes. Everything nearby heard it.', 2);

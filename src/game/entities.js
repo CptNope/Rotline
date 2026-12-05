@@ -78,6 +78,9 @@ export class Enemy extends Thing {
     this.mode = 'idle';
     this.awake = false;
     this.ambush = this.flags.includes('ambush');
+    this.shielded = this.flags.includes('shielded'); // takes no damage until the `shield` action lifts it
+    this.summonT = (this.def.summon?.every || 0) / 2;
+    this.summoned = [];
     this.cooldown = 0.5 + Math.random();
     this.attackDone = false;
     this.lookTimer = Math.random() * 0.3;
@@ -88,7 +91,20 @@ export class Enemy extends Thing {
 
   idleState(assets) {
     const states = assets.states(this.type);
+    if (!this.shielded && this.def.coreState && states.includes(this.def.coreState)) return this.def.coreState;
     return states.includes(this.def.idle || 'idle') ? this.def.idle || 'idle' : states[0];
+  }
+
+  /** What it plays while hunting: its walk, or its idle (core, once exposed) if it never moves. */
+  moveState() {
+    return this.def.still ? this.idleState(this.assets) : this.def.walk || 'walk';
+  }
+
+  /** Lift or restore the shield (the `shield` trigger action). */
+  setShield(on, world) {
+    this.shielded = on;
+    if (this.alive && this.mode !== 'attack') this.play(this.moveState(), 8, true);
+    if (!on) world.sfx(`${this.voice}_pain`, this.x, this.y);
   }
 
   get alive() {
@@ -105,7 +121,9 @@ export class Enemy extends Thing {
     if (this.awake || !this.alive) return;
     this.awake = true;
     this.mode = 'chase';
-    this.play(this.def.walk || 'walk', 8 * Math.max(0.6, this.def.speed / 1.2), true);
+    const ws = this.def.wakeState;
+    if (ws && this.assets.states(this.type).includes(ws)) { this.mode = 'rise'; this.play(ws, 10, false); }
+    else this.play(this.moveState(), 8 * Math.max(0.6, this.def.speed / 1.2), true);
     world.events.push({ type: 'wake', thing: this });
     world.sfx(`${this.voice}_wake`, this.x, this.y);
   }
@@ -130,8 +148,13 @@ export class Enemy extends Thing {
       return;
     }
 
+    if (this.mode === 'rise') {
+      if (this.anim.done(assets)) { this.mode = 'chase'; this.play(this.moveState(), 8, true); }
+      return;
+    }
+
     if (this.mode === 'pain') {
-      if (this.anim.t > 0.18) { this.mode = 'chase'; this.play(this.def.walk || 'walk', 8, true); }
+      if (this.anim.t > 0.18) { this.mode = 'chase'; this.play(this.moveState(), 8, true); }
       return;
     }
 
@@ -145,7 +168,7 @@ export class Enemy extends Thing {
       }
       if (this.anim.done(assets)) {
         this.mode = 'chase';
-        this.play(this.def.walk || 'walk', 8, true);
+        this.play(this.moveState(), 8, true);
       }
       return;
     }
@@ -153,6 +176,20 @@ export class Enemy extends Thing {
     // chase
     if (player.dead) { this.play(this.idleState(assets), 4, true); return; }
     const sees = lineOfSight(level, this.x, this.y, player.x, player.y);
+    // Summoners grow new enemies from their body every few seconds, up to a limit alive at once.
+    const sm = this.def.summon;
+    if (sm) {
+      this.summonT -= dt;
+      this.summoned = this.summoned.filter((t) => t.alive);
+      if (this.summonT <= 0 && this.summoned.length < sm.max) {
+        this.summonT = sm.every;
+        this.mode = 'attack';
+        this.current = { type: 'summon', ...sm };
+        this.attackDone = false;
+        this.play(sm.state, 8, false);
+        return;
+      }
+    }
     for (const atk of [this.def.attack, this.def.alt].filter(Boolean)) {
       if (this.cooldown <= 0 && dist <= atk.range && sees) {
         this.mode = 'attack';
@@ -180,6 +217,12 @@ export class Enemy extends Thing {
 
   damage(amount, world, { explosive = false } = {}) {
     if (!this.alive) return;
+    if (this.shielded) {
+      this.wake(world);
+      world.sfx('impact', this.x, this.y);
+      if (world.time - (this.shieldNote ?? -9) > 4) { this.shieldNote = world.time; world.message('Its armour turns the shot aside.', 1.5); }
+      return;
+    }
     if (this.def.frontArmor && !explosive) amount *= this.def.frontArmor;
     this.hp -= amount;
     world.events.push({ type: 'hit', thing: this, amount });
@@ -199,7 +242,7 @@ export class Enemy extends Thing {
       world.events.push({ type: 'enrage', thing: this });
     }
     this.wake(world);
-    if (this.mode !== 'attack' && Math.random() < (this.def.boss ? 0.05 : 0.35)) {
+    if (this.mode !== 'attack' && this.mode !== 'rise' && this.assets.states(this.type).includes('pain') && Math.random() < (this.def.boss ? 0.05 : 0.35)) {
       this.mode = 'pain';
       this.play('pain', 10, false);
       world.sfx(`${this.voice}_pain`, this.x, this.y);
@@ -215,8 +258,12 @@ export class Enemy extends Thing {
     if (overkill && humanoid) {
       this.type = 'enm_gib';
       this.anim.set('enm_gib', 'gib', 12, false);
-    } else {
+    } else if (this.assets.states(this.type).includes(this.def.dieState || 'die')) {
       this.play(this.def.dieState || 'die', 10, false);
+    } else {
+      // No death frames for this type (yet): burst into gore instead of standing there.
+      world.spawnEffect('fx_gibs', this.x, this.y, { z: 0.3 });
+      this.removed = true;
     }
     const od = this.def.onDeath;
     if (od?.burst) world.explode(this.x, this.y, od.burst.damage, od.burst.radius, { fx: od.burst.fx, acid: true, source: this });

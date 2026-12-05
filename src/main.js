@@ -213,7 +213,7 @@ class Game {
     }
     const i = this.levels.findIndex((l) => l.id === this.levelId);
     const next = w.next || this.levels[i + 1]?.id;
-    if (!next) { progress.clear(); this.quitToTitle(); return null; } // finished the campaign
+    if (!next) { progress.clear(); this.quitToTitle(); this.menu.open('ending'); return null; } // finished the campaign
     return this.loadLevel(next, w.player.snapshot());
   }
 
@@ -223,6 +223,7 @@ class Game {
   }
 
   frame(now) {
+    // Schedule the next frame first, so an error in this one can't stop the game loop.
     const dt = Math.min(0.1, (now - this.last) / 1000);
     this.last = now;
     if (this.input.was('video') && !this.menu.isOpen) {
@@ -243,8 +244,11 @@ class Game {
         this.acc -= TICK;
         steps++;
       }
-      this.updateMusic(dt);
-      this.drawWorld(dt);
+      // advance() may have left the level (the campaign's end, a custom level's end).
+      if (this.mode === 'playing' && this.world) {
+        this.updateMusic(dt);
+        this.drawWorld(dt);
+      }
     } else if (this.world && this.mode !== 'title') {
       this.input.snapshot();
       this.drawWorld(0);

@@ -79,6 +79,8 @@ export class Menu {
       this.render();
     } else if (this.screen === 'pause') {
       this.game.resume();
+    } else if (this.screen === 'ending') {
+      this.open('title');
     }
   }
 
@@ -111,7 +113,7 @@ export class Menu {
   }
 
   render() {
-    const build = { title: () => this.title(), pause: () => this.pause(), settings: () => this.settings(), levels: () => this.levelsScreen(), controls: () => this.controls() }[this.screen];
+    const build = { title: () => this.title(), ending: () => this.ending(), pause: () => this.pause(), settings: () => this.settings(), levels: () => this.levelsScreen(), controls: () => this.controls() }[this.screen];
     const panel = build();
     this.root.replaceChildren(panel);
     this.root.classList.add('open');
@@ -140,6 +142,19 @@ export class Menu {
         this.button('Settings', () => this.push('settings'), { quiet: true }),
         this.button('Controls', () => this.push('controls'), { quiet: true })),
       g.artCount.total ? el('p', { class: 'foot' }, `Art: ${g.artCount.done} of ${g.artCount.total} images finished`) : null);
+  }
+
+  ending() {
+    const g = this.game;
+    return el('div', { class: 'panel wide ending' },
+      el('h2', {}, 'Beyond the wall'),
+      el('p', { class: 'story' }, 'The Hive Heart is dead, and the Bloom goes still around it. On the old helipad the evac rotors flatten the dead grass.'),
+      el('p', { class: 'story' }, 'Eleven years after the Rot, you are the last one out of the city.'),
+      el('p', { class: 'tag' }, 'Thanks for playing Rotline.'),
+      el('nav', {},
+        this.button('Back to title', () => this.open('title'), { autofocus: true }),
+        this.button('Play again', () => g.newGame(), { quiet: true }),
+        this.button('Levels', () => this.push('levels'), { quiet: true })));
   }
 
   pause() {

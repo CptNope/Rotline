@@ -8,6 +8,9 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- Seventh and last level, The Bloom (`levels/z7_bloom.json`), with the final boss: through the breach under a toxic sky, an overgrown avenue, spore caverns full of tendrils and digestive pools (yellow keycard), a cocoon gallery whose cocoons split open (blue keycard), and the Hive Heart's chamber. The heart is armoured until its four tendrils are cut ("Tendrils cut: 2 of 4"); then its core is exposed, it grows crawlers from its body, floods the floor with acid at half health, and its death opens the way to the evac helicopter. Two secrets, one with Rage serum.
+- An ending screen after the last level.
+- Shielded enemies (`"shielded"` flag) and a `shield` trigger action; bosses that summon (`summon`), show a core once exposed (`coreState`) and rise when woken (`wakeState`). An enemy type with no death frames bursts into gore instead of standing there.
 - Sixth level, The Rotline (`levels/z6_rotline.json`), with the second boss: a night-time no-man's-land of containers, hedgehogs and wire with a live tripwire alarm; Checkpoint Alpha's bunker (alarm cut-off, a radio from Evac Control); a container yard picked over by raiders, with the red keycard locked in a container; a command post whose lever opens the courtyard. There, floodlights snap on and the Warden opens fire: a cover fight among sandbag walls, gabions and containers. At half health it enrages, the floodlights die, sirens sound and it calls dogs and a brute; its death opens the inner gate. Two secrets.
 - `wake` trigger action: wake one enemy by id, for boss reveals and scripted ambushes. Checked by the level checks; editable in the editor.
 - Fifth level, The Foundry (`levels/z5_foundry.json`): a dead power plant built as a hub. The gate to the Rotline needs power from three breakers, thrown in any order: one in the raiders' camp in the coal yard (gunners, firebugs, their dogs and red barrels), one in the boiler house among the furnaces (bloaters, a brute; the blue keycard), and one in the switchyard, where the floodlights die as you arrive. A control-room terminal lists them, the gate reports progress, and restoring power brings a raider counter-attack. Two secrets.
@@ -65,6 +68,7 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Fixed
 
+- Finishing the last campaign level, or one of your own levels, stopped the game loop (an error in the frame that left the level), freezing the screen behind the menu. Frames are now scheduled before they run, and the frame that leaves a level doesn't draw it.
 - Fluorescent ceiling lights strobed on and off twice a second; they now stay lit and flicker briefly and irregularly, each on its own (`"anim": "flicker"` in the manifest).
 - The FPS counter no longer overlaps messages; it sits at the bottom right of the view.
 - Crosshair no longer sits on the gun: weapons are lowered so the sights sit just under it (per-weapon `drop`).
