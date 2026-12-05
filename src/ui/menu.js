@@ -4,7 +4,10 @@
 
 import { formatLevel } from '../editor/model.js';
 import { PRESET_ORDER, PRESETS } from '../engine/present.js';
-import { customLevels, DEFAULT_SETTINGS, progress } from '../engine/storage.js';
+import { customLevels, DEFAULT_SETTINGS, progress, store } from '../engine/storage.js';
+import { scavengeRecords, unlocks } from '../game/scavenge.js';
+import { KITS, ZONES } from '../procgen/kits.js';
+import { cleanSeed, newSeed } from '../procgen/rng.js';
 import { validateLevel } from '../engine/validate.js';
 
 const CONTROLS = [
@@ -81,7 +84,11 @@ export class Menu {
       this.game.resume();
     } else if (this.screen === 'ending') {
       this.open('title');
+    } else if (this.screen === 'runEnd') {
+      this.game.quitToTitle();
+      this.push('scavenge');
     }
+    // The floor screen has no way back: extract or go deeper.
   }
 
   close() {
@@ -113,7 +120,10 @@ export class Menu {
   }
 
   render() {
-    const build = { title: () => this.title(), ending: () => this.ending(), pause: () => this.pause(), settings: () => this.settings(), levels: () => this.levelsScreen(), controls: () => this.controls() }[this.screen];
+    const build = {
+      title: () => this.title(), ending: () => this.ending(), pause: () => this.pause(), settings: () => this.settings(), levels: () => this.levelsScreen(), controls: () => this.controls(),
+      scavenge: () => this.scavengeScreen(), floor: () => this.floorScreen(), runEnd: () => this.runEndScreen(),
+    }[this.screen];
     const panel = build();
     this.root.replaceChildren(panel);
     this.root.classList.add('open');
@@ -137,6 +147,7 @@ export class Menu {
       el('nav', {},
         savedLevel ? this.button(`Continue: ${savedLevel.name}`, () => g.continueGame(), { autofocus: true, quiet: true }) : null,
         this.button('New game', () => g.newGame(), { autofocus: !savedLevel, quiet: true }),
+        this.button('Scavenge', () => this.push('scavenge'), { quiet: true }),
         this.button('Levels', () => this.push('levels'), { quiet: true }),
         this.button('Level editor', () => g.openEditor()),
         this.button('Settings', () => this.push('settings'), { quiet: true }),
@@ -159,12 +170,14 @@ export class Menu {
 
   pause() {
     const g = this.game;
+    const run = g.run;
     return el('div', { class: 'panel' },
       el('h2', {}, 'Paused'),
       el('p', { class: 'tag' }, g.levelName || ''),
+      run ? el('p', { class: 'hint' }, `Scavenge run, seed ${run.seed}. ${run.score.toLocaleString('en-US')} points from cleared floors, not banked yet. Quitting or abandoning loses them.`) : null,
       el('nav', {},
         this.button('Resume', () => g.resume(), { autofocus: true, quiet: true }),
-        this.button('Restart level', () => g.restart()),
+        run ? this.button('Abandon run', () => g.loseRun()) : this.button('Restart level', () => g.restart()),
         this.button('Levels', () => this.push('levels'), { quiet: true }),
         this.button('Settings', () => this.push('settings'), { quiet: true }),
         this.button('Controls', () => this.push('controls'), { quiet: true }),
@@ -286,6 +299,78 @@ export class Menu {
         this.button('Import level file…', () => file.click()),
         this.button('Open the editor', () => g.openEditor()),
         this.button('Back', () => { this.note = null; this.back(); }, { quiet: true })));
+  }
+
+  // ---------------------------------------------------------------- scavenge
+  scavengeScreen() {
+    const g = this.game;
+    const open = g.scavengeZones();
+    this.seed ??= newSeed();
+    const seedInput = el('input', { type: 'text', value: this.seed, maxlength: 12, spellcheck: 'false', autocomplete: 'off', 'aria-label': 'Seed' });
+    seedInput.oninput = () => { this.seed = cleanSeed(seedInput.value); };
+    seedInput.onchange = () => { seedInput.value = this.seed; };
+    const last = store.get('rotline.scavenge.last');
+    const firstOpen = ZONES.find((z) => z === last && open.has(z)) || ZONES.find((z) => open.has(z));
+    const fmt = (n) => n.toLocaleString('en-US');
+    const best = scavengeRecords.list();
+    return el('div', { class: 'panel wide' },
+      el('h2', {}, 'Scavenge'),
+      el('p', { class: 'hint' }, 'Generated floors in a zone you have reached in the campaign. At each floor\'s exit, extract to bank your score, or go deeper with your gear for more points and worse odds. Die, and the run\'s score is lost.'),
+      el('div', { class: 'seed' }, el('span', { class: 'label' }, 'Seed'), seedInput,
+        this.button('New seed', () => { this.seed = newSeed(); this.render(); })),
+      el('p', { class: 'hint' }, 'The same seed and zone always give the same floors: share one to race a friend.'),
+      el('h3', {}, 'Zones'),
+      el('ul', { class: 'levels' }, ZONES.map((z) => {
+        const level = unlocks.levelFor(z, g.levels);
+        const ok = open.has(z);
+        return el('li', {}, el('span', { class: 'name' }, KITS[z].name, el('small', {}, ok ? z : `Reach ${level?.name || z} in the campaign`)),
+          el('span', { class: 'actions' }, this.button(ok ? 'Start run' : 'Locked', () => g.startScavenge(z, this.seed || newSeed()),
+            { quiet: true, disabled: ok ? null : '', autofocus: z === firstOpen ? '' : null })));
+      })),
+      el('h3', {}, 'Best runs'),
+      best.length
+        ? el('table', {}, el('tbody', {}, best.map((r, i) => el('tr', {},
+          el('th', {}, `${i + 1}. ${fmt(r.score)}`),
+          el('td', {}, `${KITS[r.zone]?.name || r.zone} · ${r.floors} floor${r.floors === 1 ? '' : 's'} · seed ${r.seed} · ${new Date(r.at).toLocaleDateString()}`)))))
+        : el('p', { class: 'empty' }, 'No extracted runs yet.'),
+      el('nav', { class: 'row' }, this.button('Back', () => this.back(), { quiet: true })));
+  }
+
+  floorScreen() {
+    const g = this.game, run = g.run, s = g.floorResult;
+    const fmt = (n) => n.toLocaleString('en-US');
+    const cleared = run.depth - 1;
+    const line = (k, v) => el('tr', {}, el('th', {}, k), el('td', {}, v));
+    return el('div', { class: 'panel' },
+      el('h2', {}, `Floor ${cleared} cleared`),
+      el('p', { class: 'tag' }, `${run.zoneName} · seed ${run.seed}`),
+      el('table', {}, el('tbody', {},
+        line(`Floor ×${cleared}`, `+${fmt(s.clear)}`),
+        line('Kills', `+${fmt(s.kills)}`),
+        s.secrets ? line('Secrets', `+${fmt(s.secrets)}`) : null,
+        line('Run total', fmt(run.score)))),
+      el('p', { class: 'hint' }, `Extract now to bank ${fmt(run.score)} points. Floor ${run.depth} is bigger and meaner, and dying there loses everything.`),
+      el('nav', {},
+        this.button(`Go deeper: floor ${run.depth}`, () => g.goDeeper(), { autofocus: true, quiet: true }),
+        this.button(`Extract with ${fmt(run.score)}`, () => g.extract())));
+  }
+
+  runEndScreen() {
+    const g = this.game, r = g.runResult;
+    const fmt = (n) => n.toLocaleString('en-US');
+    const run = r.run;
+    const again = () => { g.quitToTitle(); g.startScavenge(run.zone, run.seed); };
+    return el('div', { class: 'panel' },
+      el('h2', {}, r.extracted ? 'Extracted' : 'Run lost'),
+      el('p', { class: 'tag' }, `${run.zoneName} · seed ${run.seed}`),
+      r.extracted
+        ? el('p', { class: 'story' }, `You got out with ${fmt(run.score)} points after ${run.depth - 1} floor${run.depth === 2 ? '' : 's'} and ${run.kills} kills.`)
+        : el('p', { class: 'story' }, `You died on floor ${run.depth}.${r.lost ? ` ${fmt(r.lost)} points lost.` : ''}`),
+      r.extracted ? el('p', { class: 'hint' }, r.place ? `Number ${r.place} of your best runs.` : 'Not in your ten best runs.') : null,
+      el('nav', {},
+        this.button('New run', () => { g.quitToTitle(); this.push('scavenge'); }, { autofocus: true, quiet: true }),
+        this.button('Same seed again', () => again(), { quiet: true }),
+        this.button('Title', () => g.quitToTitle(), { quiet: true })));
   }
 
   // ---------------------------------------------------------------- import and export

@@ -187,6 +187,7 @@ For testing. Everything a player needs is in the menus.
 | `?video=arcade` | Video preset for this visit: `arcade`, `clean` or `off` |
 | `?scale=3` | Render resolution for this visit: `1` to `4`, or `auto` |
 | `?art=high` | Art detail for this visit: `auto`, `classic` or `high` |
+| `?unlock=all` | Open every zone in Scavenge, whatever the campaign has reached |
 
 The editor page takes `?level=<id>` to open a campaign level and `?custom=<id>` to open one of your levels.
 

@@ -51,6 +51,8 @@ The game itself is vanilla ES modules with no build step ([docs/ENGINE.md](docs/
 
 ## Levels
 
+Scavenge floors are generated from the zone kits in `src/procgen/kits.js` ([LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md#the-procedural-generator)). When a zone gets new walls, floors or props worth seeing in Scavenge, add them to its kit; `npm test` checks the IDs.
+
 Levels are JSON in `levels/`, listed in `levels/index.json`. The format is in [docs/LEVEL_SYSTEMS.md](docs/LEVEL_SYSTEMS.md). People build them in the editor; an agent can edit the JSON directly. Either way:
 
 - Keep the legend-and-rows layout and the existing legend characters, so diffs stay readable.

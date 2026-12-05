@@ -80,14 +80,14 @@ export class Hud {
 
     // Centre prints
     if (world.state !== 'playing') r.tint({ r: 0, g: 0, b: 0, a: 0.5 });
-    if (world.state === 'dead') {
+    if (world.state === 'dead' && !world.tallied) {
       this.center(buf, 'YOU DIED', 70, P('b3'), 3);
-      this.center(buf, 'PRESS ENTER TO TRY AGAIN', 96, P('n7'));
+      this.center(buf, world.runMode ? 'PRESS ENTER' : 'PRESS ENTER TO TRY AGAIN', 96, P('n7'));
     }
-    if (world.state === 'complete') {
+    if (world.state === 'complete' && !world.tallied) {
       const s = world.stats();
       const t = Math.floor(s.time);
-      this.center(buf, 'LEVEL COMPLETE', 52, P('g3'), 3);
+      this.center(buf, world.runMode ? 'FLOOR CLEARED' : 'LEVEL COMPLETE', 52, P('g3'), 3);
       this.center(buf, `KILLS  ${s.kills} / ${s.enemies}`, 82, P('n7'));
       this.center(buf, `SECRETS  ${s.secrets} / ${s.totalSecrets}`, 92, P('n7'));
       this.center(buf, `TIME  ${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`, 102, P('n7'));

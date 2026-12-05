@@ -137,22 +137,27 @@ In the game, **Levels** shows the campaign and your levels. **Export** downloads
 
 ## The procedural generator
 
-*Planned (roadmap phase 6); not built yet.* A seeded generator in `src/procgen/`. The same seed always gives the same level. Any failed check throws the level away and tries the next seed.
+The Scavenge generator is in `src/procgen/`: `generate.js` builds a floor, `kits.js` holds the zone kits, `rng.js` the seeded randomness. `generateFloor({ seed, zone, depth })` returns an ordinary level file, and the same arguments always return the same floor ([ADR 0019](adr/0019-scavenge-runs.md)). Any failed check throws the attempt away and tries the next one with the same seed.
 
 ```mermaid
 flowchart TD
-    A[Seed + zone] --> B[Split grid into rooms<br/>and corridors with BSP]
-    B --> C[Give each room a type<br/>that fits the zone]
-    C --> D[Paint walls, floors, ceilings<br/>from the zone kit by tag and weight]
-    D --> E[Dress rooms with props<br/>tagged for that room type]
-    E --> F[Spend difficulty budget on enemies<br/>and item budget on pickups]
-    F --> G[Place keys before<br/>their locked doors]
-    G --> H{Exit and every key<br/>reachable from start?}
-    H -- no --> A2[Next seed] --> A
-    H -- yes --> I[Level file]
+    A[Seed + zone + depth] --> B[Split the map with BSP:<br/>a room per leaf, corridors<br/>along the tree, a few loops]
+    B --> C[Start room; the exit room<br/>far from it becomes a<br/>keycard wing]
+    C --> D[Room types from the zone kit:<br/>walls, floor, ceiling or sky, light]
+    D --> E[Vault and secret room<br/>in dead ends; doors]
+    E --> F[Keys before their doors,<br/>props along walls,<br/>enemy and item budgets]
+    F --> G{Exit, keys and items<br/>reachable? Level checks<br/>pass?}
+    G -- no --> A2[Next attempt] --> A
+    G -- yes --> H[Level file]
 ```
 
-Room types per zone (first pass):
+- **Size and difficulty grow with depth:** from about 34 × 26 cells and 14 enemies on floor 1 to about 50 × 38 and 30 enemies on floor 5. Each zone's enemy mix brings stronger enemies in at set depths, and the weapon found on a floor gets better.
+- **The exit wing:** the room farthest from the start whose every doorway can take a door. All its doorways become one keycard colour, and the key goes in a far room you can reach first. The exit is an `int_door_exit` switch on its wall.
+- **Vault** (from floor 2, about half the time): a dead-end room behind a second keycard, with rare items (rucksack, adrenaline, Rage serum…) and extra health, armour and ammo. **Secret** (about a third of floors): a dead-end room behind an `int_secret_crack` that looks like the wall beside it. **Ambush** (from floor 2, half the time): walking into a room spawns a few enemies from its corner.
+- **Props** go along walls (and a couple in the middle of outdoor rooms), never in front of a doorway. Blocking props count as walls in the reachability check.
+- **The check** walks the floor like a player who never finds secrets, picking up keys as it goes: the exit and every key must be reached, then everything placed once secrets are open too. Then `validateLevel` must find nothing. About 7% of floors need a second attempt.
+
+**Zone kits** (`src/procgen/kits.js`) are written from each zone's art and campaign level. Room types per zone:
 
 | Zone | Room types |
 | --- | --- |
@@ -160,9 +165,13 @@ Room types per zone (first pass):
 | Z2 The Overpass | roadway, wreck field, maintenance tunnel, toll booth |
 | Z3 St. Agnes Hospital | ward, corridor, office, surgery, quarantine tent |
 | Z4 The Underline | platform, tunnel, sewer, maintenance room |
-| Z5 The Foundry | machine room, catwalk, storage, furnace hall |
+| Z5 The Foundry | machine room, catwalk, storage, furnace hall, yard |
 | Z6 The Rotline | checkpoint, barracks, command centre, container yard |
 | Z7 The Bloom | hive chamber, overgrown street, nest |
+
+A room type has `walls` (one per room) and `accent` walls (about 1 in 6 wall cells), `floor`, `ceiling` (`null` for open sky), `light` as a range, `props`, and optionally `outdoor` (prefers big rooms), `hazard` (a patch of water or acid) and `minArea` / `maxArea`. Each kit also has a corridor look, door types and an enemy mix (`weight`, `minDepth`; costs against the budget are in `ENEMY_COST`). `tests/procgen.test.mjs` checks every ID exists with the right role, and generates hundreds of floors across every zone and depth to check they pass.
+
+**Trying it:** `npm run procgen -- --zone Z3 --seed K7Q2M9 --depth 2` prints a floor as a map; add `--out floor.json` to save it and open it in the editor. `npm run procgen -- --sweep 100` generates that many seeds for every zone and depth and reports failures and timings (1–2 ms a floor).
 
 ## What the systems need from the art
 

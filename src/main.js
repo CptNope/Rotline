@@ -21,6 +21,8 @@ import { PRESETS, Presenter } from './engine/present.js';
 import { Renderer } from './engine/renderer.js';
 import { customLevels, loadSettings, progress, saveSettings, store } from './engine/storage.js';
 import { Enemy } from './game/entities.js';
+import { ScavengeRun, scavengeRecords, unlocks } from './game/scavenge.js';
+import { generatorContext } from './procgen/generate.js';
 import { Hud } from './game/hud.js';
 import { World } from './game/world.js';
 import { Menu } from './ui/menu.js';
@@ -45,6 +47,10 @@ class Game {
     this.levels = levels;
     this.hd = hd; // the high-res art set (assets-hd/), or null if this copy has none
     this.artDetail = 'classic'; // what's in use: 'classic' or 'high'
+    this.run = null; // the Scavenge run in progress (src/game/scavenge.js)
+    this.runResult = null; // how the last run ended, for the menu
+    this.floorResult = null; // the last cleared floor's score, for the menu
+    this.unlockAll = params.get('unlock') === 'all';
     this.artLoading = null;
     this.assetIds = new Set(assets.manifest.assets.map((a) => a.id));
     this.settings = loadSettings();
@@ -147,6 +153,10 @@ class Game {
       json = store.json('rotline.editor.playtest');
       if (!json) throw new Error('No playtest level from the editor');
       entry = { id, name: `Playtest: ${json.name || json.id}` };
+    } else if (id === '@scavenge') {
+      this.genContext ||= generatorContext(this.assets.manifest);
+      json = this.run.floor(this.genContext);
+      entry = { id, name: json.name };
     } else if (id.startsWith('@custom:')) {
       json = customLevels.get(id.slice(8));
       if (!json) throw new Error(`No level "${id.slice(8)}" in this browser`);
@@ -154,12 +164,15 @@ class Game {
     } else {
       entry = this.levels.find((l) => l.id === id) || this.levels[0];
       json = await fetchJson(entry.file);
+      unlocks.reach(this.levels.indexOf(entry));
     }
     await this.assets.load(World.assetIds(json));
+    if (id !== '@scavenge') this.run = null; // playing anything else gives up a Scavenge run
     this.levelId = entry.id;
     this.levelName = entry.name || json.name;
     this.levelKit = kit; // dying restarts the level with the gear you entered it with
     this.world = new World(this.assets, json, { kit });
+    this.world.runMode = id === '@scavenge'; // dying ends the run instead of restarting the level
     this.applyToWorld();
     this.world.message(this.levelName, 3);
     if (!entry.id.startsWith('@')) progress.set(entry.id, kit);
@@ -198,6 +211,58 @@ class Game {
     this.startLevel(this.levelId, this.levelKit);
   }
 
+  // ---------------------------------------------------------------- scavenge
+  /** Zones open to Scavenge in this browser. */
+  scavengeZones() {
+    return unlocks.zones(this.levels, this.unlockAll);
+  }
+
+  startScavenge(zone, seed) {
+    this.run = new ScavengeRun({ zone, seed });
+    this.runResult = this.floorResult = null;
+    store.set('rotline.scavenge.last', zone);
+    this.startLevel('@scavenge', null);
+  }
+
+  /** Leave play for a menu screen over the frozen floor (mode first, so releasing the mouse doesn't open the pause menu). */
+  showScreen(screen) {
+    this.mode = 'paused';
+    if (this.world) this.world.tallied = true; // the menu shows the result now, not the HUD
+    if (this.input.locked) document.exitPointerLock?.();
+    this.audio.duck(true);
+    this.menu.open(screen);
+  }
+
+  /** The floor's exit was used, or the player died: Enter was pressed on the tally. */
+  endFloor() {
+    const w = this.world;
+    if (w.state === 'dead') return this.loseRun();
+    this.floorResult = this.run.clearFloor(w.stats(), w.player.snapshot());
+    this.showScreen('floor');
+    return null;
+  }
+
+  goDeeper() {
+    this.startLevel('@scavenge', this.run.kit);
+  }
+
+  extract() {
+    const run = this.run;
+    this.run = null;
+    this.runResult = { extracted: true, run, place: scavengeRecords.add(run.record()) };
+    this.showScreen('runEnd');
+  }
+
+  /** Died, or gave up: the run's score is lost. */
+  loseRun() {
+    const run = this.run;
+    if (!run) return;
+    const lost = this.world && this.levelId === '@scavenge' ? run.liveScore(this.world.stats()) : run.score;
+    this.run = null;
+    this.runResult = { extracted: false, run, lost };
+    this.showScreen('runEnd');
+  }
+
   play() {
     this.menu.close();
     this.mode = 'playing';
@@ -220,6 +285,7 @@ class Game {
   }
 
   quitToTitle() {
+    this.run = null; // leaving a run gives it up
     document.exitPointerLock?.();
     this.world = null;
     this.mode = 'title';
@@ -235,6 +301,7 @@ class Game {
 
   async advance() {
     const w = this.world;
+    if (this.levelId === '@scavenge') return this.endFloor();
     if (w.state === 'dead' || this.levelId === '@editor') return this.loadLevel(this.levelId, this.levelKit);
     if (this.levelId.startsWith('@custom:')) {
       const next = w.next && (this.levels.find((l) => l.id === w.next) ? w.next : customLevels.get(w.next) ? `@custom:${w.next}` : null);
@@ -245,7 +312,7 @@ class Game {
     }
     const i = this.levels.findIndex((l) => l.id === this.levelId);
     const next = w.next || this.levels[i + 1]?.id;
-    if (!next) { progress.clear(); this.quitToTitle(); this.menu.open('ending'); return null; } // finished the campaign
+    if (!next) { unlocks.reach(this.levels.length - 1); progress.clear(); this.quitToTitle(); this.menu.open('ending'); return null; } // finished the campaign
     return this.loadLevel(next, w.player.snapshot());
   }
 
@@ -337,6 +404,10 @@ class Game {
     const t0 = performance.now();
     this.renderer.render(this.world);
     this.hud.draw(this.renderer, this.world, dt);
+    if (this.run && this.levelId === '@scavenge' && this.world.state === 'playing') {
+      const s = `FLOOR ${this.run.depth}   ${this.run.liveScore(this.world.stats()).toLocaleString('en-US')}`;
+      this.hud.text(this.renderer.buf, s, 384 - textWidth(s) - 4, 4, P('x1')); // top right of the view
+    }
     if (this.mode === 'playing') this.autoScale(performance.now() - t0, dt);
   }
 
@@ -389,6 +460,9 @@ async function boot() {
   const hdIndex = params.has('placeholders') ? null : await fetchJson('assets-hd/index.json').catch(() => null);
   const hd = hdIndex && detailSource(ASSET_ROOT, hdIndex, load);
   const game = new Game(assets, levels, hd);
+  // Campaign progress from before Scavenge existed still opens zones.
+  const saved = progress.get();
+  if (saved) unlocks.reach(levels.findIndex((l) => l.id === saved.levelId));
   const files = manifest.assets.flatMap((a) => (a.jobs || []).flatMap((j) => j.files || []));
   game.artCount = { done: present ? files.filter((f) => present.has(f)).length : 0, total: files.length };
   document.getElementById('loading')?.remove();
