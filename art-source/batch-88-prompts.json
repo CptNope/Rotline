@@ -1,0 +1,30 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "pkp_tape",
+      "prompt": "Use case: stylized-concept.\nPrimary request: cassette tape with a hand-written blank label, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup coarse pixels/lighting/material contrast, not its box/cross. Image2 palette.\nONE worn compact audio cassette, charcoal/grey plastic rectangular shell, two clearly visible round reel hubs and a small central tape window, dirty cream paper label entirely BLANK. No writing despite the handwritten-label brief: the label is reserved for later lettering. Slight three-quarter thickness, large simple clusters readable at32x32, a few chipped rust/dirt scuffs, one tiny bright upper-left screw/rim glint. All other surfaces muted/non-emissive. Complete cassette edges inside image with generous magenta margins, bottom edge touches baseline. No cassette player, hands, loose tape, labels with glyphs, letters, digits, logos, play arrows, symbols, extra objects, floor plane, scenery, cast shadow or spotlight. Original1990s pixel-art collectible.\nAvoid: blurry, gradients, anti-aliasing, smooth edges,3D render, photorealism, painterly detail, text, watermark, borders, crop, duplicate objects.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "wpk_dbl",
+      "prompt": "Use case: stylized-concept.\nPrimary request: taped sawn-off double-barrel shotgun, single weapon pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, side view, lying flat on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE reference is an existing side-view floor pickup; match its coarse pixels, lighting and orientation, but create the requested short DOUBLE-BARREL item instead of its long pump-action shape. Image2 palette.\nONE original fictional short double-barrel game weapon pickup, full side silhouette with dark worn steel paired barrels pointing viewer-right, short brown grip/stock toward viewer-left and a broad dull tape wrap. No hands, person, aiming view, firing effects or ammunition. Visual game asset only, no technical cutaway, dimensions or explanatory details. Keep broad simple clusters readable at64x32, complete muzzle and stock inside image with generous margins, bottom of silhouette at baseline. Exactly one small bright upper-left metal glint, all other material muted/non-emissive. No letters, labels, logos, symbols, insignia or numbers. No floor line, shadows, scene or extra objects.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D, photorealism, painterly detail, watermark, borders, cropped ends, duplicate objects.",
+      "reference_images": [
+        "art-source/wpk_shotgun/raw.png (side-view style)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "wpk_rifle",
+      "prompt": "Use case: stylized-concept.\nPrimary request: battered assault rifle, single weapon pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, side view, lying flat on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE reference is an existing side-view weapon floor pickup; match its coarse pixels, orientation and lighting, not its shotgun shape. Image2 palette.\nONE original fictional worn charcoal/olive game rifle, full SIDE silhouette with stock toward viewer-left, barrel toward viewer-right, recognisable curved magazine below the body and plain fore-end. No hands, person, first-person aiming view, firing effects, ammunition or additional objects. Visual inventory sprite only, no technical cutaway, dimensions or explanatory diagram. Large simple clusters readable at64x32, complete stock, muzzle and magazine inside image with generous margins; lowest magazine/grip edge touches bottom baseline. Exactly one tiny bright upper-left metal glint; all other material muted/non-emissive. Restrained grey scuffs, rust and dull tape accent, no real brand or copied game design. Entire weapon UNMARKED: no lettering, symbols, logos, serial numbers, insignia or labels. No floor line, shadows, scenery or spotlight.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D, photorealism, painterly detail, watermark, borders, cropped ends, duplicate objects.",
+      "reference_images": [
+        "art-source/wpk_shotgun/raw.png (side-view style)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
+

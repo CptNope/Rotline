@@ -1,0 +1,161 @@
+[
+  {
+    "file": "assets/sprites/pickups/pkp_tape.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "sourceBox": {
+      "x0": 134,
+      "x1": 1123,
+      "y0": 582,
+      "y1": 1253
+    },
+    "scale": 0.028282828282828285,
+    "placedSize": [
+      28,
+      19
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      173,
+      656
+    ],
+    "glintPixel": [
+      3,
+      15
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 26,
+    "hd": {
+      "file": "assets-hd/sprites/pickups/pkp_tape.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "match": {
+        "raw": "art-source/pkp_tape/raw.png",
+        "box": [
+          134,
+          590.8,
+          1124,
+          1245.2
+        ],
+        "at": [
+          2,
+          13,
+          28,
+          19
+        ],
+        "score": 0.187,
+        "status": "ok"
+      }
+    }
+  },
+  {
+    "file": "assets/sprites/pickups/wpk_dbl.png",
+    "canvas": [
+      64,
+      32
+    ],
+    "sourceBox": {
+      "x0": 294,
+      "x1": 1479,
+      "y0": 557,
+      "y1": 886
+    },
+    "scale": 0.050590219224283306,
+    "placedSize": [
+      60,
+      17
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      710,
+      589
+    ],
+    "glintPixel": [
+      23,
+      16
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 5,
+    "hd": {
+      "file": "assets-hd/sprites/pickups/wpk_dbl.png",
+      "canvas": [
+        256,
+        128
+      ],
+      "match": {
+        "raw": "art-source/wpk_dbl/raw.png",
+        "box": [
+          294,
+          555.5,
+          1480,
+          887
+        ],
+        "at": [
+          2,
+          15,
+          60,
+          17
+        ],
+        "score": 0.126,
+        "status": "ok"
+      }
+    }
+  },
+  {
+    "file": "assets/sprites/pickups/wpk_rifle.png",
+    "canvas": [
+      64,
+      32
+    ],
+    "sourceBox": {
+      "x0": 18,
+      "x1": 1756,
+      "y0": 430,
+      "y1": 886
+    },
+    "scale": 0.034502587694077054,
+    "placedSize": [
+      60,
+      16
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      550,
+      477
+    ],
+    "glintPixel": [
+      20,
+      17
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 12,
+    "hd": {
+      "file": "assets-hd/sprites/pickups/wpk_rifle.png",
+      "canvas": [
+        256,
+        128
+      ],
+      "match": {
+        "raw": "art-source/wpk_rifle/raw.png",
+        "box": [
+          21,
+          434.6,
+          1753,
+          887
+        ],
+        "at": [
+          2,
+          16,
+          60,
+          16
+        ],
+        "score": 0.159,
+        "status": "ok"
+      }
+    }
+  }
+]
