@@ -1,0 +1,702 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_die_a1_f1.png",
+    "sourceFile": "die-frames1-4-raw.png",
+    "sourceCell": 0,
+    "sourceBox": {
+      "x0": 10,
+      "x1": 534,
+      "y0": 26,
+      "y1": 704
+    },
+    "scale": 0.2709867452135493,
+    "placedSize": [
+      142,
+      184
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      15,
+      11
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 254,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          56
+        ],
+        "sourcePixels": 522
+      },
+      {
+        "at": [
+          110,
+          56
+        ],
+        "sourcePixels": 66
+      },
+      {
+        "at": [
+          87,
+          58
+        ],
+        "sourcePixels": 153
+      },
+      {
+        "at": [
+          105,
+          61
+        ],
+        "sourcePixels": 346
+      },
+      {
+        "at": [
+          80,
+          61
+        ],
+        "sourcePixels": 90
+      },
+      {
+        "at": [
+          91,
+          61
+        ],
+        "sourcePixels": 38
+      },
+      {
+        "at": [
+          113,
+          63
+        ],
+        "sourcePixels": 311
+      },
+      {
+        "at": [
+          85,
+          65
+        ],
+        "sourcePixels": 364
+      },
+      {
+        "at": [
+          98,
+          68
+        ],
+        "sourcePixels": 734
+      },
+      {
+        "at": [
+          108,
+          67
+        ],
+        "sourcePixels": 34
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_die_a1_f2.png",
+    "sourceFile": "die-frames1-4-raw.png",
+    "sourceCell": 1,
+    "sourceBox": {
+      "x0": 8,
+      "x1": 533,
+      "y0": 56,
+      "y1": 703
+    },
+    "scale": 0.2709867452135493,
+    "placedSize": [
+      143,
+      176
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      17,
+      12
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 334,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          69
+        ],
+        "sourcePixels": 537
+      },
+      {
+        "at": [
+          111,
+          70
+        ],
+        "sourcePixels": 66
+      },
+      {
+        "at": [
+          87,
+          72
+        ],
+        "sourcePixels": 159
+      },
+      {
+        "at": [
+          105,
+          75
+        ],
+        "sourcePixels": 407
+      },
+      {
+        "at": [
+          79,
+          75
+        ],
+        "sourcePixels": 104
+      },
+      {
+        "at": [
+          91,
+          76
+        ],
+        "sourcePixels": 65
+      },
+      {
+        "at": [
+          114,
+          77
+        ],
+        "sourcePixels": 344
+      },
+      {
+        "at": [
+          85,
+          79
+        ],
+        "sourcePixels": 400
+      },
+      {
+        "at": [
+          98,
+          83
+        ],
+        "sourcePixels": 757
+      },
+      {
+        "at": [
+          109,
+          82
+        ],
+        "sourcePixels": 39
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_die_a1_f3.png",
+    "sourceFile": "die-frames1-4-raw.png",
+    "sourceCell": 2,
+    "sourceBox": {
+      "x0": 8,
+      "x1": 531,
+      "y0": 87,
+      "y1": 704
+    },
+    "scale": 0.2709867452135493,
+    "placedSize": [
+      142,
+      167
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      16,
+      11
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 318,
+    "eyeFixes": [
+      {
+        "at": [
+          95,
+          86
+        ],
+        "sourcePixels": 538
+      },
+      {
+        "at": [
+          109,
+          87
+        ],
+        "sourcePixels": 92
+      },
+      {
+        "at": [
+          86,
+          88
+        ],
+        "sourcePixels": 148
+      },
+      {
+        "at": [
+          104,
+          91
+        ],
+        "sourcePixels": 397
+      },
+      {
+        "at": [
+          78,
+          91
+        ],
+        "sourcePixels": 102
+      },
+      {
+        "at": [
+          90,
+          92
+        ],
+        "sourcePixels": 58
+      },
+      {
+        "at": [
+          112,
+          94
+        ],
+        "sourcePixels": 370
+      },
+      {
+        "at": [
+          84,
+          96
+        ],
+        "sourcePixels": 379
+      },
+      {
+        "at": [
+          96,
+          99
+        ],
+        "sourcePixels": 722
+      },
+      {
+        "at": [
+          107,
+          98
+        ],
+        "sourcePixels": 28
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_die_a1_f4.png",
+    "sourceFile": "die-frames1-4-raw.png",
+    "sourceCell": 3,
+    "sourceBox": {
+      "x0": 6,
+      "x1": 529,
+      "y0": 170,
+      "y1": 704
+    },
+    "scale": 0.2709867452135493,
+    "placedSize": [
+      142,
+      145
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      15,
+      11
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 285,
+    "eyeFixes": [
+      {
+        "at": [
+          93,
+          106
+        ],
+        "sourcePixels": 540
+      },
+      {
+        "at": [
+          106,
+          107
+        ],
+        "sourcePixels": 87
+      },
+      {
+        "at": [
+          83,
+          108
+        ],
+        "sourcePixels": 148
+      },
+      {
+        "at": [
+          76,
+          110
+        ],
+        "sourcePixels": 99
+      },
+      {
+        "at": [
+          101,
+          111
+        ],
+        "sourcePixels": 360
+      },
+      {
+        "at": [
+          87,
+          111
+        ],
+        "sourcePixels": 51
+      },
+      {
+        "at": [
+          110,
+          113
+        ],
+        "sourcePixels": 314
+      },
+      {
+        "at": [
+          81,
+          114
+        ],
+        "sourcePixels": 313
+      },
+      {
+        "at": [
+          93,
+          118
+        ],
+        "sourcePixels": 663
+      },
+      {
+        "at": [
+          104,
+          117
+        ],
+        "sourcePixels": 40
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_die_a1_f5.png",
+    "sourceFile": "die-frames5-8-raw.png",
+    "sourceCell": 0,
+    "sourceBox": {
+      "x0": 16,
+      "x1": 532,
+      "y0": 266,
+      "y1": 702
+    },
+    "scale": 0.2709867452135493,
+    "placedSize": [
+      140,
+      118
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      19,
+      12
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 135,
+    "eyeFixes": [
+      {
+        "at": [
+          100,
+          122
+        ],
+        "sourcePixels": 385
+      },
+      {
+        "at": [
+          111,
+          122
+        ],
+        "sourcePixels": 36
+      },
+      {
+        "at": [
+          91,
+          124
+        ],
+        "sourcePixels": 104
+      },
+      {
+        "at": [
+          108,
+          126
+        ],
+        "sourcePixels": 281
+      },
+      {
+        "at": [
+          85,
+          126
+        ],
+        "sourcePixels": 82
+      },
+      {
+        "at": [
+          114,
+          127
+        ],
+        "sourcePixels": 128
+      },
+      {
+        "at": [
+          95,
+          127
+        ],
+        "sourcePixels": 51
+      },
+      {
+        "at": [
+          91,
+          129
+        ],
+        "sourcePixels": 62
+      },
+      {
+        "at": [
+          102,
+          131
+        ],
+        "sourcePixels": 319
+      },
+      {
+        "at": [
+          109,
+          131
+        ],
+        "sourcePixels": 8
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_die_a1_f6.png",
+    "sourceFile": "die-frames5-8-raw.png",
+    "sourceCell": 1,
+    "sourceBox": {
+      "x0": 16,
+      "x1": 532,
+      "y0": 399,
+      "y1": 702
+    },
+    "scale": 0.2709867452135493,
+    "placedSize": [
+      140,
+      82
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      20,
+      12
+    ],
+    "eyeGroups": 8,
+    "glowingPixels": 85,
+    "eyeFixes": [
+      {
+        "at": [
+          94,
+          140
+        ],
+        "sourcePixels": 399
+      },
+      {
+        "at": [
+          85,
+          142
+        ],
+        "sourcePixels": 114
+      },
+      {
+        "at": [
+          104,
+          143
+        ],
+        "sourcePixels": 250
+      },
+      {
+        "at": [
+          79,
+          143
+        ],
+        "sourcePixels": 52
+      },
+      {
+        "at": [
+          89,
+          143
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          111,
+          145
+        ],
+        "sourcePixels": 30
+      },
+      {
+        "at": [
+          98,
+          146
+        ],
+        "sourcePixels": 127
+      },
+      {
+        "at": [
+          100,
+          152
+        ],
+        "sourcePixels": 120
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_die_a1_f7.png",
+    "sourceFile": "die-frames5-8-raw.png",
+    "sourceCell": 2,
+    "sourceBox": {
+      "x0": 16,
+      "x1": 531,
+      "y0": 494,
+      "y1": 702
+    },
+    "scale": 0.2709867452135493,
+    "placedSize": [
+      140,
+      57
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      18,
+      12
+    ],
+    "eyeGroups": 6,
+    "glowingPixels": 30,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          154
+        ],
+        "sourcePixels": 99
+      },
+      {
+        "at": [
+          88,
+          156
+        ],
+        "sourcePixels": 38
+      },
+      {
+        "at": [
+          102,
+          156
+        ],
+        "sourcePixels": 61
+      },
+      {
+        "at": [
+          92,
+          156
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          98,
+          157
+        ],
+        "sourcePixels": 27
+      },
+      {
+        "at": [
+          99,
+          161
+        ],
+        "sourcePixels": 165
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_die_a1_f8.png",
+    "sourceFile": "die-frames5-8-raw.png",
+    "sourceCell": 3,
+    "sourceBox": {
+      "x0": 9,
+      "x1": 530,
+      "y0": 535,
+      "y1": 702
+    },
+    "scale": 0.2709867452135493,
+    "placedSize": [
+      141,
+      46
+    ],
+    "rootBaselineExtensions": [
+      1,
+      0
+    ],
+    "bottomSupportPixels": [
+      19,
+      12
+    ],
+    "eyeGroups": 4,
+    "glowingPixels": 22,
+    "eyeFixes": [
+      {
+        "at": [
+          92,
+          162
+        ],
+        "sourcePixels": 76
+      },
+      {
+        "at": [
+          86,
+          163
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          98,
+          163
+        ],
+        "sourcePixels": 19
+      },
+      {
+        "at": [
+          96,
+          167
+        ],
+        "sourcePixels": 121
+      }
+    ]
+  }
+]
