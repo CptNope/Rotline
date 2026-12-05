@@ -1,0 +1,30 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "pkp_ammo_rifle_mag",
+      "prompt": "Use case: stylized-concept.\nPrimary request: curved rifle magazine, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup for coarse pixels, material contrast and lighting, not its box/cross/markings. Image2 palette reference.\nONE standalone curved dark steel rifle magazine with a broad recognisable arc, simple stamped ribs, dull grey worn edges and restrained rust. No rifle, hands, loose cartridges or other objects. Slight three-quarter thickness, complete top and bottom plate inside image with generous side margins; bottom plate touches baseline. Designed for32x32, large simple pixel clusters and selective1px dark outline. Majority charcoal/gunmetal, one small bright upper-left metal glint, remaining surfaces muted/non-emissive. Blank surface, no labels, writing, numbers, insignia, logos, symbols or cross. Flat upper-left light, no floor plane, scenery, shadows or spotlight.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D render, photorealism, painterly detail, text, watermark, borders, crop, duplicate objects.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "pkp_ammo_rifle_box",
+      "prompt": "Use case: stylized-concept.\nPrimary request: olive metal ammunition can, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved coarse pickup pixels/materials/lighting; do not copy its medical cross or markings. Image2 palette.\nONE squat rectangular olive steel ammo tin with closed hinged lid, small fold-flat top carry handle and a simple front latch, worn grey/rust edges. Distinct hard metal box silhouette readable at32x32, large simple panels, slight three-quarter side depth. Full handle/lid/latch/corners inside image with generous magenta margins; bottom edge touches baseline. One small bright upper-left latch/rim glint; other material muted/non-emissive. Entire box UNMARKED, no crosses, symbols, writing, stencils, labels, numbers, logos, insignia or barcodes. No loose contents, cartridges, weapons, hands, extra boxes, floor plane, scenery, cast shadows or spotlight. Original1990s pixel-art pickup.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D render, photorealism, painterly detail, text, watermark, borders, crop, duplicate objects.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "pkp_ammo_nails",
+      "prompt": "Use case: stylized-concept.\nPrimary request: battered yellow box of industrial nails, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup pixel clusters/lighting, not its medical box/cross/markings. Image2 palette.\nONE battered squat YELLOW-OCHRE cardboard industrial nail carton, slightly crushed corners and a small partly opened top flap revealing just a few dull grey nail heads. Clearly a worn cardboard supply box, no metal carry handle or lock, no extra loose objects. Majority muted warm ochre/gold cardboard using #C4853F/#E0B46A family, dark brown worn creases, not olive or grey body. Large simple pixels and broad shape readable at32x32, modest three-quarter side depth. All flaps/corners/nail heads inside image with generous margins; bottom box edge touches bottom baseline. Exactly one small bright upper-left metallic nail-head glint, all cardboard and other nails NON-EMISSIVE; no bright glowing yellow box. Entire carton blank, no lettering, labels, barcode, logo, symbols, crosses or numbers. No hands, spilled nails, weapons, scenery, floor plane, cast shadow or spotlight. Original1990s pixel-art pickup.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D, photorealism, painterly detail, watermark, borders, crop, duplicate objects, complicated tiny detail.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
+

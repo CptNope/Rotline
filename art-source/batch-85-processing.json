@@ -1,0 +1,80 @@
+[
+  {
+    "file": "assets/sprites/pickups/pkp_ammo_rifle_mag.png",
+    "sourceBox": {
+      "x0": 231,
+      "x1": 951,
+      "y0": 207,
+      "y1": 1253
+    },
+    "scale": 0.026743075453677174,
+    "placedSize": [
+      19,
+      28
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      554,
+      298
+    ],
+    "glintPixel": [
+      14,
+      6
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 14,
+    "removedStrayPixels": 0
+  },
+  {
+    "file": "assets/sprites/pickups/pkp_ammo_rifle_box.png",
+    "sourceBox": {
+      "x0": 134,
+      "x1": 1118,
+      "y0": 497,
+      "y1": 1253
+    },
+    "scale": 0.030456852791878174,
+    "placedSize": [
+      30,
+      23
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      458,
+      710
+    ],
+    "glintPixel": [
+      10,
+      15
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 27,
+    "removedStrayPixels": 0
+  },
+  {
+    "file": "assets/sprites/pickups/pkp_ammo_nails.png",
+    "sourceBox": {
+      "x0": 152,
+      "x1": 1098,
+      "y0": 419,
+      "y1": 1253
+    },
+    "scale": 0.03167898627243928,
+    "placedSize": [
+      30,
+      26
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      348,
+      642
+    ],
+    "glintPixel": [
+      7,
+      12
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 26,
+    "removedStrayPixels": 0
+  }
+]
