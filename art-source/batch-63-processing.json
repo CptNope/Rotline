@@ -1,0 +1,265 @@
+[
+  {
+    "file": "assets/sprites/enemies/enm_bloater_atk_a1_f1.png",
+    "sourceBox": {
+      "x0": 45,
+      "x1": 680,
+      "y0": 13,
+      "y1": 718
+    },
+    "scale": 0.12464589235127478,
+    "placedSize": [
+      79,
+      88
+    ],
+    "glowingPixels": 45,
+    "eyeFixes": [
+      [
+        44,
+        16
+      ],
+      [
+        50,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      11,
+      12
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_atk_a1_f2.png",
+    "sourceBox": {
+      "x0": 83,
+      "x1": 639,
+      "y0": 60,
+      "y1": 718
+    },
+    "scale": 0.12464589235127478,
+    "placedSize": [
+      69,
+      82
+    ],
+    "glowingPixels": 39,
+    "eyeFixes": [
+      [
+        44,
+        22
+      ],
+      [
+        50,
+        22
+      ]
+    ],
+    "bottomSupportPixels": [
+      11,
+      11
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_atk_a1_f3.png",
+    "sourceBox": {
+      "x0": 52,
+      "x1": 669,
+      "y0": 13,
+      "y1": 718
+    },
+    "scale": 0.12464589235127478,
+    "placedSize": [
+      77,
+      88
+    ],
+    "glowingPixels": 68,
+    "eyeFixes": [
+      [
+        44,
+        16
+      ],
+      [
+        50,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      11,
+      11
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_pain_a1_f1.png",
+    "sourceBox": {
+      "x0": 190,
+      "x1": 1152,
+      "y0": 15,
+      "y1": 1243
+    },
+    "scale": 0.07160292921074043,
+    "placedSize": [
+      69,
+      88
+    ],
+    "glowingPixels": 129,
+    "eyeFixes": [
+      [
+        38,
+        16
+      ],
+      [
+        45,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      10,
+      11
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_burst_a1_f1.png",
+    "sourceBox": {
+      "x0": 11,
+      "x1": 357,
+      "y0": 178,
+      "y1": 688
+    },
+    "scale": 0.17221135029354206,
+    "placedSize": [
+      60,
+      88
+    ],
+    "glowingPixels": 65,
+    "eyeFixes": [
+      [
+        46,
+        16
+      ],
+      [
+        52,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      11,
+      11
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_burst_a1_f2.png",
+    "sourceBox": {
+      "x0": 10,
+      "x1": 358,
+      "y0": 178,
+      "y1": 688
+    },
+    "scale": 0.17221135029354206,
+    "placedSize": [
+      60,
+      88
+    ],
+    "glowingPixels": 150,
+    "eyeFixes": [
+      [
+        45,
+        16
+      ],
+      [
+        52,
+        16
+      ]
+    ],
+    "bottomSupportPixels": [
+      11,
+      11
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_burst_a1_f3.png",
+    "sourceBox": {
+      "x0": 4,
+      "x1": 361,
+      "y0": 228,
+      "y1": 688
+    },
+    "scale": 0.17221135029354206,
+    "placedSize": [
+      62,
+      79
+    ],
+    "glowingPixels": 339,
+    "eyeFixes": [
+      [
+        45,
+        24
+      ],
+      [
+        52,
+        25
+      ]
+    ],
+    "bottomSupportPixels": [
+      11,
+      12
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_burst_a1_f4.png",
+    "sourceBox": {
+      "x0": 3,
+      "x1": 358,
+      "y0": 306,
+      "y1": 688
+    },
+    "scale": 0.17221135029354206,
+    "placedSize": [
+      61,
+      66
+    ],
+    "glowingPixels": 453,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      20,
+      22
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_burst_a1_f5.png",
+    "sourceBox": {
+      "x0": 5,
+      "x1": 352,
+      "y0": 402,
+      "y1": 692
+    },
+    "scale": 0.17221135029354206,
+    "placedSize": [
+      60,
+      50
+    ],
+    "glowingPixels": 85,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      6,
+      7
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_bloater_burst_a1_f6.png",
+    "sourceBox": {
+      "x0": 5,
+      "x1": 355,
+      "y0": 473,
+      "y1": 692
+    },
+    "scale": 0.17221135029354206,
+    "placedSize": [
+      60,
+      38
+    ],
+    "glowingPixels": 83,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      8,
+      8
+    ]
+  }
+]
