@@ -63,14 +63,16 @@ flowchart TD
 
 ## Video
 
-**Render resolution.** The 3D view renders at 1× to 4× of 384 × 184 (Settings → Render resolution; [ADR 0016](adr/0016-render-scale-for-the-3d-view.md)). Higher scales give distant walls, floors and sprites the screen pixels to show their detail; the HUD and the weapon keep their pixel-art size. Auto (the default) measures frame time every 1.5 s and picks the highest scale that draws in under about 8 ms, never past the screen's own resolution and never climbing back above a scale it had to leave. Rough cost per frame on the development machine:
+**Render resolution.** The 3D view renders at 1× to 4× of 384 × 184 (Settings → Render resolution; [ADR 0016](adr/0016-render-scale-for-the-3d-view.md)). Higher scales give distant walls, floors and sprites the screen pixels to show their detail; the HUD and the weapon keep their pixel-art size. Auto (the default) measures frame time every 1.5 s and picks the highest scale that draws in under about 8 ms, never past the screen's own resolution and never climbing back above a scale it had to leave. Cost per frame (render and HUD) in Chrome on the development machine, with the real art:
 
 | Scale | View | ms per frame |
 | --- | --- | --- |
-| 1× | 384 × 184 | 1.5 |
-| 2× | 768 × 368 | 5 |
-| 3× | 1152 × 552 | 11 |
-| 4× | 1536 × 736 | 21 |
+| 1× | 384 × 184 | 2 |
+| 2× | 768 × 368 | 3.5 |
+| 3× | 1152 × 552 | 7.5 |
+| 4× | 1536 × 736 | 13 |
+
+`npm run bench` prints the same for every level, plus the simulation's cost per tick. See [Performance](#performance).
 
 The presenter samples the view and the HUD layer each at its own resolution and puts the HUD on top. Without WebGL, the game renders at 1×.
 
@@ -83,6 +85,21 @@ The renderer also writes an emissive layer, `Renderer.glow`: the colour of every
 | Off | Whole-number nearest, letterboxed | — | — | — |
 
 V cycles the presets, the choice is saved in browser storage, and `?video=` overrides it. Without WebGL, the game falls back to a 2D canvas at whole-number scale. Preset numbers live in `PRESETS` in `src/engine/present.js` ([ADR 0012](adr/0012-webgl-presenter-with-fallback.md)).
+
+## Performance
+
+Where the time goes, and the rules that keep it fast:
+
+- **Rendering is almost all of it.** The simulation costs 0.2–0.35 ms per tick with every enemy in a level awake; the renderer costs 2–13 ms depending on scale.
+- **No overdraw.** Walls are drawn first and each column's wall span is recorded, so floors and ceilings are only drawn where no wall is. The picture is the same as drawing flats first and walls over them, without shading pixels that get covered.
+- **Work per cell, not per pixel.** Along a floor or ceiling row, texture, light and shade are looked up again only when the row crosses into a new map cell. Close walls taller than their texture shade each texel of the column once. Sprites work out each screen row's texture row once.
+- **Nothing that runs per pixel allocates.** Scratch arrays live on the renderer and are reused.
+- **Audio never blocks a frame.** Music and every sound effect are rendered in the audio worker (`src/audio/music-worker.js`); effects are sent back one at a time, most common first, right after sound starts.
+- **Art loads per level and is kept.** Moving to the next level only loads what's new.
+
+**Checking an optimisation.** `tests/render.test.mjs` renders a fixed copy of a level (`tests/fixtures/render_level.json`) from fixed viewpoints and compares checksums of the view, glow and HUD layers with `tests/golden/render-fixture.json`, so a change that alters a single pixel fails `npm test`. For the whole campaign: `npm run bench -- --save` before, `npm run bench -- --check` after. If a change to the picture is intended, run `UPDATE_GOLDEN=1 npm test` and commit the new golden file.
+
+Measured and left alone (not worth the complexity): the per-cell door table for ray casting (rays are 0.2 ms of a 3× frame), per-frame wall-texture indexing, trimming prompts out of the manifest (14 KB after gzip), and the texture loader's glow-colour scan (30–50 ms per level load).
 
 ## Audio
 

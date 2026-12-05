@@ -114,9 +114,15 @@ export class AudioSystem {
     return list[Math.floor(Math.random() * list.length)];
   }
 
-  /** Render a set of sounds now, so their first use doesn't stall a frame. */
+  /**
+   * Get every sound effect ready without stalling a frame: rendered in the audio worker
+   * (the given ids first). Without workers, the given ids are rendered here and now.
+   * A sound played before its turn comes is rendered on the spot, as before.
+   */
   preload(ids) {
     if (!this.ctx) return;
+    const w = this.getWorker();
+    if (w) { w.postMessage({ type: 'effects', first: ids.map((id) => this.resolve(id)).filter(Boolean) }); return; }
     for (const id of ids) { const r = this.resolve(id); if (r) this.buffer(r); }
   }
 
@@ -228,17 +234,37 @@ export class AudioSystem {
     return { ambient: this.toBuffer(m.ambient), combat: this.toBuffer(m.combat) };
   }
 
-  renderOffThread(zone) {
-    if (!this.worker) {
-      if (typeof Worker === 'undefined') return Promise.reject(new Error('no workers'));
+  /** The audio worker, started on first use; null where workers aren't available. */
+  getWorker() {
+    if (this.worker !== null && this.worker !== undefined) return this.worker || null;
+    try {
+      if (typeof Worker === 'undefined') throw new Error('no workers');
       this.worker = new Worker(new URL('./music-worker.js', import.meta.url), { type: 'module' });
-      this.worker.onmessage = (e) => { const job = this.jobs.get(e.data.id); this.jobs.delete(e.data.id); job?.resolve(e.data); };
-      this.worker.onerror = (e) => { for (const j of this.jobs.values()) j.reject(e); this.jobs.clear(); };
+    } catch {
+      this.worker = false;
+      return null;
     }
+    this.worker.onmessage = (e) => {
+      const d = e.data;
+      if (d.type === 'effect') {
+        // Keep a sound already rendered on the spot (or a recording); otherwise take the worker's.
+        if (!this.buffers.has(d.id) && this.ctx) this.buffers.set(d.id, d.variants.map((v) => this.toBuffer(v)));
+        return;
+      }
+      const job = this.jobs.get(d.id);
+      this.jobs.delete(d.id);
+      job?.resolve(d);
+    };
+    this.worker.onerror = (e) => { for (const j of this.jobs.values()) j.reject(e); this.jobs.clear(); };
+    return this.worker;
+  }
+
+  renderOffThread(zone) {
+    if (!this.getWorker()) return Promise.reject(new Error('no workers'));
     return new Promise((resolve, reject) => {
       const id = Math.random().toString(36).slice(2);
       this.jobs.set(id, { resolve, reject });
-      this.worker.postMessage({ id, zone });
+      this.worker.postMessage({ type: 'music', id, zone });
     });
   }
 
