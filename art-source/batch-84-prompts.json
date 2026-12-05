@@ -1,0 +1,22 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "pkp_scrap",
+      "prompt": "Use case: stylized-concept.\nPrimary request: small bent scrap-metal armour plate with rivets, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY for approved coarse pickup pixels and lighting, not its box/cross. Image2 palette.\nONE small irregular rectangular sheet-metal armour fragment, slightly bent/creased with a few large rivet heads near corners, chipped dull grey steel and rust edges. Simple broad shape readable at32x32; modest three-quarter thickness visible, one bright upper-left metal glint, all remaining material muted/non-emissive. Clearly a loose armour plate, not a complete vest, shield, weapon, crate or sign. Full corners/rivets inside image with generous magenta side margins, lower edge touches bottom baseline. Blank unmarked surface, no lettering, labels, logos, insignia, symbols, cross, numbers, extra plates, hands, scenery, floor plane or shadows. Original chunky1990s pixel-art pickup.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D, photorealism, painterly detail, watermark, borders, crop, duplicate objects, tiny busy detail.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "pkp_riot",
+      "prompt": "Use case: stylized-concept.\nPrimary request: black riot armour chest piece, scuffed, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup coarse clusters/lighting/material contrast, not its medical-box shape/cross. Image2 palette.\nONE EMPTY standalone black/charcoal protective chest piece, two broad shoulder straps with a neck opening, curved torso shell/padded plate and short side fastening tabs, recognisable armour pickup silhouette at32x32. No person, head, arms, mannequin, helmet or shield. Slight three-quarter thickness, large simple panel shapes, worn grey scuff edges and a few restrained rust scratches. Keep majority charcoal/black so it reads as heavier protection than the scrap plate. One small bright upper-left shoulder rivet glint; all remaining surfaces muted/non-emissive. All straps/panels inside image with generous magenta margins, bottom edge touches bottom baseline. Plain UNMARKED armour, no lettering, insignia, badges, symbols, crosses, words, numbers, logos or labels. No floor plane, scene, shadows, spotlight or extra objects. Original chunky1990s game pickup.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D render, photorealism, painterly detail, watermark, borders, crop, duplicate objects, overly busy detail.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
+

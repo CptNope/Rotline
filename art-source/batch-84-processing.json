@@ -1,0 +1,52 @@
+[
+  {
+    "file": "assets/sprites/pickups/pkp_scrap.png",
+    "sourceBox": {
+      "x0": 166,
+      "x1": 1050,
+      "y0": 567,
+      "y1": 1253
+    },
+    "scale": 0.03389830508474576,
+    "placedSize": [
+      30,
+      23
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      355,
+      665
+    ],
+    "glintPixel": [
+      7,
+      12
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 26
+  },
+  {
+    "file": "assets/sprites/pickups/pkp_riot.png",
+    "sourceBox": {
+      "x0": 191,
+      "x1": 1073,
+      "y0": 371,
+      "y1": 1253
+    },
+    "scale": 0.031710079275198186,
+    "placedSize": [
+      28,
+      28
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      270,
+      567
+    ],
+    "glintPixel": [
+      4,
+      10
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 21
+  }
+]
