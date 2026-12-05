@@ -1,0 +1,30 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "pkp_canned",
+      "prompt": "Use case: stylized-concept.\nPrimary request: dented tin can of beans with a torn label, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 is STYLE ONLY: approved pickup sprite for matching coarse pixel clusters/material contrast/lighting; do not copy its medical-box shape, cross or markings. Image2 Rotline palette.\nONE complete upright squat cylindrical food tin, dull grey metal with rust dents, visible closed rolled lid in slight three-quarter view, torn dirty cream/brown paper label band, label entirely BLANK. Simple chunky silhouette readable at32x32, broad large pixel clusters, no tiny decorative detail. Full can/rim inside image with generous side margins, bottom rim touches bottom baseline. One small bright upper-left rim glint; all other material muted, no cast shadows or environment. No food spilling out, hands, extra cans, beans pictures, logos, symbols, writing, lettering, numbers or barcode. Original game pickup only.\nAvoid: blurry, gradients, anti-aliasing, smooth edges,3D render, photorealism, painterly detail, text, watermark, borders, ground plane, perspective scene, cropped edges, duplicate objects.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "pkp_trauma",
+      "prompt": "Use case: stylized-concept.\nPrimary request: olive military trauma bag with straps, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup for coarse pixel clusters/lighting/material contrast; this must be a SOFT FABRIC BAG, not its rigid medical box, and no cross. Image2 Rotline palette.\nONE olive canvas rectangular soft trauma satchel, sturdy broad straps around the bag, small top carry handle attached at both ends, folded flap and dull dark metal buckles. Scuffed fabric with a few simple seams, restrained rust/dirt wear. Simple broad silhouette readable at32x32, generous chunky pixels, slight three-quarter depth. All handles/straps contained within image with generous side margins; full bottom of bag rests at bottom baseline. One small bright glint on upper-left buckle, all fabric non-emissive. Entire bag plain/UNMARKED, no crosses, medical symbols, insignia, writing, text, labels, numbers, logo, barcode, flags or extra objects. No loose contents, hands, floor, scenery, cast shadow or spotlight.\nAvoid: blurry, gradients, anti-aliasing, smooth edges,3D, photorealism, painterly detail, watermark, borders, multiple bags, crop, complicated tiny detail.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "pkp_adrenaline",
+      "prompt": "Use case: stylized-concept.\nPrimary request: syringe filled with glowing yellow fluid, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup for chunky pixels/lighting and material contrast; DO NOT copy its box shape, cross, red stains or markings. Image2 palette reference.\nONE compact fictional game medical syringe, clean simple grey/ivory plunger and finger flange, short dull grey needle, transparent grey-blue barrel containing clearly visible bright yellow fluid. Single diagonal object from lower-left plunger to upper-right needle, both ends COMPLETE inside image with broad magenta margins, lower plunger end touches bottom baseline. Strong readable silhouette designed for32x32, chunky large pixels, no hair-thin lost extremities, one small upper-left glass/metal glint. Yellow fluid may emit fullbright #FF9A2E/#FFD25A/#FFF3B0; all grey/ivory/glass parts non-emissive. Keep warm yellow confined to fluid, no coloured cap or brass fittings. No printed dose marks, ticks, lettering, symbols, labels, logos or numbers. No hands, skin, person, usage scene, packaging, liquid spills, extra needles or objects. Flat upper-left light, no glow halo on background or other material, no shadows, ground plane, scenery or perspective room. Original stylized pixel-art inventory pickup only.\nAvoid: blurry, gradients, anti-aliasing, smooth edges,3D render, photorealistic, painterly detail, text, watermark, borders, cropped ends, duplicate objects.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
+

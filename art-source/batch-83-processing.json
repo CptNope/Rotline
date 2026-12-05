@@ -1,0 +1,77 @@
+[
+  {
+    "file": "assets/sprites/pickups/pkp_canned.png",
+    "sourceBox": {
+      "x0": 253,
+      "x1": 991,
+      "y0": 371,
+      "y1": 1253
+    },
+    "scale": 0.031710079275198186,
+    "placedSize": [
+      23,
+      28
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      310,
+      459
+    ],
+    "glintPixel": [
+      5,
+      6
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 20
+  },
+  {
+    "file": "assets/sprites/pickups/pkp_trauma.png",
+    "sourceBox": {
+      "x0": 94,
+      "x1": 1152,
+      "y0": 452,
+      "y1": 1253
+    },
+    "scale": 0.028328611898016998,
+    "placedSize": [
+      30,
+      23
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      264,
+      852
+    ],
+    "glintPixel": [
+      5,
+      20
+    ],
+    "fullbrightPixels": 1,
+    "bottomPixels": 28
+  },
+  {
+    "file": "assets/sprites/pickups/pkp_adrenaline.png",
+    "sourceBox": {
+      "x0": 153,
+      "x1": 1166,
+      "y0": 289,
+      "y1": 1253
+    },
+    "scale": 0.029015544041450778,
+    "placedSize": [
+      29,
+      28
+    ],
+    "anchorShift": 0,
+    "glintSource": [
+      681,
+      620
+    ],
+    "glintPixel": [
+      16,
+      13
+    ],
+    "fullbrightPixels": 42,
+    "bottomPixels": 5
+  }
+]
