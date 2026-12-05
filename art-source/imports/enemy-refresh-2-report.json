@@ -1,0 +1,2946 @@
+{
+  "archives": [
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "sha256": "313548f2c9ca2fc2157eb12b9653e166b0b55c6c7e2f0a8ec172b2705e19c3a2",
+      "frames": 58,
+      "sources": 6,
+      "existing": {
+        "different": 28,
+        "same": 36
+      },
+      "problems": [],
+      "unanchored": [
+        [
+          "assets/sprites/enemies/enm_dog_run_a1_f2.png",
+          5
+        ],
+        [
+          "assets/sprites/enemies/enm_dog_bite_a1_f2.png",
+          5
+        ]
+      ]
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "sha256": "8cf023c52f212d3b866a465626bd7b7311a237fbf1069c381f4ab8b91bd5ad05",
+      "frames": 29,
+      "sources": 6,
+      "existing": {
+        "different": 29,
+        "same": 6
+      },
+      "problems": [],
+      "unanchored": []
+    }
+  ],
+  "files": [
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_idle_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "2ffa2965bdfa50eedd72a7442744109f6fb334478d6217b6fa44efa27c448905",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "idle",
+      "bbox": [
+        21,
+        8,
+        44,
+        64
+      ],
+      "opaquePixels": 642,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 14,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "925c32af3978f88bdd56e8fd92ab9a3526bb4372",
+      "existingGitSha": "d94172cf64b347ec02875717fb02a24daeaef4a0",
+      "existingSha256": "ebebc642fedd36dca5eb3c801abba20bffb199f4805cb4fcde1f36eae8acc10a"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_idle_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "caa854a87e4d79e24ac1c98d56982a8057bb7d2ecf82683fc6f459c19433ac78",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "idle",
+      "bbox": [
+        21,
+        8,
+        44,
+        64
+      ],
+      "opaquePixels": 631,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 15,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "8f0879b4e48a2efa28a326585423e08b0cfa65ef",
+      "existingGitSha": "11a04cf5cf663d4b17d84291822955eaab9df8a7",
+      "existingSha256": "21202fbd9673091992a4cc2f560afdf3b9059ec61382ed304fb083b149a93dd8"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_walk_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "922893633427fbf5bcc4f6c04dd121a8118705dc6f5553904b783012b57787f8",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "walk",
+      "bbox": [
+        19,
+        8,
+        45,
+        64
+      ],
+      "opaquePixels": 635,
+      "bottomGap": 0,
+      "colors": 17,
+      "fullbright": 14,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "0f6a35cd1ee1618a6ffb0bdcc06e9e9115e26827",
+      "existingGitSha": "88b7019b6e122d817c00dab307e04ab65c6f5265",
+      "existingSha256": "fe24b8cdf4bfa3d53be709dab80a82d2db7f375210f41db17b033d770fbbe852"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_walk_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "eefe3952a872357fe1e3ab57edc7440675bae0d7c98b9eab2ccd4c930fef6bbb",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "walk",
+      "bbox": [
+        21,
+        8,
+        44,
+        64
+      ],
+      "opaquePixels": 621,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 12,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "9f48fe54b8daa93e635945571cc0af75b2aaa5e8",
+      "existingGitSha": "7d1bb59f417b855f48a0a094dea44f424666e709",
+      "existingSha256": "ae6ed15990b373c939bf6e7c31ac415353a799eae5de8054fd1549ec98ceb9b8"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_walk_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "2e973e30f96c1100fd678147d5d961cfeff8119aa7b3bd3af68d31934f1e446c",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "walk",
+      "bbox": [
+        20,
+        8,
+        45,
+        64
+      ],
+      "opaquePixels": 625,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 12,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "c8e80a51b47dc221714c8a8adbef4b3f27f20a30",
+      "existingGitSha": "2db96cf664c704683b5d6f8d7531ca8a0eb491df",
+      "existingSha256": "0c043ec6ca7bb919bf755ea8faf3dceecdf18c868a6cc4db4d506efd7fa12dcb"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_walk_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "0c75bff808051d000d8f9e6577fc7582ca3ad34df551b933f5151764a1ce0696",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "walk",
+      "bbox": [
+        21,
+        8,
+        44,
+        64
+      ],
+      "opaquePixels": 621,
+      "bottomGap": 0,
+      "colors": 17,
+      "fullbright": 12,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "f5a113a6fd8ad6cddb68f23c068425684bb44c5d",
+      "existingGitSha": "43b0dc784f16f4872d2c8305e765c2a36ea11233",
+      "existingSha256": "b1eea5e1ed2d6a8c373cda88bc7c394d94fe6a6d3bf4d13381cf475d0bf592e2"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_spit_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "ccb8ae772db1ec9220417745c0316d1fa0297e3d95f8eaea557d158b30eb0eeb",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "spit",
+      "bbox": [
+        20,
+        8,
+        45,
+        64
+      ],
+      "opaquePixels": 653,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 64,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "f81b0aa0a9726c99e46db928a24042c5566c92a8",
+      "existingGitSha": "481a2a1f639c34a7dc628fdc69cff4653c7eea6e",
+      "existingSha256": "618a9b83a2ab8f6a0b0e9ed37537c72979f416debb6cb39a85caf8b3a010730a"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_spit_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "c6d9cf322dd26849e74c38f7667263086865ab2ff9f193f7c464d95de3c44eab",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "spit",
+      "bbox": [
+        17,
+        8,
+        48,
+        64
+      ],
+      "opaquePixels": 728,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 39,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "0a821708c7d7b36f12612a151692ce5d8ab0ef32",
+      "existingGitSha": "7e33a36557917a8251fe02bce544333e3847f0ca",
+      "existingSha256": "5331ee7b218ba4daf3e21b2775f4294d9965956f4a8086db9b17a98645c90d78"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_pain_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "0f9804ef363fe25d25f39fe4a11b81b630e6e978ac37a221fbc64a95b2afb915",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "pain",
+      "bbox": [
+        19,
+        8,
+        44,
+        64
+      ],
+      "opaquePixels": 617,
+      "bottomGap": 0,
+      "colors": 17,
+      "fullbright": 14,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "2fc2001620a95e8e43cc4e6a5c2e70f198b28f85",
+      "existingGitSha": "bed7a18572ef902f4185827a3e597251e588b82c",
+      "existingSha256": "755a1cd31cac6c8416cd9022451e82e8b27bcbd5bf0b034c0c7ddff9f58736f1"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_die_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "89a44e8144a3186221042f9b4b0d7f85e1c0d3319bad7b93b915c8d80332b887",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "die",
+      "bbox": [
+        21,
+        8,
+        44,
+        64
+      ],
+      "opaquePixels": 625,
+      "bottomGap": 0,
+      "colors": 17,
+      "fullbright": 12,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "cae60f0eb53750739effb76777e3153a7e5ed1e0",
+      "existingGitSha": "0e9a88ec731b7aa15426a675ee2ff109fa1ee59f",
+      "existingSha256": "b23f6f0c2fabfe4c4bbaf5902e0732b4cdafdee68fdbf02cf0a8e135d53d2130"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_die_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "5d9d372d4c4fe3429a0a445c4f57c12f17836f3d6c368696150270b88f6cbce9",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "die",
+      "bbox": [
+        23,
+        18,
+        42,
+        64
+      ],
+      "opaquePixels": 468,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 12,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "36ec63e3b64c5040a89782b16b000e9577392aed",
+      "existingGitSha": "4e6f6f013c50251a5cf699c12864bfe926fd9564",
+      "existingSha256": "15645bee9237bb28e5dc062cff9f6c3679ee173d3e08b358d24e1a65152b1d0e"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_die_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "91e5e0ae3885638f959b3e45be38fd902b76cb5cba8bf29540817ae5ce56f758",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "die",
+      "bbox": [
+        21,
+        36,
+        43,
+        64
+      ],
+      "opaquePixels": 312,
+      "bottomGap": 0,
+      "colors": 16,
+      "fullbright": 10,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "4ba2c0ba81423b725a8b4646d9dd882774c011d3",
+      "existingGitSha": "ad43255db6cf4450ab7054fd234fc9ee6c24758e",
+      "existingSha256": "5fa2c1be5eb78ba06047552594577f840c2d9bffbeb3d3e42247aa9c826b6ce2"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_die_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "904362cfd0698369e306db3b7d17d1debce51666330f710b7abfea6959a0daca",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "die",
+      "bbox": [
+        22,
+        34,
+        42,
+        64
+      ],
+      "opaquePixels": 320,
+      "bottomGap": 0,
+      "colors": 17,
+      "fullbright": 7,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "ef22c728e6966f7f41414cb5e41df6c85fb14d04",
+      "existingGitSha": "dda4d1d75a8d936fe31fdab12b2c928d20a57a9e",
+      "existingSha256": "f1959ec780e0a0f5840e706ff0a63d42ba06b83a1f559dc15c51a20960e51406"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_spitter_die_a1_f5.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "43166bf32d11c90c7afa3f8e40f058b30079351d3ed1917401940d666539bdba",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_spitter",
+      "state": "die",
+      "bbox": [
+        18,
+        53,
+        46,
+        64
+      ],
+      "opaquePixels": 177,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 6,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "c7c1e52873cbf4945766d7126adcafeb38643472",
+      "existingGitSha": "fc79256389c64419d9c7e309ad5397959ec44f28",
+      "existingSha256": "360ad2ef7a696a2348ff84c690495603c8e0bd2d71eb6ce01b607daa4ff72336"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_idle_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "407082bc32633a21a4d3e5801915ca4e75b0f7602b9458361eb85d2e04aa484a",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "idle",
+      "bbox": [
+        19,
+        10,
+        45,
+        64
+      ],
+      "opaquePixels": 859,
+      "bottomGap": 0,
+      "colors": 22,
+      "fullbright": 6,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "6dfda92edd9759acdba695b56da6c8d71153a757",
+      "existingGitSha": "127c66181a89eb423f905f76de9454cf18851df1",
+      "existingSha256": "282ec6292076dd61f4b6de5cbfddf339b4a0a14b64691baa99a883b56ccf7c46"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_idle_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "14dcb6bfa9e6a916bec620f3d9abd2ababed35888059f13de4f2035f8f6d1395",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "idle",
+      "bbox": [
+        20,
+        10,
+        45,
+        64
+      ],
+      "opaquePixels": 816,
+      "bottomGap": 0,
+      "colors": 22,
+      "fullbright": 8,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "772f43f8bae2c1c1ac8373483b01ef89033d695f",
+      "existingGitSha": "2f19f1fb8596bb25117fb79078823199203189f8",
+      "existingSha256": "c6b6ded482cea4f6c072e0b4ac26574143cc1264cda4c6894fb3fa7377efb920"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_run_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "c6473c9b62c1ce9d2b242250d44daf16f1904cdc6a869e587543176bbdf67d84",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "run",
+      "bbox": [
+        20,
+        10,
+        45,
+        64
+      ],
+      "opaquePixels": 911,
+      "bottomGap": 0,
+      "colors": 21,
+      "fullbright": 10,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "6828cd1cc74668afca7085cb8567ac14bbd4db62",
+      "existingGitSha": "8d39982dcb7fc5fa2b945a5caeca6c844eca3d2f",
+      "existingSha256": "cde642b0cdc7cb60d329bfd49be27158ce134c2aa61c62d434d9b00e0acb6327"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_run_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "58dd277b590c5561a37623d86189e30c323bfb445acffcc6aff411eda4c778b7",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "run",
+      "bbox": [
+        20,
+        1,
+        44,
+        59
+      ],
+      "opaquePixels": 925,
+      "bottomGap": 5,
+      "colors": 22,
+      "fullbright": 8,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "d912bdd743fe1be275a894d0e64bb488ed46ef71",
+      "existingGitSha": "50fbde43458f48da8526c81fc5fbf7465b681032",
+      "existingSha256": "523f6f199d3e98f87f15385d31691e1d72170c0f4a3c7ba3d93743fd8b543b24"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_run_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "445fa03ec04a5802f662e9db4bb645cbd7bc26624d9830ee144694ed7c15f476",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "run",
+      "bbox": [
+        20,
+        11,
+        45,
+        64
+      ],
+      "opaquePixels": 893,
+      "bottomGap": 0,
+      "colors": 22,
+      "fullbright": 7,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "b7bebc864a29cba68598ce7fdcd459c61c6501f9",
+      "existingGitSha": "5d0adadbea5199d7313f025bed2a56deab9632ca",
+      "existingSha256": "b4e5ca3a73fbf9e8ce2ccbb5ce3f5d462aff3caf510800639cf4d85ab5b6626d"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_run_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "93fd8391d3b5bedbb5ecc1b682f4151e0e4fb9816c74380a123cff5cae2bed7c",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "run",
+      "bbox": [
+        19,
+        4,
+        45,
+        64
+      ],
+      "opaquePixels": 1000,
+      "bottomGap": 0,
+      "colors": 21,
+      "fullbright": 8,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "40ee59e2dd20ba47013bb6ea052767c2ec24fd25",
+      "existingGitSha": "8e5b6ea8afb3fd20afef0a54098b41b647b5ed0e",
+      "existingSha256": "51b05bf46fa3dfb9929dcc2aba512d8700672066428606fa29fc7d86bda6f9b8"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_bite_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "e21bee8cda1c7efda83e3ac35df54e1c6d3ee2222caa5cc0fa610aab43bfba4a",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "bite",
+      "bbox": [
+        20,
+        29,
+        45,
+        64
+      ],
+      "opaquePixels": 606,
+      "bottomGap": 0,
+      "colors": 20,
+      "fullbright": 7,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "696d48e067ede3538600f4b2ca0993b2f3849dc3",
+      "existingGitSha": "65fac1d0b9bf590827b6ae9c38e8523b1892b92d",
+      "existingSha256": "7347dd3a986ac97b30a35a0e7487451b2b78b9b0aef07d17fbef5dfccbc869f9"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_bite_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "74547b59e875a4d1c3e61013251cbcd79be9529e8c7e66ff5cf623d6d5db7f39",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "bite",
+      "bbox": [
+        22,
+        4,
+        42,
+        59
+      ],
+      "opaquePixels": 687,
+      "bottomGap": 5,
+      "colors": 20,
+      "fullbright": 6,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "768aa805734bd601d4ee3934e358ba9781c3172f",
+      "existingGitSha": "911e13a7d5802bf50903a50487d4e768c6a50ce6",
+      "existingSha256": "a222d8369373a19514960ca491dd7b0b26fbe6c10dc3e24a7e34e8c22c428df1"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_bite_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "cb71583b1f04f41f8ae3dc800a2dbb409ebcafa04955b9e29e33f69237f3bdab",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "bite",
+      "bbox": [
+        22,
+        9,
+        42,
+        64
+      ],
+      "opaquePixels": 758,
+      "bottomGap": 0,
+      "colors": 20,
+      "fullbright": 7,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "028884ea09ba5b373f740af2ac510316fc238219",
+      "existingGitSha": "eea1ad20d8eab182a608cbc43e24f25fb6d4dd61",
+      "existingSha256": "8db95f53d8b1cd0768566a79076bc3c2a1f710294f4c276b40b32371876b5e45"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_pain_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "edf62bd15ee1ef4f526fa07fa6e3456b38fc16f65f2d67c46ec38639f2e772d5",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "pain",
+      "bbox": [
+        20,
+        10,
+        45,
+        64
+      ],
+      "opaquePixels": 802,
+      "bottomGap": 0,
+      "colors": 17,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "632762d8ef054cb5e8359053172d0605d0f41fe7",
+      "existingGitSha": "4ae8dbed4ab36b5aef78293c804b673ec2bdb1c0",
+      "existingSha256": "b67b07545214c1b827606f9ba13e083390f801f38eab37ed884e954192e60a35"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_die_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "870f9e2cca7b1b820d019a364473534458c4356f00794a4aa8672541b66c8bdc",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "die",
+      "bbox": [
+        7,
+        16,
+        57,
+        64
+      ],
+      "opaquePixels": 1090,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "af490c3a558ef8b40538001cf714264e06283f97",
+      "existingGitSha": "f901bda09d2cffdcf6cfa49c4e2205e88b627675",
+      "existingSha256": "6a8d04efe04d85644f01298349b5dce898d8cf14ba1184e7fe590cb3c6a71cdc"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_die_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "cb23ea9710632033963ef122f0f3f74f113f3428aeb8665d6c4bd731c8fd44bb",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "die",
+      "bbox": [
+        9,
+        33,
+        56,
+        64
+      ],
+      "opaquePixels": 957,
+      "bottomGap": 0,
+      "colors": 21,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "67f779dcce1753291c2486ebd639c55a57c61a60",
+      "existingGitSha": "c2bbda46db72510f3aa41150bbb1874c1f3addb5",
+      "existingSha256": "c2b21c2a7b945a5b5db0f502179b380e92ced87b1248ebb25cc6572b4365cea5"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_die_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "8fafbc925d43aba4664403576a6c18d5db4fcde9f0e41971a4d4cd0a9e727c8f",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "die",
+      "bbox": [
+        11,
+        27,
+        53,
+        64
+      ],
+      "opaquePixels": 835,
+      "bottomGap": 0,
+      "colors": 20,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "58812ee546ba42762d13bfd9450486b9c933f8af",
+      "existingGitSha": "ad7724e49efc1bbac304025aa67f44b1f0943d3e",
+      "existingSha256": "5af6423ef7fc4e34ae0e53f9845dc95b870d26e1d30418ee699dc2c91b2184af"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_dog_die_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "1bed71b03c71e0799325cfa2e1c91f1fd525141e5dab5d619fffc309476f7b63",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_dog",
+      "state": "die",
+      "bbox": [
+        2,
+        50,
+        62,
+        64
+      ],
+      "opaquePixels": 557,
+      "bottomGap": 0,
+      "colors": 17,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "dc9aef3a86b3f68942f0dc791dfe8cdbf3921ae9",
+      "existingGitSha": "026302e2f00715f41667fadabd9bb9561c63219e",
+      "existingSha256": "f4262f3d3bcfddf61d086ceacf59857c20b20d79659f1050825687535630557b"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_idle_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "2a9b22dd2efd83b2d8c4167f56e92aada0777ae7879b2e14bb580a01286161ae",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "idle",
+      "bbox": [
+        13,
+        8,
+        50,
+        64
+      ],
+      "opaquePixels": 898,
+      "bottomGap": 0,
+      "colors": 23,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "735b51b0b7ffaf86fbe06749e199d94dc215e5db",
+      "existingGitSha": "735b51b0b7ffaf86fbe06749e199d94dc215e5db",
+      "existingSha256": "2a9b22dd2efd83b2d8c4167f56e92aada0777ae7879b2e14bb580a01286161ae"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_idle_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "558e96c44076e6857c9b69ce27deed7bab0a18198d79dfa87360b65578b2ca6b",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "idle",
+      "bbox": [
+        14,
+        8,
+        50,
+        64
+      ],
+      "opaquePixels": 881,
+      "bottomGap": 0,
+      "colors": 26,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "0a49e442b154a3ed69114484403fc6add510580c",
+      "existingGitSha": "0a49e442b154a3ed69114484403fc6add510580c",
+      "existingSha256": "558e96c44076e6857c9b69ce27deed7bab0a18198d79dfa87360b65578b2ca6b"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_walk_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "bf7a801f8832767e674a551b1230af18c8ec620c8501b0af8b010f4a3125678d",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "walk",
+      "bbox": [
+        15,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 871,
+      "bottomGap": 0,
+      "colors": 25,
+      "fullbright": 3,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "233ceb56df3658ec8ddc23c489d09d71d50fa9e0",
+      "existingGitSha": "233ceb56df3658ec8ddc23c489d09d71d50fa9e0",
+      "existingSha256": "bf7a801f8832767e674a551b1230af18c8ec620c8501b0af8b010f4a3125678d"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_walk_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "cc64184251d5a2b3e3f1d6a0cad63ba44066df45e57b6b0a1292e4f0bd67f8e8",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "walk",
+      "bbox": [
+        15,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 854,
+      "bottomGap": 0,
+      "colors": 26,
+      "fullbright": 3,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "2c4a1d764f8378c2e0316b8569df65191b56424a",
+      "existingGitSha": "2c4a1d764f8378c2e0316b8569df65191b56424a",
+      "existingSha256": "cc64184251d5a2b3e3f1d6a0cad63ba44066df45e57b6b0a1292e4f0bd67f8e8"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_walk_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "059be45cfdfd72df38c21e4eb088326866db7ccc1751c7a3331b3f6d1a04d3a5",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "walk",
+      "bbox": [
+        14,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 898,
+      "bottomGap": 0,
+      "colors": 28,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "a964ec2b92b338694518fcea1e53d54d4c245ca5",
+      "existingGitSha": "a964ec2b92b338694518fcea1e53d54d4c245ca5",
+      "existingSha256": "059be45cfdfd72df38c21e4eb088326866db7ccc1751c7a3331b3f6d1a04d3a5"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_walk_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "e1d9a06916250fa79b430b25b585b081a5894bd6df83e5202396f9a3c5eb5706",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "walk",
+      "bbox": [
+        15,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 872,
+      "bottomGap": 0,
+      "colors": 28,
+      "fullbright": 3,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "fef0be15f43f5b643690f27ad51ea131de425d9c",
+      "existingGitSha": "fef0be15f43f5b643690f27ad51ea131de425d9c",
+      "existingSha256": "e1d9a06916250fa79b430b25b585b081a5894bd6df83e5202396f9a3c5eb5706"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_atk_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "bc6e1fddc99eb3438b3b9ea81a7e437b35f97123a459f77c2562ab898ff534fc",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "atk",
+      "bbox": [
+        14,
+        8,
+        50,
+        64
+      ],
+      "opaquePixels": 1018,
+      "bottomGap": 0,
+      "colors": 26,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "66133c46937262954ea529814d94eff3b2186a74",
+      "existingGitSha": "66133c46937262954ea529814d94eff3b2186a74",
+      "existingSha256": "bc6e1fddc99eb3438b3b9ea81a7e437b35f97123a459f77c2562ab898ff534fc"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_atk_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "4ae27db072b38ea985a70ae6f3bf0adea20c5ba816a09c744b568ec1c824fc55",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "atk",
+      "bbox": [
+        13,
+        10,
+        50,
+        64
+      ],
+      "opaquePixels": 989,
+      "bottomGap": 0,
+      "colors": 24,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "2aded8994bff0b7a7268ea9dc3c328fd49a4d8b6",
+      "existingGitSha": "2aded8994bff0b7a7268ea9dc3c328fd49a4d8b6",
+      "existingSha256": "4ae27db072b38ea985a70ae6f3bf0adea20c5ba816a09c744b568ec1c824fc55"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_atk_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "b2cc2f16067d8b6c8226b791f844283285f4c36eed156ec1b2928ea1730b6aff",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "atk",
+      "bbox": [
+        12,
+        8,
+        51,
+        64
+      ],
+      "opaquePixels": 939,
+      "bottomGap": 0,
+      "colors": 27,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "0a272090a34d57705343f7e83c29cfd2c9037781",
+      "existingGitSha": "0a272090a34d57705343f7e83c29cfd2c9037781",
+      "existingSha256": "b2cc2f16067d8b6c8226b791f844283285f4c36eed156ec1b2928ea1730b6aff"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_pain_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "6ba2083a4f3f526063a34fc1d7c34576b628258d18c011f888142ca3c3cfdf72",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "pain",
+      "bbox": [
+        14,
+        8,
+        50,
+        64
+      ],
+      "opaquePixels": 936,
+      "bottomGap": 0,
+      "colors": 27,
+      "fullbright": 4,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "4b03565ec478fd181d83b9ff9716c044b8b13c24",
+      "existingGitSha": "4b03565ec478fd181d83b9ff9716c044b8b13c24",
+      "existingSha256": "6ba2083a4f3f526063a34fc1d7c34576b628258d18c011f888142ca3c3cfdf72"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_die_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "64d7f5cc965b847c214dac087f47997c6fcad0eab2b6c3cc0ddfc7502453c418",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "die",
+      "bbox": [
+        15,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 849,
+      "bottomGap": 0,
+      "colors": 26,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "a36b2b7b00649ed193a78511f73cb3856a320ea6",
+      "existingGitSha": "a36b2b7b00649ed193a78511f73cb3856a320ea6",
+      "existingSha256": "64d7f5cc965b847c214dac087f47997c6fcad0eab2b6c3cc0ddfc7502453c418"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_die_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "2a9e90b20cfc8cdecb04d1f566a20049e00ac25b99486823bcba0ab49dd8e0a5",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "die",
+      "bbox": [
+        16,
+        15,
+        47,
+        64
+      ],
+      "opaquePixels": 780,
+      "bottomGap": 0,
+      "colors": 28,
+      "fullbright": 4,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "775b6713fb83733bc02926629a20e75f55d35eee",
+      "existingGitSha": "775b6713fb83733bc02926629a20e75f55d35eee",
+      "existingSha256": "2a9e90b20cfc8cdecb04d1f566a20049e00ac25b99486823bcba0ab49dd8e0a5"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_die_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "af2e8873c1e866f7f25a7c00b4128047e49ad06a4ab1b61bbb12a6d358a44fd6",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "die",
+      "bbox": [
+        17,
+        24,
+        47,
+        64
+      ],
+      "opaquePixels": 658,
+      "bottomGap": 0,
+      "colors": 27,
+      "fullbright": 4,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "67be0dcf8a0ebb1cec44f3dc36c44dd8b4140eb0",
+      "existingGitSha": "67be0dcf8a0ebb1cec44f3dc36c44dd8b4140eb0",
+      "existingSha256": "af2e8873c1e866f7f25a7c00b4128047e49ad06a4ab1b61bbb12a6d358a44fd6"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_die_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "2f2fb8afa988b79385addae2f362f5a939a7b5b9431924f7881639b034b9ba32",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "die",
+      "bbox": [
+        15,
+        42,
+        48,
+        64
+      ],
+      "opaquePixels": 414,
+      "bottomGap": 0,
+      "colors": 23,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "4c3903797d25e13026081735387a082aaf50359e",
+      "existingGitSha": "4c3903797d25e13026081735387a082aaf50359e",
+      "existingSha256": "2f2fb8afa988b79385addae2f362f5a939a7b5b9431924f7881639b034b9ba32"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_hivis_die_a1_f5.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "2ec115a35b84366c20042de27ea5f8de0359fd4d6a6dd1a622d927de5f01958d",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_hivis",
+      "state": "die",
+      "bbox": [
+        15,
+        52,
+        48,
+        64
+      ],
+      "opaquePixels": 274,
+      "bottomGap": 0,
+      "colors": 24,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "eae95f84b34891195a08e6899d6f84e4ce18d40a",
+      "existingGitSha": "eae95f84b34891195a08e6899d6f84e4ce18d40a",
+      "existingSha256": "2ec115a35b84366c20042de27ea5f8de0359fd4d6a6dd1a622d927de5f01958d"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_idle_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "0b2d0409db2250c19c0727e0aace0a7cf4f34566535e7c70692a8c119f58f8a7",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "idle",
+      "bbox": [
+        13,
+        8,
+        50,
+        64
+      ],
+      "opaquePixels": 898,
+      "bottomGap": 0,
+      "colors": 26,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "e04ee4bb4d95a6f4ea5a0ffe5a156acd5e1dc465",
+      "existingGitSha": "e04ee4bb4d95a6f4ea5a0ffe5a156acd5e1dc465",
+      "existingSha256": "0b2d0409db2250c19c0727e0aace0a7cf4f34566535e7c70692a8c119f58f8a7"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_idle_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "8c47002c55161a10b55f2c3d69d97f9d8296b622af163cab86b7cbef088a8212",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "idle",
+      "bbox": [
+        14,
+        8,
+        50,
+        64
+      ],
+      "opaquePixels": 881,
+      "bottomGap": 0,
+      "colors": 29,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "09f477e21c684610c4979df57ba6f281d18f0fbc",
+      "existingGitSha": "09f477e21c684610c4979df57ba6f281d18f0fbc",
+      "existingSha256": "8c47002c55161a10b55f2c3d69d97f9d8296b622af163cab86b7cbef088a8212"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_walk_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "68c8778f6d8304bc840c934a23f573fde6cab5d495c50b2381d9932bffe1c80c",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "walk",
+      "bbox": [
+        15,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 871,
+      "bottomGap": 0,
+      "colors": 29,
+      "fullbright": 3,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "9ae50115e6f0b0751c5df4f93b930dae2fb8217f",
+      "existingGitSha": "9ae50115e6f0b0751c5df4f93b930dae2fb8217f",
+      "existingSha256": "68c8778f6d8304bc840c934a23f573fde6cab5d495c50b2381d9932bffe1c80c"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_walk_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "2431856b1dbe4546bf114d7ab645a464f6ac4a9b1bfb2f778bb45d0fefc6332a",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "walk",
+      "bbox": [
+        15,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 854,
+      "bottomGap": 0,
+      "colors": 29,
+      "fullbright": 3,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "41b3cfd7a4694c8f0a4c2430404a950aac142eff",
+      "existingGitSha": "41b3cfd7a4694c8f0a4c2430404a950aac142eff",
+      "existingSha256": "2431856b1dbe4546bf114d7ab645a464f6ac4a9b1bfb2f778bb45d0fefc6332a"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_walk_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "c6f8fbfa1b19d56b9de6eba1d3c4b041731ed576bc1a52dc75c9252cc1373c83",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "walk",
+      "bbox": [
+        14,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 898,
+      "bottomGap": 0,
+      "colors": 31,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "4eaffe026c5c5f95c179c4f3fe9539effbcfac4a",
+      "existingGitSha": "4eaffe026c5c5f95c179c4f3fe9539effbcfac4a",
+      "existingSha256": "c6f8fbfa1b19d56b9de6eba1d3c4b041731ed576bc1a52dc75c9252cc1373c83"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_walk_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "a76a6583852aa737384cbb748107a990ef46642d26a586c8346e916336022b5e",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "walk",
+      "bbox": [
+        15,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 872,
+      "bottomGap": 0,
+      "colors": 31,
+      "fullbright": 3,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "d2bbebd435ded6e00c33f76bcf6c706238e41a7b",
+      "existingGitSha": "d2bbebd435ded6e00c33f76bcf6c706238e41a7b",
+      "existingSha256": "a76a6583852aa737384cbb748107a990ef46642d26a586c8346e916336022b5e"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_atk_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "91a3dd84ad6d0948e6adb6266e89303a2b2a4eec71509440a62010fd546bfc1a",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "atk",
+      "bbox": [
+        14,
+        8,
+        50,
+        64
+      ],
+      "opaquePixels": 1018,
+      "bottomGap": 0,
+      "colors": 29,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "1418c1701c0cdffaa33466d2dcaac05072558031",
+      "existingGitSha": "1418c1701c0cdffaa33466d2dcaac05072558031",
+      "existingSha256": "91a3dd84ad6d0948e6adb6266e89303a2b2a4eec71509440a62010fd546bfc1a"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_atk_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "fd2c43742872b1e7939e433a9bd089ab045ce1b0a216b5d4b64ae79c6442a422",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "atk",
+      "bbox": [
+        13,
+        10,
+        50,
+        64
+      ],
+      "opaquePixels": 989,
+      "bottomGap": 0,
+      "colors": 27,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "eec2579dcc66b73c83e2b7588d5d3d9570f80674",
+      "existingGitSha": "eec2579dcc66b73c83e2b7588d5d3d9570f80674",
+      "existingSha256": "fd2c43742872b1e7939e433a9bd089ab045ce1b0a216b5d4b64ae79c6442a422"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_atk_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "fe5d2d5ce298e36d7e4e6ab390682d599f185eef2f124e8ffa0c0fdc8716f81b",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "atk",
+      "bbox": [
+        12,
+        8,
+        51,
+        64
+      ],
+      "opaquePixels": 939,
+      "bottomGap": 0,
+      "colors": 28,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "9fd29cd1743706124a8e8d3dbdea5a9c4daf5253",
+      "existingGitSha": "9fd29cd1743706124a8e8d3dbdea5a9c4daf5253",
+      "existingSha256": "fe5d2d5ce298e36d7e4e6ab390682d599f185eef2f124e8ffa0c0fdc8716f81b"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_pain_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "48d9d9a11dc35b20c97dd1fd6783d5a8ab7293f73e4de51b704096d67f053ae0",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "pain",
+      "bbox": [
+        14,
+        8,
+        50,
+        64
+      ],
+      "opaquePixels": 936,
+      "bottomGap": 0,
+      "colors": 28,
+      "fullbright": 4,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "96bfc7f47f3031a237173a4394498d12b2529e4e",
+      "existingGitSha": "96bfc7f47f3031a237173a4394498d12b2529e4e",
+      "existingSha256": "48d9d9a11dc35b20c97dd1fd6783d5a8ab7293f73e4de51b704096d67f053ae0"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "c8ae98b018519bd735cdd2187643eaf4465a763dd990faf96b4c8232af2840a3",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "die",
+      "bbox": [
+        15,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 849,
+      "bottomGap": 0,
+      "colors": 29,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "922f32266c0c79f14e16111b3f2887e2d2bfdbba",
+      "existingGitSha": "922f32266c0c79f14e16111b3f2887e2d2bfdbba",
+      "existingSha256": "c8ae98b018519bd735cdd2187643eaf4465a763dd990faf96b4c8232af2840a3"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "6d17ab9edc1cb792cdfc663ddf0a2200f08c8ed72798c7704a5eb6fd084bf730",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "die",
+      "bbox": [
+        16,
+        15,
+        47,
+        64
+      ],
+      "opaquePixels": 780,
+      "bottomGap": 0,
+      "colors": 31,
+      "fullbright": 4,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "46399026af756bb4de1720365b5cae502d399826",
+      "existingGitSha": "46399026af756bb4de1720365b5cae502d399826",
+      "existingSha256": "6d17ab9edc1cb792cdfc663ddf0a2200f08c8ed72798c7704a5eb6fd084bf730"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "a89867fb367635b26a3b4c61f62d4e61db16cb711aaa6faad6c5b134fee5b206",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "die",
+      "bbox": [
+        17,
+        24,
+        47,
+        64
+      ],
+      "opaquePixels": 658,
+      "bottomGap": 0,
+      "colors": 30,
+      "fullbright": 4,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "5c9105158e8c3b4de9860ae75dca7798e8c9a934",
+      "existingGitSha": "5c9105158e8c3b4de9860ae75dca7798e8c9a934",
+      "existingSha256": "a89867fb367635b26a3b4c61f62d4e61db16cb711aaa6faad6c5b134fee5b206"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "d38fe307b86341aa1978e4055d3360eed03dab07615bd00020d0e1079e8188fe",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "die",
+      "bbox": [
+        15,
+        42,
+        48,
+        64
+      ],
+      "opaquePixels": 414,
+      "bottomGap": 0,
+      "colors": 26,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "33ccd0d9c34247d952644972cdcd9ac4e2972899",
+      "existingGitSha": "33ccd0d9c34247d952644972cdcd9ac4e2972899",
+      "existingSha256": "d38fe307b86341aa1978e4055d3360eed03dab07615bd00020d0e1079e8188fe"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f5.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "e1e2df669783a97692c293c59d82868101a8d1404bc0846cdf67caf26c9f8dd6",
+      "existing": "same",
+      "problems": [],
+      "asset": "enm_shambler_scrubs",
+      "state": "die",
+      "bbox": [
+        15,
+        52,
+        48,
+        64
+      ],
+      "opaquePixels": 274,
+      "bottomGap": 0,
+      "colors": 26,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "72294a5bc301c05eaf39ff8b4a018bf3ad318b37",
+      "existingGitSha": "72294a5bc301c05eaf39ff8b4a018bf3ad318b37",
+      "existingSha256": "e1e2df669783a97692c293c59d82868101a8d1404bc0846cdf67caf26c9f8dd6"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "art-source/enm_spitter/walk-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "7f6c47bfc35cd17ace4976957f78b28f6ba4983c69cb9054de2837fe78364127",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "99976f75ca63299562b85a4a9c86b8ff4e2eb749",
+      "existingGitSha": "99976f75ca63299562b85a4a9c86b8ff4e2eb749",
+      "existingSha256": "7f6c47bfc35cd17ace4976957f78b28f6ba4983c69cb9054de2837fe78364127"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "art-source/enm_spitter/combat-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "8e9951d1a9c4c8d495750bf0fc709a00ed89441666158e77d8b8a5a97f0649c5",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "0a05c6ed4e2c78e154f06f5d43ca2cb9f277be56",
+      "existingGitSha": "0a05c6ed4e2c78e154f06f5d43ca2cb9f277be56",
+      "existingSha256": "8e9951d1a9c4c8d495750bf0fc709a00ed89441666158e77d8b8a5a97f0649c5"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "art-source/enm_spitter/die-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "aec29407e877be989019a8281f238a7be4ba02eb0e99bcf9dfab9fd71311ad23",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "73830816b02458457dd37c146b9927ccd4e3096b",
+      "existingGitSha": "73830816b02458457dd37c146b9927ccd4e3096b",
+      "existingSha256": "aec29407e877be989019a8281f238a7be4ba02eb0e99bcf9dfab9fd71311ad23"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "art-source/enm_dog/run-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "7e8aeba623469b57c9ed82936b2b623939d5a871ea3ecae592c240bca59e2d2e",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "029f053012274496c196d8287f83e28358db6322",
+      "existingGitSha": "029f053012274496c196d8287f83e28358db6322",
+      "existingSha256": "7e8aeba623469b57c9ed82936b2b623939d5a871ea3ecae592c240bca59e2d2e"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "art-source/enm_dog/combat-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "1fc06f4a6f182bf6a6270bc13ccc09d30534048bc9cdb05cbf267b5d23de24d9",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "c75c9a25feb0495dd8d57c694c3c0c0ccc18af89",
+      "existingGitSha": "c75c9a25feb0495dd8d57c694c3c0c0ccc18af89",
+      "existingSha256": "1fc06f4a6f182bf6a6270bc13ccc09d30534048bc9cdb05cbf267b5d23de24d9"
+    },
+    {
+      "archive": "rotline-tier2-enemies (2).zip",
+      "path": "art-source/enm_dog/die-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "b08b413a94d8dbace938350c24001140233068b688c9701610c68eca4d4a66c4",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "08bbffc6f9751b8cd4727496639ae5f2ccf5db79",
+      "existingGitSha": "08bbffc6f9751b8cd4727496639ae5f2ccf5db79",
+      "existingSha256": "b08b413a94d8dbace938350c24001140233068b688c9701610c68eca4d4a66c4"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_idle_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "b7ce870d049fab8b2873e9fbb1e54288e157a0061935b9566de2043aadc99b38",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "idle",
+      "bbox": [
+        21,
+        5,
+        43,
+        64
+      ],
+      "opaquePixels": 629,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 1,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "0072221bb501def041db031e6d52dfca07fc73b0",
+      "existingGitSha": "16e55e34bde85a467b425eceed32423a476b1efa",
+      "existingSha256": "8c5351aa540b80b4b5a0bda1f2d4b3effbfbdbbcf19159a97fe6aaa74b3211b8"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_idle_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "57f90804e80c1dff7252a64dc62f3d48da0276b25a324ae41e8fab243586f97d",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "idle",
+      "bbox": [
+        21,
+        5,
+        43,
+        64
+      ],
+      "opaquePixels": 613,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 1,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "6b21eaea929d024f96e4c4a8ab9c497964d4ac1b",
+      "existingGitSha": "73ee181506a92b50a7f9fbbf19dcd7fa717e6356",
+      "existingSha256": "921bf72db12f4c872d8d748d8ae4da204744fc4abadda7b043b54c3610c42e53"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_walk_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "610bf2ebc09fd6f9383c1d2a75bdec2c75ba35805b7f4bc4638fac7ef849dcbf",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "walk",
+      "bbox": [
+        21,
+        5,
+        43,
+        64
+      ],
+      "opaquePixels": 623,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "ddf730e84c3fdf2f02135f98fde49a053102a920",
+      "existingGitSha": "b532d4d15e192dd123ad957f8fb70fd14c9accae",
+      "existingSha256": "b9307b530fa1b0112349b81ae2c029045fcad9f7e8e1b5e4c8b400bc44f687dc"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_walk_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "d620c4e50c22087fd02ef31760a7d86e47ce1d4b4e89f02bf99e7ef5ea087ced",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "walk",
+      "bbox": [
+        21,
+        5,
+        43,
+        64
+      ],
+      "opaquePixels": 616,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "6ce68c6f858129f75b7b907c5df1093d76e8f5a4",
+      "existingGitSha": "78378553b5f7db660d99ba3738b5cb7a0f6f9924",
+      "existingSha256": "1fed1fda7f54f75cfb9796197b203e31fe56ab053bfc23570ae1b24ca1679bb0"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_walk_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "5f81cb69f2bd743b37ce3ccc5e5a937504a5efd45b75b2faad4cbda37d96bef1",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "walk",
+      "bbox": [
+        21,
+        5,
+        43,
+        64
+      ],
+      "opaquePixels": 623,
+      "bottomGap": 0,
+      "colors": 20,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "3aa6763a8eccb25cea0b7f4a77cb550aca8296f7",
+      "existingGitSha": "47b1586eedcbe6d2bd00302b178db22f37bf12af",
+      "existingSha256": "fb3319e459514c3518cdb402d9b9c9460e3365f3250342c7d46ef22e2a5c5837"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_walk_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "11417c796ff93246602894985a5b0de722d2998d84447ec6b216b81ece2711fa",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "walk",
+      "bbox": [
+        21,
+        5,
+        43,
+        64
+      ],
+      "opaquePixels": 626,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "4127cce674f2313ac9c5a9a0ffdb9fa65a530853",
+      "existingGitSha": "e8ea7ab36f487e10668464693949abec2c32cabc",
+      "existingSha256": "ca8faaecb50ac52f4ce1f82475cb82fa56d3b27d2e9d9b99f85643b61a2012ee"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_scream_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "61abb96ac8a59282a9e8b2c751c2eb96ea46c6189e6312a60fe23d47e0a469cf",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "scream",
+      "bbox": [
+        16,
+        9,
+        48,
+        64
+      ],
+      "opaquePixels": 625,
+      "bottomGap": 0,
+      "colors": 22,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "38e57d30306fbdf460082ac665a6be0f55aafd5b",
+      "existingGitSha": "b8ba2120fce4ced0f3728287f97451686cf12a6b",
+      "existingSha256": "64aab950372cfba828664cf9802fee6b2c260af259788dc52585cb2e13af4e07"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_scream_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "d2a0a2792d7c60dfe8e86eade042e82509f50501032e6053c08f92eafc7f7e51",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "scream",
+      "bbox": [
+        18,
+        5,
+        46,
+        64
+      ],
+      "opaquePixels": 633,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 1,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "38a56cf23052187dbc26cfde9ff4bdc8793ddf6f",
+      "existingGitSha": "e203e141266bc3707b96784750c366f32a7a603b",
+      "existingSha256": "97e60b1653da634105b462251e5874137010797c1ace2cd4dbfa12d50697e20f"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_pain_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "aeb2e8dc20c0e0a5fef2e0935fc72e4fe2d2c34a95c6eb2638615a9b8efd3c1b",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "pain",
+      "bbox": [
+        19,
+        10,
+        46,
+        64
+      ],
+      "opaquePixels": 601,
+      "bottomGap": 0,
+      "colors": 20,
+      "fullbright": 1,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "70f7c4e86b622456ceb16f7066c833d3b5a1ae66",
+      "existingGitSha": "187110809f6d4f68eeb47e0b319fc550259f7796",
+      "existingSha256": "0bc118c6d2ed8fc1a6e200d7792b07690019bfab395a3463e0195127d24543bc"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_die_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "b34e1fd25526d641c4b8a4b035896fdd9a0e59b1337da6b5941e326e760871da",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "die",
+      "bbox": [
+        16,
+        12,
+        48,
+        64
+      ],
+      "opaquePixels": 673,
+      "bottomGap": 0,
+      "colors": 20,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "81af05779c731a0763006c5543e2e957ee419d29",
+      "existingGitSha": "d8976014ec2b806249bf399768387dafca1a0cb4",
+      "existingSha256": "1fc290b704405c058dd35060ecbd2166ff08eafd4d7c55b6a5f06b3978e60313"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_die_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "505790b88db4a76486230a4a5f3a67c022b24394c754026132386340fd893c9c",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "die",
+      "bbox": [
+        17,
+        17,
+        48,
+        64
+      ],
+      "opaquePixels": 694,
+      "bottomGap": 0,
+      "colors": 23,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "40dc5e933aacbf88a68b84c4e7ba846f69b18481",
+      "existingGitSha": "43edb146cd95791ca8b803bfcc247a40dd89b349",
+      "existingSha256": "34a5488f70a6dd9c61dfd5db60c917beebe40be5ed91862ddc92052ab2f7c03a"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_die_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "f49fcec5e1b42a80a84be74e727a38595f4bd9caa0a0fd471e2d7acea4c1d424",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "die",
+      "bbox": [
+        13,
+        29,
+        52,
+        64
+      ],
+      "opaquePixels": 600,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 2,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "2c3c3c3f06a4fc0a0bc309a842d16fd4c8d70f12",
+      "existingGitSha": "4c9332254767c183aedba2637449fcb84d829acd",
+      "existingSha256": "539a53015e10378da1150fdf3c44f2e7660a9ef2ef06919c53c08e2a5a398a16"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_die_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "67f4def89ada66e7c590ba11ccddf3a290aed0e389a40f91f29c827d28f34266",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "die",
+      "bbox": [
+        3,
+        49,
+        61,
+        64
+      ],
+      "opaquePixels": 511,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 3,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "1426c7dbcf35638f3420f5630502a16f96cd7ec1",
+      "existingGitSha": "63866c25af109b37a447fa22f50f1a01757fc776",
+      "existingSha256": "a2bcd7ffabd706c60604c8382f99e632e238b8fc9344fffa4201aec9dfbd38e8"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_screamer_die_a1_f5.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "97a20078c998d6abcba48030faadf2c22a4f32c71d3484ecc4c354d87d9e76b7",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_screamer",
+      "state": "die",
+      "bbox": [
+        2,
+        50,
+        62,
+        64
+      ],
+      "opaquePixels": 495,
+      "bottomGap": 0,
+      "colors": 19,
+      "fullbright": 3,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "f8964baf6801001e4aa60219b20688cbcb49b2dc",
+      "existingGitSha": "05705910977893be3a952d1f4015357bd73fc077",
+      "existingSha256": "afe4817811d83cb78d6ebc134c9ad5663ee52f3a489476a398feb8d60a0e9736"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_idle_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "48a12cd623356c50e4963cc158e61a9adeeccb69470056f4948313291022e644",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "idle",
+      "bbox": [
+        16,
+        8,
+        49,
+        64
+      ],
+      "opaquePixels": 905,
+      "bottomGap": 0,
+      "colors": 25,
+      "fullbright": 14,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "f1cdfdff9dbde6328026ca2d608749fad7c59005",
+      "existingGitSha": "6945289fbcc91762b3dc1a8befdcd1f63429fed8",
+      "existingSha256": "e1c5a9ed652a2861becfb8f81aebcfac766f2d1ee36e9cb4fce4491c721aa464"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_idle_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "ff0af6a6b3c539e828b5eb18cddb5977969a5b0544038ce012f323d2959ef875",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "idle",
+      "bbox": [
+        19,
+        8,
+        45,
+        64
+      ],
+      "opaquePixels": 889,
+      "bottomGap": 0,
+      "colors": 23,
+      "fullbright": 5,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "b7141399273aeb56ed60ccce8a31acdc05a0d7ee",
+      "existingGitSha": "ff2ba93b734ec614c820f581137ba21811756421",
+      "existingSha256": "19f377015b1172f822c54a7a26d3a3dceb97a0e1cbeca3cbc76919b68bd45d4a"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_walk_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "b06fa6397e24ef0d8909884307ec6dcbbf00bcc19b428870bf20cd28d28ca0da",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "walk",
+      "bbox": [
+        18,
+        8,
+        47,
+        64
+      ],
+      "opaquePixels": 875,
+      "bottomGap": 0,
+      "colors": 21,
+      "fullbright": 14,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "3e3058e3ff99b5c87e6e1423eb0f34905a5a2dab",
+      "existingGitSha": "cf3753ee1a86a45042e1e9a43614be789ea0b480",
+      "existingSha256": "581d56cd17cecfb763f3e6fc357c725f9186cf6f0458fa26ac1a0c63c6439dba"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_walk_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "1ee35924646eaa5ee07dd4920e7d3f17264ecd40bca39f0b93ec2993c697ae85",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "walk",
+      "bbox": [
+        19,
+        8,
+        46,
+        64
+      ],
+      "opaquePixels": 783,
+      "bottomGap": 0,
+      "colors": 22,
+      "fullbright": 13,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "741620b1a6c9e5372a25ab5af714a9f155dddba8",
+      "existingGitSha": "195074e3078d256f3b5c3e30de18b22f9722f081",
+      "existingSha256": "9a1b6e1d4b3e7b012825d9ca46f9e905d7ca441ccaa189f705bd98ed3cb3ef0c"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_walk_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "1b5eb17801d572a0e45efc82bbaae6dfcdd5bd444dc589b8db60d69d708caa6f",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "walk",
+      "bbox": [
+        21,
+        8,
+        44,
+        64
+      ],
+      "opaquePixels": 828,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "b11a04431e7e21d9a2cf1eb023cfc6f8e5348bb0",
+      "existingGitSha": "a0c3ebe51cca5fa55f1d4861a48c8ccbbf8f96f4",
+      "existingSha256": "c6d03e83d2f24e2d178423e21a2dd634e55c340ee555a11e7d8fc1caeb55d4e8"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_walk_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "09c56bdf2a6def08de4a4178054112fbf225c2d76964d86a12c0171c41073fed",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "walk",
+      "bbox": [
+        17,
+        8,
+        47,
+        64
+      ],
+      "opaquePixels": 885,
+      "bottomGap": 0,
+      "colors": 24,
+      "fullbright": 13,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "d76030c1344be99e36a062d95c4421592fa7445a",
+      "existingGitSha": "5fee9c3ae4e88b6b2a00a11a0d5fef9dbb75e985",
+      "existingSha256": "0352931a175436ce5389cbb8f11748c1d2dac5650fb3b84c78147f7dd9eecb75"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_throw_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "a6622f36b7222b202a09bf6fc0836fbfc425c5e067a22d7f42774822b13c66c2",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "throw",
+      "bbox": [
+        17,
+        5,
+        48,
+        64
+      ],
+      "opaquePixels": 876,
+      "bottomGap": 0,
+      "colors": 24,
+      "fullbright": 6,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "85be4b71083b5173f0730e54a966600ee0064405",
+      "existingGitSha": "bcb4dcc866f5c601108bec521c345c78bcb6f366",
+      "existingSha256": "2b129944d1ff5ae405f470c07386dbcdc7e7941d8a905ddbd16f04087a616578"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_throw_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "41a8ce44d8bac35448225532940c6a97f9352e21918820ad68b6d8122e25a685",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "throw",
+      "bbox": [
+        16,
+        4,
+        48,
+        64
+      ],
+      "opaquePixels": 713,
+      "bottomGap": 0,
+      "colors": 24,
+      "fullbright": 9,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "c2a7d878ee327389110366866e8998367d157fb0",
+      "existingGitSha": "7c42eafacbe77d9195bd091bb8b7a11c3a87aac3",
+      "existingSha256": "e07570362bd2224db0af312f56893477b5f92021a8083ea0a40eb99410261782"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_throw_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "7f0c6adcec02894c36c4b5ec5b6dcecf585676cf062ce1dad1092ce935f04214",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "throw",
+      "bbox": [
+        18,
+        9,
+        46,
+        64
+      ],
+      "opaquePixels": 741,
+      "bottomGap": 0,
+      "colors": 18,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "13ee4523fea1c7450d3678897cbf33c5ff8163d8",
+      "existingGitSha": "d62f95cef2f7845e6dc79d889d5d3c3563928016",
+      "existingSha256": "d2a668f34c6886c3dcecfb7d0d17abc3f6d7d2e6897ed4b3b95547f723971c84"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_pain_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "7a10cc47adb7f5a2e9588977daff223af6cc60d0a3e35be61fe5ab5ce70621bf",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "pain",
+      "bbox": [
+        21,
+        11,
+        44,
+        64
+      ],
+      "opaquePixels": 757,
+      "bottomGap": 0,
+      "colors": 24,
+      "fullbright": 5,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "36f2b6d568f20a4aa001dcaea2c4d10ecb6688f1",
+      "existingGitSha": "94f30376f34492f7725cf790309e608d1d2f2c25",
+      "existingSha256": "c2cbcd7b8a3c8997fdbb2a747108f5c3f8f3f946191bf9b4027094d6f540b973"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_die_a1_f1.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "aa36a0095d41c29598d61bd5e5242a892acaefc3993d8be39091d56f4878f424",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "die",
+      "bbox": [
+        14,
+        12,
+        51,
+        64
+      ],
+      "opaquePixels": 834,
+      "bottomGap": 0,
+      "colors": 21,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "028b038c6051597080ed7ef6fa393012e4e402b3",
+      "existingGitSha": "746c1fe9ab407ab2160fd140041eed9f04779ab9",
+      "existingSha256": "4f7e917c8b23e234e3d8ad9fbabdca95c0ae5efb0d082dff8758d13bbb037ef0"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_die_a1_f2.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "a486becedab3fadd36b4618101f812ddeeb3121e921ef4f76e4d5260ba7f948d",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "die",
+      "bbox": [
+        16,
+        20,
+        49,
+        64
+      ],
+      "opaquePixels": 897,
+      "bottomGap": 0,
+      "colors": 20,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "79798ee7e271634686c3db4f2d520fa2b782c42e",
+      "existingGitSha": "0fffe5f1838a3f31e020578a12210f076c8fe034",
+      "existingSha256": "11a410ce2f226b27b62ab56364abfb35da45e35178f753be3f751a14b079ebdc"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_die_a1_f3.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "d3978b1440824d5bf5011f8c1e47952af35430938463b1297afe97403048f2c5",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "die",
+      "bbox": [
+        11,
+        27,
+        53,
+        64
+      ],
+      "opaquePixels": 914,
+      "bottomGap": 0,
+      "colors": 22,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "a95896ad7c34c1078d818beb96c03e8f2d1b0b3e",
+      "existingGitSha": "bc928179b69148b31dda0706295ab99d820c0b69",
+      "existingSha256": "27c53801bb916cce8d4a34cdfb234fa5e69f3dcd15846c91e291098c65a4479e"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_die_a1_f4.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "c96469bd7459407039d96764001a8a48d35dc058bd5fa72e57b1b317fc19b792",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "die",
+      "bbox": [
+        2,
+        42,
+        62,
+        64
+      ],
+      "opaquePixels": 771,
+      "bottomGap": 0,
+      "colors": 20,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "a257cb1c519b7628e5176cecf29393059331eead",
+      "existingGitSha": "f871b700467c929fcf9d3ebc00443c7cd9f86980",
+      "existingSha256": "ca8edd8e7c4157b28cebe28931f6541083d10584b83a07526bc5e1147bb60dbd"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "assets/sprites/enemies/enm_raider_fire_die_a1_f5.png",
+      "raw": false,
+      "size": [
+        64,
+        64
+      ],
+      "sha256": "ab9611344c99451b71b1f9f9d81691dd81f6453a6ed6f9346263e7242f634b54",
+      "existing": "different",
+      "problems": [],
+      "asset": "enm_raider_fire",
+      "state": "die",
+      "bbox": [
+        2,
+        48,
+        62,
+        64
+      ],
+      "opaquePixels": 715,
+      "bottomGap": 0,
+      "colors": 20,
+      "fullbright": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "incomingGitSha": "be8ed629c72daacd1e37c56dde667991fdab3117",
+      "existingGitSha": "ab095ee99f92e22bb4426aefeb52f4ce0564ed3d",
+      "existingSha256": "eb252d11acf7860ff6c175759f78b6d29b4dfd50b2e7f0267258af60206f9e01"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "art-source/enm_screamer/walk-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "771fd8dabbed55e034d8cab870529e0e9f0393c989720d1aeaba6597ac5d0ff7",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "b6270a2659c43285669cb4788bd6f4ae3115afb3",
+      "existingGitSha": "b6270a2659c43285669cb4788bd6f4ae3115afb3",
+      "existingSha256": "771fd8dabbed55e034d8cab870529e0e9f0393c989720d1aeaba6597ac5d0ff7"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "art-source/enm_screamer/combat-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "605bccd328edb3da33f73d13dfa718b0002f6d0b4b2b8ea8623c2e7dc907fecf",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "d2bf97e7344d38301e71e903390a2dde9bab1728",
+      "existingGitSha": "d2bf97e7344d38301e71e903390a2dde9bab1728",
+      "existingSha256": "605bccd328edb3da33f73d13dfa718b0002f6d0b4b2b8ea8623c2e7dc907fecf"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "art-source/enm_screamer/die-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "9ef710dd988c3209d36272449b1fe4d9ec9e2804a2bddc66f9e64891eadfb6a7",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "6e1c8c8f9e7c47bee69b6b3d3da5fa0397fdb255",
+      "existingGitSha": "6e1c8c8f9e7c47bee69b6b3d3da5fa0397fdb255",
+      "existingSha256": "9ef710dd988c3209d36272449b1fe4d9ec9e2804a2bddc66f9e64891eadfb6a7"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "art-source/enm_raider_fire/walk-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "839c6835eb4e17c6d5a35363969fac22e50983d1c632fbc828b45a2cef4a5dfc",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "cdfe1bb989810b74662269b0a88874a9e4051807",
+      "existingGitSha": "cdfe1bb989810b74662269b0a88874a9e4051807",
+      "existingSha256": "839c6835eb4e17c6d5a35363969fac22e50983d1c632fbc828b45a2cef4a5dfc"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "art-source/enm_raider_fire/combat-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "e03edf264f5619fa8bc31a52c8ef36fe9339040a2f85a043b887b64204d28dba",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "408403e7e618d907446046973e621c428abf9358",
+      "existingGitSha": "408403e7e618d907446046973e621c428abf9358",
+      "existingSha256": "e03edf264f5619fa8bc31a52c8ef36fe9339040a2f85a043b887b64204d28dba"
+    },
+    {
+      "archive": "rotline-tier3-enemies (2).zip",
+      "path": "art-source/enm_raider_fire/die-raw.png",
+      "raw": true,
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "dc4f36ab577524acccee0cbbcc24207e02d8ef02eac6f2721dc99152aa329420",
+      "existing": "same",
+      "problems": [],
+      "incomingGitSha": "a490ff307b60fc8c233df831b4f78ea702b4165d",
+      "existingGitSha": "a490ff307b60fc8c233df831b4f78ea702b4165d",
+      "existingSha256": "dc4f36ab577524acccee0cbbcc24207e02d8ef02eac6f2721dc99152aa329420"
+    }
+  ],
+  "review": {
+    "decision": "Accept57 changed runtime sprites unchanged from supplied ZIPs;30 runtime sprites and12 sources already match the repository exactly.",
+    "resolution": "64x64 is the manifest standard for these enemies. Upright humans are about56px tall. New exports generally occupy more of that fixed canvas, rather than increasing canvas resolution. High-resolution raw sheets remain in art-source.",
+    "visualReview": "All87 frames reviewed in six enlarged contact sheets and an old/new comparison. No clipped side edges; zombie eyes remain green and raider eyes dark. Fullbright on the raider is confined to its fire effects.",
+    "knownAnimationExceptions": [
+      "Dog run frame2 and bite frame2 have a5px bottom gap, retained as airborne running/pouncing poses. These actions were already airborne in the previously imported version."
+    ],
+    "improvements": [
+      "Several sprites and collapse poses use more of the64px canvas.",
+      "Raider death frame4 now touches the bottom row, removing the prior1px gap."
+    ],
+    "runtimePlaytest": false,
+    "sources": "All12 supplied source sheets are byte-identical to existing files, verified against the remote Git tree before import."
+  },
+  "validation": {
+    "command": "npm run check:assets",
+    "result": "passed",
+    "tier1": [
+      151,
+      151
+    ],
+    "tier2": [
+      265,
+      422
+    ],
+    "tier3": [
+      29,
+      76
+    ]
+  }
+}
