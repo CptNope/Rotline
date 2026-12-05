@@ -8,6 +8,8 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- `npm run bench`: render cost per level at 1×–3× and simulation cost per tick; `--save` / `--check` compare every frame's pixels before and after a change.
+- A golden-image render test (`tests/render.test.mjs`): a fixed level from fixed viewpoints must render exactly the reference picture, view, glow and HUD.
 - Seventh and last level, The Bloom (`levels/z7_bloom.json`), with the final boss: through the breach under a toxic sky, an overgrown avenue, spore caverns full of tendrils and digestive pools (yellow keycard), a cocoon gallery whose cocoons split open (blue keycard), and the Hive Heart's chamber. The heart is armoured until its four tendrils are cut ("Tendrils cut: 2 of 4"); then its core is exposed, it grows crawlers from its body, floods the floor with acid at half health, and its death opens the way to the evac helicopter. Two secrets, one with Rage serum.
 - An ending screen after the last level.
 - Shielded enemies (`"shielded"` flag) and a `shield` trigger action; bosses that summon (`summon`), show a core once exposed (`coreState`) and rise when woken (`wakeState`). An enemy type with no death frames bursts into gore instead of standing there.
@@ -61,6 +63,8 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Changed
 
+- The renderer is 2–2.3× faster at render scales 2× to 4× (Chrome, real art: 3× from 16 to 7.5 ms per frame, 4× from 31 to 13 ms), with a pixel-identical picture. Walls are drawn first and floors and ceilings only where no wall is, floor and ceiling rows look textures and light up once per map cell instead of per pixel, close walls shade each texel once, and sprites compute texture rows once. Auto render resolution now reaches higher scales on the same computers.
+- Every sound effect is rendered in the audio worker right after sound starts, so explosions, boss roars and the level-complete sting no longer stall the frame they first play in (first play of three of them: 30 ms → 1.4 ms; the stall on the first click halved).
 - The Warden fires every 0.8 s for 4–7 per pellet (was 0.5 s, 4–8), and enrages below half health (faster, shorter cooldowns). Standing in the open with 100 health and 75 armour you last about 9 s, not 6: cover matters without every peek being fatal.
 - A screamer's scream says "A scream echoes. Everything nearby heard it." instead of mentioning a street, since screamers now appear indoors.
 - The game is no longer letterboxed at whole-number scales by default; the Off video preset keeps the old look.

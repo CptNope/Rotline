@@ -36,6 +36,13 @@ export class Renderer {
     // The presenter blurs it into bloom, so only things that give off light glow.
     this.glow = new Uint32Array(this.vw * this.vh);
     this.zbuf = new Float32Array(this.vw);
+    // Scratch space reused every frame.
+    this.wallTop = new Int32Array(this.vw);
+    this.wallBot = new Int32Array(this.vw);
+    this.skyU = new Int32Array(this.vw);
+    this.rowV = new Int32Array(this.vh);
+    this.colShade = new Uint32Array(1024);
+    this.colBright = new Uint8Array(1024);
   }
 
   /** Index the level's flats once, so the per-pixel loop works on small integers. */
@@ -72,67 +79,20 @@ export class Renderer {
     const px = player.x, py = player.y;
     const horizon = Math.floor(VH / 2 + (player.pitch + player.viewBob) * S);
 
-    // ---------------------------------------------------------------- sky + flats
-    const flatTex = this.flatIds.map((id) => assets.animated(id, time, 4));
-    // Flickering flats (fluorescent panels) pick a frame per cell, so lights blink independently.
-    const flick = this.flatIds.map((id) => (assets.anim(id) === 'flicker' ? Array.from({ length: assets.frameCount(id) }, (_, f) => assets.frame(id, null, f)) : null));
-    if (!this.flickerCells) {
-      this.flickerCells = [];
-      level.floors.forEach((_, i) => { const a = this.floorIdx[i], b = this.ceilIdx[i]; if ((a >= 0 && flick[a]) || (b >= 0 && flick[b])) this.flickerCells.push(i); });
-    }
-    for (const ci of this.flickerCells) this.cellFrame[ci] = flickerFrame(time, ci, 2);
-    const sky = assets.frame(level.sky);
-    const rayLX = dirX - planeX, rayLY = dirY - planeY;
-    const rayRX = dirX + planeX, rayRY = dirY + planeY;
-    const skyU = new Int32Array(VW);
-    for (let x = 0; x < VW; x++) {
-      const camX = (2 * x) / VW - 1;
-      const ang = player.angle + Math.atan(camX * PLANE);
-      skyU[x] = (((Math.floor((ang / TAU) * SKY_W) % SKY_W) + SKY_W) % SKY_W);
-    }
+    // Walls are drawn first, onto the glow layer cleared above, so they only write glow for
+    // texels that glow. The order below is walls, then floors and ceilings only where no wall was drawn
+    // (each column's wall span is recorded), then sprites. It gives exactly the picture
+    // of drawing flats first and walls over them, without shading pixels that get covered.
     const W = level.w;
-    for (let y = 0; y < VH; y++) {
-      const floor = y >= horizon;
-      const p = floor ? y - horizon + 0.5 : horizon - y - 0.5;
-      const rowDist = ((floor ? EYE : 1 - EYE) * PJ) / p;
-      const stepX = (rowDist * (rayRX - rayLX)) / VW;
-      const stepY = (rowDist * (rayRY - rayLY)) / VW;
-      let fx = px + rowDist * rayLX;
-      let fy = py + rowDist * rayLY;
-      const grid = floor ? this.floorIdx : this.ceilIdx;
-      const skyV = Math.max(0, Math.min(SKY_H - 1, SKY_H - 1 - Math.floor((horizon - y) / (1.5 * S))));
-      const row = y * VW;
-      for (let x = 0; x < VW; x++, fx += stepX, fy += stepY) {
-        const cx = Math.floor(fx), cy = Math.floor(fy);
-        let ti = -1;
-        let L = 0;
-        if (cx >= 0 && cy >= 0 && cx < W && cy < level.h) {
-          const ci = cy * W + cx;
-          ti = grid[ci];
-          L = level.light[ci];
-        }
-        if (ti < 0) {
-          if (floor) { buf[row + x] = 0xff0b0a0c; continue; }
-          buf[row + x] = sky.data[skyV * sky.w + skyU[x]] | 0xff000000;
-          continue;
-        }
-        const fl = flick[ti];
-        const t = fl ? fl[Math.min(fl.length - 1, this.cellFrame[cy * W + cx])] : flatTex[ti];
-        const tx = Math.floor((fx - cx) * t.w) & (t.w - 1);
-        const ty = Math.floor((fy - cy) * t.h) & (t.h - 1);
-        const i = ty * t.w + tx;
-        const c = t.data[i];
-        if (t.bright[i]) buf[row + x] = glow[row + x] = c | 0xff000000;
-        else buf[row + x] = shade(c, this.light(rowDist, L));
-      }
-    }
+    const wallTop = this.wallTop, wallBot = this.wallBot;
 
     // ---------------------------------------------------------------- walls
+    const colShade = this.colShade, colBright = this.colBright;
     for (let x = 0; x < VW; x++) {
       const camX = (2 * x) / VW - 1;
       const rdx = dirX + planeX * camX, rdy = dirY + planeY * camX;
       const hit = castRay(level, px, py, rdx, rdy, 64);
-      if (!hit) { this.zbuf[x] = 1e9; continue; }
+      if (!hit) { this.zbuf[x] = 1e9; wallTop[x] = wallBot[x] = 0; continue; }
       const d = Math.max(hit.dist, 1e-4);
       this.zbuf[x] = d;
       const lineH = PJ / d;
@@ -140,6 +100,9 @@ export class Renderer {
       const bottom = horizon + EYE * lineH;
       const y0 = Math.max(0, Math.ceil(top));
       const y1 = Math.min(VH, Math.ceil(bottom));
+      wallTop[x] = y0;
+      wallBot[x] = Math.max(y0, y1);
+      if (y1 <= y0) continue;
       const id = hit.jamb ? 'int_door_jamb' : hit.id;
       const ci = level.inside(hit.cellX, hit.cellY) ? hit.cellY * W + hit.cellX : -1;
       const fixed = ci >= 0 && !hit.door ? level.wallFrame[ci] : -1;
@@ -152,12 +115,90 @@ export class Renderer {
       const s = Math.round(this.light(d, L) * (hit.side === 1 ? SIDE_SHADE : 1));
       const vStep = t.h / lineH;
       let v = (y0 - top) * vStep;
-      for (let y = y0; y < y1; y++, v += vStep) {
-        const i = Math.min(t.h - 1, Math.floor(v)) * t.w + tx;
-        const c = t.data[i];
-        const k = y * VW + x;
-        if (t.bright[i]) buf[k] = glow[k] = c | 0xff000000;
-        else { buf[k] = shade(c, s); glow[k] = 0; }
+      const data = t.data, bright = t.bright, tw = t.w, th = t.h;
+      if (y1 - y0 > th) {
+        // Taller than the texture: shade each texel of this column once.
+        for (let ty = 0, i = tx; ty < th; ty++, i += tw) {
+          const c = data[i];
+          colBright[ty] = bright[i];
+          colShade[ty] = bright[i] ? (c | 0xff000000) >>> 0 : shade(c, s);
+        }
+        for (let y = y0, k = y0 * VW + x; y < y1; y++, v += vStep, k += VW) {
+          const ty = Math.min(th - 1, Math.floor(v));
+          const c = colShade[ty];
+          buf[k] = c;
+          if (colBright[ty]) glow[k] = c;
+        }
+      } else {
+        for (let y = y0, k = y0 * VW + x; y < y1; y++, v += vStep, k += VW) {
+          const i = Math.min(th - 1, Math.floor(v)) * tw + tx;
+          const c = data[i];
+          if (bright[i]) buf[k] = glow[k] = c | 0xff000000;
+          else buf[k] = shade(c, s);
+        }
+      }
+    }
+
+    // ---------------------------------------------------------------- sky + flats
+    const flatTex = this.flatIds.map((id) => assets.animated(id, time, 4));
+    // Flickering flats (fluorescent panels) pick a frame per cell, so lights blink independently.
+    const flick = this.flatIds.map((id) => (assets.anim(id) === 'flicker' ? Array.from({ length: assets.frameCount(id) }, (_, f) => assets.frame(id, null, f)) : null));
+    if (!this.flickerCells) {
+      this.flickerCells = [];
+      level.floors.forEach((_, i) => { const a = this.floorIdx[i], b = this.ceilIdx[i]; if ((a >= 0 && flick[a]) || (b >= 0 && flick[b])) this.flickerCells.push(i); });
+    }
+    for (const ci of this.flickerCells) this.cellFrame[ci] = flickerFrame(time, ci, 2);
+    const sky = assets.frame(level.sky);
+    const skyData = sky.data, skyW = sky.w;
+    const rayLX = dirX - planeX, rayLY = dirY - planeY;
+    const rayRX = dirX + planeX, rayRY = dirY + planeY;
+    const skyU = this.skyU;
+    for (let x = 0; x < VW; x++) {
+      const camX = (2 * x) / VW - 1;
+      const ang = player.angle + Math.atan(camX * PLANE);
+      skyU[x] = (((Math.floor((ang / TAU) * SKY_W) % SKY_W) + SKY_W) % SKY_W);
+    }
+    const LH = level.h, light = level.light, cellFrame = this.cellFrame, minShade = this.minShade;
+    for (let y = 0; y < VH; y++) {
+      const floor = y >= horizon;
+      const p = floor ? y - horizon + 0.5 : horizon - y - 0.5;
+      const rowDist = ((floor ? EYE : 1 - EYE) * PJ) / p;
+      const stepX = (rowDist * (rayRX - rayLX)) / VW;
+      const stepY = (rowDist * (rayRY - rayLY)) / VW;
+      let fx = px + rowDist * rayLX;
+      let fy = py + rowDist * rayLY;
+      const grid = floor ? this.floorIdx : this.ceilIdx;
+      const skyRow = Math.max(0, Math.min(SKY_H - 1, SKY_H - 1 - Math.floor((horizon - y) / (1.5 * S)))) * skyW;
+      const fall = Math.max(minShade, 1 - rowDist / MAX_DIST); // this.light(rowDist, L) = round(fall * L), clamped
+      // Everything below depends only on the map cell, and a row crosses few cells,
+      // so it's looked up again only when the cell changes.
+      let lastCx = -0x7fffffff, lastCy = -0x7fffffff;
+      let ti = -1, s = 0, t = null, tdata = null, tbright = null, tw = 0, th = 0, inside = false;
+      const row = y * VW;
+      for (let x = 0; x < VW; x++, fx += stepX, fy += stepY) {
+        if (y >= wallTop[x] && y < wallBot[x]) continue; // a wall is drawn here
+        const cx = Math.floor(fx), cy = Math.floor(fy);
+        if (cx !== lastCx || cy !== lastCy) {
+          lastCx = cx; lastCy = cy;
+          inside = cx >= 0 && cy >= 0 && cx < W && cy < LH;
+          ti = inside ? grid[cy * W + cx] : -1;
+          if (ti >= 0) {
+            const ci = cy * W + cx;
+            const fl = flick[ti];
+            t = fl ? fl[Math.min(fl.length - 1, cellFrame[ci])] : flatTex[ti];
+            tdata = t.data; tbright = t.bright; tw = t.w; th = t.h;
+            s = Math.max(0, Math.min(256, Math.round(fall * light[ci])));
+          }
+        }
+        if (ti < 0) {
+          buf[row + x] = floor ? 0xff0b0a0c : (skyData[skyRow + skyU[x]] | 0xff000000) >>> 0;
+          continue;
+        }
+        // (fx - cx) is in [0, 1), so truncating with | 0 is the same as Math.floor.
+        const i = ((((fy - cy) * th) | 0) & (th - 1)) * tw + ((((fx - cx) * tw) | 0) & (tw - 1));
+        const c = tdata[i];
+        if (tbright[i]) { buf[row + x] = glow[row + x] = c | 0xff000000; continue; }
+        buf[row + x] = shade(c, s);
       }
     }
 
@@ -172,6 +213,7 @@ export class Renderer {
       sprites.push({ sp, tx, depth });
     }
     sprites.sort((a, b) => b.depth - a.depth);
+    const rowV = this.rowV;
     for (const { sp, tx, depth } of sprites) {
       const t = sp.tex;
       const screenX = (VW / 2) * (1 + tx / depth);
@@ -183,16 +225,17 @@ export class Renderer {
       const ys = Math.max(0, y0), ye = Math.min(VH, Math.floor(floorY));
       if (xs >= xe || ys >= ye) continue;
       const s = sp.fullbright ? 256 : this.light(depth, level.lightAt(sp.x, sp.y));
+      const data = t.data, bright = t.bright, tw = t.w, th = t.h, fb = Boolean(sp.fullbright);
+      // Texture row for each screen row, worked out once for the whole sprite.
+      for (let y = ys; y < ye; y++) rowV[y] = Math.min(th - 1, Math.floor(((y - y0) / sh) * th)) * tw;
       for (let x = xs; x < xe; x++) {
         if (this.zbuf[x] < depth) continue;
-        const u = Math.min(t.w - 1, Math.floor(((x - x0) / sw) * t.w));
-        for (let y = ys; y < ye; y++) {
-          const v = Math.min(t.h - 1, Math.floor(((y - y0) / sh) * t.h));
-          const i = v * t.w + u;
-          const c = t.data[i];
+        const u = Math.min(tw - 1, Math.floor(((x - x0) / sw) * tw));
+        for (let y = ys, k = ys * VW + x; y < ye; y++, k += VW) {
+          const i = rowV[y] + u;
+          const c = data[i];
           if ((c >>> 24) < 128) continue;
-          const k = y * VW + x;
-          if (t.bright[i] || sp.fullbright) buf[k] = glow[k] = c | 0xff000000;
+          if (bright[i] || fb) buf[k] = glow[k] = c | 0xff000000;
           else { buf[k] = shade(c, s); glow[k] = 0; }
         }
       }
