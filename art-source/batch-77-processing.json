@@ -1,0 +1,278 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_lash_a1_f1.png",
+    "sourceBox": {
+      "x0": 42,
+      "x1": 681,
+      "y0": 12,
+      "y1": 718
+    },
+    "scale": 0.26025459688826025,
+    "placedSize": [
+      167,
+      184
+    ],
+    "bottomSupportPixels": [
+      17,
+      20
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 210,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          53
+        ],
+        "sourcePixels": 611
+      },
+      {
+        "at": [
+          110,
+          54
+        ],
+        "sourcePixels": 100
+      },
+      {
+        "at": [
+          88,
+          56
+        ],
+        "sourcePixels": 219
+      },
+      {
+        "at": [
+          104,
+          59
+        ],
+        "sourcePixels": 374
+      },
+      {
+        "at": [
+          80,
+          59
+        ],
+        "sourcePixels": 104
+      },
+      {
+        "at": [
+          91,
+          59
+        ],
+        "sourcePixels": 75
+      },
+      {
+        "at": [
+          112,
+          61
+        ],
+        "sourcePixels": 440
+      },
+      {
+        "at": [
+          86,
+          63
+        ],
+        "sourcePixels": 394
+      },
+      {
+        "at": [
+          97,
+          65
+        ],
+        "sourcePixels": 705
+      },
+      {
+        "at": [
+          106,
+          65
+        ],
+        "sourcePixels": 38
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_lash_a1_f2.png",
+    "sourceBox": {
+      "x0": 42,
+      "x1": 717,
+      "y0": 12,
+      "y1": 718
+    },
+    "scale": 0.26025459688826025,
+    "placedSize": [
+      176,
+      184
+    ],
+    "bottomSupportPixels": [
+      18,
+      21
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 210,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          53
+        ],
+        "sourcePixels": 636
+      },
+      {
+        "at": [
+          109,
+          54
+        ],
+        "sourcePixels": 96
+      },
+      {
+        "at": [
+          87,
+          56
+        ],
+        "sourcePixels": 215
+      },
+      {
+        "at": [
+          104,
+          59
+        ],
+        "sourcePixels": 384
+      },
+      {
+        "at": [
+          80,
+          59
+        ],
+        "sourcePixels": 101
+      },
+      {
+        "at": [
+          91,
+          59
+        ],
+        "sourcePixels": 78
+      },
+      {
+        "at": [
+          112,
+          61
+        ],
+        "sourcePixels": 456
+      },
+      {
+        "at": [
+          85,
+          63
+        ],
+        "sourcePixels": 420
+      },
+      {
+        "at": [
+          97,
+          65
+        ],
+        "sourcePixels": 732
+      },
+      {
+        "at": [
+          106,
+          65
+        ],
+        "sourcePixels": 36
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_lash_a1_f3.png",
+    "sourceBox": {
+      "x0": 42,
+      "x1": 681,
+      "y0": 12,
+      "y1": 718
+    },
+    "scale": 0.26025459688826025,
+    "placedSize": [
+      167,
+      184
+    ],
+    "bottomSupportPixels": [
+      17,
+      21
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 209,
+    "eyeFixes": [
+      {
+        "at": [
+          96,
+          53
+        ],
+        "sourcePixels": 606
+      },
+      {
+        "at": [
+          110,
+          54
+        ],
+        "sourcePixels": 83
+      },
+      {
+        "at": [
+          88,
+          56
+        ],
+        "sourcePixels": 223
+      },
+      {
+        "at": [
+          104,
+          59
+        ],
+        "sourcePixels": 359
+      },
+      {
+        "at": [
+          80,
+          59
+        ],
+        "sourcePixels": 107
+      },
+      {
+        "at": [
+          91,
+          59
+        ],
+        "sourcePixels": 79
+      },
+      {
+        "at": [
+          112,
+          61
+        ],
+        "sourcePixels": 442
+      },
+      {
+        "at": [
+          86,
+          63
+        ],
+        "sourcePixels": 425
+      },
+      {
+        "at": [
+          97,
+          65
+        ],
+        "sourcePixels": 722
+      },
+      {
+        "at": [
+          106,
+          65
+        ],
+        "sourcePixels": 38
+      }
+    ]
+  }
+]
