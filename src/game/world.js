@@ -413,7 +413,7 @@ export class World {
       }, this.assets));
     } else if (atk.type === 'scream') {
       this.spawnEffect(atk.fx, e.x, e.y, { z: 0.5 });
-      this.message('A scream echoes through the street.', 2);
+      this.message('A scream echoes. Everything nearby heard it.', 2);
       for (const t of this.things) if (t instanceof Enemy && Math.hypot(t.x - e.x, t.y - e.y) < atk.range) t.wake(this);
     }
   }

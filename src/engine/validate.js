@@ -86,6 +86,7 @@ export function validateLevel(json, ids) {
       }
       if (a.do === 'collapse' && !l.isWall(a.target?.[0], a.target?.[1])) warn(`${name}: nothing to collapse at ${a.target}`, a.target);
       if (a.do === 'trigger' && !triggerIds.has(a.target)) err(`${name}: no trigger with id "${a.target}"`);
+      if (a.do === 'wake' && !(json.things || []).some((t) => t.id === a.target && /^(enm|bos)_/.test(t.type))) err(`${name}: "wake" needs the id of an enemy, got "${a.target}"`);
       if (a.do === 'floor') {
         if (!/^flr_/.test(a.id || '') || !ids.has(a.id)) err(`${name}: "floor" needs a floor ID (flr_…), got "${a.id}"`);
         if (!Array.isArray(a.area) || a.area.length !== 4) err(`${name}: "floor" needs an area [x, y, w, h]`);

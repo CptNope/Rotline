@@ -89,6 +89,7 @@ Scripts are data, not code ([ADR 0008](adr/0008-data-driven-triggers.md)). A tri
 | `collapse` | `target` cell | Collapsing street, a wall blown open |
 | `light` | `area`, `level` 0–255 | Lights die when the generator fails |
 | `floor` | `area`, `id` (a `flr_` ID) | Pumps drain a flooded tunnel; a boss floods the floor with acid |
+| `wake` | `target` (an enemy's `id`) | A boss reveal: wake it the moment the floodlights come on, even if it can't see you yet |
 | `sound` | `id`, optional `at` marker id | Distant screams, radio static. Any sound name from `SOUNDS` in `src/audio/synth.js`, plus `growl`, `siren`, `roar`, `bark`, `explosion_distant`. Good ones for scripts: `radio`, `static`, `rumble`, `scream_distant`, `metal_bang`, `glass`, `alarm`. With `at`, it comes from that marker |
 | `message` | `text`, optional `seconds` | Radio calls, terminal text |
 | `alarm` | `on` / `off` | Switches `int_alarm` walls and alerts nearby enemies |

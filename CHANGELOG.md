@@ -8,6 +8,8 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- Sixth level, The Rotline (`levels/z6_rotline.json`), with the second boss: a night-time no-man's-land of containers, hedgehogs and wire with a live tripwire alarm; Checkpoint Alpha's bunker (alarm cut-off, a radio from Evac Control); a container yard picked over by raiders, with the red keycard locked in a container; a command post whose lever opens the courtyard. There, floodlights snap on and the Warden opens fire: a cover fight among sandbag walls, gabions and containers. At half health it enrages, the floodlights die, sirens sound and it calls dogs and a brute; its death opens the inner gate. Two secrets.
+- `wake` trigger action: wake one enemy by id, for boss reveals and scripted ambushes. Checked by the level checks; editable in the editor.
 - Fifth level, The Foundry (`levels/z5_foundry.json`): a dead power plant built as a hub. The gate to the Rotline needs power from three breakers, thrown in any order: one in the raiders' camp in the coal yard (gunners, firebugs, their dogs and red barrels), one in the boiler house among the furnaces (bloaters, a brute; the blue keycard), and one in the switchyard, where the floodlights die as you arrive. A control-room terminal lists them, the gate reports progress, and restoring power brings a raider counter-attack. Two secrets.
 - `requires.fired` for triggers: fire only after all the listed triggers have, in any order, with an optional `progress` message (`Breakers on: {n} of {total}`). Editable in the editor's inspector.
 - Fourth level, The Underline (`levels/z4_underline.json`), with the first boss: down from the hospital into a subway station, through a derailed train car, wading a flooded tunnel to a sealed floodgate, a pump room (and the flamethrower) whose switch drains the water and opens the gate, a sewer main with acid pools around the red keycard, and the collector chamber where the Abomination waits. At half health it enrages, acid floods the floor and crawlers pour in; killing it opens the way to the Foundry. Two secrets, one with Rage serum.
@@ -56,6 +58,8 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Changed
 
+- The Warden fires every 0.8 s for 4–7 per pellet (was 0.5 s, 4–8), and enrages below half health (faster, shorter cooldowns). Standing in the open with 100 health and 75 armour you last about 9 s, not 6: cover matters without every peek being fatal.
+- A screamer's scream says "A scream echoes. Everything nearby heard it." instead of mentioning a street, since screamers now appear indoors.
 - The game is no longer letterboxed at whole-number scales by default; the Off video preset keeps the old look.
 - `tests/levels.test.mjs` now runs the shared validator on every level in `levels/index.json`.
 
