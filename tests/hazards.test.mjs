@@ -94,3 +94,16 @@ test('requires.fired: a trigger waits for others in any order, reporting progres
   w.update(TICK, NO_INPUT);
   assert.ok(w.messages.some((m) => m.text === 'OPEN'));
 });
+
+test('the wake action wakes one enemy by id', () => {
+  const w = world({
+    things: [{ id: 'boss', type: 'bos_warden', x: 7.5, y: 2.0, flags: ['ambush'] }, { type: 'enm_shambler', x: 5.5, y: 2.0 }],
+    triggers: [{ id: 'reveal', rect: [1, 1, 1, 1], actions: [{ do: 'wake', target: 'boss' }] }],
+  });
+  w.update(TICK, NO_INPUT);
+  const [boss, other] = [w.things.find((t) => t.id === 'boss'), w.things.find((t) => t.type === 'enm_shambler')];
+  assert.ok(boss.awake);
+  assert.ok(!other.awake, 'only the named enemy wakes');
+  const bad = miniLevel(ROWS, { things: [{ type: 'ed_player_start', x: 1.5, y: 1.5 }], triggers: [{ id: 't', rect: [1, 1, 1, 1], actions: [{ do: 'wake', target: 'ghost' }, { do: 'end' }] }] });
+  assert.match(validateLevel(bad, ids).map((p) => p.message).join('\n'), /"wake" needs the id of an enemy/);
+});

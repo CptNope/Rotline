@@ -271,12 +271,12 @@ function inspectThing(box, t) {
 }
 
 const ACTION_FIELDS = {
-  open: ['door'], close: ['door'], lock: ['door'], unlock: ['door'],
+  open: ['door'], close: ['door'], lock: ['door'], unlock: ['door'], wake: ['enemy'],
   spawn: ['what', 'at', 'count'], collapse: ['cell'], light: ['area', 'level'], floor: ['area', 'flat'], sound: ['sound'],
   message: ['text', 'seconds'], alarm: ['on'], wait: ['seconds'], trigger: ['trigger'], end: ['next'],
 };
 const ACTION_DEFAULTS = {
-  open: { target: '' }, close: { target: '' }, lock: { target: '' }, unlock: { target: '' },
+  open: { target: '' }, close: { target: '' }, lock: { target: '' }, unlock: { target: '' }, wake: { target: '' },
   spawn: { what: 'enm_shambler', at: '', count: 1 }, collapse: { target: [1, 1] }, light: { area: [0, 0, 1, 1], level: 60 }, floor: { area: [0, 0, 1, 1], id: 'flr_water' },
   sound: { id: '' }, message: { text: 'Something stirs.' }, alarm: { on: true }, wait: { seconds: 1 }, trigger: { target: '' }, end: {},
 };
@@ -331,6 +331,7 @@ function inspectTrigger(box, t) {
     const row = el('div', { class: 'row' });
     for (const f of ACTION_FIELDS[a.do] || []) {
       if (f === 'door') row.append(select([['', '(door)'], ...doors.map((d) => [d])], a.target, (v) => { a.target = v; }));
+      if (f === 'enemy') row.append(select([['', '(enemy with an id)'], ...lvl.things.filter((x) => x.id && /^(enm|bos)_/.test(x.type)).map((x) => [x.id, `${x.id} (${x.type})`])], a.target, (v) => { a.target = v; }));
       if (f === 'what') row.append(select(enemies.map((e) => [e]), a.what, (v) => { a.what = v; }));
       if (f === 'at') row.append('at', select([['', '(marker)'], ...markers.map((m) => [m])], a.at, (v) => { a.at = v; }));
       if (f === 'count') row.append('×', input(a.count ?? 1, (v) => { a.count = v; }, { type: 'number', min: 1 }));
