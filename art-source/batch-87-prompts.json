@@ -1,0 +1,22 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "pkp_rage",
+      "prompt": "Use case: stylized-concept.\nPrimary request: glass vial of glowing red serum, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup for coarse pixel clusters, lighting and material contrast, not its box/cross/markings. Image2 palette.\nONE compact upright glass vial, broad simple cylindrical grey-blue glass body, plain dull metal stopper, clearly visible bright RED liquid inside. No syringe, hands, person, labels or extra objects. Readable32x32 silhouette, generous chunky clusters, complete cap/base within image with clear side margins, bottom glass rim touches baseline. Serum majority red using #5A1014/#8C1C1E/#C03028, with a SMALL warm orange/gold central hot highlight using #FF9A2E/#FFD25A so it reads as luminous within the fixed palette; do not turn the whole liquid yellow or orange. Glass/stopper muted/non-emissive, one small bright upper-left glass glint. No background glow halo or reflected spotlight. Plain unmarked vial, no dose ticks, text, logos, symbols, writing, numbers, barcode, medical cross or insignia. Flat upper-left light, no floor plane, scenery or cast shadow. Original fictional1990s pixel-art pickup.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D, photorealism, painterly detail, watermark, border, crop, duplicate objects.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "pkp_backpack",
+      "prompt": "Use case: stylized-concept.\nPrimary request: stuffed military rucksack, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY approved pickup coarse pixel clusters/lighting/material contrast, not its rigid box/cross/markings. Image2 palette.\nONE stuffed olive canvas RUCKSACK, taller rounded soft main sack with folded top flap, two broad straps/buckles, simple stuffed side pockets and a small carry loop. Recognisable backpack rather than a flat satchel or metal box. Large simple fabric folds and shapes readable at32x32, modest three-quarter side depth, worn khaki edges and restrained rust/dirt wear. No loose items or visible contents. All straps/pockets/loop inside image with broad magenta margins; bottom of bag touches baseline. One small bright upper-left buckle glint, all fabric/other hardware non-emissive. Entire rucksack UNMARKED, no lettering, labels, insignia, logos, patches, emblems, medical cross, symbols or numbers. No person, mannequin, hands, weapons, scene, floor plane, cast shadow or spotlight. Original1990s pixel-art pickup.\nAvoid: blurry, gradients, anti-aliasing, soft edges,3D, photorealism, painterly detail, watermark, border, crop, duplicate objects, complicated tiny detail.",
+      "reference_images": [
+        "art-source/pkp_medkit/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
+
