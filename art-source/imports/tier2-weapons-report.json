@@ -1,0 +1,1246 @@
+{
+  "assets": [
+    {
+      "path": "assets/weapons/wpn_dbl_idle_f1.png",
+      "asset": "wpn_dbl",
+      "state": "idle",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        33,
+        26,
+        156,
+        128
+      ],
+      "opaquePixels": 5836,
+      "bottomPixels": 108,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "fb84c8b93a4e6c6b2b04a869a087149e2afd6bb9a8096d22433db4f20ab1a15f",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_dbl_fire_f1.png",
+      "asset": "wpn_dbl",
+      "state": "fire",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        31,
+        13,
+        156,
+        128
+      ],
+      "opaquePixels": 6316,
+      "bottomPixels": 109,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "207af434a5c12afbf1db32f0df6a01558ba63bacc484eee7433254e8e4475ff1",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_dbl_fire_f2.png",
+      "asset": "wpn_dbl",
+      "state": "fire",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        33,
+        26,
+        156,
+        128
+      ],
+      "opaquePixels": 5441,
+      "bottomPixels": 105,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "7b3a6da1c270919802e246cf80c5cb72885dcf2b48f5f711700cfda5e37feb7a",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_dbl_flash_f1.png",
+      "asset": "wpn_dbl",
+      "state": "flash",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        83,
+        7,
+        117,
+        39
+      ],
+      "opaquePixels": 410,
+      "bottomPixels": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 92,
+        "36": 210,
+        "37": 108,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "6ef501965cdbeed3e21efad3b1c373981f2115b27c3b4c3dd5e06372e3f722fd",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_dbl_reload_f1.png",
+      "asset": "wpn_dbl",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        29,
+        29,
+        156,
+        128
+      ],
+      "opaquePixels": 5767,
+      "bottomPixels": 102,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "8162680ae098d7e45232d748edfa35b53be95bc195f7df43338f125d0fe69075",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_dbl_reload_f2.png",
+      "asset": "wpn_dbl",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        22,
+        24,
+        167,
+        128
+      ],
+      "opaquePixels": 6030,
+      "bottomPixels": 88,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "179c0cad9dd1ec32d016a254887a2d47a45ad8146d99223aed9044515071e7f3",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_dbl_reload_f3.png",
+      "asset": "wpn_dbl",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        31,
+        34,
+        155,
+        128
+      ],
+      "opaquePixels": 5711,
+      "bottomPixels": 104,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "141cd20f663657c3cd27f35ff1bfb9aa0ff709eccab793db0b8554fa24fd9285",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_dbl_reload_f4.png",
+      "asset": "wpn_dbl",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        30,
+        9,
+        168,
+        128
+      ],
+      "opaquePixels": 6595,
+      "bottomPixels": 81,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "ba67fb05b386fdf9f141ed2b4d4903877506acae8098baa9321c04e3b4ceb922",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_dbl_reload_f5.png",
+      "asset": "wpn_dbl",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        41,
+        33,
+        151,
+        128
+      ],
+      "opaquePixels": 4824,
+      "bottomPixels": 99,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "9b8a7b462084ebc6d8c5bdf429a912d0485f09fdbb21497f04b40e4f6147ec9b",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_rifle_idle_f1.png",
+      "asset": "wpn_rifle",
+      "state": "idle",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        30,
+        16,
+        159,
+        128
+      ],
+      "opaquePixels": 6117,
+      "bottomPixels": 108,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "96fc7305e9590c6cc9f83ce4faf944eb13fc3a44cc85e4c40210f8b5271f11f9",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_rifle_fire_f1.png",
+      "asset": "wpn_rifle",
+      "state": "fire",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        27,
+        12,
+        162,
+        128
+      ],
+      "opaquePixels": 6565,
+      "bottomPixels": 108,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "ffc09bcdf72a49aeafcd0282d30380e11f2600e7e6fe1f2df9d7797f71854f8c",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_rifle_fire_f2.png",
+      "asset": "wpn_rifle",
+      "state": "fire",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        29,
+        14,
+        161,
+        128
+      ],
+      "opaquePixels": 6347,
+      "bottomPixels": 108,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "109334e375205bb35f104fdc87c048c6f3a5a6a7ab92042d0279d34635245582",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_rifle_flash_f1.png",
+      "asset": "wpn_rifle",
+      "state": "flash",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        82,
+        0,
+        112,
+        28
+      ],
+      "opaquePixels": 394,
+      "bottomPixels": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 82,
+        "36": 201,
+        "37": 111,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "be2e2f8e42ead98104471f6642d3b8d6b548b79a7cdcc105f44a4af014ddc4d4",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_rifle_flash_f2.png",
+      "asset": "wpn_rifle",
+      "state": "flash",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        83,
+        2,
+        109,
+        31
+      ],
+      "opaquePixels": 272,
+      "bottomPixels": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 53,
+        "36": 139,
+        "37": 80,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "e3fd2f6c89876ae7c7059c5af6ede2a15ff649d55da92234bc6153281841fa4d",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_rifle_reload_f1.png",
+      "asset": "wpn_rifle",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        6,
+        30,
+        187,
+        128
+      ],
+      "opaquePixels": 5965,
+      "bottomPixels": 58,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "e7d244c17fec8cb77f5b6286a29d175e098172ac64ca84d86a00b77faba6cd8c",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_rifle_reload_f2.png",
+      "asset": "wpn_rifle",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        5,
+        30,
+        187,
+        128
+      ],
+      "opaquePixels": 5788,
+      "bottomPixels": 55,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "de8afea4382e652dce27968b6e6d74dc6171a6e0695c76ad36517ea0d8d2636e",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_rifle_reload_f3.png",
+      "asset": "wpn_rifle",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        5,
+        30,
+        187,
+        128
+      ],
+      "opaquePixels": 6354,
+      "bottomPixels": 73,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "856288b64d911d12b7a792fa0f44843fb789b00ac6c9fc9d1e29be2335e17c0d",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_rifle_reload_f4.png",
+      "asset": "wpn_rifle",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        2,
+        30,
+        188,
+        128
+      ],
+      "opaquePixels": 5858,
+      "bottomPixels": 63,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "72349e82c1c492dcbda56178c5619db7d548d2e6cd49817558c52555ffcc9e72",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_nailgun_idle_f1.png",
+      "asset": "wpn_nailgun",
+      "state": "idle",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        16,
+        24,
+        178,
+        128
+      ],
+      "opaquePixels": 6673,
+      "bottomPixels": 97,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "c10555aeee0d23a742716cf55f6a6c6381312c480ccb17833cc10d2e4a0e309a",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_nailgun_fire_f1.png",
+      "asset": "wpn_nailgun",
+      "state": "fire",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        13,
+        20,
+        181,
+        128
+      ],
+      "opaquePixels": 7076,
+      "bottomPixels": 97,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "2c3ee0d1e5722ebff64e6fbde45412a41e683caa8f8dbf130c69f59cc8f72707",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_nailgun_fire_f2.png",
+      "asset": "wpn_nailgun",
+      "state": "fire",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        15,
+        12,
+        180,
+        128
+      ],
+      "opaquePixels": 6882,
+      "bottomPixels": 97,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "fe5441d56d0ac661dd3f0da80cb53244dde055a363b75b24d8333297f8f5d38f",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_nailgun_flash_f1.png",
+      "asset": "wpn_nailgun",
+      "state": "flash",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        83,
+        9,
+        109,
+        33
+      ],
+      "opaquePixels": 169,
+      "bottomPixels": 0,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 31,
+        "36": 85,
+        "37": 53,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "9bb9f840a4cf1d07a2259917fb31927ffc3845b812b5523d7fb0d3cb3e3f037c",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_nailgun_reload_f1.png",
+      "asset": "wpn_nailgun",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        23,
+        16,
+        176,
+        128
+      ],
+      "opaquePixels": 7587,
+      "bottomPixels": 80,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "ef777c746e40f79868c682066694bfac88e47c76ad06ea03e63b19ffe4f541c3",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_nailgun_reload_f2.png",
+      "asset": "wpn_nailgun",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        17,
+        16,
+        176,
+        128
+      ],
+      "opaquePixels": 8050,
+      "bottomPixels": 72,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "fe3cf104c18018ee9beef70eddba89e5d53a3e0326c4beebc2a415bc91f796c8",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_nailgun_reload_f3.png",
+      "asset": "wpn_nailgun",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        23,
+        16,
+        176,
+        128
+      ],
+      "opaquePixels": 7830,
+      "bottomPixels": 82,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "e45db5e34a1dcbf58f0bbc5a082d4bc33372950db0ab8121844f88c8a70b782e",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_flamer_idle_f1.png",
+      "asset": "wpn_flamer",
+      "state": "idle",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        40,
+        28,
+        153,
+        128
+      ],
+      "opaquePixels": 4674,
+      "bottomPixels": 101,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "6dc685dcaadc7900af7e0ff5c9f4fb3d1ade0bdba6796d41e8c83dcb706fe256",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_flamer_idle_f2.png",
+      "asset": "wpn_flamer",
+      "state": "idle",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        40,
+        14,
+        153,
+        128
+      ],
+      "opaquePixels": 4819,
+      "bottomPixels": 101,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "7aae5b09b0af0f0a03f0e2b6330fe9c0a62000375430eed22996a01581bed199",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_flamer_fire_f1.png",
+      "asset": "wpn_flamer",
+      "state": "fire",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        42,
+        4,
+        151,
+        128
+      ],
+      "opaquePixels": 7638,
+      "bottomPixels": 97,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 1900,
+        "36": 179,
+        "37": 937,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "821b672262aeaab479616a0c78bc74175bb885dc81c6251ab6a809d86648829b",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_flamer_fire_f2.png",
+      "asset": "wpn_flamer",
+      "state": "fire",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        41,
+        17,
+        152,
+        128
+      ],
+      "opaquePixels": 9088,
+      "bottomPixels": 97,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 1204,
+        "36": 126,
+        "37": 552,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "c1729272d54e5dd3ea69b1488c029ecf8800ac8d0b7b7eaa22ec5528dfced916",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_flamer_reload_f1.png",
+      "asset": "wpn_flamer",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        33,
+        16,
+        159,
+        128
+      ],
+      "opaquePixels": 5507,
+      "bottomPixels": 99,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "a5192798183db63038e4e4ea3b84476df3825129b1fd73ad19a25231970dd1b5",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_flamer_reload_f2.png",
+      "asset": "wpn_flamer",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        34,
+        16,
+        157,
+        128
+      ],
+      "opaquePixels": 6008,
+      "bottomPixels": 100,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "3e85b0bba92093759809111ed8a88a4362085a5fe2125a62e8acae9512841c44",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_flamer_reload_f3.png",
+      "asset": "wpn_flamer",
+      "state": "reload",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        23,
+        11,
+        164,
+        128
+      ],
+      "opaquePixels": 5879,
+      "bottomPixels": 122,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 5,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "7f8d21ee12b74440d7901839bfbfa0ac0ada9d092a8acdb163028bfcec69e5f3",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_pipebomb_idle_f1.png",
+      "asset": "wpn_pipebomb",
+      "state": "idle",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        22,
+        22,
+        171,
+        128
+      ],
+      "opaquePixels": 6840,
+      "bottomPixels": 61,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "cb23b507a0f781fc12d6ddba0706164dbc4cff855b16b7ab831cfccb83e1b6df",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_pipebomb_light_f1.png",
+      "asset": "wpn_pipebomb",
+      "state": "light",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        15,
+        22,
+        178,
+        128
+      ],
+      "opaquePixels": 8239,
+      "bottomPixels": 69,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 31,
+        "36": 3,
+        "37": 6,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "f32532077700d07b2351b342f2cfd764e8121584e90f6ad63a2c76349272d61c",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_pipebomb_light_f2.png",
+      "asset": "wpn_pipebomb",
+      "state": "light",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        26,
+        20,
+        167,
+        128
+      ],
+      "opaquePixels": 6122,
+      "bottomPixels": 59,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 25,
+        "36": 5,
+        "37": 6,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "1597d959afb5916a9366a2a33eec73fee67797ac9542affd7e10a9f42a3fe2de",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_pipebomb_throw_f1.png",
+      "asset": "wpn_pipebomb",
+      "state": "throw",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        21,
+        17,
+        167,
+        128
+      ],
+      "opaquePixels": 7144,
+      "bottomPixels": 95,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 25,
+        "36": 5,
+        "37": 4,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "a25ddc5deb1dc2ae0820cc221543ab8a623f8b88347bbe962ba4b18d5580e428",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_pipebomb_throw_f2.png",
+      "asset": "wpn_pipebomb",
+      "state": "throw",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        25,
+        16,
+        167,
+        128
+      ],
+      "opaquePixels": 5036,
+      "bottomPixels": 57,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 7,
+        "36": 2,
+        "37": 1,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "7978b93352f2350c3d967460b48089bd9d5e9f856db8e8a41014c14ca9cf8379",
+      "existing": "new",
+      "problems": []
+    },
+    {
+      "path": "assets/weapons/wpn_pipebomb_throw_f3.png",
+      "asset": "wpn_pipebomb",
+      "state": "throw",
+      "size": [
+        192,
+        128
+      ],
+      "bbox": [
+        16,
+        36,
+        176,
+        128
+      ],
+      "opaquePixels": 5824,
+      "bottomPixels": 79,
+      "edgePixels": [
+        0,
+        0
+      ],
+      "fullbright": {
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0
+      },
+      "sha256": "8c3b87cab67d6205a1e83d9aaafc71f48677dbb2abfd57430d67420e5f3ac86b",
+      "existing": "new",
+      "problems": []
+    }
+  ],
+  "sources": [
+    {
+      "path": "art-source/wpn_dbl/sheet-raw.png",
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "c4c097cbd8e79ab0a30606db0d80611e1fba1af74fc229fd97cb9fb2a533945d"
+    },
+    {
+      "path": "art-source/wpn_rifle/sheet-raw.png",
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "d425bc700406f8cd410302148b01b103f87eb9b3faac729ec539129bcbe88237"
+    },
+    {
+      "path": "art-source/wpn_nailgun/sheet-raw.png",
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "b67075b5dc3724921a5d2f809ef0c833bb10ca0e2d72808b50b0d7319a734070"
+    },
+    {
+      "path": "art-source/wpn_flamer/sheet-raw.png",
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "45f18032a05aa65a84be2cea7102fd99d04da57e667a37f249423236acf0fe8f"
+    },
+    {
+      "path": "art-source/wpn_pipebomb/sheet-raw.png",
+      "size": [
+        1376,
+        768
+      ],
+      "sha256": "3bf13d0c56cfa54812065ca41a89939dbc7e21573d06a24aa3fed018b40c418e"
+    }
+  ],
+  "archive": {
+    "name": "rotline-tier2-weapons.zip",
+    "sha256": "ced836917309560a5474cc7d4b4058d739d2e58403f29961d34cca4759988bd3"
+  },
+  "validation": {
+    "command": "npm run check:assets",
+    "result": "passed",
+    "tier1": [
+      151,
+      151
+    ],
+    "tier2": [
+      255,
+      422
+    ],
+    "tier3": [
+      29,
+      76
+    ],
+    "visualReview": "All38 frames reviewed on five contact sheets; hands and equipment visible, reload sequences present, pipebomb throw ends with empty hands.",
+    "runtimePlaytest": false
+  }
+}
