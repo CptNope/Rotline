@@ -1,0 +1,218 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_warden_idle_a1_f1.png",
+    "sourceBox": {
+      "x0": 205,
+      "x1": 728,
+      "y0": 23,
+      "y1": 886
+    },
+    "scale": 0.17592592592592593,
+    "placedSize": [
+      92,
+      152
+    ],
+    "bottomSupportPixels": [
+      15,
+      16
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 16,
+    "eyeFixes": [
+      {
+        "at": [
+          77,
+          26
+        ],
+        "sourcePixels": 171
+      },
+      {
+        "at": [
+          84,
+          26
+        ],
+        "sourcePixels": 166
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_idle_a1_f2.png",
+    "sourceBox": {
+      "x0": 206,
+      "x1": 737,
+      "y0": 28,
+      "y1": 886
+    },
+    "scale": 0.17592592592592593,
+    "placedSize": [
+      94,
+      151
+    ],
+    "bottomSupportPixels": [
+      16,
+      15
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 12,
+    "eyeFixes": [
+      {
+        "at": [
+          78,
+          27
+        ],
+        "sourcePixels": 154
+      },
+      {
+        "at": [
+          85,
+          27
+        ],
+        "sourcePixels": 159
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_walk_a1_f1.png",
+    "sourceBox": {
+      "x0": 72,
+      "x1": 485,
+      "y0": 17,
+      "y1": 723
+    },
+    "scale": 0.214992927864215,
+    "placedSize": [
+      89,
+      152
+    ],
+    "bottomSupportPixels": [
+      19,
+      0
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 12,
+    "eyeFixes": [
+      {
+        "at": [
+          75,
+          26
+        ],
+        "sourcePixels": 113
+      },
+      {
+        "at": [
+          82,
+          26
+        ],
+        "sourcePixels": 105
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_walk_a1_f2.png",
+    "sourceBox": {
+      "x0": 69,
+      "x1": 482,
+      "y0": 17,
+      "y1": 722
+    },
+    "scale": 0.214992927864215,
+    "placedSize": [
+      89,
+      152
+    ],
+    "bottomSupportPixels": [
+      16,
+      0
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 13,
+    "eyeFixes": [
+      {
+        "at": [
+          74,
+          26
+        ],
+        "sourcePixels": 107
+      },
+      {
+        "at": [
+          81,
+          26
+        ],
+        "sourcePixels": 112
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_walk_a1_f3.png",
+    "sourceBox": {
+      "x0": 86,
+      "x1": 485,
+      "y0": 17,
+      "y1": 723
+    },
+    "scale": 0.214992927864215,
+    "placedSize": [
+      86,
+      152
+    ],
+    "bottomSupportPixels": [
+      0,
+      18
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 11,
+    "eyeFixes": [
+      {
+        "at": [
+          75,
+          26
+        ],
+        "sourcePixels": 116
+      },
+      {
+        "at": [
+          82,
+          26
+        ],
+        "sourcePixels": 102
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_walk_a1_f4.png",
+    "sourceBox": {
+      "x0": 70,
+      "x1": 485,
+      "y0": 18,
+      "y1": 717
+    },
+    "scale": 0.214992927864215,
+    "placedSize": [
+      89,
+      150
+    ],
+    "bottomSupportPixels": [
+      0,
+      15
+    ],
+    "eyeGroups": 2,
+    "glowingPixels": 12,
+    "eyeFixes": [
+      {
+        "at": [
+          82,
+          28
+        ],
+        "sourcePixels": 117
+      },
+      {
+        "at": [
+          75,
+          28
+        ],
+        "sourcePixels": 125
+      }
+    ]
+  }
+]
