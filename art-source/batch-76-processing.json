@@ -1,0 +1,370 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_idle_a1_f1.png",
+    "sourceBox": {
+      "x0": 13,
+      "x1": 528,
+      "y0": 46,
+      "y1": 677
+    },
+    "scale": 0.2911392405063291,
+    "placedSize": [
+      150,
+      184
+    ],
+    "bottomSupportPixels": [
+      20,
+      12
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 115,
+    "eyeFixes": [
+      {
+        "at": [
+          94,
+          55
+        ],
+        "sourcePixels": 263
+      },
+      {
+        "at": [
+          108,
+          56
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          85,
+          58
+        ],
+        "sourcePixels": 90
+      },
+      {
+        "at": [
+          102,
+          60
+        ],
+        "sourcePixels": 172
+      },
+      {
+        "at": [
+          78,
+          60
+        ],
+        "sourcePixels": 57
+      },
+      {
+        "at": [
+          89,
+          61
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          109,
+          62
+        ],
+        "sourcePixels": 149
+      },
+      {
+        "at": [
+          84,
+          64
+        ],
+        "sourcePixels": 188
+      },
+      {
+        "at": [
+          95,
+          67
+        ],
+        "sourcePixels": 343
+      },
+      {
+        "at": [
+          104,
+          67
+        ],
+        "sourcePixels": 27
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_idle_a1_f2.png",
+    "sourceBox": {
+      "x0": 13,
+      "x1": 528,
+      "y0": 46,
+      "y1": 677
+    },
+    "scale": 0.2911392405063291,
+    "placedSize": [
+      150,
+      184
+    ],
+    "bottomSupportPixels": [
+      17,
+      11
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 165,
+    "eyeFixes": [
+      {
+        "at": [
+          94,
+          55
+        ],
+        "sourcePixels": 339
+      },
+      {
+        "at": [
+          108,
+          55
+        ],
+        "sourcePixels": 54
+      },
+      {
+        "at": [
+          86,
+          57
+        ],
+        "sourcePixels": 114
+      },
+      {
+        "at": [
+          102,
+          60
+        ],
+        "sourcePixels": 259
+      },
+      {
+        "at": [
+          78,
+          60
+        ],
+        "sourcePixels": 107
+      },
+      {
+        "at": [
+          110,
+          62
+        ],
+        "sourcePixels": 343
+      },
+      {
+        "at": [
+          89,
+          61
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          84,
+          64
+        ],
+        "sourcePixels": 229
+      },
+      {
+        "at": [
+          95,
+          67
+        ],
+        "sourcePixels": 424
+      },
+      {
+        "at": [
+          104,
+          66
+        ],
+        "sourcePixels": 14
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_idle_a1_f3.png",
+    "sourceBox": {
+      "x0": 13,
+      "x1": 528,
+      "y0": 46,
+      "y1": 677
+    },
+    "scale": 0.2911392405063291,
+    "placedSize": [
+      150,
+      184
+    ],
+    "bottomSupportPixels": [
+      17,
+      11
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 163,
+    "eyeFixes": [
+      {
+        "at": [
+          94,
+          55
+        ],
+        "sourcePixels": 343
+      },
+      {
+        "at": [
+          108,
+          55
+        ],
+        "sourcePixels": 61
+      },
+      {
+        "at": [
+          86,
+          58
+        ],
+        "sourcePixels": 114
+      },
+      {
+        "at": [
+          102,
+          60
+        ],
+        "sourcePixels": 280
+      },
+      {
+        "at": [
+          110,
+          61
+        ],
+        "sourcePixels": 362
+      },
+      {
+        "at": [
+          78,
+          60
+        ],
+        "sourcePixels": 100
+      },
+      {
+        "at": [
+          89,
+          61
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          84,
+          64
+        ],
+        "sourcePixels": 231
+      },
+      {
+        "at": [
+          95,
+          67
+        ],
+        "sourcePixels": 418
+      },
+      {
+        "at": [
+          104,
+          67
+        ],
+        "sourcePixels": 22
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_idle_a1_f4.png",
+    "sourceBox": {
+      "x0": 13,
+      "x1": 528,
+      "y0": 46,
+      "y1": 677
+    },
+    "scale": 0.2911392405063291,
+    "placedSize": [
+      150,
+      184
+    ],
+    "bottomSupportPixels": [
+      17,
+      11
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 134,
+    "eyeFixes": [
+      {
+        "at": [
+          94,
+          55
+        ],
+        "sourcePixels": 296
+      },
+      {
+        "at": [
+          108,
+          55
+        ],
+        "sourcePixels": 44
+      },
+      {
+        "at": [
+          86,
+          57
+        ],
+        "sourcePixels": 102
+      },
+      {
+        "at": [
+          102,
+          60
+        ],
+        "sourcePixels": 209
+      },
+      {
+        "at": [
+          78,
+          60
+        ],
+        "sourcePixels": 73
+      },
+      {
+        "at": [
+          110,
+          62
+        ],
+        "sourcePixels": 268
+      },
+      {
+        "at": [
+          89,
+          61
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          84,
+          64
+        ],
+        "sourcePixels": 189
+      },
+      {
+        "at": [
+          95,
+          67
+        ],
+        "sourcePixels": 372
+      },
+      {
+        "at": [
+          104,
+          67
+        ],
+        "sourcePixels": 23
+      }
+    ]
+  }
+]
