@@ -1,0 +1,200 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_warden_die_a1_f1.png",
+    "sourceComponent": {
+      "id": 1,
+      "pixels": 101083,
+      "x0": 17,
+      "x1": 340,
+      "y0": 171,
+      "y1": 718
+    },
+    "scale": 0.2773722627737226,
+    "placedSize": [
+      90,
+      152
+    ],
+    "bottomPixels": 35,
+    "eyeFixes": [
+      {
+        "at": [
+          81,
+          22
+        ],
+        "sourcePixels": 66
+      },
+      {
+        "at": [
+          73,
+          24
+        ],
+        "sourcePixels": 67
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_die_a1_f2.png",
+    "sourceComponent": {
+      "id": 2,
+      "pixels": 98445,
+      "x0": 351,
+      "x1": 669,
+      "y0": 224,
+      "y1": 718
+    },
+    "scale": 0.2773722627737226,
+    "placedSize": [
+      88,
+      137
+    ],
+    "bottomPixels": 35,
+    "eyeFixes": [
+      {
+        "at": [
+          78,
+          41
+        ],
+        "sourcePixels": 75
+      },
+      {
+        "at": [
+          71,
+          42
+        ],
+        "sourcePixels": 68
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_die_a1_f3.png",
+    "sourceComponent": {
+      "id": 3,
+      "pixels": 89643,
+      "x0": 664,
+      "x1": 983,
+      "y0": 293,
+      "y1": 718
+    },
+    "scale": 0.2773722627737226,
+    "placedSize": [
+      89,
+      118
+    ],
+    "bottomPixels": 17,
+    "eyeFixes": [
+      {
+        "at": [
+          77,
+          62
+        ],
+        "sourcePixels": 70
+      },
+      {
+        "at": [
+          70,
+          65
+        ],
+        "sourcePixels": 68
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_die_a1_f4.png",
+    "sourceComponent": {
+      "id": 4,
+      "pixels": 77040,
+      "x0": 1014,
+      "x1": 1334,
+      "y0": 365,
+      "y1": 712
+    },
+    "scale": 0.2773722627737226,
+    "placedSize": [
+      89,
+      97
+    ],
+    "bottomPixels": 17,
+    "eyeFixes": [
+      {
+        "at": [
+          61,
+          81
+        ],
+        "sourcePixels": 83
+      },
+      {
+        "at": [
+          54,
+          85
+        ],
+        "sourcePixels": 86
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_die_a1_f5.png",
+    "sourceComponent": {
+      "id": 5,
+      "pixels": 58579,
+      "x0": 1346,
+      "x1": 1720,
+      "y0": 496,
+      "y1": 712
+    },
+    "scale": 0.2773722627737226,
+    "placedSize": [
+      104,
+      60
+    ],
+    "bottomPixels": 10,
+    "eyeFixes": [
+      {
+        "at": [
+          50,
+          122
+        ],
+        "sourcePixels": 75
+      },
+      {
+        "at": [
+          44,
+          128
+        ],
+        "sourcePixels": 71
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_warden_die_a1_f6.png",
+    "sourceComponent": {
+      "id": 6,
+      "pixels": 55730,
+      "x0": 1737,
+      "x1": 2154,
+      "y0": 539,
+      "y1": 712
+    },
+    "scale": 0.2773722627737226,
+    "placedSize": [
+      116,
+      48
+    ],
+    "bottomPixels": 28,
+    "eyeFixes": [
+      {
+        "at": [
+          42,
+          136
+        ],
+        "sourcePixels": 69
+      },
+      {
+        "at": [
+          37,
+          143
+        ],
+        "sourcePixels": 71
+      }
+    ]
+  }
+]
