@@ -1,0 +1,805 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_abomination_slam_a1_f1.png",
+    "sourceBox": {
+      "x0": 12,
+      "x1": 701,
+      "y0": 15,
+      "y1": 711
+    },
+    "scale": 0.2140845070422535,
+    "placedSize": [
+      148,
+      149
+    ],
+    "bottomSupportPixels": [
+      9,
+      4
+    ],
+    "eyeGroups": 18,
+    "glowingPixels": 19,
+    "eyeFixes": [
+      {
+        "at": [
+          71,
+          19
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          72,
+          19
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          80,
+          20
+        ],
+        "sourcePixels": 19
+      },
+      {
+        "at": [
+          53,
+          36
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          47,
+          38
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          94,
+          47
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          101,
+          47
+        ],
+        "sourcePixels": 12
+      },
+      {
+        "at": [
+          43,
+          63
+        ],
+        "sourcePixels": 12
+      },
+      {
+        "at": [
+          73,
+          66
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          74,
+          66
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          82,
+          66
+        ],
+        "sourcePixels": 8
+      },
+      {
+        "at": [
+          83,
+          67
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          74,
+          67
+        ],
+        "sourcePixels": 11
+      },
+      {
+        "at": [
+          48,
+          89
+        ],
+        "sourcePixels": 8
+      },
+      {
+        "at": [
+          48,
+          89
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          43,
+          91
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          100,
+          105
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          106,
+          108
+        ],
+        "sourcePixels": 4
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_slam_a1_f2.png",
+    "sourceBox": {
+      "x0": 8,
+      "x1": 716,
+      "y0": 44,
+      "y1": 723
+    },
+    "scale": 0.2140845070422535,
+    "placedSize": [
+      152,
+      146
+    ],
+    "bottomSupportPixels": [
+      4,
+      3
+    ],
+    "eyeGroups": 22,
+    "glowingPixels": 35,
+    "eyeFixes": [
+      {
+        "at": [
+          71,
+          23
+        ],
+        "sourcePixels": 15
+      },
+      {
+        "at": [
+          72,
+          23
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          80,
+          23
+        ],
+        "sourcePixels": 31
+      },
+      {
+        "at": [
+          82,
+          23
+        ],
+        "sourcePixels": 23
+      },
+      {
+        "at": [
+          110,
+          32
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          52,
+          39
+        ],
+        "sourcePixels": 27
+      },
+      {
+        "at": [
+          52,
+          40
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          46,
+          41
+        ],
+        "sourcePixels": 38
+      },
+      {
+        "at": [
+          94,
+          50
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          101,
+          50
+        ],
+        "sourcePixels": 11
+      },
+      {
+        "at": [
+          102,
+          50
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          48,
+          62
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          49,
+          63
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          48,
+          64
+        ],
+        "sourcePixels": 50
+      },
+      {
+        "at": [
+          42,
+          66
+        ],
+        "sourcePixels": 42
+      },
+      {
+        "at": [
+          73,
+          70
+        ],
+        "sourcePixels": 95
+      },
+      {
+        "at": [
+          82,
+          70
+        ],
+        "sourcePixels": 64
+      },
+      {
+        "at": [
+          47,
+          92
+        ],
+        "sourcePixels": 36
+      },
+      {
+        "at": [
+          41,
+          95
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          42,
+          95
+        ],
+        "sourcePixels": 12
+      },
+      {
+        "at": [
+          101,
+          106
+        ],
+        "sourcePixels": 50
+      },
+      {
+        "at": [
+          107,
+          109
+        ],
+        "sourcePixels": 33
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_slam_a1_f3.png",
+    "sourceBox": {
+      "x0": 12,
+      "x1": 713,
+      "y0": 12,
+      "y1": 721
+    },
+    "scale": 0.2140845070422535,
+    "placedSize": [
+      150,
+      152
+    ],
+    "bottomSupportPixels": [
+      10,
+      5
+    ],
+    "eyeGroups": 16,
+    "glowingPixels": 23,
+    "eyeFixes": [
+      {
+        "at": [
+          71,
+          17
+        ],
+        "sourcePixels": 36
+      },
+      {
+        "at": [
+          79,
+          17
+        ],
+        "sourcePixels": 29
+      },
+      {
+        "at": [
+          109,
+          27
+        ],
+        "sourcePixels": 43
+      },
+      {
+        "at": [
+          51,
+          33
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          46,
+          35
+        ],
+        "sourcePixels": 16
+      },
+      {
+        "at": [
+          45,
+          36
+        ],
+        "sourcePixels": 4
+      },
+      {
+        "at": [
+          93,
+          45
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          100,
+          45
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          47,
+          58
+        ],
+        "sourcePixels": 6
+      },
+      {
+        "at": [
+          41,
+          61
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          81,
+          64
+        ],
+        "sourcePixels": 37
+      },
+      {
+        "at": [
+          72,
+          64
+        ],
+        "sourcePixels": 25
+      },
+      {
+        "at": [
+          47,
+          87
+        ],
+        "sourcePixels": 30
+      },
+      {
+        "at": [
+          42,
+          90
+        ],
+        "sourcePixels": 8
+      },
+      {
+        "at": [
+          100,
+          101
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          106,
+          104
+        ],
+        "sourcePixels": 27
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_vomit_a1_f1.png",
+    "sourceBox": {
+      "x0": 19,
+      "x1": 867,
+      "y0": 10,
+      "y1": 883
+    },
+    "scale": 0.17391304347826086,
+    "placedSize": [
+      148,
+      152
+    ],
+    "bottomSupportPixels": [
+      10,
+      14
+    ],
+    "eyeGroups": 24,
+    "glowingPixels": 75,
+    "eyeFixes": [
+      {
+        "at": [
+          74,
+          16
+        ],
+        "sourcePixels": 31
+      },
+      {
+        "at": [
+          82,
+          16
+        ],
+        "sourcePixels": 28
+      },
+      {
+        "at": [
+          83,
+          16
+        ],
+        "sourcePixels": 34
+      },
+      {
+        "at": [
+          111,
+          27
+        ],
+        "sourcePixels": 50
+      },
+      {
+        "at": [
+          55,
+          33
+        ],
+        "sourcePixels": 19
+      },
+      {
+        "at": [
+          54,
+          33
+        ],
+        "sourcePixels": 8
+      },
+      {
+        "at": [
+          50,
+          35
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          49,
+          36
+        ],
+        "sourcePixels": 16
+      },
+      {
+        "at": [
+          96,
+          44
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          102,
+          44
+        ],
+        "sourcePixels": 13
+      },
+      {
+        "at": [
+          95,
+          44
+        ],
+        "sourcePixels": 8
+      },
+      {
+        "at": [
+          49,
+          58
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          42,
+          61
+        ],
+        "sourcePixels": 39
+      },
+      {
+        "at": [
+          43,
+          61
+        ],
+        "sourcePixels": 15
+      },
+      {
+        "at": [
+          73,
+          68
+        ],
+        "sourcePixels": 112
+      },
+      {
+        "at": [
+          75,
+          68
+        ],
+        "sourcePixels": 71
+      },
+      {
+        "at": [
+          84,
+          68
+        ],
+        "sourcePixels": 144
+      },
+      {
+        "at": [
+          48,
+          86
+        ],
+        "sourcePixels": 54
+      },
+      {
+        "at": [
+          42,
+          88
+        ],
+        "sourcePixels": 11
+      },
+      {
+        "at": [
+          103,
+          98
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          104,
+          98
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          109,
+          100
+        ],
+        "sourcePixels": 12
+      },
+      {
+        "at": [
+          110,
+          101
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          110,
+          101
+        ],
+        "sourcePixels": 6
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_vomit_a1_f2.png",
+    "sourceBox": {
+      "x0": 24,
+      "x1": 871,
+      "y0": 15,
+      "y1": 883
+    },
+    "scale": 0.17391304347826086,
+    "placedSize": [
+      147,
+      151
+    ],
+    "bottomSupportPixels": [
+      10,
+      17
+    ],
+    "eyeGroups": 19,
+    "glowingPixels": 267,
+    "eyeFixes": [
+      {
+        "at": [
+          81,
+          17
+        ],
+        "sourcePixels": 32
+      },
+      {
+        "at": [
+          89,
+          17
+        ],
+        "sourcePixels": 36
+      },
+      {
+        "at": [
+          91,
+          18
+        ],
+        "sourcePixels": 10
+      },
+      {
+        "at": [
+          82,
+          18
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          118,
+          29
+        ],
+        "sourcePixels": 37
+      },
+      {
+        "at": [
+          60,
+          33
+        ],
+        "sourcePixels": 65
+      },
+      {
+        "at": [
+          55,
+          36
+        ],
+        "sourcePixels": 35
+      },
+      {
+        "at": [
+          101,
+          46
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          108,
+          46
+        ],
+        "sourcePixels": 42
+      },
+      {
+        "at": [
+          53,
+          58
+        ],
+        "sourcePixels": 23
+      },
+      {
+        "at": [
+          52,
+          58
+        ],
+        "sourcePixels": 8
+      },
+      {
+        "at": [
+          47,
+          61
+        ],
+        "sourcePixels": 8
+      },
+      {
+        "at": [
+          46,
+          61
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          76,
+          68
+        ],
+        "sourcePixels": 141
+      },
+      {
+        "at": [
+          86,
+          68
+        ],
+        "sourcePixels": 134
+      },
+      {
+        "at": [
+          51,
+          86
+        ],
+        "sourcePixels": 56
+      },
+      {
+        "at": [
+          46,
+          89
+        ],
+        "sourcePixels": 6
+      },
+      {
+        "at": [
+          107,
+          98
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          113,
+          101
+        ],
+        "sourcePixels": 12
+      }
+    ]
+  }
+]
