@@ -104,7 +104,7 @@ export class World {
   onPlayerDied() {
     this.sfx('player_death');
     this.state = 'dead';
-    this.message('You died. Press Enter to try again.', 999);
+    this.message(this.runMode ? 'You died. The run is over.' : 'You died. Press Enter to try again.', 999);
   }
 
   complete(next) {

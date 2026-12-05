@@ -9,7 +9,7 @@ flowchart LR
     P2 --> P3[3 Level editor]:::done
     P3 --> P4{4 Vertical slice<br/>tier 1: 151 images<br/>Is it fun?}
     P4 -- yes --> P5[5 Campaign Z2-Z7<br/>levels done, tier 2 art in progress]
-    P4 -- yes --> P6[6 Scavenge mode<br/>procedural generator]
+    P4 -- yes --> P6[6 Scavenge mode<br/>procedural generator]:::done
     P5 -- each zone kit --> P6
     P5 --> P7[7 Polish<br/>tier 3: 76 images]
     P6 --> P7
@@ -50,7 +50,7 @@ Gate: a test map you can walk, with sprites, doors and the status bar. See [docs
 - [x] Look up and down, pixel-accurate aiming
 - [x] Video presets: sharp scaling, bloom, scanlines ([ADR 0012](docs/adr/0012-webgl-presenter-with-fallback.md))
 - [x] Gear carries between levels
-- [ ] Turn on GitHub Pages: Settings → Pages → Deploy from branch `main`, folder `/` (root)
+- [x] Turn on GitHub Pages: Settings → Pages → Deploy from branch `main`, folder `/` (root)
 
 ## Phase 3: Level editor ✅
 
@@ -67,7 +67,7 @@ Gate: the Main Street level can be built and played from the editor. See [LEVEL_
 
 Gate: one scripted Main Street level that's fun to replay. If it isn't, go back to the engine, not forward to more art.
 
-- [ ] All tier 1 art (`npm run check:assets -- --tier 1` at 100%). **72 / 151 (48%)**: Z1 walls, floors, ceilings and sky, Shambler, Runner, axe, pickups done; pistol half done; HUD, portrait, shotgun and FX still to go
+- [x] All tier 1 art (`npm run check:assets -- --tier 1` at 100%)
 - [x] Fire axe, pistol and shotgun
 - [x] Shambler and Runner, plus shared gibs
 - [x] Main Street level: shop, alley, corridor, key door, secret, exit (`levels/z1_main_street.json`)
@@ -86,17 +86,18 @@ All seven levels are built and playable start to finish, with an ending. What's 
 - [x] Z6 The Rotline, plus the Warden (`levels/z6_rotline.json`): a cover fight against a ranged boss; `wake` action
 - [x] Z7 The Bloom, plus the Hive Heart (`levels/z7_bloom.json`): an armoured boss whose tendrils must be cut first (`shielded` flag, `shield` action), boss summons, an ending screen
 - [x] Remaining weapons: sawn-off, rifle, nail gun, flamethrower, pipe bombs (all in the game; art finished for all five)
-- [ ] All tier 2 art (`npm run check:assets -- --tier 2` at 100%)
+- [ ] All tier 2 art (`npm run check:assets -- --tier 2` at 100%). **303 / 422 (72%)**
 
-## Phase 6: Scavenge mode
+## Phase 6: Scavenge mode ✅
 
-Starts after the slice, on the finished Z1 kit. Each later zone adds its kit when it ships ([ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md)).
+Seeded runs of generated floors in the zones reached in the campaign ([ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md), [ADR 0019](docs/adr/0019-scavenge-runs.md)).
 
-- [ ] Seeded BSP rooms and corridors
-- [ ] Room types per zone; fill in `rooms` and `weight` tags in the manifest
-- [ ] Texture, prop, enemy and item placement by budget
-- [ ] Lock-and-key graph and reachability check
-- [ ] Run structure: start, extraction, score
+- [x] Seeded BSP rooms and corridors (`src/procgen/generate.js`)
+- [x] Room types per zone, as kits in `src/procgen/kits.js` (instead of manifest tags)
+- [x] Texture, prop, enemy and item placement by budget, growing with depth
+- [x] Keycard exit wing, vaults, secret rooms, ambushes; reachability check
+- [x] Run structure: floors, extract or go deeper, score, best runs, zone unlocks
+- [ ] Playtest the balance: budgets, score, how deep a good run goes
 
 ## Phase 7: Polish (tier 3: 76 images)
 

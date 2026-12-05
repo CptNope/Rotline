@@ -21,7 +21,8 @@
     "bench": "node tools/bench.mjs",
     "match:hd": "node tools/hd-match.mjs",
     "build:hd": "node tools/build-hd.mjs",
-    "merge:hd": "node tools/hd-merge.mjs"
+    "merge:hd": "node tools/hd-merge.mjs",
+    "procgen": "node tools/procgen.mjs"
   },
   "devDependencies": {
     "pngjs": "^7.0.0"

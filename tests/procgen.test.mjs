@@ -1,0 +1,115 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { validateLevel } from '../src/engine/validate.js';
+import { ENEMIES, PICKUPS, WEAPON_BY_ID } from '../src/game/defs.js';
+import { World } from '../src/game/world.js';
+import { SCORE, ScavengeRun, unlocks } from '../src/game/scavenge.js';
+import { generateFloor, generatorContext } from '../src/procgen/generate.js';
+import { ENEMY_COST, ITEMS, KITS, START_KIT, WEAPON_FINDS, ZONES } from '../src/procgen/kits.js';
+import { Rng, cleanSeed, newSeed } from '../src/procgen/rng.js';
+import { manifest, placeholderAssets } from './helpers.mjs';
+
+const context = generatorContext(manifest);
+const role = new Map(manifest.assets.map((a) => [a.id, a.tags?.role]));
+const ids = (v) => (typeof v === 'string' ? [v] : v ? Object.keys(v) : []);
+
+test('every zone has a kit, and every ID in it exists with the right role', () => {
+  assert.deepEqual(Object.keys(KITS), ZONES);
+  const expect = (id, roles, where) => assert.ok(roles.includes(role.get(id)), `${where}: ${id} is ${role.get(id) || 'not in the manifest'}`);
+  for (const [zone, kit] of Object.entries(KITS)) {
+    assert.equal(role.get(kit.sky), 'sky', `${zone} sky`);
+    ids(kit.corridor.walls).forEach((id) => expect(id, ['wall'], `${zone} corridor`));
+    ids(kit.corridor.floor).forEach((id) => expect(id, ['floor'], `${zone} corridor`));
+    ids(kit.corridor.ceiling).forEach((id) => expect(id, ['ceiling'], `${zone} corridor`));
+    ids(kit.doors).forEach((id) => expect(id, ['door'], `${zone} doors`));
+    for (const r of kit.rooms) {
+      const at = `${zone} ${r.type}`;
+      [...ids(r.walls), ...ids(r.accent)].forEach((id) => expect(id, ['wall'], at));
+      ids(r.floor).forEach((id) => expect(id, ['floor'], at));
+      ids(r.ceiling).forEach((id) => expect(id, ['ceiling'], at));
+      ids(r.props).forEach((id) => expect(id, ['prop'], at));
+      if (r.hazard) expect(r.hazard.id, ['floor'], at);
+      assert.ok(r.light[0] <= r.light[1], `${at} light`);
+    }
+    for (const e of kit.enemies) {
+      assert.ok(ENEMIES[e.id], `${zone}: ${e.id} has no enemy definition`);
+      assert.ok(ENEMY_COST[e.id], `${zone}: ${e.id} has no cost`);
+    }
+    assert.ok(kit.enemies.some((e) => !e.minDepth || e.minDepth <= 1), `${zone} has enemies on floor 1`);
+  }
+  for (const group of Object.values(ITEMS)) for (const id of Object.keys(group)) assert.ok(PICKUPS[id], `${id} is not a pickup`);
+  for (const f of WEAPON_FINDS) for (const id of Object.keys(f.weights)) assert.ok(PICKUPS[id]?.weapon, `${id} is not a weapon pickup`);
+  for (const w of START_KIT.weapons) assert.ok(WEAPON_BY_ID[w], w);
+});
+
+test('the same seed, zone and depth always give the same floor; another seed gives another', () => {
+  const a = generateFloor({ seed: 'K7Q2M9', zone: 'Z3', depth: 2, context });
+  const b = generateFloor({ seed: 'K7Q2M9', zone: 'Z3', depth: 2, context });
+  assert.deepEqual(a, b);
+  assert.notDeepEqual(a.walls, generateFloor({ seed: 'K7Q2MA', zone: 'Z3', depth: 2, context }).walls);
+  assert.notDeepEqual(a.walls, generateFloor({ seed: 'K7Q2M9', zone: 'Z3', depth: 3, context }).walls);
+});
+
+test('generated floors pass the level checks and can be finished, in every zone and at every depth', () => {
+  for (const zone of ZONES) for (let depth = 1; depth <= 6; depth++) for (let i = 0; i < 8; i++) {
+    const where = `${zone} floor ${depth} seed T${i}`;
+    const l = generateFloor({ seed: `T${i}`, zone, depth, context });
+    assert.deepEqual(validateLevel(l, context.ids), [], where);
+    assert.equal(l.things.filter((t) => t.type === 'ed_player_start').length, 1, where);
+    assert.ok(l.triggers.some((t) => t.use && t.actions.some((a) => a.do === 'end')), `${where}: no exit`);
+    // Every keycard door has its key on the floor.
+    const doors = new Set(l.things.filter((t) => /^int_door_(red|blue|yellow)$/.test(t.type)).map((t) => t.type.slice(9)));
+    const keys = new Set(l.things.filter((t) => t.type.startsWith('pkp_key_')).map((t) => t.type.slice(8)));
+    for (const c of doors) assert.ok(keys.has(c), `${where}: ${c} door without its key`);
+    assert.ok(l.things.some((t) => t.type.startsWith('enm_')), `${where}: no enemies`);
+  }
+});
+
+test('deeper floors are bigger and have more enemies', () => {
+  const avg = (depth, f) => {
+    let s = 0;
+    for (let i = 0; i < 12; i++) s += f(generateFloor({ seed: `D${i}`, zone: 'Z1', depth, context }));
+    return s / 12;
+  };
+  const enemies = (l) => l.things.filter((t) => t.type.startsWith('enm_')).length;
+  const cells = (l) => l.size[0] * l.size[1];
+  assert.ok(avg(4, enemies) > avg(1, enemies) * 1.4);
+  assert.ok(avg(4, cells) > avg(1, cells) * 1.3);
+});
+
+test('a generated floor runs in the game', () => {
+  const json = generateFloor({ seed: 'RUN1', zone: 'Z4', depth: 3, context });
+  const w = new World(placeholderAssets(), json, { god: true });
+  for (let i = 0; i < 120; i++) w.update(1 / 60, { forward: 1, strafe: 0, turn: 0.2, mouseX: 0 });
+  assert.equal(w.state, 'playing');
+  assert.ok(w.totalEnemies > 0);
+});
+
+test('seeds: new ones are six readable characters, typed ones are tidied', () => {
+  const s = newSeed(new Rng(5).next.bind(new Rng(5)));
+  assert.match(s, /^[A-HJ-NP-Z2-9]{6}$/);
+  assert.equal(cleanSeed(' k7q2-m9! '), 'K7Q2M9');
+  assert.equal(cleanSeed('---'), '');
+  assert.equal(new Rng('abc').next(), new Rng('abc').next());
+});
+
+test('a run scores floors deeper for more, carries the gear and banks nothing until it extracts', () => {
+  const run = new ScavengeRun({ zone: 'Z2', seed: 'ABC234' });
+  assert.equal(run.floor(context).scavenge.depth, 1);
+  const s1 = run.clearFloor({ kills: 10, secrets: 1 }, { weapons: ['wpn_axe'] });
+  assert.deepEqual(s1, { clear: SCORE.floor, kills: SCORE.kill * 10, secrets: SCORE.secret, total: SCORE.floor + SCORE.kill * 10 + SCORE.secret });
+  assert.equal(run.depth, 2);
+  assert.deepEqual(run.kit, { weapons: ['wpn_axe'] });
+  assert.equal(run.liveScore({ kills: 4, secrets: 0 }), s1.total + SCORE.kill * 4 * 2, 'kills on floor 2 are worth double');
+  const s2 = run.clearFloor({ kills: 4, secrets: 0 }, null);
+  assert.equal(s2.clear, SCORE.floor * 2);
+  assert.deepEqual(run.record().floors, 2);
+  assert.equal(run.floor(context).scavenge.depth, 3);
+  assert.throws(() => new ScavengeRun({ zone: 'Z9' }));
+});
+
+test('zones open as the campaign reaches them', () => {
+  const levels = [{ id: 'z1_main_street' }, { id: 'z2_overpass' }, { id: 'z3_st_agnes' }];
+  assert.deepEqual([...unlocks.zones(levels, true)], ZONES, '?unlock=all opens them all');
+  assert.equal(unlocks.levelFor('Z2', levels).id, 'z2_overpass');
+});

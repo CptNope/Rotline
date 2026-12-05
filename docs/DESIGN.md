@@ -36,7 +36,7 @@ flowchart LR
 
 - **Campaign:** the 7 zones, built by hand in the level editor, with scripted events (ambushes, collapsing streets, lockdown alarms, radio calls).
 - **Progression:** health, armour, weapons and ammo carry from one campaign level to the next. Keys and power-ups don't. Dying restarts the level with what you brought into it, so a bad run can't strand you.
-- **Scavenge:** procedurally generated levels from a seed, using the zone kits the player has unlocked in the campaign. Built for replay. See [LEVEL_SYSTEMS.md](LEVEL_SYSTEMS.md) and [ADR 0009](adr/0009-campaign-handbuilt-scavenge-procedural.md).
+- **Scavenge:** runs of generated floors in a zone the player has reached in the campaign, from a seed (random, or typed in to replay or share). Each floor's exit is a choice: **extract** and bank the run's score, or **go deeper** with your gear to a bigger, meaner floor worth more. Dying loses the run's score. Floors have a keycard exit wing, and sometimes a locked vault, a secret room and an ambush. The ten best extracted runs are kept. See [ADR 0019](adr/0019-scavenge-runs.md) and [LEVEL_SYSTEMS.md](LEVEL_SYSTEMS.md#the-procedural-generator).
 
 ## Weapons
 
