@@ -2,6 +2,7 @@
 // state and frame. A PNG that exists is used; a missing one becomes a
 // placeholder of the same size, so the game always runs.
 
+import { clearDetailCache } from './detail.js';
 import { makePlaceholder } from './placeholder.js';
 import { Texture } from './texture.js';
 
@@ -32,14 +33,50 @@ export class AssetStore {
    * @param {object} opts
    * @param {object} opts.manifest   the parsed manifest
    * @param {function} [opts.loadImage]  (file) => Promise<Texture|null>; omit to use placeholders only
+   * @param {object} [opts.detail]  high-res art to draw with (see setDetail)
    */
-  constructor({ manifest, loadImage = null }) {
+  constructor({ manifest, loadImage = null, detail = null }) {
     this.manifest = manifest;
     this.loadImage = loadImage;
     this.byId = new Map(manifest.assets.map((a) => [a.id, a]));
     this.textures = new Map(); // file path -> Texture
     this.loaded = new Set(); // asset IDs already loaded
     this.stats = { real: 0, placeholder: 0 };
+    this.detail = detail;
+    this.detailPending = new Set();
+  }
+
+  /**
+   * Draw with high-res art (Settings → Art detail), or stop (null).
+   * `detail`: { density, has(file), levels(file) => Promise<detail levels|null> }, the
+   * assets-hd/ set (src/engine/detail-source.js). Frames already loaded get their detail
+   * levels (or lose them); frames loaded later get them too. Either way they arrive in the
+   * background: a frame is drawn at 1× until its levels are ready. detailReady() waits.
+   */
+  setDetail(detail) {
+    this.detail = detail;
+    if (!detail) clearDetailCache();
+    for (const [file, tex] of this.textures) {
+      if (!detail) delete tex.detail;
+      else if (!tex.detail) this.attachDetail(file, tex);
+    }
+    return this.detailReady();
+  }
+
+  /** Resolves when every high-res frame asked for so far has arrived. */
+  async detailReady() {
+    while (this.detailPending.size) await Promise.all(this.detailPending);
+  }
+
+  attachDetail(file, tex) {
+    const d = this.detail;
+    if (!d || tex.placeholder || !d.has(file)) return;
+    const job = d.levels(file).then((levels) => {
+      // Only if it is exactly `density` times the 1× frame, so it lines up with it, and
+      // the setting didn't change while it loaded.
+      if (levels && this.detail === d && levels[0].w === tex.w * d.density && levels[0].h === tex.h * d.density) tex.detail = levels;
+    }).catch(() => {}).finally(() => this.detailPending.delete(job));
+    this.detailPending.add(job);
   }
 
   has(id) {
@@ -85,6 +122,7 @@ export class AssetStore {
         this.stats.placeholder++;
       }
       this.textures.set(file, tex);
+      if (this.detail) this.attachDetail(file, tex);
     })));
   }
 

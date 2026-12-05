@@ -115,11 +115,11 @@ Starts after the slice, on the finished Z1 kit. Each later zone adds its kit whe
 [ADR 0017](docs/adr/0017-high-res-art-from-raw-sources.md). Optional in the game: a setting, with today's art as the default on slower devices.
 
 - [x] Match every shipped frame to its raw and box (`npm run match:hd`)
-- [x] Build the 4× palette-locked set (`npm run build:hd`): 371 frames and 32 recolours, 5.3 MB
+- [x] Build the 4× palette-locked set (`npm run build:hd`): 399 frames and 32 recolours, 6.2 MB
 - [x] Review page (`/tools/hd-review.html`)
 - [ ] Review the set; mark any frame that should stay 1×
-- [ ] Engine: a logical size per image separate from its pixel size, mipmapped sampling for walls, floors and sprites, high-res weapon
-- [ ] Settings → Art detail: Classic, High, Auto (High from render scale 3× with enough memory)
+- [x] Engine: detail levels per texture, picked per wall column, floor row, sprite, sky and weapon; kept as palette indices with a 64 MB expansion cache; streamed in from workers ([ADR 0018](docs/adr/0018-detail-levels-for-high-res-art.md))
+- [x] Settings → Art detail: Auto, Classic, High (Auto: High unless no WebGL or under 4 GB of memory)
 - [ ] Better 1× frames: shrink the raws with averaging instead of nearest-neighbour, keeping hand-made glow
 
 ## Phase 8: Optional

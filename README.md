@@ -29,7 +29,7 @@ npm start          # http://localhost:8080
 
 **Settings** (title or pause menu): video preset, render resolution (Auto, or 1× to 4× for sharper distant walls and sprites), master, effects and music volume, mouse sensitivity, invert mouse, view bob, invincible, FPS counter. They're saved in your browser. **Levels** lists the campaign and your own levels, and imports and exports level files.
 
-URL options for testing: `?level=<id>`, `?god=1`, `?placeholders=1`, `?video=arcade|clean|off`, `?scale=1..4|auto`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
+URL options for testing: `?level=<id>`, `?god=1`, `?placeholders=1`, `?video=arcade|clean|off`, `?scale=1..4|auto`, `?art=auto|classic|high`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
 
 ## Build levels
 

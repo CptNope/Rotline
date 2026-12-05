@@ -76,6 +76,14 @@ flowchart TD
 
 The presenter samples the view and the HUD layer each at its own resolution and puts the HUD on top. Without WebGL, the game renders at 1×.
 
+**Art detail.** Settings → Art detail: Auto (default), Classic or High ([ADR 0018](adr/0018-detail-levels-for-high-res-art.md)). High draws with the art in `assets-hd/` ([ADR 0017](adr/0017-high-res-art-from-raw-sources.md)), cut from the raw generations at 4× the pixel density. Auto picks High unless there's no WebGL or the browser reports less than 4 GB of memory.
+
+- **Gameplay never sees it.** Each `Texture` keeps its 1× pixels for hit tests and sizes, and in High mode carries `detail`: the frame at 4×, 2×, 1×, ½× and ¼× (`src/engine/detail.js`).
+- **The renderer picks a level per surface** (`pickDetail`): per wall column, per floor or ceiling row, for the sky, per sprite and for the weapon, the densest level whose texels still cover 1 / 1.35 screen pixels. Close up you get every pixel of the 4× art; far away an averaged level instead of shimmer.
+- **Memory:** levels are kept as palette indices (1 byte per pixel). The 4× and 2× levels are expanded only when drawn, in a cache of at most 64 MB. A level's art takes 60–110 MB with High on.
+- **Loading:** workers fetch and decode the high-res frames and build their levels (`src/engine/detail-source.js`, `detail-worker.js`). A level starts as fast as in Classic, at 1× until each frame's high-res levels arrive (1–2 s for a whole level).
+- **Classic is untouched:** without detail levels every surface draws from the 1× texture exactly as before (`tests/render.test.mjs`).
+
 The renderer also writes an emissive layer, `Renderer.glow`: the colour of every fullbright pixel, black elsewhere. The presenter uploads the frame and that layer to WebGL, then:
 
 | Preset | Scaling | Bloom | Scanlines | Vignette |
@@ -96,6 +104,7 @@ Where the time goes, and the rules that keep it fast:
 - **Nothing that runs per pixel allocates.** Scratch arrays live on the renderer and are reused.
 - **Audio never blocks a frame.** Music and every sound effect are rendered in the audio worker (`src/audio/music-worker.js`); effects are sent back one at a time, most common first, right after sound starts.
 - **Art loads per level and is kept.** Moving to the next level only loads what's new.
+- **High-res art costs memory, not time.** Frame times with Art detail on High match Classic within noise at every scale: a detail level's texels are read the same way, and choosing one is a few comparisons per column or row. It streams in from workers, so it never holds up a frame or a level start.
 
 **Checking an optimisation.** `tests/render.test.mjs` renders a fixed copy of a level (`tests/fixtures/render_level.json`) from fixed viewpoints and compares checksums of the view, glow and HUD layers with `tests/golden/render-fixture.json`, so a change that alters a single pixel fails `npm test`. For the whole campaign: `npm run bench -- --save` before, `npm run bench -- --check` after. If a change to the picture is intended, run `UPDATE_GOLDEN=1 npm test` and commit the new golden file.
 
@@ -140,6 +149,8 @@ Every cell has a light level (0–255) from the level's `ambient`, `light` and `
 
 `npm run check:assets` rewrites `present.json`. Run it after adding PNGs.
 
+High-res art comes from `assets-hd/`, listed in `assets-hd/index.json` (`npm run build:hd`). Only frames listed there, and only when their PNG is exactly 4× the 1× frame, get detail levels; everything else draws at 1×. See Art detail under [Video](#video).
+
 ## Gameplay rules worth knowing
 
 - **Doors** are things in the level file, placed on an empty cell between two walls. They slide open with use, need a keycard if they're `int_door_red`, `_blue` or `_yellow`, can be locked by script, and the cell beside them shows `int_door_jamb`. `int_secret_crack` is a secret door that counts toward secrets.
@@ -175,6 +186,7 @@ For testing. Everything a player needs is in the menus.
 | `?god=1` | No damage, and the automap shows enemies (same as Settings → Invincible) |
 | `?video=arcade` | Video preset for this visit: `arcade`, `clean` or `off` |
 | `?scale=3` | Render resolution for this visit: `1` to `4`, or `auto` |
+| `?art=high` | Art detail for this visit: `auto`, `classic` or `high` |
 
 The editor page takes `?level=<id>` to open a campaign level and `?custom=<id>` to open one of your levels.
 

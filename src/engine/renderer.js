@@ -7,10 +7,13 @@
 //     transparent over the view. The presenter puts `buf` on top of `view`.
 // Higher scales give walls, floors and sprites more screen pixels, so distant
 // art keeps its detail instead of dropping texels; the HUD stays pixel art.
+// With high-res art (Settings → Art detail), every surface is drawn from the detail level
+// that suits its size on screen (src/engine/detail.js); without it, from the 1× texture.
 
 import { EYE, MAX_DIST, MIN_SHADE, PLANE, PROJ, SCREEN_H, SCREEN_W, SIDE_SHADE, SKY_H, SKY_W, VIEW_H, VIEW_W } from '../config.js';
 import { shade } from './color.js';
 import { flickerFrame } from './assets.js';
+import { detailFrame, pickDetail } from './detail.js';
 import { castRay } from './raycast.js';
 
 const TAU = Math.PI * 2;
@@ -67,6 +70,7 @@ export class Renderer {
   render(world) {
     const { level, assets, player, time } = world;
     if (level !== this.level || (level.version || 0) !== this.levelVersion) this.prepare(level);
+    detailFrame();
     this.buf.fill(0); // the HUD layer starts transparent
     const buf = this.view;
     const glow = this.glow;
@@ -106,7 +110,8 @@ export class Renderer {
       const id = hit.jamb ? 'int_door_jamb' : hit.id;
       const ci = level.inside(hit.cellX, hit.cellY) ? hit.cellY * W + hit.cellX : -1;
       const fixed = ci >= 0 && !hit.door ? level.wallFrame[ci] : -1;
-      const t = fixed >= 0 ? assets.frame(id, null, fixed) : assets.animated(id, time, 2, null, ci);
+      const t0 = fixed >= 0 ? assets.frame(id, null, fixed) : assets.animated(id, time, 2, null, ci);
+      const t = t0.detail ? pickDetail(t0, lineH / t0.h) : t0;
       const tx = Math.min(t.w - 1, Math.floor(hit.u * t.w));
       // Light from the open cell the ray came from, so a wall is lit like the room in front of it.
       const lx = hit.door ? hit.cellX : hit.cellX - (hit.side === 0 ? Math.sign(rdx) : 0);
@@ -116,7 +121,7 @@ export class Renderer {
       const vStep = t.h / lineH;
       let v = (y0 - top) * vStep;
       const data = t.data, bright = t.bright, tw = t.w, th = t.h;
-      if (y1 - y0 > th) {
+      if (y1 - y0 > th && th <= colShade.length) {
         // Taller than the texture: shade each texel of this column once.
         for (let ty = 0, i = tx; ty < th; ty++, i += tw) {
           const c = data[i];
@@ -148,7 +153,10 @@ export class Renderer {
       level.floors.forEach((_, i) => { const a = this.floorIdx[i], b = this.ceilIdx[i]; if ((a >= 0 && flick[a]) || (b >= 0 && flick[b])) this.flickerCells.push(i); });
     }
     for (const ci of this.flickerCells) this.cellFrame[ci] = flickerFrame(time, ci, 2);
-    const sky = assets.frame(level.sky);
+    // One 1× sky texel is 1.5 x S view pixels tall; a detail level f times denser is sampled f times finer.
+    const sky0 = assets.frame(level.sky);
+    const sky = sky0.detail ? pickDetail(sky0, 1.5 * S) : sky0;
+    const skyF = sky === sky0 ? 1 : sky.w / sky0.w, skyWf = SKY_W * skyF, skyHf = SKY_H * skyF;
     const skyData = sky.data, skyW = sky.w;
     const rayLX = dirX - planeX, rayLY = dirY - planeY;
     const rayRX = dirX + planeX, rayRY = dirY + planeY;
@@ -156,7 +164,7 @@ export class Renderer {
     for (let x = 0; x < VW; x++) {
       const camX = (2 * x) / VW - 1;
       const ang = player.angle + Math.atan(camX * PLANE);
-      skyU[x] = (((Math.floor((ang / TAU) * SKY_W) % SKY_W) + SKY_W) % SKY_W);
+      skyU[x] = (((Math.floor((ang / TAU) * skyWf) % skyWf) + skyWf) % skyWf);
     }
     const LH = level.h, light = level.light, cellFrame = this.cellFrame, minShade = this.minShade;
     for (let y = 0; y < VH; y++) {
@@ -168,8 +176,11 @@ export class Renderer {
       let fx = px + rowDist * rayLX;
       let fy = py + rowDist * rayLY;
       const grid = floor ? this.floorIdx : this.ceilIdx;
-      const skyRow = Math.max(0, Math.min(SKY_H - 1, SKY_H - 1 - Math.floor((horizon - y) / (1.5 * S)))) * skyW;
+      const skyRow = Math.max(0, Math.min(skyHf - 1, skyHf - 1 - Math.floor(((horizon - y) * skyF) / (1.5 * S)))) * skyW;
       const fall = Math.max(minShade, 1 - rowDist / MAX_DIST); // this.light(rowDist, L) = round(fall * L), clamped
+      // Screen pixels per world unit along this row (across, or down the row to the next,
+      // whichever is coarser), for picking detail levels: a flat is 1 world unit wide.
+      const pxPerUnit = 1 / Math.max(Math.hypot(stepX, stepY), (0.5 * rowDist) / p);
       // Everything below depends only on the map cell, and a row crosses few cells,
       // so it's looked up again only when the cell changes.
       let lastCx = -0x7fffffff, lastCy = -0x7fffffff;
@@ -186,6 +197,7 @@ export class Renderer {
             const ci = cy * W + cx;
             const fl = flick[ti];
             t = fl ? fl[Math.min(fl.length - 1, cellFrame[ci])] : flatTex[ti];
+            if (t.detail) t = pickDetail(t, pxPerUnit / t.w);
             tdata = t.data; tbright = t.bright; tw = t.w; th = t.h;
             s = Math.max(0, Math.min(256, Math.round(fall * light[ci])));
           }
@@ -215,7 +227,7 @@ export class Renderer {
     sprites.sort((a, b) => b.depth - a.depth);
     const rowV = this.rowV;
     for (const { sp, tx, depth } of sprites) {
-      const t = sp.tex;
+      const t = sp.tex; // its 1× size sets the sprite's size; a detail level may supply the pixels
       const screenX = (VW / 2) * (1 + tx / depth);
       const scale = (PJ / depth / 64) * (sp.scale || 1); // 64 sprite pixels per world unit
       const sw = t.w * scale, sh = t.h * scale;
@@ -225,7 +237,8 @@ export class Renderer {
       const ys = Math.max(0, y0), ye = Math.min(VH, Math.floor(floorY));
       if (xs >= xe || ys >= ye) continue;
       const s = sp.fullbright ? 256 : this.light(depth, level.lightAt(sp.x, sp.y));
-      const data = t.data, bright = t.bright, tw = t.w, th = t.h, fb = Boolean(sp.fullbright);
+      const d = t.detail ? pickDetail(t, scale) : t;
+      const data = d.data, bright = d.bright, tw = d.w, th = d.h, fb = Boolean(sp.fullbright);
       // Texture row for each screen row, worked out once for the whole sprite.
       for (let y = ys; y < ye; y++) rowV[y] = Math.min(th - 1, Math.floor(((y - y0) / sh) * th)) * tw;
       for (let x = xs; x < xe; x++) {
@@ -244,17 +257,20 @@ export class Renderer {
     // ---------------------------------------------------------------- weapon
     const Lp = level.lightAt(px, py);
     const ws = Math.max(140, this.light(0, Lp));
-    // The weapon keeps its pixel-art size: each texel covers S x S view pixels.
+    // The weapon keeps its pixel-art size: each 1× texel covers S x S view pixels. A
+    // detail level f times denser puts f x f texels in that space.
     for (const layer of player.weaponLayers(world)) {
-      const t = layer.tex;
-      const ox = Math.round(((VIEW_W - t.w) / 2 + layer.dx) * S);
-      const oy = Math.round((VIEW_H - t.h + layer.dy) * S);
-      const ys = Math.max(0, oy), ye = Math.min(VH, oy + t.h * S);
-      const xs = Math.max(0, ox), xe = Math.min(VW, ox + t.w * S);
+      const t0 = layer.tex;
+      const t = t0.detail ? pickDetail(t0, S) : t0;
+      const f = t === t0 ? 1 : t.w / t0.w;
+      const ox = Math.round(((VIEW_W - t0.w) / 2 + layer.dx) * S);
+      const oy = Math.round((VIEW_H - t0.h + layer.dy) * S);
+      const ys = Math.max(0, oy), ye = Math.min(VH, oy + t0.h * S);
+      const xs = Math.max(0, ox), xe = Math.min(VW, ox + t0.w * S);
       for (let sy = ys; sy < ye; sy++) {
-        const row = ((sy - oy) / S | 0) * t.w;
+        const row = Math.min(t.h - 1, ((sy - oy) * f) / S | 0) * t.w;
         for (let sx = xs; sx < xe; sx++) {
-          const i = row + ((sx - ox) / S | 0);
+          const i = row + Math.min(t.w - 1, ((sx - ox) * f) / S | 0);
           const c = t.data[i];
           if ((c >>> 24) < 128) continue;
           const k = sy * VW + sx;
