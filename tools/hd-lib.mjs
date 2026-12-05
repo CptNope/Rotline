@@ -58,6 +58,8 @@ export class RawImage {
   constructor(path) {
     const { w, h, data } = readPng(path);
     this.path = path; this.w = w; this.h = h;
+    const grid = gridLines(w, h, data);
+    this.gridLines = grid.count;
     const W = w + 1, n = W * (h + 1);
     const t = (this.t = {});
     for (const k of ['c', 'r', 'g', 'b', 'gc', 'gr', 'gg', 'gb']) t[k] = new Uint32Array(n);
@@ -67,7 +69,7 @@ export class RawImage {
       row.fill(0);
       for (let x = 0; x < w; x++) {
         const i = (y * w + x) * 4, r = data[i], g = data[i + 1], b = data[i + 2];
-        if (data[i + 3] >= 128 && !isKey(r, g, b)) {
+        if (data[i + 3] >= 128 && !isKey(r, g, b) && !grid.col[x] && !grid.row[y]) {
           row[0]++; row[1] += r; row[2] += g; row[3] += b;
           if (IS_GLOW[nearestFast(r, g, b)]) { row[4]++; row[5] += r; row[6] += g; row[7] += b; }
         } else keyed++;
@@ -140,6 +142,45 @@ export function seamScore(rgb, w, h) {
     for (let y = 1; y < h; y++) inner += d(y * w + x, (y - 1) * w + x) / (h - 1);
   }
   return inner ? edge / inner : 1;
+}
+
+/**
+ * Sheets drawn as grids (a magenta background split into cells by dark lines) have lines
+ * that run almost the whole width or height of the image; no art does that. Those
+ * columns and rows count as background. Only on keyed raws: textures have long dark
+ * mortar lines that are part of the art.
+ */
+export function gridLines(w, h, data) {
+  const col = new Uint8Array(w), row = new Uint8Array(h);
+  let keyed = 0;
+  const colDark = new Uint32Array(w), rowDark = new Uint32Array(h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const i = (y * w + x) * 4, r = data[i], g = data[i + 1], b = data[i + 2];
+    if (isKey(r, g, b)) keyed++;
+    else if (Math.max(r, g, b) < 60) { colDark[x]++; rowDark[y]++; }
+  }
+  let count = 0;
+  if (keyed / (w * h) <= 0.02) return { col, row, count };
+  const key = (x, y) => { const i = (y * w + x) * 4; return isKey(data[i], data[i + 1], data[i + 2]); };
+  // A line is a thin run (at most MAX_T px) of near-full-length dark columns or rows with
+  // magenta just beside it, on one side or the other, along at least a third of its length.
+  const MAX_T = Math.max(8, Math.round(Math.min(w, h) * 0.012));
+  const lines = (dark, n, len, along, beside) => {
+    for (let a = 0; a < n;) {
+      if (dark[a] <= len * 0.85) { a++; continue; }
+      let b = a;
+      while (b < n && dark[b] > len * 0.85) b++;
+      if (b - a <= MAX_T) {
+        let m = 0;
+        for (let t = 0; t < len; t += 2) if ((a >= 2 && beside(a - 2, t)) || (b + 1 < n && beside(b + 1, t))) m++;
+        if (m * 2 >= len / 3) for (let k = a; k < b; k++) { along[k] = 1; count++; }
+      }
+      a = b;
+    }
+  };
+  lines(colDark, w, h, col, (x, y) => key(x, y));
+  lines(rowDark, h, w, row, (y, x) => key(x, y));
+  return { col, row, count };
 }
 
 /** The opaque bounding box of a shipped frame, or null if it is empty. */

@@ -1,5 +1,5 @@
 {
- "built": 371,
+ "built": 399,
  "recoloured": 32,
  "kept": [
   "assets/weapons/wpn_pistol_reload_f3.png",
@@ -11,9 +11,11 @@
   "assets/weapons/wpn_rifle_reload_f4.png",
   "assets/weapons/wpn_rifle_flash_f1.png",
   "assets/weapons/wpn_rifle_flash_f2.png",
+  "assets/weapons/wpn_nailgun_fire_f2.png",
   "assets/weapons/wpn_nailgun_flash_f1.png",
   "assets/weapons/wpn_flamer_fire_f1.png",
   "assets/weapons/wpn_flamer_fire_f2.png",
+  "assets/weapons/wpn_flamer_reload_f1.png",
   "assets/weapons/wpn_flamer_reload_f3.png"
  ],
  "offset": [
@@ -22,8 +24,12 @@
    5.5
   ],
   [
+   "assets/weapons/wpn_nailgun_fire_f2.png",
+   9.5
+  ],
+  [
    "assets/weapons/wpn_flamer_reload_f3.png",
-   8.75
+   10.25
   ]
  ],
  "seams": [
@@ -245,11 +251,67 @@
    38
   ],
   [
+   "assets/sprites/bosses/bos_hiveheart_pain_a1_f1.png",
+   41
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_pain_a1_f2.png",
+   43
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_core_a1_f1.png",
+   33
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_core_a1_f2.png",
+   29
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_core_a1_f3.png",
+   20
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_core_a1_f4.png",
+   21
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_die_a1_f1.png",
+   28
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_die_a1_f2.png",
+   35
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_die_a1_f3.png",
+   31
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_die_a1_f4.png",
+   25
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_die_a1_f5.png",
+   29
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_die_a1_f6.png",
+   9
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_die_a1_f7.png",
+   3
+  ],
+  [
+   "assets/sprites/bosses/bos_hiveheart_die_a1_f8.png",
+   5
+  ],
+  [
    "assets/sprites/enemies/enm_raider_fire_idle_a1_f1.png",
    4
   ]
  ],
- "bytes": 5587622,
+ "bytes": 6499308,
  "variants": [
   [
    "assets/sprites/doors/int_switch_lever_f2.png",
