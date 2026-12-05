@@ -1,0 +1,32 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "ui_face_hp_l",
+      "prompt": "Use case: precise-object-edit. Edit Image1, the existing FIVE-frame forward-facing player portrait damage strip. Image2 is the character identity reference; Image3 is colour palette. Keep the same five ordered damage stages, face identity, shaved hair, viewer-right cheek scar, stubble, red neck bandana, battered jacket, frame size, head position, baseline and upper-left lighting. This is retro chunky pixel art for a32x32 status-bar portrait. Preserve the existing face/head proportions and damage placement in each corresponding cell. Five evenly spaced separate equal-width cells in ONE horizontal strip on pure flat magenta #FF00FF. No text, labels, borders, numbers, extra faces or objects. No glow or fullbright colours. No new wounds or additional damage. All five upper-body portraits fit inside their own cells.\nChange ONLY the gaze so the eyes look clearly toward the VIEWER'S LEFT (left edge of image) in EVERY frame; keep face pointing forward. Shift both visible pupils toward that edge without crossing the eyes; retain eyelid damage, including swollen/closed viewer-right eye in stages4/5. The change must read as a left glance at32x32. Do not mirror the picture: scar stays on viewer-right cheek, jacket strap stays viewer-left. Everything outside eye regions must retain source geometry and artwork. Preserve all five expressions and damage levels, with progressively worn/tired face, without altering shoulders or clothing.\nAvoid blurry,smooth gradients,anti-aliasing,soft edges,3D render,photorealism,painterly,watermark,cropped head,inconsistent face,overlapping frames.",
+      "reference_images": [
+        "art-source/ui_face_hp_c/raw.png (edit target)",
+        "art-source/references/ui_face_ref.png (identity)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "ui_face_hp_r",
+      "prompt": "Use case: precise-object-edit. Edit Image1, the existing FIVE-frame forward-facing player portrait damage strip. Image2 is the character identity reference; Image3 is colour palette. Keep the same five ordered damage stages, face identity, shaved hair, viewer-right cheek scar, stubble, red neck bandana, battered jacket, frame size, head position, baseline and upper-left lighting. This is retro chunky pixel art for a32x32 status-bar portrait. Preserve the existing face/head proportions and damage placement in each corresponding cell. Five evenly spaced separate equal-width cells in ONE horizontal strip on pure flat magenta #FF00FF. No text, labels, borders, numbers, extra faces or objects. No glow or fullbright colours. No new wounds or additional damage. All five upper-body portraits fit inside their own cells.\nChange ONLY the gaze so the eyes look clearly toward the VIEWER'S RIGHT (right edge of image) in EVERY frame; keep face pointing forward. Shift both visible pupils toward that edge without crossing the eyes; retain eyelid damage, including swollen/closed viewer-right eye in stages4/5. The change must read as a right glance at32x32. Do not mirror the picture: scar stays on viewer-right cheek, jacket strap stays viewer-left. Everything outside eye regions must retain source geometry and artwork. Preserve all five expressions and damage levels, with progressively worn/tired face, without altering shoulders or clothing.\nAvoid blurry,smooth gradients,anti-aliasing,soft edges,3D render,photorealism,painterly,watermark,cropped head,inconsistent face,overlapping frames.",
+      "reference_images": [
+        "art-source/ui_face_hp_c/raw.png (edit target)",
+        "art-source/references/ui_face_ref.png (identity)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "ui_face_special",
+      "prompt": "Use case: stylized-concept.\nPrimary request: pixel art face portrait of player character for a1990s boomer-shooter status bar, weathered scavenger with shaved head, scarred cheek, stubble and red bandana, head and shoulders, four expressions: hurt grimace, grin, dead with eyes closed, wearing a gas mask, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat upper-left lighting, solid flat magenta #FF00FF background, horizontal sprite sheet of4 evenly spaced frames, exact same face at same size and colours in every frame, frames do not overlap.\nImage1 is character IDENTITY reference: match shaved head, facial structure, viewer-right cheek scar, stubble, bandana and jacket/strap. Image2 is existing forward health strip, STYLE and SCALE reference only. Image3 palette.\nCreate exactly FOUR equal-width cells left to right: (1) hurt grimace, clenched eyes and teeth, no new wounds; (2) triumphant broad grin with visible simple teeth, open eyes; (3) dead expression with both eyes closed and slack mouth, head still upright, no new injury/gore; (4) wearing plain dark olive/charcoal full-face gas mask, two dark glass eyepieces and a central round filter, red bandana still visible, no glow. These are separate HUD states, not intermediate motion frames. All four face squarely toward camera. Same centred head height/shoulder width/baseline and original character clothing in all4cells. Viewer-right scar stays same side. Keep each bust fully within its cell, with magenta margins between heads; shoulders may reach cell bottom. Broad hard-edged clusters that will read at32x32. No letters,digits,logos,brands,symbols,frames,borders,scene,drop shadows,cast shadows,spotlights. No fullbright colours.\nAvoid blurry,smooth gradients,anti-aliasing,soft edges,3D render,photorealism,painterly,text,watermark,cropped head,inconsistent identity,extra faces,overlapping frames.",
+      "reference_images": [
+        "art-source/references/ui_face_ref.png (identity)",
+        "art-source/ui_face_hp_c/raw.png (style and scale)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
