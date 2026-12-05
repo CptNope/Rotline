@@ -1,0 +1,19 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "prp_barrier",
+      "prompt": "Use case: stylized-concept. Primary request: concrete jersey road barrier, chipped, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, straight-on front view facing camera, full prop, bottom touching bottom edge, centred, chunky hard-edged pixels, selective1-pixel dark outline, limited muted palette of rust brown, concrete grey, khaki and dried-blood red, flat lighting from upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery. ONE long low concrete Jersey barrier, broad flat front face with sloped shoulder and narrower flat top ridge, broken/chipped corner edges and a few broad cracks. Light/mid concrete grey with restrained dark aggregate flecks and brown dirt along base, no painted signage or hazard stripes. Squat wide2:1 silhouette for128x64 canvas; complete left/right ends inside generous magenta margins. Orthographic FRONT elevation, no view down its length, tiny top lip only for readability. Large simple clusters, no tiny noisy texture. Palette swatch is colour reference only. No text, letters, numbers, symbols, logos, brands, labels, insignia, people, extra objects, floor line, floor perspective, cast shadow, spotlight, vignette or fullbright colours. Avoid blurry, smooth gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,watermark,borders,cropped,cut off,duplicate objects.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "prp_sandbags",
+      "prompt": "Use case: stylized-concept. Primary request: waist-high stack of sandbags, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, straight-on front view facing camera, full prop, bottom touching bottom edge, centred, chunky hard-edged pixels, selective1-pixel dark outline, limited muted palette of rust brown, concrete grey, khaki and dried-blood red, flat lighting from upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery. ONE compact waist-high barricade of worn khaki burlap sandbags, three staggered courses with clearly readable rounded rectangular bags, thick seams and sagging corners. Broad low mound, bags overlap like brickwork. Dirty muted khaki/earth palette with restrained scuffs and frayed fabric edges. Full stack fits64x64 canvas, clear magenta margins at sides and above, lowest bags along bottom baseline. Straight-on front elevation, minimal visible top surfaces, no floor plane. Large simple clusters and a few stitched seams, no fine fabric noise or symbols. Palette swatch colour reference only. No text, letters, numbers, symbols, logos, brands, labels, insignia, people, extra objects, floor line, floor perspective, cast shadow, spotlight, vignette or fullbright colours. Avoid blurry, smooth gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,watermark,borders,cropped,cut off,duplicate objects.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}

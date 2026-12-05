@@ -4759,6 +4759,23 @@
   "score": 0.122,
   "status": "ok"
  },
+ "assets/sprites/props/prp_barrier.png": {
+  "raw": "art-source/prp_barrier/raw.png",
+  "box": [
+   55.4,
+   391.8,
+   1721,
+   880.3
+  ],
+  "at": [
+   2,
+   28,
+   124,
+   36
+  ],
+  "score": 0.194,
+  "status": "ok"
+ },
  "assets/sprites/props/prp_car_burnt.png": {
   "raw": "art-source/prp_car_burnt/raw.png",
   "box": [
@@ -4927,6 +4944,23 @@
    126
   ],
   "score": 0.153,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_sandbags.png": {
+  "raw": "art-source/prp_sandbags/raw.png",
+  "box": [
+   12,
+   693,
+   1241,
+   1237.9
+  ],
+  "at": [
+   2,
+   37,
+   60,
+   27
+  ],
+  "score": 0.159,
   "status": "ok"
  },
  "assets/sprites/props/prp_trash.png": {
