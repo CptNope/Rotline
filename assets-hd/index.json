@@ -1,0 +1,1618 @@
+{
+ "density": 4,
+ "generatedBy": "npm run build:hd",
+ "files": {
+  "assets/sprites/bosses/bos_abomination_die_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_die_a1_f2.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_die_a1_f3.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_die_a1_f4.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_die_a1_f5.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_die_a1_f6.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_idle_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_idle_a1_f2.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_pain_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_slam_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_slam_a1_f2.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_slam_a1_f3.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_vomit_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_vomit_a1_f2.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_walk_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_walk_a1_f2.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_walk_a1_f3.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_abomination_walk_a1_f4.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_hiveheart_idle_a1_f1.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_idle_a1_f2.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_idle_a1_f3.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_idle_a1_f4.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_lash_a1_f1.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_lash_a1_f2.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_lash_a1_f3.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_spawn_a1_f1.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_spawn_a1_f2.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_spawn_a1_f3.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_warden_die_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_die_a1_f2.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_die_a1_f3.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_die_a1_f4.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_die_a1_f5.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_die_a1_f6.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_fire_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_fire_a1_f2.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_fire_a1_f3.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_idle_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_idle_a1_f2.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_pain_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_walk_a1_f1.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_walk_a1_f2.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_walk_a1_f3.png": [
+   640,
+   640
+  ],
+  "assets/sprites/bosses/bos_warden_walk_a1_f4.png": [
+   640,
+   640
+  ],
+  "assets/sprites/doors/int_door_blue.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_door_exit.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_door_jamb.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_door_metal.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_door_red.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_door_wood.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_keypad_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_keypad_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_switch_lever_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_switch_lever_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_bloater_atk_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_atk_a1_f2.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_atk_a1_f3.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_burst_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_burst_a1_f2.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_burst_a1_f3.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_burst_a1_f4.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_burst_a1_f5.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_burst_a1_f6.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_idle_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_idle_a1_f2.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_pain_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_walk_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_walk_a1_f2.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_walk_a1_f3.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_bloater_walk_a1_f4.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_atk_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_atk_a1_f2.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_atk_a1_f3.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_block_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_die_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_die_a1_f2.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_die_a1_f3.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_die_a1_f4.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_die_a1_f5.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_idle_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_idle_a1_f2.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_brute_pain_a1_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/enemies/enm_crawler_atk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_atk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_atk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_crawl_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_crawl_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_crawl_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_crawl_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_crawler_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_bite_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_bite_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_bite_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_run_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_run_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_run_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_dog_run_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_gib_gib_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_gib_gib_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_gib_gib_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_gib_gib_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_gib_gib_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_gib_gib_a1_f6.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_atk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_atk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_atk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_walk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_walk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_walk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_hazmat_walk_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_throw_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_throw_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_throw_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_walk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_walk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_walk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_fire_walk_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_shoot_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_shoot_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_walk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_walk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_walk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_raider_gun_walk_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_atk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_atk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_atk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_run_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_run_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_run_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_runner_run_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_scream_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_scream_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_walk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_walk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_walk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_screamer_walk_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_atk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_atk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_atk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_atk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_atk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_atk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_walk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_walk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_walk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_hivis_walk_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_atk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_atk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_atk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_walk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_walk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_walk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_scrubs_walk_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_walk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_walk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_walk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_shambler_walk_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_die_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_die_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_die_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_die_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_die_a1_f5.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_idle_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_idle_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_pain_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_spit_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_spit_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_walk_a1_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_walk_a1_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_walk_a1_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/enemies/enm_spitter_walk_a1_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/fx/fx_blood_f1.png": [
+   128,
+   128
+  ],
+  "assets/sprites/fx/fx_blood_f2.png": [
+   128,
+   128
+  ],
+  "assets/sprites/fx/fx_blood_f3.png": [
+   128,
+   128
+  ],
+  "assets/sprites/fx/fx_blood_f4.png": [
+   128,
+   128
+  ],
+  "assets/sprites/fx/fx_explosion_f1.png": [
+   384,
+   384
+  ],
+  "assets/sprites/fx/fx_explosion_f2.png": [
+   384,
+   384
+  ],
+  "assets/sprites/fx/fx_explosion_f3.png": [
+   384,
+   384
+  ],
+  "assets/sprites/fx/fx_explosion_f4.png": [
+   384,
+   384
+  ],
+  "assets/sprites/fx/fx_explosion_f5.png": [
+   384,
+   384
+  ],
+  "assets/sprites/fx/fx_explosion_f6.png": [
+   384,
+   384
+  ],
+  "assets/sprites/pickups/pkp_ammo_9mm_box.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_ammo_9mm_mag.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_ammo_shells.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_ammo_shells_box.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_bandage.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_key_blue.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_key_red.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_medkit.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_vest.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/wpk_axe.png": [
+   256,
+   128
+  ],
+  "assets/sprites/pickups/wpk_pistol.png": [
+   256,
+   128
+  ],
+  "assets/sprites/pickups/wpk_shotgun.png": [
+   256,
+   128
+  ],
+  "assets/sprites/props/prp_barrel.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_barrel_red.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_car_burnt.png": [
+   512,
+   256
+  ],
+  "assets/sprites/props/prp_corpse_a.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_dumpster.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_firebarrel_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_firebarrel_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_firebarrel_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_firebarrel_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_lamp.png": [
+   256,
+   512
+  ],
+  "assets/sprites/props/prp_trash.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/cel_conc.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/cel_drop.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/cel_drop_light_f1.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/cel_drop_light_f2.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/cel_fungus.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/cel_metal.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/cel_pipes.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/cel_wood.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_acid_f1.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_acid_f2.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_acid_f3.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_acid_f4.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_asphalt.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_asphalt_line.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_asphalt_weeds.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_carpet.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_conc.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_diamond.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_dirt.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_flesh_f1.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_flesh_f2.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_grass_dead.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_grate.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_lino.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_lino_blood.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_sidewalk.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_water_f1.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_water_f2.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_water_f3.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_water_f4.png": [
+   256,
+   256
+  ],
+  "assets/textures/flats/flr_wood.png": [
+   256,
+   256
+  ],
+  "assets/textures/sky/sky_dusk.png": [
+   4096,
+   640
+  ],
+  "assets/textures/sky/sky_night.png": [
+   4096,
+   640
+  ],
+  "assets/textures/sky/sky_toxic.png": [
+   4096,
+   640
+  ],
+  "assets/textures/walls/tex_z0_conc_a.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z0_conc_b.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z0_hazard.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z0_metal_corr.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z0_metal_plate.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z0_plywood.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z0_sign_blank.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z1_brick_a.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z1_brick_b.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z1_brick_hole.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z1_graffiti.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z1_shutter.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z1_siding.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z1_storefront.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z1_wallpaper.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z1_woodpanel.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z2_fence.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z2_pillar.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z2_retaining.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z2_wreckwall.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z3_tarp.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z3_tile.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z3_tile_blood.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z4_pipes.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z4_sewer_brick.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z4_subway_a.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z4_subway_b.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z4_tunnel.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z5_brick_ind.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z5_machinery.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z6_bunker.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z6_container.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z6_gabion.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z6_sandbag.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z7_flesh_a_f1.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z7_flesh_a_f2.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z7_fungus.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z7_pustule_f1.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z7_pustule_f2.png": [
+   256,
+   256
+  ],
+  "assets/textures/walls/tex_z7_trans_brick.png": [
+   256,
+   256
+  ],
+  "assets/weapons/wpn_axe_idle_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_axe_swing_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_axe_swing_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_axe_swing_f3.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_axe_swing_f4.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_dbl_fire_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_dbl_fire_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_dbl_idle_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_dbl_reload_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_dbl_reload_f3.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_dbl_reload_f4.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_dbl_reload_f5.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_flamer_idle_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_flamer_idle_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_flamer_reload_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_flamer_reload_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_nailgun_fire_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_nailgun_fire_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_nailgun_idle_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_nailgun_reload_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_nailgun_reload_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_nailgun_reload_f3.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pipebomb_idle_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pipebomb_light_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pipebomb_light_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pipebomb_throw_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pipebomb_throw_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pipebomb_throw_f3.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pistol_fire_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pistol_fire_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pistol_flash_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pistol_idle_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pistol_reload_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pistol_reload_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_pistol_reload_f4.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_rifle_fire_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_rifle_fire_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_rifle_idle_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_shotgun_fire_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_shotgun_fire_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_shotgun_flash_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_shotgun_idle_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_shotgun_load_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_shotgun_load_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_shotgun_pump_f1.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_shotgun_pump_f2.png": [
+   768,
+   512
+  ],
+  "assets/weapons/wpn_shotgun_pump_f3.png": [
+   768,
+   512
+  ]
+ }
+}

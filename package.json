@@ -18,7 +18,9 @@
     "test": "node --test tests/*.test.mjs",
     "build:assets": "node tools/build-assets.mjs",
     "check:assets": "node tools/check-assets.mjs",
-    "bench": "node tools/bench.mjs"
+    "bench": "node tools/bench.mjs",
+    "match:hd": "node tools/hd-match.mjs",
+    "build:hd": "node tools/build-hd.mjs"
   },
   "devDependencies": {
     "pngjs": "^7.0.0"

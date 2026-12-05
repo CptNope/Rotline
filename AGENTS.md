@@ -18,6 +18,7 @@ Work through `manifest.references` first, then `manifest.assets` in the order li
 4. **Process** it through the pipeline in the art bible: key out `#FF00FF`, downscale with nearest-neighbour, slice strips into frames, quantise to `assets/palette/rotline.gpl` with no dithering, and clean up.
 5. **Write each frame** to the exact path in `job.files`. The file name is how the game finds it.
 6. **Check:** `npm run check:assets`. Fix anything it reports before moving on. It also rewrites `assets/present.json`, the list the game uses to know which PNGs exist, so commit that file with the art.
+7. **High-res:** `npm run match:hd`, then `npm run build:hd`. This cuts the new frames again at 4× from their raws into `assets-hd/` ([ADR 0017](docs/adr/0017-high-res-art-from-raw-sources.md)). Commit `art-source/hd-map.json` and `assets-hd/` with the art. If the matcher reports frames "to check", leave them; they stay 1× until a human reviews them.
 
 Jobs with `type: "recolour"` or `type: "hand"` have `instructions` instead of a prompt. Do recolours after the source asset is finished. Leave hand-drawn jobs (fonts, logo, crosshairs, editor icons, tiny FX) for a human unless you can draw pixel art directly.
 
@@ -27,7 +28,8 @@ Jobs with `type: "recolour"` or `type: "hand"` have `instructions` instead of a 
 - **Every opaque pixel must be a palette colour** and alpha must be 0 or 255. The checker fails otherwise.
 - **No text in images.** Signs and labels stay blank; a human letters them by hand.
 - **Nothing copied.** No existing game characters, logos, insignia or brands, even if a generation drifts toward them. Regenerate instead.
-- **Keep `art-source/` raw** and `assets/` finished. Don't commit unprocessed AI output into `assets/`.
+- **Keep `art-source/` raw** and `assets/` finished. Don't commit unprocessed AI output into `assets/`. The raws are load-bearing: the high-res set is cut from them, so never delete or overwrite one.
+- **Don't edit `assets-hd/` by hand.** It's rebuilt from the raws and `art-source/hd-map.json` by `npm run build:hd`.
 - **Don't edit generated files** (`assets/manifest.json`, `docs/ASSETS.md`, `docs/PROMPTS.md`). Change `tools/asset-source.mjs` and run `npm run build:assets`.
 
 ## Quality bar
@@ -67,4 +69,6 @@ npm start              # play at http://localhost:8080
 npm test
 npm run build:assets   # only after editing tools/asset-source.mjs
 npm run check:assets   # progress + rule check; add -- --tier 1 for one tier
+npm run match:hd       # find where each frame was cut from its raw (art-source/hd-map.json)
+npm run build:hd       # cut the 4× high-res set into assets-hd/
 ```

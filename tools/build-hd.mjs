@@ -1,0 +1,239 @@
+#!/usr/bin/env node
+// Builds the high-res art set: npm run build:hd (after npm run match:hd).
+//
+// For every frame in art-source/hd-map.json that matched its raw, cuts the same box out
+// of the raw at DENSITY times the shipped frame's size and writes it to assets-hd/ at the
+// same path, on a canvas DENSITY times the shipped canvas, so it lines up pixel for pixel
+// with the 1× frame (each 1× pixel becomes a DENSITY x DENSITY block).
+//
+//   - Colours: each pixel is the average of its share of the raw, locked to the palette.
+//   - Glow: a pixel may only glow where the shipped frame glows (or right next to it), so
+//     the hand-made glow decisions carry over, and every glowing 1× pixel still glows.
+//   - Recolours (hi-vis shambler, blue keycard...) apply the colour changes between the
+//     shipped base and recoloured frames to the high-res base frame.
+//   - Frames marked "check" or "hd": false in the map, hand-drawn art and the HUD stay 1×.
+//
+// Writes assets-hd/index.json, the list the game reads to know which frames have a
+// high-res version.
+
+import { mkdirSync, readFileSync, writeFileSync, rmSync, existsSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import {
+  DENSITY, HD_CATEGORIES, HD_DIR, IS_GLOW, MAP_FILE, PAL, ROOT, RawImage, encodeIndexedPng, nearest, opaqueBox, readPng, recolourBase, seamScore, shippedFiles,
+} from './hd-lib.mjs';
+
+const D = DENSITY;
+const GLOW_SHARE = 0.25;
+const GLOW_LUMA = 0.6;
+const luma = (r, g, b) => 0.299 * r + 0.587 * g + 0.114 * b;
+
+const palIndex = new Map(PAL.map((p, i) => [p.join(), i]));
+/** Palette index of every pixel of a shipped frame (255 = transparent). */
+function indexed(img) {
+  const out = new Uint8Array(img.w * img.h);
+  for (let i = 0; i < out.length; i++) {
+    const p = i * 4;
+    out[i] = img.data[p + 3] < 128 ? 255 : palIndex.get(`${img.data[p]},${img.data[p + 1]},${img.data[p + 2]}`) ?? nearest(img.data[p], img.data[p + 1], img.data[p + 2]);
+  }
+  return out;
+}
+
+const rawCache = new Map();
+function raw(path) {
+  if (!rawCache.has(path)) {
+    if (rawCache.size > 6) rawCache.delete(rawCache.keys().next().value);
+    rawCache.set(path, new RawImage(path));
+  }
+  return rawCache.get(path);
+}
+
+/** Cut one frame at D times its size. Returns palette indices on the D x canvas. */
+export function buildFrame(entry, shipped) {
+  const cw = shipped.w, ch = shipped.h, W = cw * D, H = ch * D;
+  const lo = indexed(shipped);
+  const fb = opaqueBox(shipped);
+  const out = new Uint8Array(W * H).fill(255);
+  if (!fb) return { w: W, h: H, idx: out };
+  const r = raw(entry.raw), b = entry.box;
+  const s = r.sample(b[0], b[1], b[2], b[3], fb.w * D, fb.h * D);
+
+  // Where the shipped frame glows, dilated by one 1× pixel.
+  const glowOk = new Uint8Array(cw * ch);
+  for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) {
+    const v = lo[y * cw + x];
+    if (v === 255 || !IS_GLOW[v]) continue;
+    for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+      const yy = y + dy, xx = x + dx;
+      if (xx >= 0 && yy >= 0 && xx < cw && yy < ch) glowOk[yy * cw + xx] = 1;
+    }
+  }
+
+  const SW = fb.w * D;
+  for (let j = 0; j < fb.h * D; j++) for (let i = 0; i < SW; i++) {
+    const k = j * SW + i;
+    if (s.cov[k] < 0.5) continue;
+    const px = fb.x + ((i / D) | 0), py = fb.y + ((j / D) | 0);
+    const o = (fb.y * D + j) * W + fb.x * D + i;
+    const v = lo[py * cw + px], r0 = s.rgb[k * 3], g0 = s.rgb[k * 3 + 1], b0 = s.rgb[k * 3 + 2];
+    if (glowOk[py * cw + px] && s.glow[k] >= GLOW_SHARE) out[o] = nearest(s.grgb[k * 3], s.grgb[k * 3 + 1], s.grgb[k * 3 + 2], 'glow');
+    // Inside a glowing 1× pixel, anything nearly as bright as that glow colour glows too
+    // (raws draw fire and screens a little duller than the fullbright ramp).
+    else if (v !== 255 && IS_GLOW[v] && luma(r0, g0, b0) >= luma(...PAL[v]) * GLOW_LUMA) out[o] = nearest(r0, g0, b0, 'glow');
+    else out[o] = nearest(r0, g0, b0, 'normal');
+  }
+
+  // Every glowing 1× pixel keeps its glow: if its block came out without any (the raw's
+  // eyes were dull, or the glow was painted in by hand), the block takes the 1× colour.
+  let added = 0;
+  for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) {
+    const v = lo[y * cw + x];
+    if (v === 255 || !IS_GLOW[v]) continue;
+    let lit = false;
+    for (let j = 0; j < D && !lit; j++) for (let i = 0; i < D; i++) {
+      const c = out[(y * D + j) * W + x * D + i];
+      if (c !== 255 && IS_GLOW[c]) { lit = true; break; }
+    }
+    if (lit) continue;
+    for (let j = 0; j < D; j++) for (let i = 0; i < D; i++) out[(y * D + j) * W + x * D + i] = v;
+    added++;
+  }
+  return { w: W, h: H, idx: out, glowAdded: added };
+}
+
+/** Apply a recolour (base 1× -> recoloured 1×) to a high-res base frame. */
+export function recolour(hdBase, baseLo, recLo, cw) {
+  const votes = new Map();
+  for (let i = 0; i < baseLo.length; i++) {
+    const a = baseLo[i], b = recLo[i];
+    if (a === 255 || b === 255 || a === b) continue;
+    const m = votes.get(a) || new Map();
+    m.set(b, (m.get(b) || 0) + 1);
+    votes.set(a, m);
+  }
+  const map = new Map([...votes].map(([a, m]) => [a, [...m].sort((p, q) => q[1] - p[1])[0][0]]));
+  const out = hdBase.idx.slice();
+  for (let j = 0; j < hdBase.h; j++) for (let i = 0; i < hdBase.w; i++) {
+    const o = j * hdBase.w + i, c = out[o];
+    if (c === 255) continue;
+    const p = ((j / D) | 0) * cw + ((i / D) | 0);
+    if (baseLo[p] === recLo[p]) continue; // this part of the frame wasn't recoloured
+    out[o] = map.has(c) ? map.get(c) : recLo[p] === 255 ? c : recLo[p];
+  }
+  return { ...hdBase, idx: out };
+}
+
+/** seamScore() on palette indices. */
+export function seam(idx, w, h) {
+  const rgb = new Float32Array(w * h * 3);
+  for (let i = 0; i < w * h; i++) if (idx[i] !== 255) PAL[idx[i]].forEach((v, k) => (rgb[i * 3 + k] = v));
+  return seamScore(rgb, w, h);
+}
+
+const TILES = new Set(['walls', 'flats']);
+export const MAX_OFFSET = 4;
+/** How far, in 1× pixels, the high-res content's edges are from the 1× content's. */
+export function offset(shipped, frame) {
+  const lo = opaqueBox(shipped);
+  let x0 = frame.w, y0 = frame.h, x1 = -1, y1 = -1;
+  for (let y = 0; y < frame.h; y++) for (let x = 0; x < frame.w; x++) if (frame.idx[y * frame.w + x] !== 255) {
+    if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y;
+  }
+  if (!lo || x1 < 0) return 0;
+  return Math.max(Math.abs(x0 - lo.x * D), Math.abs(y0 - lo.y * D), Math.abs(x1 + 1 - (lo.x + lo.w) * D), Math.abs(y1 + 1 - (lo.y + lo.h) * D)) / D;
+}
+const iou = (a, b) => {
+  const w = Math.min(a[2], b[2]) - Math.max(a[0], b[0]), h = Math.min(a[3], b[3]) - Math.max(a[1], b[1]);
+  if (w <= 0 || h <= 0) return 0;
+  const i = w * h;
+  return i / ((a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - i);
+};
+
+/**
+ * Frames hand-edited from another frame (the switch's lever-down frame, the keypad's green
+ * light) match the same box of the same raw. Such a variant gets its source's high-res
+ * pixels, with the pixels the hand edit changed painted in as D x D blocks.
+ * Returns null when the frames differ too much to be an edit of one another.
+ */
+export function handVariant(src, srcLo, varLo, cw) {
+  let opaque = 0, changed = 0;
+  for (let i = 0; i < srcLo.length; i++) {
+    if (srcLo[i] !== 255 || varLo[i] !== 255) opaque++;
+    if (srcLo[i] !== varLo[i]) changed++;
+  }
+  if (!changed || changed > opaque * 0.25) return null;
+  const out = src.idx.slice();
+  for (let p = 0; p < srcLo.length; p++) {
+    if (srcLo[p] === varLo[p]) continue;
+    const x = p % cw, y = (p / cw) | 0;
+    for (let j = 0; j < D; j++) for (let i = 0; i < D; i++) out[(y * D + j) * src.w + x * D + i] = varLo[p];
+  }
+  return { ...src, idx: out, changed };
+}
+
+function main() {
+  const map = JSON.parse(readFileSync(join(ROOT, MAP_FILE), 'utf8'));
+  const files = shippedFiles().filter((f) => HD_CATEGORIES.has(f.asset.category));
+  if (existsSync(join(ROOT, HD_DIR))) rmSync(join(ROOT, HD_DIR), { recursive: true });
+  const built = new Map(); // shipped path -> high-res frame
+  const index = {}, report = { built: 0, recoloured: 0, kept: [], offset: [], seams: [], glowAdded: [], bytes: 0 };
+  const write = (file, frame) => {
+    const out = join(ROOT, HD_DIR, file.replace(/^assets\//, ''));
+    mkdirSync(dirname(out), { recursive: true });
+    const png = encodeIndexedPng(frame.w, frame.h, frame.idx);
+    writeFileSync(out, png);
+    report.bytes += png.length;
+    index[file] = [frame.w, frame.h];
+  };
+  const t0 = Date.now();
+  for (const f of files.filter((f) => f.job.type === 'generate')) {
+    const e = map[f.file];
+    if (!e || e.hd === false || !(e.status === 'ok' || e.locked) || !e.raw) { report.kept.push(f.file); continue; }
+    const shipped = readPng(f.file);
+    const frame = buildFrame(e, shipped);
+    // The high-res content must sit where the 1× content does. More than MAX_OFFSET 1×
+    // pixels out (the shipped frame was extended or moved by hand): keep 1×.
+    const off = offset(shipped, frame);
+    if (off > MAX_OFFSET) { report.kept.push(f.file); report.offset.push([f.file, off]); continue; }
+    built.set(f.file, { frame, lo: indexed(shipped), cw: shipped.w });
+    if (frame.glowAdded) report.glowAdded.push([f.file, frame.glowAdded]);
+    if (TILES.has(f.asset.category) && !f.asset.id.startsWith('sky')) {
+      const hi = seam(frame.idx, frame.w, frame.h), lo = seam(indexed(shipped), shipped.w, shipped.h);
+      if (hi > 1.6 && hi > lo * 1.3) report.seams.push([f.file, +hi.toFixed(2), +lo.toFixed(2)]);
+    }
+    write(f.file, frame);
+    report.built++;
+    if (report.built % 25 === 0) process.stdout.write(`\r${report.built} frames (${((Date.now() - t0) / 1000).toFixed(0)} s)   `);
+  }
+  // Hand-edited variants: frames of one asset cut from (nearly) the same box of the same raw.
+  report.variants = [];
+  const gen = [...built.keys()].map((file) => ({ file, e: map[file], asset: files.find((f) => f.file === file).asset.id }));
+  for (const a of gen) {
+    const twins = gen.filter((b) => b !== a && b.asset === a.asset && b.e.raw === a.e.raw && iou(a.e.box, b.e.box) > 0.9);
+    if (!twins.length) continue;
+    const src = [a, ...twins].sort((p, q) => p.e.score - q.e.score || (p.file < q.file ? -1 : 1))[0];
+    if (src === a) continue;
+    const s = built.get(src.file), me = built.get(a.file);
+    const v = handVariant(s.frame, s.lo, me.lo, s.cw);
+    if (!v) continue;
+    write(a.file, v);
+    report.variants.push([a.file, src.file, v.changed]);
+  }
+
+  for (const f of files.filter((f) => f.job.type === 'recolour')) {
+    const baseId = recolourBase(f.job);
+    const baseFile = baseId && f.file.replace(f.asset.id, baseId);
+    const base = baseFile && built.get(baseFile);
+    if (!base) { report.kept.push(f.file); continue; }
+    write(f.file, recolour(base.frame, base.lo, indexed(readPng(f.file)), base.cw));
+    report.recoloured++;
+  }
+  const sorted = Object.fromEntries(Object.keys(index).sort().map((k) => [k, index[k]]));
+  writeFileSync(join(ROOT, HD_DIR, 'index.json'), JSON.stringify({ density: D, generatedBy: 'npm run build:hd', files: sorted }, null, 1) + '\n');
+  writeFileSync(join(ROOT, HD_DIR, 'report.json'), JSON.stringify(report, null, 1) + '\n');
+  console.log(`\n${report.built} frames and ${report.recoloured} recolours at ${D}× in ${HD_DIR}/ (${(report.bytes / 1048576).toFixed(1)} MB); ${report.kept.length} stay 1×`);
+  if (report.seams.length) console.log(`${report.seams.length} tiles show a seam when tiled that the 1× version doesn't (see ${HD_DIR}/report.json)`);
+  if (report.variants.length) console.log(`${report.variants.length} frames are hand edits of another frame and were patched onto it`);
+  if (report.glowAdded.length) console.log(`${report.glowAdded.length} frames had glow added where the raw's was dull`);
+}
+
+if (process.argv[1] && process.argv[1].endsWith('build-hd.mjs')) main();

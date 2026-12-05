@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>Rotline: high-res art review</title>
+<style>
+  :root { color-scheme: dark; --bg: #16151a; --card: #222128; --line: #34323c; --dim: #9a97a0; --ok: #789152; --check: #c4853f; --off: #8c1c1e; }
+  body { margin: 0; background: var(--bg); color: #e6e2da; font: 14px/1.4 system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; background: #1d1c22; border-bottom: 1px solid var(--line); padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+  header h1 { font-size: 16px; margin: 0 8px 0 0; }
+  select, input, button { background: #2b2a33; color: inherit; border: 1px solid var(--line); border-radius: 4px; padding: 4px 8px; font: inherit; }
+  button.primary { background: #4a2617; border-color: #9a5a2c; }
+  .count { color: var(--dim); }
+  main { padding: 16px; display: grid; gap: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; }
+  .card.off { border-color: var(--off); }
+  .imgs { display: flex; gap: 16px; align-items: flex-end; flex-wrap: wrap; }
+  .imgs figure { margin: 0; }
+  .imgs figcaption { color: var(--dim); font-size: 12px; margin-top: 4px; }
+  .imgs img, .imgs canvas, .tile { image-rendering: pixelated; background: repeating-conic-gradient(#2a2930 0 25%, #222128 0 50%) 0 0 / 16px 16px; display: block; }
+  .tile { background-repeat: repeat; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: 13px; }
+  .meta code { color: var(--dim); }
+  .tag { padding: 1px 6px; border-radius: 3px; font-size: 12px; background: #2b2a33; }
+  .tag.ok { background: #34452a; } .tag.check { background: #6e3a1f; } .tag.none { background: #5a1014; }
+  label.keep { margin-left: auto; cursor: pointer; }
+  .help { color: var(--dim); max-width: 900px; margin: 0 16px; padding-top: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>High-res art review</h1>
+  <label>Show <select id="filter">
+    <option value="all">every frame</option>
+    <option value="check">needs checking</option>
+    <option value="kept">stays 1×</option>
+    <option value="variants">hand edits patched</option>
+    <option value="glow">glow added</option>
+    <option value="seams">tiles with a seam</option>
+    <option value="recolour">recolours</option>
+  </select></label>
+  <label>Category <select id="cat"><option value="">all</option></select></label>
+  <input id="q" type="search" placeholder="Filter by name">
+  <span class="count" id="count"></span>
+  <button class="primary" id="save" title="Download hd-map.json with your Keep at 1× choices">Download hd-map.json</button>
+</header>
+<p class="help">Each row: the shipped 1× frame (scaled up), the high-res frame, and the box of the raw it was cut from. Worst matches first. Tick <b>Keep at 1×</b> on any frame that shouldn't change, then download the map, replace <code>art-source/hd-map.json</code> with it and run <code>npm run build:hd</code>. Textures show 3 × 3 tiled so seams are visible.</p>
+<main id="list"></main>
+<script type="module">
+const get = (p) => fetch(p, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null));
+const [map, index, report] = await Promise.all([get('../art-source/hd-map.json'), get('../assets-hd/index.json'), get('../assets-hd/report.json')]);
+if (!map || !index) {
+  document.getElementById('list').textContent = 'Run npm run match:hd and npm run build:hd first, then reload.';
+  throw new Error('no map');
+}
+const D = index.density;
+const hd = index.files;
+const kept = new Set(report?.kept || []);
+const variants = new Map((report?.variants || []).map(([f, src]) => [f, src]));
+const glow = new Map(report?.glowAdded || []);
+const seams = new Map((report?.seams || []).map(([f, hi]) => [f, hi]));
+const all = [...new Set([...Object.keys(map), ...Object.keys(hd), ...kept])];
+const recolours = all.filter((f) => !map[f]);
+const cat = (f) => f.split('/').slice(-2, -1)[0];
+const isTile = (f) => f.includes('/textures/') && !f.includes('/sky/');
+const keep = new Set(Object.entries(map).filter(([, e]) => e.hd === false).map(([f]) => f));
+
+const catSel = document.getElementById('cat');
+for (const c of [...new Set(all.map(cat))].sort()) catSel.append(new Option(c, c));
+
+const rawCache = new Map();
+const loadRaw = (src) => {
+  if (!rawCache.has(src)) rawCache.set(src, new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = '../' + src; }));
+  return rawCache.get(src);
+};
+const lazy = new IntersectionObserver((entries) => {
+  for (const e of entries) {
+    if (!e.isIntersecting) continue;
+    lazy.unobserve(e.target);
+    const c = e.target, [x0, y0, x1, y1] = JSON.parse(c.dataset.box);
+    loadRaw(c.dataset.raw).then((img) => { if (img) c.getContext('2d').drawImage(img, x0, y0, x1 - x0, y1 - y0, 0, 0, c.width, c.height); });
+  }
+}, { rootMargin: '600px' });
+
+function figure(node, caption) {
+  const f = document.createElement('figure');
+  f.append(node);
+  const c = document.createElement('figcaption'); c.textContent = caption; f.append(c);
+  return f;
+}
+function picture(src, w, h, tile) {
+  if (tile) {
+    const d = document.createElement('div');
+    d.className = 'tile';
+    Object.assign(d.style, { width: `${w * 3}px`, height: `${h * 3}px`, backgroundImage: `url("${src}")`, backgroundSize: `${w}px ${h}px` });
+    return d;
+  }
+  const i = new Image(); i.src = src; i.width = w; i.height = h; i.loading = 'lazy';
+  return i;
+}
+
+function card(f) {
+  const e = map[f] || {}, size = hd[f], div = document.createElement('div');
+  div.className = 'card' + (keep.has(f) ? ' off' : '');
+  const imgs = document.createElement('div'); imgs.className = 'imgs';
+  const tile = isTile(f);
+  // Same on-screen size for 1× and high-res, at most 256 px tall (128 for tiled textures).
+  const [w4, h4] = size || [0, 0];
+  const s = size ? Math.min(1, (tile ? 128 : 256) / h4) : 1;
+  const w = Math.round(w4 * s), h = Math.round(h4 * s);
+  if (size) {
+    imgs.append(figure(picture('../' + f, w, h, tile), '1× (shipped)'));
+    imgs.append(figure(picture('../' + f.replace(/^assets\//, 'assets-hd/'), w, h, tile), `${D}× (${w4} × ${h4})`));
+  } else {
+    const i = new Image(); i.src = '../' + f; i.style.width = '128px'; imgs.append(figure(i, '1× only'));
+  }
+  if (e.raw && e.box) {
+    const [x0, y0, x1, y1] = e.box, bw = x1 - x0, bh = y1 - y0;
+    const fit = Math.min((h || 128) / bh, 384 / bw);
+    const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(bw * fit)); c.height = Math.max(1, Math.round(bh * fit));
+    c.dataset.raw = e.raw; c.dataset.box = JSON.stringify(e.box);
+    lazy.observe(c);
+    imgs.append(figure(c, 'raw box'));
+  }
+  div.append(imgs);
+  const meta = document.createElement('div'); meta.className = 'meta';
+  const tag = (t, cls = '') => { const s = document.createElement('span'); s.className = 'tag ' + cls; s.textContent = t; meta.append(s); };
+  const name = document.createElement('b'); name.textContent = f.split('/').pop(); meta.append(name);
+  if (!map[f]) tag('recolour');
+  else tag(e.status === 'ok' ? 'matched' : e.status === 'check' ? 'needs checking (stays 1×)' : 'no source', e.status);
+  if (e.score !== undefined) tag(`score ${e.score}`);
+  if (variants.has(f)) tag(`hand edit of ${variants.get(f).split('/').pop()}`);
+  if (glow.has(f)) tag(`glow added to ${glow.get(f)} pixels`);
+  if (seams.has(f)) tag(`seam ${seams.get(f)}`, 'check');
+  if (e.raw) { const c = document.createElement('code'); c.textContent = `${e.raw} [${e.box.join(', ')}]`; meta.append(c); }
+  if (map[f]) {
+    const l = document.createElement('label'); l.className = 'keep';
+    const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = keep.has(f);
+    cb.onchange = () => { cb.checked ? keep.add(f) : keep.delete(f); div.classList.toggle('off', cb.checked); };
+    l.append(cb, ' Keep at 1×'); meta.append(l);
+  }
+  div.append(meta);
+  return div;
+}
+
+function render() {
+  const filter = document.getElementById('filter').value, c = catSel.value, q = document.getElementById('q').value.trim().toLowerCase();
+  const show = all.filter((f) => {
+    if (c && cat(f) !== c) return false;
+    if (q && !f.toLowerCase().includes(q)) return false;
+    switch (filter) {
+      case 'check': return map[f] && map[f].status !== 'ok';
+      case 'kept': return !hd[f];
+      case 'variants': return variants.has(f);
+      case 'glow': return glow.has(f);
+      case 'seams': return seams.has(f);
+      case 'recolour': return recolours.includes(f);
+      default: return true;
+    }
+  }).sort((a, b) => (map[b]?.score ?? -1) - (map[a]?.score ?? -1) || a.localeCompare(b));
+  document.getElementById('count').textContent = `${show.length} frames`;
+  const list = document.getElementById('list');
+  list.replaceChildren(...show.map(card));
+}
+for (const id of ['filter', 'cat']) document.getElementById(id).onchange = render;
+document.getElementById('q').oninput = render;
+document.getElementById('save').onclick = () => {
+  const out = {};
+  for (const [f, e] of Object.entries(map)) {
+    const { hd: _, ...rest } = e;
+    out[f] = keep.has(f) ? { ...rest, hd: false } : rest;
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1) + '\n'], { type: 'application/json' }));
+  a.download = 'hd-map.json';
+  a.click();
+};
+render();
+</script>
+</body>
+</html>
