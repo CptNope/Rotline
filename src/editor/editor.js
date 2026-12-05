@@ -297,6 +297,15 @@ function inspectTrigger(box, t) {
     if (v) t.requires.key = v; else delete t.requires.key;
     if (!Object.keys(t.requires).length) delete t.requires;
   })));
+  box.append(field('needs fired', input((t.requires?.fired || []).join(', '), (v) => {
+    const ids = String(v).split(/[\s,]+/).filter(Boolean);
+    t.requires = { ...(t.requires || {}) };
+    if (ids.length) t.requires.fired = ids; else { delete t.requires.fired; delete t.requires.progress; }
+    if (!Object.keys(t.requires).length) delete t.requires;
+  }, { placeholder: 'trigger ids that must fire first, any order' })));
+  if (t.requires?.fired) box.append(field('progress', input(t.requires.progress || '', (v) => {
+    if (v) t.requires.progress = v; else delete t.requires.progress;
+  }, { placeholder: 'e.g. Breakers on: {n} of {total}' })));
   box.append(field('needs kills', input(t.requires?.kills || '', (v) => {
     t.requires = { ...(t.requires || {}) };
     if (v > 0) t.requires.kills = v; else delete t.requires.kills;

@@ -62,7 +62,16 @@ Other fields:
 | `sky` | Sky panorama shown wherever a ceiling cell is `null` |
 | `startKit` | Gear when a player starts on this level directly: `{ "weapons": [...], "ammo": { "shells": 16 }, "health": 100, "armor": 25 }`. Arriving from the previous level, the player keeps their own weapons, ammo, health and armour instead; keys and power-ups don't carry over. Dying restarts the level with the gear you entered it with. |
 
-**Things:** doors (`int_door_*`, `int_secret_crack`) go on an empty cell with walls on two opposite sides; the engine works out which way they slide. Add `"flags": ["locked"]` to lock one until a script unlocks it. `int_secret_crack`, or any door with `"flags": ["secret"]`, is a secret: opening it counts toward the level's secrets. Give a door `"texture": "<wall ID>"` to draw it as that wall, so a secret on a concrete overpass looks like concrete. Enemies take `"flags": ["ambush"]` to ignore gunfire and wake only on sight (give bosses this, so they're met, not heard through walls). Enemies also take `"onDeath": "<trigger id>"` and `"onHalf": "<trigger id>"`, fired when they die or first drop below half health: a boss's death can open the exit, and its second phase can call in reinforcements. A trigger fired this way needs no `rect` or `use`. Editor markers are `ed_player_start`, `ed_spawner`, `ed_item_spawn`, `ed_trigger`, `ed_script`, `ed_light`, `ed_sound`, `ed_secret`, `ed_exit` and `ed_waypoint`. They're invisible in the game, and spawn actions refer to them by `id`.
+**Things:** doors (`int_door_*`, `int_secret_crack`) go on an empty cell with walls on two opposite sides; the engine works out which way they slide. Add `"flags": ["locked"]` to lock one until a script unlocks it. `int_secret_crack`, or any door with `"flags": ["secret"]`, is a secret: opening it counts toward the level's secrets. Give a door `"texture": "<wall ID>"` to draw it as that wall, so a secret on a concrete overpass looks like concrete. Enemies take `"flags": ["ambush"]` to ignore gunfire and wake only on sight (give bosses this, so they're met, not heard through walls). Enemies also take `"onDeath": "<trigger id>"` and `"onHalf": "<trigger id>"`, fired when they die or first drop below half health: a boss's death can open the exit, and its second phase can call in reinforcements. A trigger fired this way needs no `rect` or `use`.
+
+A trigger's `requires` can hold `key` (a keycard colour), `kills` (a kill count) and `fired`: a list of trigger ids that must all have fired first, in any order. With `fired`, an optional `progress` message is shown each time it's tried too early, with `{n}` and `{total}` filled in. The Foundry uses this for three breakers that power one gate:
+
+```json
+{ "id": "t_power", "requires": { "fired": ["t_breaker_w", "t_breaker_e", "t_breaker_n"], "progress": "Breakers on: {n} of {total}." },
+  "actions": [{ "do": "open", "target": "gate_main" }] }
+```
+
+Each breaker's own actions end with `{ "do": "trigger", "target": "t_power" }`. Editor markers are `ed_player_start`, `ed_spawner`, `ed_item_spawn`, `ed_trigger`, `ed_script`, `ed_light`, `ed_sound`, `ed_secret`, `ed_exit` and `ed_waypoint`. They're invisible in the game, and spawn actions refer to them by `id`.
 
 **Floors** can do something to the player: `flr_water` slows you to 70% and splashes, `flr_mud` and `flr_flesh` slow you a little, and `flr_acid` slows you and burns 6 health every half second. The numbers are in `FLOORS` in `src/game/defs.js`.
 

@@ -8,6 +8,8 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- Fifth level, The Foundry (`levels/z5_foundry.json`): a dead power plant built as a hub. The gate to the Rotline needs power from three breakers, thrown in any order: one in the raiders' camp in the coal yard (gunners, firebugs, their dogs and red barrels), one in the boiler house among the furnaces (bloaters, a brute; the blue keycard), and one in the switchyard, where the floodlights die as you arrive. A control-room terminal lists them, the gate reports progress, and restoring power brings a raider counter-attack. Two secrets.
+- `requires.fired` for triggers: fire only after all the listed triggers have, in any order, with an optional `progress` message (`Breakers on: {n} of {total}`). Editable in the editor's inspector.
 - Fourth level, The Underline (`levels/z4_underline.json`), with the first boss: down from the hospital into a subway station, through a derailed train car, wading a flooded tunnel to a sealed floodgate, a pump room (and the flamethrower) whose switch drains the water and opens the gate, a sewer main with acid pools around the red keycard, and the collector chamber where the Abomination waits. At half health it enrages, acid floods the floor and crawlers pour in; killing it opens the way to the Foundry. Two secrets, one with Rage serum.
 - Floors that matter: water slows you and splashes, mud and flesh slow you, acid burns (`FLOORS` in `defs.js`).
 - `floor` trigger action: change the floor in an area (drain a tunnel, flood a room with acid).
