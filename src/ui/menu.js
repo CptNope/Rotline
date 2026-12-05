@@ -202,6 +202,15 @@ export class Menu {
     const scaleRow = el('div', { class: 'segmented', role: 'radiogroup', 'aria-label': 'Render resolution' },
       scales.map((v) => this.button(v === 'auto' ? 'Auto' : `${v}×`, () => { set('renderScale', v); this.render(); },
         { role: 'radio', 'aria-checked': String(s.renderScale === v), class: s.renderScale === v ? 'on' : '', title: v === 'auto' ? 'Pick the highest that runs smoothly' : res(v) })));
+    const arts = [['auto', 'Auto'], ['classic', 'Classic'], ['high', 'High']];
+    const artRow = el('div', { class: 'segmented', role: 'radiogroup', 'aria-label': 'Art detail' },
+      arts.map(([v, label]) => this.button(label, () => { set('artDetail', v); this.render(); },
+        { role: 'radio', 'aria-checked': String(s.artDetail === v), class: s.artDetail === v ? 'on' : '', disabled: !g.hd && v !== 'classic' ? '' : null })));
+    const inUse = g.artDetail === 'high'
+      ? (g.artLoading || g.assets.detailPending.size ? 'High-res art is loading…' : g.world ? `High-res art in use (${Math.round(g.artMegabytes())} MB of memory for this level).` : 'High-res art in use.')
+      : 'Classic art in use.';
+    const artHint = !g.hd ? 'This copy of the game has no high-res art (assets-hd/).'
+      : `${{ auto: 'Auto uses the high-res art unless this device is short on memory.', classic: 'The original 64 × 64 pixel art.', high: 'The art at up to 4× the detail, cut from the original generations, and calm instead of shimmering in the distance. Sharpest at render resolution 3× or 4×.' }[s.artDetail]} ${inUse}`;
     const now = g.renderer.scale;
     const scaleHint = s.renderScale === 'auto'
       ? `Auto picks the sharpest the computer can draw at full speed, up to your screen's resolution. Right now: ${now}× (${res(now)}).`
@@ -215,6 +224,9 @@ export class Menu {
       el('p', { class: 'label' }, 'Render resolution'),
       scaleRow,
       el('p', { class: 'hint' }, scaleHint, ' The status bar and weapon keep their pixel-art size.', g.presenter.webgl ? '' : ' (This browser has no WebGL, so the picture is shown at 1×.)'),
+      el('p', { class: 'label' }, 'Art detail'),
+      artRow,
+      el('p', { class: 'hint' }, artHint),
       el('h3', {}, 'Sound'),
       g.audio.ctx ? null : el('p', { class: 'hint' }, 'Sound starts after your first click or key press.'),
       slider('Master volume', 'master', 0, 1, 0.05, pct),

@@ -74,6 +74,54 @@
    640,
    640
   ],
+  "assets/sprites/bosses/bos_hiveheart_core_a1_f1.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_core_a1_f2.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_core_a1_f3.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_core_a1_f4.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f1.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f2.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f3.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f4.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f5.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f6.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f7.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_die_a1_f8.png": [
+   768,
+   768
+  ],
   "assets/sprites/bosses/bos_hiveheart_idle_a1_f1.png": [
    768,
    768
@@ -102,6 +150,14 @@
    768,
    768
   ],
+  "assets/sprites/bosses/bos_hiveheart_pain_a1_f1.png": [
+   768,
+   768
+  ],
+  "assets/sprites/bosses/bos_hiveheart_pain_a1_f2.png": [
+   768,
+   768
+  ],
   "assets/sprites/bosses/bos_hiveheart_spawn_a1_f1.png": [
    768,
    768
@@ -113,6 +169,38 @@
   "assets/sprites/bosses/bos_hiveheart_spawn_a1_f3.png": [
    768,
    768
+  ],
+  "assets/sprites/bosses/bos_tendril_lash_a1_f1.png": [
+   256,
+   512
+  ],
+  "assets/sprites/bosses/bos_tendril_lash_a1_f2.png": [
+   256,
+   512
+  ],
+  "assets/sprites/bosses/bos_tendril_lash_a1_f3.png": [
+   256,
+   512
+  ],
+  "assets/sprites/bosses/bos_tendril_rise_a1_f1.png": [
+   256,
+   512
+  ],
+  "assets/sprites/bosses/bos_tendril_rise_a1_f2.png": [
+   256,
+   512
+  ],
+  "assets/sprites/bosses/bos_tendril_rise_a1_f3.png": [
+   256,
+   512
+  ],
+  "assets/sprites/bosses/bos_tendril_sway_a1_f1.png": [
+   256,
+   512
+  ],
+  "assets/sprites/bosses/bos_tendril_sway_a1_f2.png": [
+   256,
+   512
   ],
   "assets/sprites/bosses/bos_warden_die_a1_f1.png": [
    640,
@@ -1038,6 +1126,10 @@
    384,
    384
   ],
+  "assets/sprites/pickups/pkp_adrenaline.png": [
+   128,
+   128
+  ],
   "assets/sprites/pickups/pkp_ammo_9mm_box.png": [
    128,
    128
@@ -1047,6 +1139,18 @@
    128
   ],
   "assets/sprites/pickups/pkp_ammo_fuel.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_ammo_nails.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_ammo_rifle_box.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_ammo_rifle_mag.png": [
    128,
    128
   ],
@@ -1063,6 +1167,10 @@
    128
   ],
   "assets/sprites/pickups/pkp_bandage.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_canned.png": [
    128,
    128
   ],
@@ -1090,7 +1198,19 @@
    128,
    128
   ],
+  "assets/sprites/pickups/pkp_riot.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_scrap.png": [
+   128,
+   128
+  ],
   "assets/sprites/pickups/pkp_tape.png": [
+   128,
+   128
+  ],
+  "assets/sprites/pickups/pkp_trauma.png": [
    128,
    128
   ],
@@ -1514,19 +1634,11 @@
    768,
    512
   ],
-  "assets/weapons/wpn_flamer_reload_f1.png": [
-   768,
-   512
-  ],
   "assets/weapons/wpn_flamer_reload_f2.png": [
    768,
    512
   ],
   "assets/weapons/wpn_nailgun_fire_f1.png": [
-   768,
-   512
-  ],
-  "assets/weapons/wpn_nailgun_fire_f2.png": [
    768,
    512
   ],

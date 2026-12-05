@@ -12,6 +12,8 @@
 import { AudioSystem } from './audio/audio.js';
 import { ASSET_ROOT, TICK } from './config.js';
 import { AssetStore, browserImageLoader } from './engine/assets.js';
+import { detailSource } from './engine/detail-source.js';
+import { detailBytes } from './engine/detail.js';
 import { P } from './engine/color.js';
 import { textWidth } from './engine/font.js';
 import { Input } from './engine/input.js';
@@ -38,14 +40,18 @@ const PRELOAD_SOUNDS = ['pistol', 'shotgun', 'shotgun_pump', 'axe_swing', 'axe_h
   'zombie_attack', 'runner_wake', 'ui_move', 'ui_select', 'ui_back'];
 
 class Game {
-  constructor(assets, levels) {
+  constructor(assets, levels, hd = null) {
     this.assets = assets;
     this.levels = levels;
+    this.hd = hd; // the high-res art set (assets-hd/), or null if this copy has none
+    this.artDetail = 'classic'; // what's in use: 'classic' or 'high'
+    this.artLoading = null;
     this.assetIds = new Set(assets.manifest.assets.map((a) => a.id));
     this.settings = loadSettings();
     if (params.get('video') && PRESETS[params.get('video')]) this.settings.video = params.get('video');
     this.presenter = new Presenter(canvas, PRESETS[this.settings.video] ? this.settings.video : 'arcade');
     this.audio = new AudioSystem({ root: ASSET_ROOT });
+    if (['auto', 'classic', 'high'].includes(params.get('art'))) this.settings.artDetail = params.get('art');
     if (params.get('scale')) this.settings.renderScale = params.get('scale') === 'auto' ? 'auto' : Number(params.get('scale'));
     this.renderer = new Renderer(this.settings.renderScale === 'auto' ? 2 : this.settings.renderScale);
     this.auto = { ms: 0, n: 0, t: 0, ceiling: 4 };
@@ -96,8 +102,34 @@ class Game {
     else { this.auto.ceiling = 4; this.renderer.setScale(Math.min(this.renderer.scale, this.maxUsefulScale())); }
     this.audio.setVolumes({ master: s.master, sfx: s.sfx, music: s.music });
     this.input.sensitivity = s.sensitivity;
+    this.setArtDetail(this.resolveArtDetail());
     if (this.world) this.applyToWorld();
     if (save) saveSettings(s);
+  }
+
+  /** Art detail to use for the setting: Auto picks High unless there's no WebGL or the device says it's short on memory. */
+  resolveArtDetail() {
+    const s = this.settings.artDetail;
+    if (!this.hd || s === 'classic') return 'classic';
+    if (s === 'high') return 'high';
+    const mem = navigator.deviceMemory; // GB, Chrome and Edge only
+    return this.presenter.webgl && (mem === undefined || mem >= 4) ? 'high' : 'classic';
+  }
+
+  /** Switch art detail. Textures already loaded get (or drop) their high-res levels in place. */
+  setArtDetail(mode) {
+    if (mode === this.artDetail) return;
+    this.artDetail = mode;
+    const job = (this.artLoading = this.assets.setDetail(mode === 'high' ? this.hd : null).then(() => {
+      if (this.artLoading !== job) return;
+      this.artLoading = null;
+      if (this.menu.isOpen) this.menu.render();
+    }));
+  }
+
+  /** Megabytes the high-res art in memory takes. */
+  artMegabytes() {
+    return detailBytes(this.assets.textures.values()) / 1048576;
   }
 
   applyToWorld() {
@@ -353,7 +385,10 @@ async function boot() {
   const assets = new AssetStore({ manifest, loadImage });
   await assets.load(['ui_title_bg', 'ui_logo']);
   const levels = await fetchJson('levels/index.json');
-  const game = new Game(assets, levels);
+  // assets-hd/index.json (written by `npm run build:hd`) lists the high-res frames.
+  const hdIndex = params.has('placeholders') ? null : await fetchJson('assets-hd/index.json').catch(() => null);
+  const hd = hdIndex && detailSource(ASSET_ROOT, hdIndex, load);
+  const game = new Game(assets, levels, hd);
   const files = manifest.assets.flatMap((a) => (a.jobs || []).flatMap((j) => j.files || []));
   game.artCount = { done: present ? files.filter((f) => present.has(f)).length : 0, total: files.length };
   document.getElementById('loading')?.remove();

@@ -5,3 +5,5 @@ Thumbs.db
 # Aseprite backups
 *.aseprite~
 .bench-checksums.json
+# Written by npm run build:hd for the review page; regenerate rather than commit
+assets-hd/report.json

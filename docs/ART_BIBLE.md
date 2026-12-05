@@ -170,6 +170,8 @@ flowchart LR
 
 On the review page, tick **Keep at 1×** for any frame whose high-res version looks wrong, download the map over `art-source/hd-map.json`, and run `npm run build:hd`. To fix a match by hand, edit its `raw` and `box` in the map and add `"locked": true`.
 
+Every art batch rewrites `art-source/hd-map.json` and `assets-hd/index.json`, so two branches that both add art conflict there. Don't resolve those by hand: during the merge, run `npm run merge:hd`. It keeps both sides' entries, rebuilds the set and stages it. (`assets-hd/report.json`, which only the review page reads, isn't committed; `npm run build:hd` writes it.)
+
 ## Prompt templates
 
 [PROMPTS.md](PROMPTS.md) has every prompt already filled in. These are the templates behind it, for anything new. Put the asset's subject where it says `{SUBJECT}`.

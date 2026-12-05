@@ -1,6 +1,6 @@
 # 0017. Cut a 4× high-res art set from the raw AI generations
 
-- **Status:** Accepted (art set built; the engine setting to use it comes next)
+- **Status:** Accepted. The game draws with it since [ADR 0018](0018-detail-levels-for-high-res-art.md).
 - **Date:** 2026-12-05
 - **Builds on:** [ADR 0003](0003-fixed-40-colour-palette.md), [ADR 0005](0005-ai-art-with-cleanup-pipeline.md), [ADR 0016](0016-render-scale-for-the-3d-view.md)
 
@@ -25,7 +25,7 @@ The raws have roughly 4× the detail of the shipped frames: the AI's own "pixels
 - New art gets a high-res version by running `npm run match:hd` and `npm run build:hd` after it's finished. Nothing extra per image.
 - High-res frames show what the 1× hand cleanup hid: AI glitches in hands and small differences between animation frames. The review page is where to catch them.
 - A few textures were rebuilt by hand at 1× (the sandbags were re-laid on a 16 px grid), so their high-res version has the raw's layout, not the shipped one.
-- Using the set in the game (mipmapped sampling, a logical size for sprites, an Art detail setting) is the next step and needs its own change to the engine.
+- The game uses the set through detail levels and Settings → Art detail ([ADR 0018](0018-detail-levels-for-high-res-art.md)).
 
 ## Alternatives considered
 

@@ -18,7 +18,7 @@ Work through `manifest.references` first, then `manifest.assets` in the order li
 4. **Process** it through the pipeline in the art bible: key out `#FF00FF`, downscale with nearest-neighbour, slice strips into frames, quantise to `assets/palette/rotline.gpl` with no dithering, and clean up.
 5. **Write each frame** to the exact path in `job.files`. The file name is how the game finds it.
 6. **Check:** `npm run check:assets`. Fix anything it reports before moving on. It also rewrites `assets/present.json`, the list the game uses to know which PNGs exist, so commit that file with the art.
-7. **High-res:** `npm run match:hd`, then `npm run build:hd`. This cuts the new frames again at 4× from their raws into `assets-hd/` ([ADR 0017](docs/adr/0017-high-res-art-from-raw-sources.md)). Commit `art-source/hd-map.json` and `assets-hd/` with the art. If the matcher reports frames "to check", leave them; they stay 1× until a human reviews them.
+7. **High-res:** `npm run match:hd`, then `npm run build:hd`. This cuts the new frames again at 4× from their raws into `assets-hd/` ([ADR 0017](docs/adr/0017-high-res-art-from-raw-sources.md)). Commit `art-source/hd-map.json` and `assets-hd/` with the art. If the matcher reports frames "to check", leave them; they stay 1× until a human reviews them. If a merge conflicts in `art-source/hd-map.json` or `assets-hd/index.json` (two branches both added art), don't edit them by hand: run `npm run merge:hd` during the merge, then `git commit`.
 
 Jobs with `type: "recolour"` or `type: "hand"` have `instructions` instead of a prompt. Do recolours after the source asset is finished. Leave hand-drawn jobs (fonts, logo, crosshairs, editor icons, tiny FX) for a human unless you can draw pixel art directly.
 
@@ -71,4 +71,5 @@ npm run build:assets   # only after editing tools/asset-source.mjs
 npm run check:assets   # progress + rule check; add -- --tier 1 for one tier
 npm run match:hd       # find where each frame was cut from its raw (art-source/hd-map.json)
 npm run build:hd       # cut the 4× high-res set into assets-hd/
+npm run merge:hd       # during a merge that conflicts in the high-res files: combine and rebuild
 ```

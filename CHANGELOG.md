@@ -8,6 +8,7 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- Settings → Art detail: Auto (default), Classic or High. High draws with the 4× high-res art: every pixel of the AI art up close, an averaged version in the distance instead of shimmer, and the high-res weapon. Classic is exactly the old picture. High uses 60–110 MB for a level's art, streams it in from background workers so levels start as fast as before, and costs no frame time. Auto picks High unless there's no WebGL or the browser reports less than 4 GB of memory. `?art=` sets it for a visit. See [ADR 0018](docs/adr/0018-detail-levels-for-high-res-art.md).
 - A high-res art set (`assets-hd/`): 371 frames and 32 recolours drawn in the 3D view, cut again at 4× the pixel density from the raw AI generations, palette-locked and lined up block for block with the shipped frames (5.3 MB). `npm run match:hd` finds where each shipped frame was cut from its raw (`art-source/hd-map.json`); `npm run build:hd` builds the set; `/tools/hd-review.html` compares every frame with its 1× version and raw, worst first, and saves "keep at 1×" choices. The game doesn't use the set yet. See [ADR 0017](docs/adr/0017-high-res-art-from-raw-sources.md).
 - `npm run bench`: render cost per level at 1×–3× and simulation cost per tick; `--save` / `--check` compare every frame's pixels before and after a change.
 - A golden-image render test (`tests/render.test.mjs`): a fixed level from fixed viewpoints must render exactly the reference picture, view, glow and HUD.
@@ -73,6 +74,7 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Fixed
 
+- High-res weapon frames cut from sheets drawn as grids no longer include a strip of the grid line (the rifle showed a thin dark line); grid lines are now background to the art tools.
 - Finishing the last campaign level, or one of your own levels, stopped the game loop (an error in the frame that left the level), freezing the screen behind the menu. Frames are now scheduled before they run, and the frame that leaves a level doesn't draw it.
 - Fluorescent ceiling lights strobed on and off twice a second; they now stay lit and flicker briefly and irregularly, each on its own (`"anim": "flicker"` in the manifest).
 - The FPS counter no longer overlaps messages; it sits at the bottom right of the view.

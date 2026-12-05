@@ -29,7 +29,7 @@ npm start          # http://localhost:8080
 
 **Settings** (title or pause menu): video preset, render resolution (Auto, or 1× to 4× for sharper distant walls and sprites), master, effects and music volume, mouse sensitivity, invert mouse, view bob, invincible, FPS counter. They're saved in your browser. **Levels** lists the campaign and your own levels, and imports and exports level files.
 
-URL options for testing: `?level=<id>`, `?god=1`, `?placeholders=1`, `?video=arcade|clean|off`, `?scale=1..4|auto`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
+URL options for testing: `?level=<id>`, `?god=1`, `?placeholders=1`, `?video=arcade|clean|off`, `?scale=1..4|auto`, `?art=auto|classic|high`. See [docs/ENGINE.md](docs/ENGINE.md#url-options).
 
 ## Build levels
 
@@ -116,6 +116,7 @@ npm run check:assets -- --tier 1
 npm run build:assets            # after editing tools/asset-source.mjs
 npm run match:hd                # find where each shipped frame was cut from its raw
 npm run build:hd                # cut the 4× high-res art set into assets-hd/ (review at /tools/hd-review.html)
+npm run merge:hd                # during a merge that conflicts in the high-res files: combine both sides and rebuild
 ```
 
 An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A person should start with the [art bible](docs/ART_BIBLE.md) and the [prompt book](docs/PROMPTS.md).
