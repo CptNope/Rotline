@@ -1,0 +1,15 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "bos_hiveheart:pain",
+      "prompt": "Use case: stylized-concept.\nPrimary request: giant pulsing fungal heart grown into a collapsed building, armoured with bony plates, thick tendrils, a cluster of glowing green eyes, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 2 evenly spaced frames showing flinching from a hit, the exact same character at the same size and colours in every frame, frames do not overlap.\nInput image1 approved original Hive Heart identity; image2 corrected approved idle strip for exact architecture, scale, materials and TEN unequal green eye nodes; image3 Rotline palette.\nProduce ONE TWO-cell horizontal strip. Preserve original red/rust ridged pointed fungal mass, asymmetrical pale bone plates, TEN eye nodes (seven larger and three tiny), same concrete pillars/beams and same rooted bases/tendril attachments. Stationary boss flinch:1 soft central mass contracts sharply inward under its existing bone armour, ridges tighten, eye cluster draws slightly inward but all ten eyes remain separate and visible, nearby inner tendrils curl inward;2 partial recovery, mass relaxes back toward idle and inner tendrils loosen. Distinct pose changes from idle and between frames. Outer concrete architecture, bone silhouette and root positions stay FIXED across both frames; no tilting whole building, hopping, drifting, rebuilding structure or falling armour. Same original body/eye SCALE, camera and asymmetry, no mirroring, sprouting/losing tendrils, altered eye count or new objects. Both root bases touch same bottom baseline, whole figure and every tip/beam/plate inside cell with broad magenta margins/gaps, no clipping or overlap. No spawned pod in this state. Coarse original hard pixel clusters for192x192 boss, about184px high. Only eyes use fullbright green #3BFF6A/#B6FF3A; moss, fungal mass, tendrils, bone and concrete non-emissive. Flat upper-left lighting, no flash or added lighting halo. Original fungal game structure, no realistic organs, new wounds, fluids, gore detail or detached pieces. No impact debris, projectiles, scenery beyond integrated building, floor lines, cast shadows, text, labels, logos or emblems.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra appendages beyond reference, different characters, inconsistent frames, overlapping frames.",
+      "reference_images": [
+        "art-source/references/bos_hiveheart_ref.png",
+        "art-source/bos_hiveheart/idle-raw.png",
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
+

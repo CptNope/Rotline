@@ -1,0 +1,186 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_pain_a1_f1.png",
+    "sourceBox": {
+      "x0": 65,
+      "x1": 833,
+      "y0": 10,
+      "y1": 879
+    },
+    "scale": 0.21149425287356322,
+    "placedSize": [
+      163,
+      184
+    ],
+    "bottomSupportPixels": [
+      23,
+      23
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 181,
+    "eyeFixes": [
+      {
+        "at": [
+          94,
+          58
+        ],
+        "sourcePixels": 652
+      },
+      {
+        "at": [
+          107,
+          57
+        ],
+        "sourcePixels": 177
+      },
+      {
+        "at": [
+          86,
+          60
+        ],
+        "sourcePixels": 266
+      },
+      {
+        "at": [
+          101,
+          62
+        ],
+        "sourcePixels": 591
+      },
+      {
+        "at": [
+          108,
+          63
+        ],
+        "sourcePixels": 560
+      },
+      {
+        "at": [
+          79,
+          62
+        ],
+        "sourcePixels": 228
+      },
+      {
+        "at": [
+          90,
+          63
+        ],
+        "sourcePixels": 102
+      },
+      {
+        "at": [
+          85,
+          66
+        ],
+        "sourcePixels": 476
+      },
+      {
+        "at": [
+          95,
+          69
+        ],
+        "sourcePixels": 830
+      },
+      {
+        "at": [
+          103,
+          68
+        ],
+        "sourcePixels": 127
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_hiveheart_pain_a1_f2.png",
+    "sourceBox": {
+      "x0": 29,
+      "x1": 797,
+      "y0": 10,
+      "y1": 879
+    },
+    "scale": 0.21149425287356322,
+    "placedSize": [
+      163,
+      184
+    ],
+    "bottomSupportPixels": [
+      23,
+      22
+    ],
+    "eyeGroups": 10,
+    "glowingPixels": 191,
+    "eyeFixes": [
+      {
+        "at": [
+          95,
+          54
+        ],
+        "sourcePixels": 683
+      },
+      {
+        "at": [
+          108,
+          54
+        ],
+        "sourcePixels": 209
+      },
+      {
+        "at": [
+          87,
+          57
+        ],
+        "sourcePixels": 261
+      },
+      {
+        "at": [
+          103,
+          59
+        ],
+        "sourcePixels": 612
+      },
+      {
+        "at": [
+          79,
+          59
+        ],
+        "sourcePixels": 262
+      },
+      {
+        "at": [
+          110,
+          61
+        ],
+        "sourcePixels": 605
+      },
+      {
+        "at": [
+          90,
+          60
+        ],
+        "sourcePixels": 98
+      },
+      {
+        "at": [
+          85,
+          63
+        ],
+        "sourcePixels": 520
+      },
+      {
+        "at": [
+          96,
+          65
+        ],
+        "sourcePixels": 859
+      },
+      {
+        "at": [
+          105,
+          65
+        ],
+        "sourcePixels": 126
+      }
+    ]
+  }
+]
