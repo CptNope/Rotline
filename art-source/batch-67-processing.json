@@ -1,0 +1,245 @@
+[
+  {
+    "file": "assets/sprites/enemies/enm_hazmat_atk_a1_f1.png",
+    "sourceBox": {
+      "x0": 163,
+      "x1": 589,
+      "y0": 9,
+      "y1": 723,
+      "left": 0,
+      "cw": 724
+    },
+    "scale": 0.0782122905027933,
+    "placedSize": [
+      33,
+      56
+    ],
+    "glowingPixels": 3,
+    "eyeFixes": [
+      [
+        31,
+        14
+      ],
+      [
+        34,
+        14
+      ]
+    ],
+    "bottomSupportPixels": [
+      7,
+      7
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_hazmat_atk_a1_f2.png",
+    "sourceBox": {
+      "x0": 110,
+      "x1": 628,
+      "y0": 47,
+      "y1": 723,
+      "left": 724,
+      "cw": 724
+    },
+    "scale": 0.0782122905027933,
+    "placedSize": [
+      41,
+      53
+    ],
+    "glowingPixels": 2,
+    "eyeFixes": [
+      [
+        32,
+        18
+      ],
+      [
+        35,
+        18
+      ]
+    ],
+    "bottomSupportPixels": [
+      7,
+      8
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_hazmat_atk_a1_f3.png",
+    "sourceBox": {
+      "x0": 131,
+      "x1": 569,
+      "y0": 8,
+      "y1": 723,
+      "left": 1448,
+      "cw": 724
+    },
+    "scale": 0.0782122905027933,
+    "placedSize": [
+      34,
+      56
+    ],
+    "glowingPixels": 3,
+    "eyeFixes": [
+      [
+        30,
+        14
+      ],
+      [
+        33,
+        14
+      ]
+    ],
+    "bottomSupportPixels": [
+      7,
+      7
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_hazmat_pain_a1_f1.png",
+    "sourceBox": {
+      "x0": 275,
+      "x1": 1047,
+      "y0": 18,
+      "y1": 1247,
+      "left": 0,
+      "cw": 1254
+    },
+    "scale": 0.04552845528455285,
+    "placedSize": [
+      35,
+      56
+    ],
+    "glowingPixels": 3,
+    "eyeFixes": [
+      [
+        33,
+        13
+      ],
+      [
+        36,
+        14
+      ]
+    ],
+    "bottomSupportPixels": [
+      6,
+      7
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_hazmat_die_a1_f1.png",
+    "sourceBox": {
+      "x0": 39,
+      "x1": 369,
+      "y0": 44,
+      "y1": 702,
+      "left": 0,
+      "cw": 405
+    },
+    "scale": 0.08497723823975721,
+    "placedSize": [
+      28,
+      56
+    ],
+    "glowingPixels": 3,
+    "eyeFixes": [
+      [
+        31,
+        14
+      ],
+      [
+        33,
+        14
+      ]
+    ],
+    "bottomSupportPixels": [
+      6,
+      5
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_hazmat_die_a1_f2.png",
+    "sourceBox": {
+      "x0": 35,
+      "x1": 368,
+      "y0": 105,
+      "y1": 702,
+      "left": 405,
+      "cw": 389
+    },
+    "scale": 0.08497723823975721,
+    "placedSize": [
+      28,
+      51
+    ],
+    "glowingPixels": 0,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      7,
+      6
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_hazmat_die_a1_f3.png",
+    "sourceBox": {
+      "x0": 21,
+      "x1": 373,
+      "y0": 223,
+      "y1": 701,
+      "left": 794,
+      "cw": 399
+    },
+    "scale": 0.08497723823975721,
+    "placedSize": [
+      30,
+      41
+    ],
+    "glowingPixels": 0,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      6,
+      7
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_hazmat_die_a1_f4.png",
+    "sourceBox": {
+      "x0": 26,
+      "x1": 486,
+      "y0": 429,
+      "y1": 701,
+      "left": 1193,
+      "cw": 498
+    },
+    "scale": 0.08497723823975721,
+    "placedSize": [
+      39,
+      23
+    ],
+    "glowingPixels": 0,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      8,
+      19
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_hazmat_die_a1_f5.png",
+    "sourceBox": {
+      "x0": 11,
+      "x1": 510,
+      "y0": 472,
+      "y1": 701,
+      "left": 1691,
+      "cw": 525
+    },
+    "scale": 0.08497723823975721,
+    "placedSize": [
+      42,
+      20
+    ],
+    "glowingPixels": 0,
+    "eyeFixes": [],
+    "bottomSupportPixels": [
+      13,
+      20
+    ]
+  }
+]
