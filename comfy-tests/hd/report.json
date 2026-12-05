@@ -263,6 +263,30 @@
   ],
   "hd": true
  },
+ "enm_hazmat_idle_eyes_seed90857_f1.png": {
+  "status": "ok",
+  "score": 0.163,
+  "reason": null,
+  "box": [
+   236,
+   10,
+   544,
+   762
+  ],
+  "hd": true
+ },
+ "enm_hazmat_idle_eyes_seed90857_f2.png": {
+  "status": "ok",
+  "score": 0.163,
+  "reason": null,
+  "box": [
+   988,
+   13,
+   1299,
+   759
+  ],
+  "hd": true
+ },
  "prp_crate_seed7989.png": {
   "status": "ok",
   "score": 0.113,
@@ -272,6 +296,54 @@
    183,
    927.6,
    1024
+  ],
+  "hd": true
+ },
+ "enm_hazmat_idle_eyes_seed96706_f1.png": {
+  "status": "ok",
+  "score": 0.175,
+  "reason": null,
+  "box": [
+   253,
+   6.1,
+   554.9,
+   744
+  ],
+  "hd": true
+ },
+ "enm_hazmat_idle_eyes_seed96706_f2.png": {
+  "status": "ok",
+  "score": 0.172,
+  "reason": null,
+  "box": [
+   1003.7,
+   6.1,
+   1311.8,
+   746
+  ],
+  "hd": true
+ },
+ "enm_hazmat_idle_eyes_seed96982_f1.png": {
+  "status": "ok",
+  "score": 0.175,
+  "reason": null,
+  "box": [
+   296.1,
+   5.9,
+   652.6,
+   758
+  ],
+  "hd": true
+ },
+ "enm_hazmat_idle_eyes_seed96982_f2.png": {
+  "status": "ok",
+  "score": 0.179,
+  "reason": null,
+  "box": [
+   853.7,
+   5.9,
+   1215,
+   758
   ],
   "hd": true
  }

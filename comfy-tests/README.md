@@ -25,6 +25,7 @@ Each comparison sheet shows the shipped frames on the top row (when they exist) 
 | `enm_shambler_idle` | 72586, **60028** | Both on model, glowing eyes, frames match. 60028 is the best of the run; it has a small blood puddle at the feet that would need removing. | [compare](compare/enm_shambler_idle.png) |
 | `enm_runner_idle` | **50199**, 52957 | 50199 matches the brief (tracksuit, green eyes). 52957 drifted to a jacket and work trousers. | [compare](compare/enm_runner_idle.png) |
 | `enm_hazmat_idle` | 30234, 57698 | Suit and gas leaks are good, but neither has glowing eyes behind the visor, which the quality bar requires. Reject. | [compare](compare/enm_hazmat_idle.png) |
+| `enm_hazmat_idle` with a prompt variant ("two glowing bright green eyes clearly visible through the visor", [`setup/requests-hazmat-eyes.csv`](setup/requests-hazmat-eyes.csv)) | 96982, 90857, **96706** | 96706 has two glowing eyes behind the visor and passes the quality bar. 90857 has a stray green mark instead of eyes; 96982 has none. Worth adding the phrase to the Hazmat prompt in `tools/asset-source.mjs`. Rendered entirely through the job queue (below), with no screen control. | [compare](compare/enm_hazmat_idle_eyes.png) |
 | `enm_brute_walk` (missing in the game) | 70711, 73299 | Same character in all 4 frames, but the legs barely move, so it reads as standing rather than walking, and the eyes don't glow. Usable only as a base for hand animation. | [compare](compare/enm_brute_walk.png) |
 | `prp_crate` (missing in the game) | **50207**, 7989, 21046 | 50207 passes `check:assets` and matches the barrel and dumpster. 7989 has an insignia on it (not allowed). | [compare](compare/prp_crate.png) |
 
@@ -32,7 +33,7 @@ Every frame in `frames/` uses only palette colours, has alpha 0 or 255 and touch
 
 ## High-res (4×) versions
 
-[`hd/`](hd) has a 4× version of every frame (256 × 256 for 64 px sprites, 384 × 384 for the Brute), built by Rotline's own `tools/hd-match.mjs` and `tools/build-hd.mjs` exactly as [ADR 0017](../docs/adr/0017-high-res-art-from-raw-sources.md) describes: the same box of the same raw, averaged, palette-locked, glowing only where the 1× frame glows. All 23 frames matched their raw with status `ok` (scores in [`hd/report.json`](hd/report.json)). [`compare/hd-vs-1x.png`](compare/hd-vs-1x.png) shows four of them next to their 1× frames.
+[`hd/`](hd) has a 4× version of every frame (256 × 256 for 64 px sprites, 384 × 384 for the Brute), built by Rotline's own `tools/hd-match.mjs` and `tools/build-hd.mjs` exactly as [ADR 0017](../docs/adr/0017-high-res-art-from-raw-sources.md) describes: the same box of the same raw, averaged, palette-locked, glowing only where the 1× frame glows. All 29 frames matched their raw with status `ok` (scores in [`hd/report.json`](hd/report.json)). [`compare/hd-vs-1x.png`](compare/hd-vs-1x.png) shows four of them next to their 1× frames.
 
 `python3 comfy-tests/tools/hd_for_tests.py` rebuilds them. It works in a throwaway git worktree, so the real `assets-hd/` and `art-source/hd-map.json` stay untouched. When a frame is promoted for real, the normal `npm run match:hd` and `npm run build:hd` produce the same result in `assets-hd/`.
 
@@ -45,7 +46,7 @@ Every frame in `frames/` uses only palette colours, has alpha 0 or 255 and touch
 
 ## Running it without anyone at the keyboard
 
-[`tools/sprite_queue`](tools/sprite_queue/__init__.py) is a small ComfyUI add-on (copy it to `ComfyUI/custom_nodes/sprite_queue` and restart ComfyUI once). It watches `ComfyUI/sprite-tools/queue/` for `*.job.json` files and runs `comfy.py` for them with the server's own address, writing `<job>.result.json` next to the job. It only runs `generate`, `status` and `check`, and only with paths inside `sprite-tools/`. That lets an assistant with access to the ComfyUI folder start renders and collect the results without controlling the screen:
+[`tools/sprite_queue`](tools/sprite_queue/__init__.py) is a small ComfyUI add-on. Copy it into the `custom_nodes` folder ComfyUI actually loads and restart ComfyUI once. On Comfy Desktop that is the install's own `%LOCALAPPDATA%\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI\custom_nodes`, not `Documents\ComfyUI\custom_nodes`. It finds `sprite-tools/` next to ComfyUI's output folder (`Documents\ComfyUI` on Desktop) and rewrites `sprite-tools/queue/_watcher.json` every 2 s while it runs. It watches `ComfyUI/sprite-tools/queue/` for `*.job.json` files and runs `comfy.py` for them with the server's own address, writing `<job>.result.json` next to the job. It only runs `generate`, `status` and `check`, and only with paths inside `sprite-tools/`. That lets an assistant with access to the ComfyUI folder start renders and collect the results without controlling the screen:
 
 ```json
 {"cmd": "generate", "cwd": "rotline", "bible": "rotline-bible.json", "requests": "requests-enemies.csv",

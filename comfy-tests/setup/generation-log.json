@@ -128,5 +128,38 @@
     "files": [
       "raw\\enm_hazmat_idle\\enm_hazmat_idle_00002_.png"
     ]
+  },
+  {
+    "name": "enm_hazmat_idle_eyes",
+    "prompt": "zombie in a torn yellow hazmat suit, cracked fogged visor, green gas leaking from the tears, two glowing bright green eyes clearly visible through the visor, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 2 evenly spaced frames showing standing idle, swaying slightly, the exact same character at the same size and colours in every frame, frames do not overlap",
+    "seed": 96982,
+    "batch": 1,
+    "lora": null,
+    "prompt_id": "097afc02-0778-4a9c-8844-04e54287ebc8",
+    "files": [
+      "C:\\Users\\jca20\\Documents\\ComfyUI\\sprite-tools\\rotline\\raw\\enm_hazmat_idle_eyes\\enm_hazmat_idle_eyes_00001_.png"
+    ]
+  },
+  {
+    "name": "enm_hazmat_idle_eyes",
+    "prompt": "zombie in a torn yellow hazmat suit, cracked fogged visor, green gas leaking from the tears, two glowing bright green eyes clearly visible through the visor, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 2 evenly spaced frames showing standing idle, swaying slightly, the exact same character at the same size and colours in every frame, frames do not overlap",
+    "seed": 90857,
+    "batch": 1,
+    "lora": null,
+    "prompt_id": "05967add-df1b-44f8-929f-4d1cb4434d56",
+    "files": [
+      "C:\\Users\\jca20\\Documents\\ComfyUI\\sprite-tools\\rotline\\raw\\enm_hazmat_idle_eyes\\enm_hazmat_idle_eyes_00002_.png"
+    ]
+  },
+  {
+    "name": "enm_hazmat_idle_eyes",
+    "prompt": "zombie in a torn yellow hazmat suit, cracked fogged visor, green gas leaking from the tears, two glowing bright green eyes clearly visible through the visor, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 2 evenly spaced frames showing standing idle, swaying slightly, the exact same character at the same size and colours in every frame, frames do not overlap",
+    "seed": 96706,
+    "batch": 1,
+    "lora": null,
+    "prompt_id": "a901702f-e3fa-476e-9d00-56572d3cf09c",
+    "files": [
+      "C:\\Users\\jca20\\Documents\\ComfyUI\\sprite-tools\\rotline\\raw\\enm_hazmat_idle_eyes\\enm_hazmat_idle_eyes_00003_.png"
+    ]
   }
 ]

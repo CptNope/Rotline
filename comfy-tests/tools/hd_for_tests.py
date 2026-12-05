@@ -19,6 +19,7 @@ JOBS = {  # comfy-tests job -> (asset id, manifest job, state)
     'enm_shambler_idle': ('enm_shambler', 'enm_shambler:idle', 'idle'),
     'enm_runner_idle': ('enm_runner', 'enm_runner:idle', 'idle'),
     'enm_hazmat_idle': ('enm_hazmat', 'enm_hazmat:idle', 'idle'),
+    'enm_hazmat_idle_eyes': ('enm_hazmat', 'enm_hazmat:idle', 'idle'),  # prompt variant
     'prp_crate': ('prp_crate', 'prp_crate', None),
 }
 
@@ -36,15 +37,20 @@ def main():
         log = json.load(open(os.path.join(T, 'setup/generation-log.json')))
         raw_of = {(e['name'], str(e['seed'])): os.path.join(T, 'raw', e['name'], os.path.basename(f.replace('\\', '/')))
                   for e in log for f in e['files']}
-        seeds = {j: sorted({re.search(r'seed(\d+)', f).group(1) for f in glob.glob(f'{T}/frames/{j}/*.png')}) for j in JOBS}
+        # one candidate per game asset per pass (several test jobs can target the same asset)
+        queues = {}
+        for job, spec in JOBS.items():
+            for sd in sorted({re.search(r'seed(\d+)', f).group(1) for f in glob.glob(f'{T}/frames/{job}/*.png')}):
+                queues.setdefault((spec[0], spec[1]), []).append((job, sd))
         report = {}
-        for r in range(max(len(s) for s in seeds.values())):
+        for r in range(max(len(q) for q in queues.values())):
             sh('git', 'checkout', '-q', '--', '.'); sh('git', 'clean', '-qfd', '-e', 'node_modules')
             placed = []
-            for job, (aid, jname, state) in JOBS.items():
-                if r >= len(seeds[job]):
+            for q in queues.values():
+                if r >= len(q):
                     continue
-                seed = seeds[job][r]
+                job, seed = q[r]
+                aid, jname, state = JOBS[job]
                 targets = files_for(aid, jname)
                 frames = sorted(glob.glob(f'{T}/frames/{job}/{job}_seed{seed}*.png'))
                 if len(frames) != len(targets):

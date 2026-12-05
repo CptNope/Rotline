@@ -1,9 +1,12 @@
 """Sprite queue: run comfyui-sprites jobs dropped into a folder, so an assistant
 with file access (but no screen or terminal) can drive ComfyUI.
 
-Install: copy this folder to ComfyUI/custom_nodes/sprite_queue and restart ComfyUI.
+Install: copy this folder into the custom_nodes folder ComfyUI actually loads (on Comfy
+Desktop that is the install's own .../ComfyUI-Installs/ComfyUI/ComfyUI/custom_nodes, not
+Documents/ComfyUI/custom_nodes) and restart ComfyUI.
 
-It watches <ComfyUI base>/sprite-tools/queue/ (override with SPRITE_QUEUE_DIR) for
+It watches sprite-tools/queue/ (sprite-tools sits next to ComfyUI's output folder;
+override with SPRITE_TOOLS_DIR / SPRITE_QUEUE_DIR) for
 *.job.json files like:
 
     {"cmd": "generate", "cwd": "rotline", "bible": "rotline-bible.json",
@@ -33,9 +36,22 @@ POLL_SECONDS = 2
 ALLOWED = {"generate", "status", "check"}
 
 
-def _base_dir():
-    # custom_nodes/sprite_queue/__init__.py -> ComfyUI base (Documents\ComfyUI on Desktop)
-    return os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+def _tools_dir():
+    """sprite-tools/ next to ComfyUI's output folder (Documents/ComfyUI on Comfy Desktop),
+    else next to custom_nodes/. SPRITE_TOOLS_DIR overrides both."""
+    if os.environ.get("SPRITE_TOOLS_DIR"):
+        return os.environ["SPRITE_TOOLS_DIR"]
+    candidates = []
+    try:
+        import folder_paths
+        candidates.append(os.path.join(os.path.dirname(folder_paths.get_output_directory()), "sprite-tools"))
+    except Exception:
+        pass
+    candidates.append(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "sprite-tools"))
+    for c in candidates:
+        if os.path.isdir(c):
+            return c
+    return candidates[0]
 
 
 def _server_url():
@@ -111,7 +127,7 @@ def _run(path, tools, url):
 
 
 def _loop():
-    tools = os.environ.get("SPRITE_TOOLS_DIR") or os.path.join(_base_dir(), "sprite-tools")
+    tools = _tools_dir()
     queue = os.environ.get("SPRITE_QUEUE_DIR") or os.path.join(tools, "queue")
     os.makedirs(queue, exist_ok=True)
     time.sleep(5)  # let the server finish starting
