@@ -1,0 +1,9 @@
+{
+  "job": "enm_brute:walk",
+  "status": "pending",
+  "stage": "input",
+  "category": "violence",
+  "request_id": "4794b192-7065-48e7-97c7-9d2500ac3b16",
+  "message": "Your request was rejected by the safety system.",
+  "retry": false
+}

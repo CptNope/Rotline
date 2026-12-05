@@ -1,0 +1,60 @@
+[
+  {
+    "file": "assets/sprites/enemies/enm_brute_idle_a1_f1.png",
+    "sourceBox": {
+      "x0": 100,
+      "x1": 785,
+      "y0": 12,
+      "y1": 880
+    },
+    "scale": 0.10126582278481013,
+    "placedSize": [
+      69,
+      88
+    ],
+    "glowingPixels": 2,
+    "eyeFixes": [
+      [
+        43,
+        17
+      ],
+      [
+        48,
+        17
+      ]
+    ],
+    "bottomSupportPixels": [
+      12,
+      12
+    ]
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_idle_a1_f2.png",
+    "sourceBox": {
+      "x0": 106,
+      "x1": 800,
+      "y0": 18,
+      "y1": 880
+    },
+    "scale": 0.10126582278481013,
+    "placedSize": [
+      70,
+      87
+    ],
+    "glowingPixels": 3,
+    "eyeFixes": [
+      [
+        48,
+        18
+      ],
+      [
+        52,
+        19
+      ]
+    ],
+    "bottomSupportPixels": [
+      12,
+      13
+    ]
+  }
+]
