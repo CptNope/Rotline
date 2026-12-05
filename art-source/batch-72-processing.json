@@ -1,0 +1,905 @@
+[
+  {
+    "file": "assets/sprites/bosses/bos_abomination_pain_a1_f1.png",
+    "sourceCell": [
+      0,
+      1254
+    ],
+    "sourceBox": {
+      "x0": 30,
+      "x1": 1215,
+      "y0": 17,
+      "y1": 1252
+    },
+    "scale": 0.12297734627831715,
+    "placedSize": [
+      146,
+      152
+    ],
+    "bottomSupportPixels": [
+      31,
+      21
+    ],
+    "eyeGroups": 16,
+    "glowingPixels": 44,
+    "eyeFixes": [
+      {
+        "at": [
+          68,
+          14
+        ],
+        "sourcePixels": 157
+      },
+      {
+        "at": [
+          61,
+          17
+        ],
+        "sourcePixels": 130
+      },
+      {
+        "at": [
+          99,
+          21
+        ],
+        "sourcePixels": 132
+      },
+      {
+        "at": [
+          44,
+          28
+        ],
+        "sourcePixels": 155
+      },
+      {
+        "at": [
+          38,
+          33
+        ],
+        "sourcePixels": 164
+      },
+      {
+        "at": [
+          96,
+          40
+        ],
+        "sourcePixels": 103
+      },
+      {
+        "at": [
+          89,
+          41
+        ],
+        "sourcePixels": 222
+      },
+      {
+        "at": [
+          38,
+          53
+        ],
+        "sourcePixels": 277
+      },
+      {
+        "at": [
+          73,
+          55
+        ],
+        "sourcePixels": 391
+      },
+      {
+        "at": [
+          32,
+          57
+        ],
+        "sourcePixels": 120
+      },
+      {
+        "at": [
+          63,
+          58
+        ],
+        "sourcePixels": 438
+      },
+      {
+        "at": [
+          44,
+          85
+        ],
+        "sourcePixels": 160
+      },
+      {
+        "at": [
+          38,
+          90
+        ],
+        "sourcePixels": 146
+      },
+      {
+        "at": [
+          100,
+          97
+        ],
+        "sourcePixels": 89
+      },
+      {
+        "at": [
+          98,
+          96
+        ],
+        "sourcePixels": 5
+      },
+      {
+        "at": [
+          104,
+          99
+        ],
+        "sourcePixels": 116
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_die_a1_f1.png",
+    "sourceCell": [
+      0,
+      366
+    ],
+    "sourceBox": {
+      "x0": 8,
+      "x1": 362,
+      "y0": 168,
+      "y1": 625
+    },
+    "scale": 0.3318777292576419,
+    "placedSize": [
+      118,
+      152
+    ],
+    "bottomSupportPixels": [
+      10,
+      16
+    ],
+    "eyeGroups": 15,
+    "glowingPixels": 29,
+    "eyeFixes": [
+      {
+        "at": [
+          85,
+          16
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          77,
+          16
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          111,
+          27
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          57,
+          33
+        ],
+        "sourcePixels": 25
+      },
+      {
+        "at": [
+          51,
+          36
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          102,
+          44
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          95,
+          44
+        ],
+        "sourcePixels": 12
+      },
+      {
+        "at": [
+          55,
+          57
+        ],
+        "sourcePixels": 15
+      },
+      {
+        "at": [
+          49,
+          60
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          77,
+          62
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          86,
+          62
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          54,
+          85
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          48,
+          88
+        ],
+        "sourcePixels": 12
+      },
+      {
+        "at": [
+          102,
+          100
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          108,
+          103
+        ],
+        "sourcePixels": 20
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_die_a1_f2.png",
+    "sourceCell": [
+      366,
+      728
+    ],
+    "sourceBox": {
+      "x0": 4,
+      "x1": 360,
+      "y0": 187,
+      "y1": 626
+    },
+    "scale": 0.3318777292576419,
+    "placedSize": [
+      118,
+      146
+    ],
+    "bottomSupportPixels": [
+      10,
+      14
+    ],
+    "eyeGroups": 15,
+    "glowingPixels": 32,
+    "eyeFixes": [
+      {
+        "at": [
+          75,
+          22
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          84,
+          22
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          109,
+          33
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          56,
+          38
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          50,
+          41
+        ],
+        "sourcePixels": 16
+      },
+      {
+        "at": [
+          94,
+          51
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          100,
+          51
+        ],
+        "sourcePixels": 15
+      },
+      {
+        "at": [
+          54,
+          65
+        ],
+        "sourcePixels": 7
+      },
+      {
+        "at": [
+          48,
+          67
+        ],
+        "sourcePixels": 16
+      },
+      {
+        "at": [
+          76,
+          72
+        ],
+        "sourcePixels": 19
+      },
+      {
+        "at": [
+          85,
+          72
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          54,
+          94
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          49,
+          97
+        ],
+        "sourcePixels": 9
+      },
+      {
+        "at": [
+          102,
+          108
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          107,
+          110
+        ],
+        "sourcePixels": 16
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_die_a1_f3.png",
+    "sourceCell": [
+      728,
+      1090
+    ],
+    "sourceBox": {
+      "x0": 1,
+      "x1": 357,
+      "y0": 233,
+      "y1": 625
+    },
+    "scale": 0.3318777292576419,
+    "placedSize": [
+      118,
+      130
+    ],
+    "bottomSupportPixels": [
+      10,
+      10
+    ],
+    "eyeGroups": 15,
+    "glowingPixels": 39,
+    "eyeFixes": [
+      {
+        "at": [
+          81,
+          38
+        ],
+        "sourcePixels": 32
+      },
+      {
+        "at": [
+          72,
+          38
+        ],
+        "sourcePixels": 16
+      },
+      {
+        "at": [
+          109,
+          51
+        ],
+        "sourcePixels": 19
+      },
+      {
+        "at": [
+          56,
+          54
+        ],
+        "sourcePixels": 16
+      },
+      {
+        "at": [
+          50,
+          57
+        ],
+        "sourcePixels": 26
+      },
+      {
+        "at": [
+          96,
+          71
+        ],
+        "sourcePixels": 19
+      },
+      {
+        "at": [
+          103,
+          71
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          54,
+          81
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          48,
+          84
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          76,
+          91
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          86,
+          92
+        ],
+        "sourcePixels": 25
+      },
+      {
+        "at": [
+          56,
+          111
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          50,
+          114
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          102,
+          124
+        ],
+        "sourcePixels": 19
+      },
+      {
+        "at": [
+          108,
+          127
+        ],
+        "sourcePixels": 14
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_die_a1_f4.png",
+    "sourceCell": [
+      1090,
+      1447
+    ],
+    "sourceBox": {
+      "x0": 5,
+      "x1": 353,
+      "y0": 304,
+      "y1": 624
+    },
+    "scale": 0.3318777292576419,
+    "placedSize": [
+      116,
+      107
+    ],
+    "bottomSupportPixels": [
+      11,
+      10
+    ],
+    "eyeGroups": 16,
+    "glowingPixels": 38,
+    "eyeFixes": [
+      {
+        "at": [
+          78,
+          60
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          86,
+          62
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          59,
+          72
+        ],
+        "sourcePixels": 23
+      },
+      {
+        "at": [
+          111,
+          74
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          52,
+          75
+        ],
+        "sourcePixels": 29
+      },
+      {
+        "at": [
+          93,
+          90
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          100,
+          90
+        ],
+        "sourcePixels": 19
+      },
+      {
+        "at": [
+          54,
+          100
+        ],
+        "sourcePixels": 6
+      },
+      {
+        "at": [
+          53,
+          101
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          47,
+          105
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          83,
+          109
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          75,
+          115
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          56,
+          127
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          51,
+          130
+        ],
+        "sourcePixels": 19
+      },
+      {
+        "at": [
+          108,
+          136
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          114,
+          139
+        ],
+        "sourcePixels": 19
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_die_a1_f5.png",
+    "sourceCell": [
+      1447,
+      1807
+    ],
+    "sourceBox": {
+      "x0": 4,
+      "x1": 357,
+      "y0": 359,
+      "y1": 624
+    },
+    "scale": 0.3318777292576419,
+    "placedSize": [
+      117,
+      88
+    ],
+    "bottomSupportPixels": [
+      11,
+      10
+    ],
+    "eyeGroups": 13,
+    "glowingPixels": 28,
+    "eyeFixes": [
+      {
+        "at": [
+          87,
+          78
+        ],
+        "sourcePixels": 11
+      },
+      {
+        "at": [
+          95,
+          81
+        ],
+        "sourcePixels": 23
+      },
+      {
+        "at": [
+          66,
+          86
+        ],
+        "sourcePixels": 23
+      },
+      {
+        "at": [
+          59,
+          88
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          119,
+          92
+        ],
+        "sourcePixels": 17
+      },
+      {
+        "at": [
+          97,
+          105
+        ],
+        "sourcePixels": 25
+      },
+      {
+        "at": [
+          104,
+          105
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          56,
+          112
+        ],
+        "sourcePixels": 28
+      },
+      {
+        "at": [
+          50,
+          116
+        ],
+        "sourcePixels": 24
+      },
+      {
+        "at": [
+          84,
+          120
+        ],
+        "sourcePixels": 25
+      },
+      {
+        "at": [
+          77,
+          126
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          53,
+          133
+        ],
+        "sourcePixels": 30
+      },
+      {
+        "at": [
+          47,
+          136
+        ],
+        "sourcePixels": 10
+      }
+    ]
+  },
+  {
+    "file": "assets/sprites/bosses/bos_abomination_die_a1_f6.png",
+    "sourceCell": [
+      1807,
+      2172
+    ],
+    "sourceBox": {
+      "x0": 2,
+      "x1": 362,
+      "y0": 396,
+      "y1": 624
+    },
+    "scale": 0.3318777292576419,
+    "placedSize": [
+      120,
+      76
+    ],
+    "bottomSupportPixels": [
+      12,
+      11
+    ],
+    "eyeGroups": 13,
+    "glowingPixels": 28,
+    "eyeFixes": [
+      {
+        "at": [
+          88,
+          93
+        ],
+        "sourcePixels": 10
+      },
+      {
+        "at": [
+          66,
+          94
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          59,
+          96
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          95,
+          98
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          120,
+          104
+        ],
+        "sourcePixels": 15
+      },
+      {
+        "at": [
+          94,
+          113
+        ],
+        "sourcePixels": 15
+      },
+      {
+        "at": [
+          102,
+          113
+        ],
+        "sourcePixels": 20
+      },
+      {
+        "at": [
+          56,
+          122
+        ],
+        "sourcePixels": 21
+      },
+      {
+        "at": [
+          84,
+          125
+        ],
+        "sourcePixels": 22
+      },
+      {
+        "at": [
+          50,
+          126
+        ],
+        "sourcePixels": 14
+      },
+      {
+        "at": [
+          79,
+          134
+        ],
+        "sourcePixels": 27
+      },
+      {
+        "at": [
+          48,
+          136
+        ],
+        "sourcePixels": 18
+      },
+      {
+        "at": [
+          43,
+          139
+        ],
+        "sourcePixels": 13
+      }
+    ]
+  }
+]
