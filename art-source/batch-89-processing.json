@@ -1,0 +1,78 @@
+[
+  {
+    "file": "assets/sprites/props/prp_van.png",
+    "canvas": [
+      128,
+      64
+    ],
+    "sourceBox": {
+      "x0": 197,
+      "x1": 1576,
+      "y0": 22,
+      "y1": 885
+    },
+    "scale": 0.06944444444444445,
+    "placedSize": [
+      96,
+      60
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 0,
+    "bottomPixels": 16,
+    "hdMatch": {
+      "raw": "art-source/prp_van/raw.png",
+      "box": [
+        197,
+        22,
+        1577,
+        887
+      ],
+      "at": [
+        16,
+        4,
+        96,
+        60
+      ],
+      "score": 0.155,
+      "status": "ok"
+    }
+  },
+  {
+    "file": "assets/sprites/props/prp_cart.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": {
+      "x0": 32,
+      "x1": 1222,
+      "y0": 423,
+      "y1": 1213
+    },
+    "scale": 0.05037783375314862,
+    "placedSize": [
+      60,
+      40
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 0,
+    "bottomPixels": 35,
+    "hdMatch": {
+      "raw": "art-source/prp_cart/raw.png",
+      "box": [
+        32,
+        423,
+        1223,
+        1214
+      ],
+      "at": [
+        2,
+        24,
+        60,
+        40
+      ],
+      "score": 0.215,
+      "status": "ok"
+    }
+  }
+]

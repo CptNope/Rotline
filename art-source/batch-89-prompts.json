@@ -1,0 +1,36 @@
+{
+  "mode": "built-in image_gen",
+  "jobs": [
+    {
+      "id": "wpk_nailgun",
+      "prompt": "Use case: stylized-concept.\nPrimary request: modified nail gun with a drum magazine, single weapon pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, side view, lying flat on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage 1 is STYLE ONLY: match coarse pixels, dark outlines, worn materials and side-view orientation of the existing pickup, not its shotgun shape. Image 2 is the colour palette.\nONE original fictional battered industrial nailgun game pickup with a clearly visible circular drum magazine below its chunky compact body, dull olive/charcoal casing and muted rust scuffs. Handle toward viewer-left, short tool nose pointing viewer-right. Complete isolated silhouette with generous magenta margins, lowest drum/handle edge on baseline. Designed to read at64x32 using broad simple pixel clusters. Exactly one tiny bright upper-left metal glint. All other surfaces non-emissive. No person, hands, ammunition, firing, technical cutaways or assembly details. No lettering, numbers, logos, symbols, labels, floor plane, cast shadows, spotlight or extra objects.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,text,watermark,border,cropped,cut off,duplicate objects.",
+      "reference_images": [
+        "art-source/wpk_shotgun/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "wpk_flamer",
+      "prompt": "Use case: stylized-concept.\nPrimary request: home-made flamethrower with a propane tank, single weapon pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, side view, lying flat on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery.\nImage1 STYLE ONLY: match coarse pixels, outlines, materials and orientation of existing floor pickup, not its shotgun silhouette. Image2 colour palette.\nONE original fictional flamethrower collectible, plain dull olive tank attached to the worn charcoal body by a thick looping hose, handle at viewer-left and long blunt nozzle pointing viewer-right. Complete silhouette, broad readable clusters at64x32, generous magenta margins, lowest edge on baseline. All parts attached as a single pickup. One tiny upper-left metal glint; all other colours muted and non-emissive. No flame, hands, person, firing effects, technical diagram, measurements, instructions or cutaway. Unmarked surfaces: no letters, numbers, logos, symbols or labels. No floor plane, cast shadow, scene, spotlight or additional objects.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,text,watermark,border,cropped,cut off,duplicate objects.",
+      "reference_images": [
+        "art-source/wpk_shotgun/raw.png (style only)",
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "prp_van",
+      "prompt": "Use case: stylized-concept. Primary request: rusted delivery van seen from the back, doors hanging open, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom touching bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery. Exact composition: camera looks squarely at the REAR of ONE derelict delivery van, rear cargo opening dark and empty; two rear doors hinged outward left/right, both fully visible. Complete van including tyres and door ends, generous magenta margins. Boxy squat silhouette fits a128x64 game sprite, broad chunky clusters, muted concrete-grey panels with brown rust patches. Blank plate and panels, no lettering, numbers, logos, emblems, road signs or insignia. No people, bodies, cargo, lights glowing, scenery, floor plane, cast shadow, vignette or spotlight. All colours non-emissive. No depth perspective along van sides; symmetrical straight-on rear elevation. Avoid blurry, smooth gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,text,watermark,borders,cropped,cut off,duplicate vehicles.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    },
+    {
+      "id": "prp_cart",
+      "prompt": "Use case: stylized-concept. Primary request: overturned shopping cart, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom touching bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery. ONE abandoned shopping cart tipped over onto its side, complete bent wire basket, tubular chassis, handle and four attached small wheels visible as appropriate for this single side-fallen cart. Dense simplified wire lattice with large clear magenta holes, thick readable pixel clusters for64x64. Muted grey steel with brown rust patches and dull dried-red handle bar, entirely non-emissive. Straight camera view of the overturned prop, modest depth only for readable basket volume; no floor perspective. Full silhouette including all wheel/handle ends inside generous magenta margins, lowest side edge on baseline. Empty basket. No letters, numbers, logos, brands, signs, people, extra objects, ground, cast shadow, vignette or spotlight. Avoid blurry, smooth gradients, anti-aliasing, soft edges,3D render,photorealistic,painterly,high detail,text,watermark,borders,cropped,cut off,duplicate carts.",
+      "reference_images": [
+        "assets/palette/rotline-swatch.png"
+      ]
+    }
+  ]
+}
+

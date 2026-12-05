@@ -1,0 +1,23 @@
+{
+  "batch": 89,
+  "attempts": [
+    {
+      "id": "wpk_nailgun",
+      "status": "moderation_blocked",
+      "stage": "input",
+      "category": "violence",
+      "requestId": "161440e5-f1fa-43ea-8944-5f229b6df966",
+      "imageProduced": false
+    },
+    {
+      "id": "wpk_flamer",
+      "status": "moderation_blocked",
+      "stage": "output",
+      "category": "illicit",
+      "requestId": "1b8db6be-c94a-44bc-b0b1-17e74ed947dc",
+      "imageProduced": false
+    }
+  ],
+  "action": "Left pending; no retries or substitute assets."
+}
+

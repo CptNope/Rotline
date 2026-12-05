@@ -1250,6 +1250,10 @@
    512,
    256
   ],
+  "assets/sprites/props/prp_cart.png": [
+   256,
+   256
+  ],
   "assets/sprites/props/prp_corpse_a.png": [
    256,
    256
@@ -1280,6 +1284,10 @@
   ],
   "assets/sprites/props/prp_trash.png": [
    256,
+   256
+  ],
+  "assets/sprites/props/prp_van.png": [
+   512,
    256
   ],
   "assets/textures/flats/cel_conc.png": [

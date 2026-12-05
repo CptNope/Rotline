@@ -4742,6 +4742,23 @@
   "score": 0.081,
   "status": "ok"
  },
+ "assets/sprites/props/prp_cart.png": {
+  "raw": "art-source/prp_cart/raw.png",
+  "box": [
+   32,
+   423,
+   1223,
+   1214
+  ],
+  "at": [
+   2,
+   24,
+   60,
+   40
+  ],
+  "score": 0.215,
+  "status": "ok"
+ },
  "assets/sprites/props/prp_corpse_a.png": {
   "raw": "art-source/prp_corpse_a/raw.png",
   "box": [
@@ -4876,6 +4893,23 @@
    38
   ],
   "score": 0.086,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_van.png": {
+  "raw": "art-source/prp_van/raw.png",
+  "box": [
+   197,
+   22,
+   1577,
+   887
+  ],
+  "at": [
+   16,
+   4,
+   96,
+   60
+  ],
+  "score": 0.155,
   "status": "ok"
  },
  "assets/textures/flats/cel_conc.png": {
