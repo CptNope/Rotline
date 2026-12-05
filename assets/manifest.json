@@ -2,10 +2,10 @@
   "name": "Rotline",
   "generatedBy": "tools/build-assets.mjs - do not edit by hand; edit tools/asset-source.mjs",
   "totals": {
-    "total": 649,
+    "total": 660,
     "tiers": {
       "1": 151,
-      "2": 422,
+      "2": 433,
       "3": 76
     },
     "categories": {
@@ -18,15 +18,15 @@
       "props": 52,
       "doors": 21,
       "fx": 63,
-      "ui": 34,
+      "ui": 45,
       "levels": 31
     },
     "sources": {
-      "ai": 588,
+      "ai": 599,
       "recolour": 34,
       "hand": 27
     },
-    "jobs": 308
+    "jobs": 319
   },
   "palette": {
     "file": "assets/palette/rotline.gpl",
@@ -7685,6 +7685,347 @@
             "assets/ui/ui_title_bg.png"
           ],
           "prompt": "lone survivor silhouette facing the floodlit quarantine wall at dusk, burning city behind, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_intro_bloom",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "night city skyline, a vast pale sickly-green spore cloud billowing up from a hospital building in the middle distance, ambulance lights flashing in the street below",
+      "glow": true,
+      "note": "Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: \"Eleven years ago, something bloomed under St. Agnes Hospital.\"",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_intro_bloom",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_intro_bloom.png"
+          ],
+          "prompt": "night city skyline, a vast pale sickly-green spore cloud billowing up from a hospital building in the middle distance, ambulance lights flashing in the street below, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_intro_rise",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "city street at night, a crowd of silhouetted shambling dead with glowing green eyes walking toward the viewer past an overturned burning car",
+      "glow": true,
+      "note": "Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: \"We called it the Rot. The dead got up and kept walking.\"",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_intro_rise",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_intro_rise.png"
+          ],
+          "prompt": "city street at night, a crowd of silhouetted shambling dead with glowing green eyes walking toward the viewer past an overturned burning car, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_intro_wall",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "a towering concrete quarantine wall with floodlight towers and razor wire across the frame, small soldier silhouettes on top, searchlight beams sweeping over a crowd at its base",
+      "glow": true,
+      "note": "Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: \"The army ringed the city with a wall and floodlights. The Rotline.\"",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_intro_wall",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_intro_wall.png"
+          ],
+          "prompt": "a towering concrete quarantine wall with floodlight towers and razor wire across the frame, small soldier silhouettes on top, searchlight beams sweeping over a crowd at its base, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_intro_fall",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "a breached quarantine checkpoint: the gate torn open, abandoned military trucks burning, sandbags overgrown with pale fungus, the dead pouring through the gap",
+      "glow": true,
+      "note": "Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: \"Then the Rotline fell, and nobody came back for the rest of us.\"",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_intro_fall",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_intro_fall.png"
+          ],
+          "prompt": "a breached quarantine checkpoint: the gate torn open, abandoned military trucks burning, sandbags overgrown with pale fungus, the dead pouring through the gap, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_intro_years",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "a scavenger hideout in a ruined apartment at night: a military field radio with a glowing dial on a crate beside a candle, a fire axe leaning on the wall, a blank map pinned above",
+      "glow": true,
+      "note": "Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: \"Eleven winters of scavenging. Then the radio spoke.\"",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_intro_years",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_intro_years.png"
+          ],
+          "prompt": "a scavenger hideout in a ruined apartment at night: a military field radio with a glowing dial on a crate beside a candle, a fire axe leaning on the wall, a blank map pinned above, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_intro_road",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "the scavenger seen from behind at the start of a ruined main street at dusk: shaved head, red bandana, olive jacket, rucksack, fire axe in one hand, the distant floodlit quarantine wall on the horizon",
+      "glow": false,
+      "note": "Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: \"Evac flies from beyond the wall. Seven zones away.\" Attach ui_face_ref so the scavenger matches the status-bar portrait.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_intro_road",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_intro_road.png"
+          ],
+          "prompt": "the scavenger seen from behind at the start of a ruined main street at dusk: shaved head, red bandana, olive jacket, rucksack, fire axe in one hand, the distant floodlit quarantine wall on the horizon, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_title_sky",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "dusk sky only, heavy smoke clouds lit orange and blood-red from below, darker toward the top, no buildings, no ground",
+      "glow": false,
+      "note": "Title layer 1 of 4 (back). Fully opaque.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_title_sky",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_title_sky.png"
+          ],
+          "prompt": "dusk sky only, heavy smoke clouds lit orange and blood-red from below, darker toward the top, no buildings, no ground, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_title_city",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "a band of burning city skyline silhouettes across the lower half, ruined towers, fires and smoke columns",
+      "glow": true,
+      "note": "Title layer 2 of 4. Everything above the skyline must key out to transparent.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_title_city",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_title_city.png"
+          ],
+          "prompt": "a band of burning city skyline silhouettes across the lower half, ruined towers, fires and smoke columns, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_title_wall",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "a long concrete quarantine wall across the lower third with two floodlight towers and coils of razor wire, lamps glowing",
+      "glow": true,
+      "note": "Title layer 3 of 4. Leave the top 60% transparent.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_title_wall",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_title_wall.png"
+          ],
+          "prompt": "a long concrete quarantine wall across the lower third with two floodlight towers and coils of razor wire, lamps glowing, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_title_survivor",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "a lone survivor in dark silhouette standing on a heap of rubble in the foreground just left of centre, back to the viewer, red bandana catching the light, fire axe in hand",
+      "glow": false,
+      "note": "Title layer 4 of 4 (front). The logo sits in the top third: keep it empty.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_title_survivor",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_title_survivor.png"
+          ],
+          "prompt": "a lone survivor in dark silhouette standing on a heap of rubble in the foreground just left of centre, back to the viewer, red bandana catching the light, fire axe in hand, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_title_beam",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        96,
+        216
+      ],
+      "source": "ai",
+      "subject": "one long floodlight beam, a pale yellow cone of light widening from a point at the bottom to the top of the frame",
+      "glow": true,
+      "note": "The game rotates and sweeps it from the tower lamps. Fullbright colours only.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_title_beam",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_title_beam.png"
+          ],
+          "prompt": "one long floodlight beam, a pale yellow cone of light widening from a point at the bottom to the top of the frame, visual effect sprite for a 1990s boomer-shooter first-person game, retro pixel art, centred in the frame, bold simple shapes, chunky hard-edged pixels, limited palette, solid flat magenta #FF00FF background",
           "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
         }
       ]

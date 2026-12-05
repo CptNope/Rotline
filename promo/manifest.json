@@ -1,0 +1,3079 @@
+{
+ "name": "Rotline promotional art",
+ "generatedBy": "npm run build:promo",
+ "brand": {
+  "name": "ROTLINE",
+  "url": "https://cptnope.github.io/Rotline/",
+  "tagline": "Cross the dead city. Reach the wall.",
+  "taglines": [
+   "Cross the dead city. Reach the wall.",
+   "Eleven years after the Rot, the last evac flies tonight.",
+   "A 1990s-style zombie shooter. Free in your browser.",
+   "Extract, or go deeper?"
+  ],
+  "colours": [
+   [
+    "Night",
+    "#0B0A0C",
+    "backgrounds, letterbox bars"
+   ],
+   [
+    "Concrete",
+    "#45434D",
+    "panels, frames"
+   ],
+   [
+    "Bone",
+    "#F2ECE0",
+    "body text on dark"
+   ],
+   [
+    "Sodium",
+    "#FFD25A",
+    "headlines, calls to action"
+   ],
+   [
+    "Fire",
+    "#FF9A2E",
+    "accents, highlights"
+   ],
+   [
+    "Rot green",
+    "#3BFF6A",
+    "eyes, glow, the logo drip; use sparingly"
+   ],
+   [
+    "Blood",
+    "#C03028",
+    "warnings, the bandana, sale tags"
+   ],
+   [
+    "Rust",
+    "#6E3A1F",
+    "secondary panels"
+   ]
+  ],
+  "fonts": {
+   "pixel": "Headlines on pixel art: an openly licensed pixel font at a whole-number scale (Press Start 2P, SIL Open Font License), or the game's own 8 × 8 font sheet (assets/ui/ui_font_small.png) scaled ×5.",
+   "body": "Body copy, press release and fact sheet: a plain sans (Inter or Source Sans 3, both SIL OFL).",
+   "comicDialogue": "Comic dialogue and captions: Comic Neue Bold (SIL OFL), all capitals, or a licensed lettering font.",
+   "comicSfx": "Comic sound effects: Bangers (SIL OFL), hand-distorted, in Fire or Rot green with a black outline."
+  }
+ },
+ "formats": {
+  "wide": {
+   "name": "Landscape 16:9 (screenshots, press, trailer frames)",
+   "size": [
+    1920,
+    1080
+   ],
+   "canvas": [
+    384,
+    216
+   ],
+   "scale": 5
+  },
+  "ig_portrait": {
+   "name": "Instagram feed and carousel 3:4",
+   "size": [
+    1080,
+    1440
+   ],
+   "canvas": [
+    216,
+    288
+   ],
+   "scale": 5,
+   "safe": {
+    "top": 150,
+    "bottom": 150,
+    "left": 60,
+    "right": 60
+   }
+  },
+  "feed_45": {
+   "name": "Facebook feed and Meta ads 4:5",
+   "size": [
+    1080,
+    1350
+   ],
+   "canvas": [
+    216,
+    270
+   ],
+   "scale": 5,
+   "safe": {
+    "top": 190,
+    "bottom": 270,
+    "left": 40,
+    "right": 40
+   }
+  },
+  "square": {
+   "name": "Square 1:1 (Facebook carousel, avatar art)",
+   "size": [
+    1080,
+    1080
+   ],
+   "canvas": [
+    216,
+    216
+   ],
+   "scale": 5
+  },
+  "vertical": {
+   "name": "Reels, Stories, TikTok, Shorts 9:16",
+   "size": [
+    1080,
+    1920
+   ],
+   "canvas": [
+    216,
+    384
+   ],
+   "scale": 5,
+   "safe": {
+    "top": 250,
+    "bottom": 340,
+    "left": 60,
+    "right": 60
+   }
+  },
+  "yt_thumb": {
+   "name": "YouTube thumbnail",
+   "size": [
+    1280,
+    720
+   ],
+   "canvas": [
+    256,
+    144
+   ],
+   "scale": 5,
+   "safe": {
+    "top": 0,
+    "bottom": 90,
+    "left": 0,
+    "right": 200
+   }
+  },
+  "yt_banner": {
+   "name": "YouTube channel banner",
+   "size": [
+    2560,
+    1440
+   ],
+   "canvas": [
+    512,
+    288
+   ],
+   "scale": 5,
+   "center": [
+    1546,
+    423
+   ]
+  },
+  "x_post": {
+   "name": "X post image 16:9",
+   "size": [
+    1600,
+    900
+   ],
+   "canvas": [
+    320,
+    180
+   ],
+   "scale": 5
+  },
+  "x_header": {
+   "name": "X profile header",
+   "size": [
+    1500,
+    500
+   ],
+   "canvas": [
+    300,
+    100
+   ],
+   "scale": 5,
+   "safe": {
+    "top": 0,
+    "bottom": 150,
+    "left": 300,
+    "right": 0
+   }
+  },
+  "fb_link": {
+   "name": "Facebook link preview",
+   "size": [
+    1200,
+    630
+   ],
+   "canvas": [
+    240,
+    126
+   ],
+   "scale": 5
+  },
+  "fb_cover": {
+   "name": "Facebook page cover (desktop shows 820 × 312, mobile 640 × 360 of an 820 × 360 design)",
+   "size": [
+    1640,
+    720
+   ],
+   "canvas": [
+    328,
+    144
+   ],
+   "scale": 5,
+   "center": [
+    1280,
+    624
+   ]
+  },
+  "itch_cover": {
+   "name": "itch.io cover",
+   "size": [
+    630,
+    500
+   ],
+   "canvas": [
+    126,
+    100
+   ],
+   "scale": 5
+  },
+  "itch_banner": {
+   "name": "itch.io page banner",
+   "size": [
+    1920,
+    640
+   ],
+   "canvas": [
+    384,
+    128
+   ],
+   "scale": 5
+  },
+  "steam_header": {
+   "name": "Steam header capsule",
+   "size": [
+    920,
+    430
+   ],
+   "canvas": [
+    184,
+    86
+   ],
+   "scale": 5
+  },
+  "steam_small": {
+   "name": "Steam small capsule",
+   "size": [
+    462,
+    174
+   ],
+   "canvas": [
+    154,
+    58
+   ],
+   "scale": 3
+  },
+  "steam_main": {
+   "name": "Steam main capsule",
+   "size": [
+    1232,
+    706
+   ],
+   "canvas": [
+    616,
+    353
+   ],
+   "scale": 2
+  },
+  "steam_vertical": {
+   "name": "Steam vertical capsule",
+   "size": [
+    748,
+    896
+   ],
+   "canvas": [
+    187,
+    224
+   ],
+   "scale": 4
+  },
+  "steam_library": {
+   "name": "Steam library capsule",
+   "size": [
+    600,
+    900
+   ],
+   "canvas": [
+    120,
+    180
+   ],
+   "scale": 5
+  },
+  "steam_hero": {
+   "name": "Steam library hero (no logo)",
+   "size": [
+    3840,
+    1240
+   ],
+   "canvas": [
+    768,
+    248
+   ],
+   "scale": 5
+  },
+  "comic_page": {
+   "name": "Comic page (US comic, 6.625 × 10.1875 in trim, 0.125 in bleed, 300 dpi)",
+   "size": [
+    2063,
+    3131
+   ],
+   "live": [
+    1838,
+    2906
+   ]
+  },
+  "comic_slide": {
+   "name": "Comic carousel slide (one panel per slide)",
+   "size": [
+    1080,
+    1440
+   ],
+   "safe": {
+    "top": 150,
+    "bottom": 150,
+    "left": 60,
+    "right": 60
+   }
+  }
+ },
+ "generateAt": {
+  "landscape": "3:2 or wider (for example 1536 × 1024)",
+  "portrait": "2:3 (for example 1024 × 1536)",
+  "square": "1:1 (for example 1024 × 1024)",
+  "strip": "3:1 if your tool allows it, else 3:2 cropped"
+ },
+ "styles": {
+  "pixel": "retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+  "pixelNegative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI",
+  "comic": "comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+  "comicNegative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+ },
+ "cast": {
+  "morrow_now": {
+   "name": "The Scavenger (Morrow, now)",
+   "issues": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "canon": "a weathered survivor in their early forties, lean and wiry, shaved head, a pale diagonal scar across the left cheek, grey stubble, hard tired eyes, a faded red bandana knotted around the neck, olive-drab field jacket over a grey hooded top, black fingerless gloves with grey duct tape around the wrists, dark cargo trousers, worn brown combat boots, a patched canvas rucksack, a fire axe with a red head"
+  },
+  "morrow_then": {
+   "name": "Morrow (eleven years ago)",
+   "issues": [
+    1,
+    2
+   ],
+   "canon": "a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves"
+  },
+  "dana": {
+   "name": "Dana Reyes",
+   "issues": [
+    1
+   ],
+   "canon": "a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin"
+  },
+  "marsh": {
+   "name": "Colonel Marsh",
+   "issues": [
+    2,
+    4
+   ],
+   "canon": "a severe army colonel in his fifties, square jaw, grey moustache, peaked officer's cap, long olive greatcoat with shoulder boards, black leather gloves, a pistol holstered at the hip"
+  },
+  "warden": {
+   "name": "The Warden (Marsh, infected)",
+   "issues": [
+    4,
+    6
+   ],
+   "canon": "Colonel Marsh years after infection: towering and swollen, grey rotting skin, glowing green eyes under the peaked cap, the torn olive greatcoat spotted with mould, red-capped fungus bursting through the uniform at the shoulders, his right arm fused into a heavy rotary machine gun"
+  },
+  "brann": {
+   "name": "Brann, raider boss",
+   "issues": [
+    3,
+    5
+   ],
+   "canon": "a broad raider in his forties, scrap-metal plate armour strapped over a leather apron, a welding mask pushed up on his head, burn scars down the neck, a red sash tied on the left arm, a lit firebomb bottle in one hand"
+  },
+  "shambler": {
+   "name": "Shambler",
+   "issues": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "canon": "a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw"
+  },
+  "runner": {
+   "name": "Runner",
+   "issues": [
+    1,
+    2,
+    3
+   ],
+   "canon": "an emaciated zombie in a ripped tracksuit, hunched forward mid-sprint, jaw hanging open, glowing green eyes"
+  },
+  "abomination": {
+   "name": "The Abomination",
+   "issues": [
+    5
+   ],
+   "canon": "a fused mass of a dozen rotting bodies with many arms and several heads, dragging itself forward on its hands, glowing green eyes, dripping green acid"
+  }
+ },
+ "places": {
+  "ambulance": "inside a city ambulance cab at night, dashboard lights, rain on the windscreen, siren light flashing red across the cab",
+  "ambulance_back": "the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof",
+  "st_agnes": "St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands",
+  "st_agnes_out": "the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people",
+  "st_agnes_basement": "the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air",
+  "main_street": "Main Street: a run-down city high street of sooty red-brick shopfronts with steel shutters, burnt-out cars, street lamps, overflowing dumpsters",
+  "rooftop": "a flat city rooftop with water tanks and air vents at dawn, the whole city spread out below, smoke rising from many fires",
+  "rotline": "the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences",
+  "foundry": "the Foundry: a dead power plant of rusted corrugated metal, riveted plate, pipes, hazard stripes and cold furnaces, raider camp fires in the yard",
+  "underline": "the Underline: a flooded subway station of cracked cream tiles, standing green-black water, dead trains, near darkness",
+  "bloom": "the Bloom: city streets swallowed by living fungus, flesh-like walls with glowing pustules and veins, a toxic green sky"
+ },
+ "issues": [
+  {
+   "n": 1,
+   "title": "Day Zero",
+   "logline": "Eleven years ago, paramedics Morrow and Dana Reyes answer a call to St. Agnes Hospital on the night the Rot wakes up.",
+   "scripted": true,
+   "beats": null
+  },
+  {
+   "n": 2,
+   "title": "The Wall",
+   "logline": "The first weeks behind the Rotline. Colonel Marsh holds the gate; Morrow learns what the wall is for, and earns a scar.",
+   "scripted": false,
+   "beats": [
+    "Page 1: Week three. A survivor camp at the foot of the Rotline; Morrow treating the sick out of the old ambulance.",
+    "Page 2: A loudspeaker voice from the wall: no one leaves. Colonel Marsh introduced on the parapet, unmoved.",
+    "Page 3: Morrow negotiates for medicine at the gate; Marsh refuses. \"The wall doesn't open. Not for you. Not for anyone.\"",
+    "Page 4: Night. Survivors try to climb; floodlights; Morrow climbs to pull a child back and the razor wire opens their left cheek. The scar.",
+    "Page 5: Morning stitches by firelight; Morrow looks at the scar in a cracked mirror. The red bandana at the throat.",
+    "Page 6: The Bloom rises under the checkpoint: fungus splitting the concrete, soldiers turning.",
+    "Page 7: The wall falls. Marsh refuses to retreat, fires from the parapet as his men are overrun; a spore cloud swallows him.",
+    "Page 8: Morrow walks into the dead city alone. Caption: \"Nobody came back for the rest of us.\" Next: Eleven Winters."
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Eleven Winters",
+   "logline": "Years pass. Morrow becomes the Scavenger, and crosses the raiders of the Foundry.",
+   "scripted": false,
+   "beats": [
+    "Page 1: Montage of winters: the same rooftop under snow, summer, snow. Morrow thinner, harder.",
+    "Page 2: Morrow shaves their head by a mirror shard (practicality); the transformation into the Scavenger is complete.",
+    "Page 3: The rules of the city: never sleep below ground, never trust a fire you didn't light, never go to St. Agnes.",
+    "Page 4: A trade at the Foundry gate: medicine for shotgun shells. Brann introduced.",
+    "Page 5: The trade turns: raiders want the rucksack and the Scavenger in it.",
+    "Page 6: Fight through the plant: furnaces, catwalks, a firebomb lighting the yard.",
+    "Page 7: The Scavenger escapes with a pump shotgun and a burn on the jacket; Brann swears revenge.",
+    "Page 8: On the way home: a military radio crackles in a dead patrol car. Static, then a word: \"...Rotline...\" Next: The Warden."
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Warden",
+   "logline": "Following the signal to the old Rotline command post, the Scavenger finds Colonel Marsh. Still on duty.",
+   "scripted": false,
+   "beats": [
+    "Page 1: The Rotline by night: containers, hedgehogs, dead floodlights.",
+    "Page 2: The command post: a radio still broadcasting a looped order in Marsh's voice.",
+    "Page 3: Signs of someone still guarding: fresh shell casings, bodies laid out in rows.",
+    "Page 4: Floodlights snap on. The Warden revealed: Marsh, swollen with fungus, his arm a rotary gun.",
+    "Page 5: Cover among sandbags while the gun chews through everything.",
+    "Page 6: The Scavenger kills the generator; darkness; the Warden enraged and calling dogs.",
+    "Page 7: Escape through the container yard; the Warden on the wall above, still guarding a gate nobody uses.",
+    "Page 8: In the command post the Scavenger takes the radio. Caption: \"He never left his post.\" Next: The Underline."
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Underline",
+   "logline": "The radio needs a working antenna. The only route to one is under the city.",
+   "scripted": false,
+   "beats": [
+    "Page 1: Down into the subway: flooded steps, a dead train.",
+    "Page 2: Wading the tunnel; crawlers under the water.",
+    "Page 3: A raider ambush (Brann's men) in the station; a flamethrower recovered from a dead raider.",
+    "Page 4: The pump room: the Scavenger throws the switch to drain the tunnel.",
+    "Page 5: The water drains and reveals what was under it: the Abomination.",
+    "Page 6: Running fight along the platforms; acid flooding the floor.",
+    "Page 7: The flamethrower and a fuel tank: the Abomination burns.",
+    "Page 8: Up into the light at the far end; the antenna mast on a rooftop. Next: Last Call."
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Last Call",
+   "logline": "The radio finally speaks. Evac flies tonight from beyond the wall, and the Scavenger has to cross the whole city to make it.",
+   "scripted": false,
+   "beats": [
+    "Page 1: Rooftop. The antenna rigged; the radio warming up.",
+    "Page 2: Evac Control (a voice only): a last flight from the landing zone beyond the Bloom. Tonight.",
+    "Page 3: Packing: axe, pistol, the red bandana. A last look at the rooftop where it all started.",
+    "Page 4: Memory: Dana in the ambulance, \"Find the way out.\"",
+    "Page 5: The route on a stained map: Main Street, the Overpass, St. Agnes, the Underline, the Foundry, the Rotline, the Bloom.",
+    "Page 6: Far off at St. Agnes, the Bloom pulses: the heart under the hospital has grown into the city (the Hive Heart).",
+    "Page 7: Dusk on Main Street: the first shamblers turn toward the sound of boots.",
+    "Page 8: The game's opening shot, drawn: the Scavenger at the start of Main Street. Caption: \"Seven zones. One night.\" Back cover: PLAY ROTLINE."
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "id": "ref_morrow_now",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/morrow_now.png",
+   "raw": "art-source/promo/ref_morrow_now/",
+   "title": "The Scavenger (Morrow, now): character sheet",
+   "prompt": "character reference sheet of a weathered survivor in their early forties, lean and wiry, shaved head, a pale diagonal scar across the left cheek, grey stubble, hard tired eyes, a faded red bandana knotted around the neck, olive-drab field jacket over a grey hooded top, black fingerless gloves with grey duct tape around the wrists, dark cargo trousers, worn brown combat boots, a patched canvas rucksack, a fire axe with a red head, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "note": "Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character."
+  },
+  {
+   "id": "ref_morrow_then",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/morrow_then.png",
+   "raw": "art-source/promo/ref_morrow_then/",
+   "title": "Morrow (eleven years ago): character sheet",
+   "prompt": "character reference sheet of a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "note": "Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character."
+  },
+  {
+   "id": "ref_dana",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/dana.png",
+   "raw": "art-source/promo/ref_dana/",
+   "title": "Dana Reyes: character sheet",
+   "prompt": "character reference sheet of a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "note": "Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character."
+  },
+  {
+   "id": "ref_marsh",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/marsh.png",
+   "raw": "art-source/promo/ref_marsh/",
+   "title": "Colonel Marsh: character sheet",
+   "prompt": "character reference sheet of a severe army colonel in his fifties, square jaw, grey moustache, peaked officer's cap, long olive greatcoat with shoulder boards, black leather gloves, a pistol holstered at the hip, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "note": "Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character."
+  },
+  {
+   "id": "ref_warden",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/warden.png",
+   "raw": "art-source/promo/ref_warden/",
+   "title": "The Warden (Marsh, infected): character sheet",
+   "prompt": "character reference sheet of Colonel Marsh years after infection: towering and swollen, grey rotting skin, glowing green eyes under the peaked cap, the torn olive greatcoat spotted with mould, red-capped fungus bursting through the uniform at the shoulders, his right arm fused into a heavy rotary machine gun, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "note": "Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character."
+  },
+  {
+   "id": "ref_brann",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/brann.png",
+   "raw": "art-source/promo/ref_brann/",
+   "title": "Brann, raider boss: character sheet",
+   "prompt": "character reference sheet of a broad raider in his forties, scrap-metal plate armour strapped over a leather apron, a welding mask pushed up on his head, burn scars down the neck, a red sash tied on the left arm, a lit firebomb bottle in one hand, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "note": "Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character."
+  },
+  {
+   "id": "ref_shambler",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/shambler.png",
+   "raw": "art-source/promo/ref_shambler/",
+   "title": "Shambler: character sheet",
+   "prompt": "character reference sheet of a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "note": "Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character."
+  },
+  {
+   "id": "ref_runner",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/runner.png",
+   "raw": "art-source/promo/ref_runner/",
+   "title": "Runner: character sheet",
+   "prompt": "character reference sheet of an emaciated zombie in a ripped tracksuit, hunched forward mid-sprint, jaw hanging open, glowing green eyes, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "note": "Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character."
+  },
+  {
+   "id": "ref_abomination",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/abomination.png",
+   "raw": "art-source/promo/ref_abomination/",
+   "title": "The Abomination: character sheet",
+   "prompt": "character reference sheet of a fused mass of a dozen rotting bodies with many arms and several heads, dragging itself forward on its hands, glowing green eyes, dripping green acid, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "note": "Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character."
+  },
+  {
+   "id": "ref_place_ambulance",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_ambulance.png",
+   "raw": "art-source/promo/ref_place_ambulance/",
+   "title": "Location: ambulance",
+   "prompt": "location reference, wide establishing view with no people: inside a city ambulance cab at night, dashboard lights, rain on the windscreen, siren light flashing red across the cab, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_ambulance_back",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_ambulance_back.png",
+   "raw": "art-source/promo/ref_place_ambulance_back/",
+   "title": "Location: ambulance_back",
+   "prompt": "location reference, wide establishing view with no people: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_st_agnes",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_st_agnes.png",
+   "raw": "art-source/promo/ref_place_st_agnes/",
+   "title": "Location: st_agnes",
+   "prompt": "location reference, wide establishing view with no people: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_st_agnes_out",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_st_agnes_out.png",
+   "raw": "art-source/promo/ref_place_st_agnes_out/",
+   "title": "Location: st_agnes_out",
+   "prompt": "location reference, wide establishing view with no people: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_st_agnes_basement",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_st_agnes_basement.png",
+   "raw": "art-source/promo/ref_place_st_agnes_basement/",
+   "title": "Location: st_agnes_basement",
+   "prompt": "location reference, wide establishing view with no people: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_main_street",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_main_street.png",
+   "raw": "art-source/promo/ref_place_main_street/",
+   "title": "Location: main_street",
+   "prompt": "location reference, wide establishing view with no people: Main Street: a run-down city high street of sooty red-brick shopfronts with steel shutters, burnt-out cars, street lamps, overflowing dumpsters, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_rooftop",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_rooftop.png",
+   "raw": "art-source/promo/ref_place_rooftop/",
+   "title": "Location: rooftop",
+   "prompt": "location reference, wide establishing view with no people: a flat city rooftop with water tanks and air vents at dawn, the whole city spread out below, smoke rising from many fires, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_rotline",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_rotline.png",
+   "raw": "art-source/promo/ref_place_rotline/",
+   "title": "Location: rotline",
+   "prompt": "location reference, wide establishing view with no people: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_foundry",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_foundry.png",
+   "raw": "art-source/promo/ref_place_foundry/",
+   "title": "Location: foundry",
+   "prompt": "location reference, wide establishing view with no people: the Foundry: a dead power plant of rusted corrugated metal, riveted plate, pipes, hazard stripes and cold furnaces, raider camp fires in the yard, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_underline",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_underline.png",
+   "raw": "art-source/promo/ref_place_underline/",
+   "title": "Location: underline",
+   "prompt": "location reference, wide establishing view with no people: the Underline: a flooded subway station of cracked cream tiles, standing green-black water, dead trains, near darkness, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "ref_place_bloom",
+   "group": "Comic references",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/references/place_bloom.png",
+   "raw": "art-source/promo/ref_place_bloom/",
+   "title": "Location: bloom",
+   "prompt": "location reference, wide establishing view with no people: the Bloom: city streets swallowed by living fungus, flesh-like walls with glowing pustules and veins, a toxic green sky, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
+  },
+  {
+   "id": "key_wide",
+   "group": "Key art",
+   "kind": "generate",
+   "format": "wide",
+   "size": [
+    1920,
+    1080
+   ],
+   "canvas": [
+    384,
+    216
+   ],
+   "scale": 5,
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "master": "promo/master/key_wide.png",
+   "file": "promo/out/key_wide.png",
+   "raw": "art-source/promo/key_wide/",
+   "references": [
+    "art-source/references/ui_face_ref.png"
+   ],
+   "title": "Key art: Landscape 16:9 (screenshots, press, trailer frames)",
+   "prompt": "the scavenger, seen from behind, standing in the torn-open gap of a breached quarantine wall at dusk, fire axe in one hand, red bandana catching the floodlight, a crowd of the dead with glowing green eyes stumbling toward them through drifting smoke, floodlight towers and razor wire above, the burning city skyline far behind, the scavenger on the left third, the wall gap and the dead centre-right, empty smoky sky in the upper right for the logo, wide 16:9 composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI"
+  },
+  {
+   "id": "key_portrait",
+   "group": "Key art",
+   "kind": "generate",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "canvas": [
+    216,
+    288
+   ],
+   "scale": 5,
+   "at": "2:3 (for example 1024 × 1536)",
+   "master": "promo/master/key_portrait.png",
+   "file": "promo/out/key_portrait.png",
+   "raw": "art-source/promo/key_portrait/",
+   "references": [
+    "art-source/references/ui_face_ref.png"
+   ],
+   "title": "Key art: Instagram feed and carousel 3:4",
+   "prompt": "the scavenger, seen from behind, standing in the torn-open gap of a breached quarantine wall at dusk, fire axe in one hand, red bandana catching the floodlight, a crowd of the dead with glowing green eyes stumbling toward them through drifting smoke, floodlight towers and razor wire above, the burning city skyline far behind, the scavenger large in the lower half, the breached wall and floodlights above, empty smoky sky in the top quarter for the logo, vertical 3:4 composition, keep the top 10% and bottom 10% free of anything important, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI"
+  },
+  {
+   "id": "key_vertical",
+   "group": "Key art",
+   "kind": "generate",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "canvas": [
+    216,
+    384
+   ],
+   "scale": 5,
+   "at": "2:3 (for example 1024 × 1536)",
+   "master": "promo/master/key_vertical.png",
+   "file": "promo/out/key_vertical.png",
+   "raw": "art-source/promo/key_vertical/",
+   "references": [
+    "art-source/references/ui_face_ref.png"
+   ],
+   "title": "Key art: Reels, Stories, TikTok, Shorts 9:16",
+   "prompt": "the scavenger, seen from behind, standing in the torn-open gap of a breached quarantine wall at dusk, fire axe in one hand, red bandana catching the floodlight, a crowd of the dead with glowing green eyes stumbling toward them through drifting smoke, floodlight towers and razor wire above, the burning city skyline far behind, tall composition: the scavenger in the lower middle, floodlight beams rising to the top, nothing important in the top eighth or the bottom fifth, tall vertical 9:16 composition, keep the top 13% and bottom 18% free of anything important, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI"
+  },
+  {
+   "id": "key_square",
+   "group": "Key art",
+   "kind": "generate",
+   "format": "square",
+   "size": [
+    1080,
+    1080
+   ],
+   "canvas": [
+    216,
+    216
+   ],
+   "scale": 5,
+   "at": "1:1 (for example 1024 × 1024)",
+   "master": "promo/master/key_square.png",
+   "file": "promo/out/key_square.png",
+   "raw": "art-source/promo/key_square/",
+   "references": [
+    "art-source/references/ui_face_ref.png"
+   ],
+   "title": "Key art: Square 1:1 (Facebook carousel, avatar art)",
+   "prompt": "the scavenger, seen from behind, standing in the torn-open gap of a breached quarantine wall at dusk, fire axe in one hand, red bandana catching the floodlight, a crowd of the dead with glowing green eyes stumbling toward them through drifting smoke, floodlight towers and razor wire above, the burning city skyline far behind, the scavenger centred and large, the dead closing in from both sides, empty band at the top for the logo, square composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI"
+  },
+  {
+   "id": "key_closeup",
+   "group": "Key art",
+   "kind": "generate",
+   "format": "itch_cover",
+   "size": [
+    630,
+    500
+   ],
+   "canvas": [
+    126,
+    100
+   ],
+   "scale": 5,
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "master": "promo/master/key_closeup.png",
+   "file": "promo/out/key_closeup.png",
+   "raw": "art-source/promo/key_closeup/",
+   "references": [
+    "art-source/references/ui_face_ref.png"
+   ],
+   "title": "Key art: itch.io cover",
+   "prompt": "a close shot of the scavenger's head and shoulders in three-quarter view: shaved head, scar on the left cheek, red bandana, axe over the shoulder; glowing green eyes in the dark behind, landscape composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI",
+   "note": "Small canvas: downscale hard and clean up by hand; the face must read at 126 × 100."
+  },
+  {
+   "id": "backdrop_z1",
+   "group": "Backdrops",
+   "kind": "generate",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "canvas": [
+    216,
+    288
+   ],
+   "scale": 5,
+   "at": "2:3 (for example 1024 × 1536)",
+   "master": "promo/master/backdrop_z1.png",
+   "file": "promo/out/backdrop_z1.png",
+   "raw": "art-source/promo/backdrop_z1/",
+   "title": "Backdrop: Main Street",
+   "prompt": "a sooty red-brick high street at dusk, steel shutters, overturned burning cars, street lamps, an empty scene with no people or creatures, the lower middle left open for a character to stand in, vertical 3:4 composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI",
+   "note": "Sprites and screenshots go on top of this: keep it a little darker and calmer than key art."
+  },
+  {
+   "id": "backdrop_z2",
+   "group": "Backdrops",
+   "kind": "generate",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "canvas": [
+    216,
+    288
+   ],
+   "scale": 5,
+   "at": "2:3 (for example 1024 × 1536)",
+   "master": "promo/master/backdrop_z2.png",
+   "file": "promo/out/backdrop_z2.png",
+   "raw": "art-source/promo/backdrop_z2/",
+   "title": "Backdrop: The Overpass",
+   "prompt": "an elevated highway at night, a pile-up of wrecked cars, concrete pillars and jersey barriers, wind-blown smoke, an empty scene with no people or creatures, the lower middle left open for a character to stand in, vertical 3:4 composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI",
+   "note": "Sprites and screenshots go on top of this: keep it a little darker and calmer than key art."
+  },
+  {
+   "id": "backdrop_z3",
+   "group": "Backdrops",
+   "kind": "generate",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "canvas": [
+    216,
+    288
+   ],
+   "scale": 5,
+   "at": "2:3 (for example 1024 × 1536)",
+   "master": "promo/master/backdrop_z3.png",
+   "file": "promo/out/backdrop_z3.png",
+   "raw": "art-source/promo/backdrop_z3/",
+   "title": "Backdrop: St. Agnes Hospital",
+   "prompt": "an abandoned hospital ward, white tiles, plastic quarantine sheeting, flickering fluorescent lights, an empty scene with no people or creatures, the lower middle left open for a character to stand in, vertical 3:4 composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI",
+   "note": "Sprites and screenshots go on top of this: keep it a little darker and calmer than key art."
+  },
+  {
+   "id": "backdrop_z4",
+   "group": "Backdrops",
+   "kind": "generate",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "canvas": [
+    216,
+    288
+   ],
+   "scale": 5,
+   "at": "2:3 (for example 1024 × 1536)",
+   "master": "promo/master/backdrop_z4.png",
+   "file": "promo/out/backdrop_z4.png",
+   "raw": "art-source/promo/backdrop_z4/",
+   "title": "Backdrop: The Underline",
+   "prompt": "a flooded subway platform in near darkness, cracked cream tiles, standing green-black water, a dead train, an empty scene with no people or creatures, the lower middle left open for a character to stand in, vertical 3:4 composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI",
+   "note": "Sprites and screenshots go on top of this: keep it a little darker and calmer than key art."
+  },
+  {
+   "id": "backdrop_z5",
+   "group": "Backdrops",
+   "kind": "generate",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "canvas": [
+    216,
+    288
+   ],
+   "scale": 5,
+   "at": "2:3 (for example 1024 × 1536)",
+   "master": "promo/master/backdrop_z5.png",
+   "file": "promo/out/backdrop_z5.png",
+   "raw": "art-source/promo/backdrop_z5/",
+   "title": "Backdrop: The Foundry",
+   "prompt": "a dead power plant of rusted corrugated metal and pipes, steam, hazard stripes, a raider campfire, an empty scene with no people or creatures, the lower middle left open for a character to stand in, vertical 3:4 composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI",
+   "note": "Sprites and screenshots go on top of this: keep it a little darker and calmer than key art."
+  },
+  {
+   "id": "backdrop_z6",
+   "group": "Backdrops",
+   "kind": "generate",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "canvas": [
+    216,
+    288
+   ],
+   "scale": 5,
+   "at": "2:3 (for example 1024 × 1536)",
+   "master": "promo/master/backdrop_z6.png",
+   "file": "promo/out/backdrop_z6.png",
+   "raw": "art-source/promo/backdrop_z6/",
+   "title": "Backdrop: The Rotline",
+   "prompt": "an overrun military checkpoint under floodlights, sandbags, shipping containers, chain-link and razor wire, an empty scene with no people or creatures, the lower middle left open for a character to stand in, vertical 3:4 composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI",
+   "note": "Sprites and screenshots go on top of this: keep it a little darker and calmer than key art."
+  },
+  {
+   "id": "backdrop_z7",
+   "group": "Backdrops",
+   "kind": "generate",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "canvas": [
+    216,
+    288
+   ],
+   "scale": 5,
+   "at": "2:3 (for example 1024 × 1536)",
+   "master": "promo/master/backdrop_z7.png",
+   "file": "promo/out/backdrop_z7.png",
+   "raw": "art-source/promo/backdrop_z7/",
+   "title": "Backdrop: The Bloom",
+   "prompt": "city streets swallowed by living fungus, flesh-like walls with glowing pustules, a toxic green sky, an empty scene with no people or creatures, the lower middle left open for a character to stand in, vertical 3:4 composition, retro pixel art key art for a 1990s boomer-shooter, chunky hard-edged pixels with no anti-aliasing, crisp clusters of solid colour, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow and glowing toxic-green accents, strong readable silhouettes, dramatic back-lighting, no text, no letters, no logo",
+   "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, airbrushed, text, letters, numbers, logo, watermark, signature, border, frame, UI",
+   "note": "Sprites and screenshots go on top of this: keep it a little darker and calmer than key art."
+  },
+  {
+   "id": "derive_x_post",
+   "group": "Platform images",
+   "kind": "derive",
+   "format": "x_post",
+   "size": [
+    1600,
+    900
+   ],
+   "canvas": [
+    320,
+    180
+   ],
+   "scale": 5,
+   "from": "key_wide",
+   "master": "promo/master/derive_x_post.png",
+   "file": "promo/out/derive_x_post.png",
+   "title": "X post image 16:9",
+   "note": "Reframe key_wide's master at 320 × 180 (move, crop, extend the sky by hand), add the logo where there's room, then npm run promo:export."
+  },
+  {
+   "id": "derive_x_header",
+   "group": "Platform images",
+   "kind": "derive",
+   "format": "x_header",
+   "size": [
+    1500,
+    500
+   ],
+   "canvas": [
+    300,
+    100
+   ],
+   "scale": 5,
+   "from": "key_wide",
+   "master": "promo/master/derive_x_header.png",
+   "file": "promo/out/derive_x_header.png",
+   "title": "X profile header",
+   "note": "Reframe key_wide's master at 300 × 100 (move, crop, extend the sky by hand), add the logo where there's room, inside the safe zone, then npm run promo:export."
+  },
+  {
+   "id": "derive_fb_link",
+   "group": "Platform images",
+   "kind": "derive",
+   "format": "fb_link",
+   "size": [
+    1200,
+    630
+   ],
+   "canvas": [
+    240,
+    126
+   ],
+   "scale": 5,
+   "from": "key_wide",
+   "master": "promo/master/derive_fb_link.png",
+   "file": "promo/out/derive_fb_link.png",
+   "title": "Facebook link preview",
+   "note": "Reframe key_wide's master at 240 × 126 (move, crop, extend the sky by hand), add the logo where there's room, then npm run promo:export."
+  },
+  {
+   "id": "derive_fb_cover",
+   "group": "Platform images",
+   "kind": "derive",
+   "format": "fb_cover",
+   "size": [
+    1640,
+    720
+   ],
+   "canvas": [
+    328,
+    144
+   ],
+   "scale": 5,
+   "from": "key_wide",
+   "master": "promo/master/derive_fb_cover.png",
+   "file": "promo/out/derive_fb_cover.png",
+   "title": "Facebook page cover (desktop shows 820 × 312, mobile 640 × 360 of an 820 × 360 design)",
+   "note": "Reframe key_wide's master at 328 × 144 (move, crop, extend the sky by hand), add the logo where there's room, inside the centre 1280 × 624 px, then npm run promo:export."
+  },
+  {
+   "id": "derive_yt_banner",
+   "group": "Platform images",
+   "kind": "derive",
+   "format": "yt_banner",
+   "size": [
+    2560,
+    1440
+   ],
+   "canvas": [
+    512,
+    288
+   ],
+   "scale": 5,
+   "from": "key_wide",
+   "master": "promo/master/derive_yt_banner.png",
+   "file": "promo/out/derive_yt_banner.png",
+   "title": "YouTube channel banner",
+   "note": "Reframe key_wide's master at 512 × 288 (move, crop, extend the sky by hand), add the logo where there's room, inside the centre 1546 × 423 px, then npm run promo:export."
+  },
+  {
+   "id": "derive_itch_banner",
+   "group": "Platform images",
+   "kind": "derive",
+   "format": "itch_banner",
+   "size": [
+    1920,
+    640
+   ],
+   "canvas": [
+    384,
+    128
+   ],
+   "scale": 5,
+   "from": "key_wide",
+   "master": "promo/master/derive_itch_banner.png",
+   "file": "promo/out/derive_itch_banner.png",
+   "title": "itch.io page banner",
+   "note": "Reframe key_wide's master at 384 × 128 (move, crop, extend the sky by hand), add the logo where there's room, then npm run promo:export."
+  },
+  {
+   "id": "derive_feed_45",
+   "group": "Platform images",
+   "kind": "derive",
+   "format": "feed_45",
+   "size": [
+    1080,
+    1350
+   ],
+   "canvas": [
+    216,
+    270
+   ],
+   "scale": 5,
+   "from": "key_portrait",
+   "master": "promo/master/derive_feed_45.png",
+   "file": "promo/out/derive_feed_45.png",
+   "title": "Facebook feed and Meta ads 4:5",
+   "note": "Reframe key_portrait's master at 216 × 270 (move, crop, extend the sky by hand), add the logo where there's room, inside the safe zone, then npm run promo:export."
+  },
+  {
+   "id": "derive_steam_header",
+   "group": "Steam (later)",
+   "kind": "derive",
+   "format": "steam_header",
+   "size": [
+    920,
+    430
+   ],
+   "canvas": [
+    184,
+    86
+   ],
+   "scale": 5,
+   "from": "key_wide",
+   "master": "promo/master/derive_steam_header.png",
+   "file": "promo/out/derive_steam_header.png",
+   "title": "Steam header capsule",
+   "note": "Reframe key_wide's master at 184 × 86 (move, crop, extend the sky by hand), add the logo where there's room, then npm run promo:export."
+  },
+  {
+   "id": "derive_steam_small",
+   "group": "Steam (later)",
+   "kind": "derive",
+   "format": "steam_small",
+   "size": [
+    462,
+    174
+   ],
+   "canvas": [
+    154,
+    58
+   ],
+   "scale": 3,
+   "from": "key_closeup",
+   "master": "promo/master/derive_steam_small.png",
+   "file": "promo/out/derive_steam_small.png",
+   "title": "Steam small capsule",
+   "note": "Reframe key_closeup's master at 154 × 58 (move, crop, extend the sky by hand), add the logo where there's room, then npm run promo:export."
+  },
+  {
+   "id": "derive_steam_main",
+   "group": "Steam (later)",
+   "kind": "derive",
+   "format": "steam_main",
+   "size": [
+    1232,
+    706
+   ],
+   "canvas": [
+    616,
+    353
+   ],
+   "scale": 2,
+   "from": "key_wide",
+   "master": "promo/master/derive_steam_main.png",
+   "file": "promo/out/derive_steam_main.png",
+   "title": "Steam main capsule",
+   "note": "Reframe key_wide's master at 616 × 353 (move, crop, extend the sky by hand), add the logo where there's room, then npm run promo:export."
+  },
+  {
+   "id": "derive_steam_vertical",
+   "group": "Steam (later)",
+   "kind": "derive",
+   "format": "steam_vertical",
+   "size": [
+    748,
+    896
+   ],
+   "canvas": [
+    187,
+    224
+   ],
+   "scale": 4,
+   "from": "key_portrait",
+   "master": "promo/master/derive_steam_vertical.png",
+   "file": "promo/out/derive_steam_vertical.png",
+   "title": "Steam vertical capsule",
+   "note": "Reframe key_portrait's master at 187 × 224 (move, crop, extend the sky by hand), add the logo where there's room, then npm run promo:export."
+  },
+  {
+   "id": "derive_steam_library",
+   "group": "Steam (later)",
+   "kind": "derive",
+   "format": "steam_library",
+   "size": [
+    600,
+    900
+   ],
+   "canvas": [
+    120,
+    180
+   ],
+   "scale": 5,
+   "from": "key_portrait",
+   "master": "promo/master/derive_steam_library.png",
+   "file": "promo/out/derive_steam_library.png",
+   "title": "Steam library capsule",
+   "note": "Reframe key_portrait's master at 120 × 180 (move, crop, extend the sky by hand), add the logo where there's room, then npm run promo:export."
+  },
+  {
+   "id": "derive_steam_hero",
+   "group": "Steam (later)",
+   "kind": "derive",
+   "format": "steam_hero",
+   "size": [
+    3840,
+    1240
+   ],
+   "canvas": [
+    768,
+    248
+   ],
+   "scale": 5,
+   "from": "key_wide",
+   "master": "promo/master/derive_steam_hero.png",
+   "file": "promo/out/derive_steam_hero.png",
+   "title": "Steam library hero (no logo)",
+   "note": "Reframe key_wide's master at 768 × 248 (move, crop, extend the sky by hand), add the logo where there's room, then npm run promo:export."
+  },
+  {
+   "id": "logo_x4",
+   "group": "Brand",
+   "kind": "export",
+   "from": "assets/ui/ui_logo.png",
+   "scale": 4,
+   "background": null,
+   "file": "promo/out/logo_x4.png",
+   "title": "Export assets/ui/ui_logo.png × 4",
+   "note": "Transparent PNG."
+  },
+  {
+   "id": "logo_x8",
+   "group": "Brand",
+   "kind": "export",
+   "from": "assets/ui/ui_logo.png",
+   "scale": 8,
+   "background": null,
+   "file": "promo/out/logo_x8.png",
+   "title": "Export assets/ui/ui_logo.png × 8",
+   "note": "Transparent PNG, for big headers."
+  },
+  {
+   "id": "logo_x4_dark",
+   "group": "Brand",
+   "kind": "export",
+   "from": "assets/ui/ui_logo.png",
+   "scale": 4,
+   "background": "#0B0A0C",
+   "file": "promo/out/logo_x4_dark.png",
+   "title": "Export assets/ui/ui_logo.png × 4"
+  },
+  {
+   "id": "avatar",
+   "group": "Brand",
+   "kind": "export",
+   "from": "assets/ui/ui_face_hp_c_f1.png",
+   "scale": 32,
+   "background": "#1A1820",
+   "file": "promo/out/avatar.png",
+   "title": "Export assets/ui/ui_face_hp_c_f1.png × 32",
+   "note": "1024 × 1024 profile picture from the status-bar portrait; platforms crop it to a circle, so the face is centred."
+  },
+  {
+   "id": "s01_main_street",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s01_main_street.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z1_main_street&video=clean&art=high&scale=4",
+   "title": "Main Street at dusk from the start: storefronts, burning cars, the first shamblers coming down the street.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s02_shotgun",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s02_shotgun.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z1_main_street&video=clean&art=high&scale=4&god=1",
+   "title": "The pump shotgun firing at a shambler at close range: muzzle flash and gore in the same frame.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s03_overpass",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s03_overpass.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z2_overpass&video=clean&art=high&scale=4",
+   "title": "The Overpass wreck field at night with a Rot Hound mid-lunge.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s04_ward",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s04_ward.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z3_st_agnes&video=clean&art=high&scale=4",
+   "title": "St. Agnes ward: drop-ceiling lights, gurneys, a scrubs shambler in the doorway.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s05_underline",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s05_underline.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z4_underline&video=clean&art=high&scale=4",
+   "title": "Flooded Underline tunnel lit by a flamethrower burst.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s06_abomination",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s06_abomination.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z4_underline&video=clean&art=high&scale=4&god=1",
+   "title": "The Abomination filling the frame, boss bar on screen.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s07_foundry",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s07_foundry.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z5_foundry&video=clean&art=high&scale=4",
+   "title": "Raiders in the Foundry yard, a firebomb in the air.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s08_warden",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s08_warden.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z6_rotline&video=clean&art=high&scale=4&god=1",
+   "title": "The Warden under the floodlights, tracers flying.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s09_bloom",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s09_bloom.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z7_bloom&video=clean&art=high&scale=4",
+   "title": "The Bloom: flesh walls, toxic sky, glowing pustules.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s10_hive_heart",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s10_hive_heart.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z7_bloom&video=clean&art=high&scale=4&god=1",
+   "title": "The Hive Heart with its core exposed.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s11_scavenge",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s11_scavenge.png",
+   "url": "https://cptnope.github.io/Rotline/?video=clean&art=high&scale=4&unlock=all",
+   "title": "A Scavenge floor (any zone): the HUD shows FLOOR and the run score.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s12_extract",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s12_extract.png",
+   "url": "https://cptnope.github.io/Rotline/?video=clean&art=high&scale=4&unlock=all",
+   "title": "The Scavenge floor-cleared screen: Go deeper or Extract.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s13_classic_vs_high",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s13_classic_vs_high.png",
+   "url": "https://cptnope.github.io/Rotline/?level=z3_st_agnes&video=clean&scale=4",
+   "title": "The same view twice, ?art=classic then ?art=high, for a side-by-side.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "s14_editor",
+   "group": "Screenshots",
+   "kind": "capture",
+   "size": [
+    1920,
+    1080
+   ],
+   "file": "promo/screenshots/s14_editor.png",
+   "url": "https://cptnope.github.io/Rotline/editor/?level=z1_main_street",
+   "title": "The level editor with Main Street open and a playtest tab beside it.",
+   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+  },
+  {
+   "id": "carousel_launch",
+   "group": "Social posts",
+   "kind": "layout",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "title": "Launch carousel",
+   "files": [
+    "promo/social/carousel_launch/01.png",
+    "promo/social/carousel_launch/02.png",
+    "promo/social/carousel_launch/03.png",
+    "promo/social/carousel_launch/04.png",
+    "promo/social/carousel_launch/05.png",
+    "promo/social/carousel_launch/06.png",
+    "promo/social/carousel_launch/07.png"
+   ],
+   "slides": [
+    {
+     "art": "key_portrait + logo",
+     "copy": {
+      "headline": "ROTLINE",
+      "body": "Cross the dead city. Reach the wall."
+     }
+    },
+    {
+     "art": "screenshot s01_main_street, framed in a Concrete border",
+     "copy": {
+      "headline": "A 1990S-STYLE SHOOTER",
+      "body": "Raycast, pixel art, no install. Play it in your browser."
+     }
+    },
+    {
+     "art": "screenshot s04_ward",
+     "copy": {
+      "headline": "SEVEN ZONES",
+      "body": "Hand-built levels from Main Street to the Bloom."
+     }
+    },
+    {
+     "art": "screenshot s08_warden",
+     "copy": {
+      "headline": "THREE BOSSES",
+      "body": "Meet the Warden. He never left his post."
+     }
+    },
+    {
+     "art": "screenshot s12_extract",
+     "copy": {
+      "headline": "SCAVENGE MODE",
+      "body": "Endless generated runs. Extract, or go deeper?"
+     }
+    },
+    {
+     "art": "screenshot s13_classic_vs_high, split down the middle",
+     "copy": {
+      "headline": "PIXEL OR HIGH-RES",
+      "body": "Classic art, or every frame at 4× detail. Your call."
+     }
+    },
+    {
+     "art": "key_portrait, darkened",
+     "copy": {
+      "headline": "PLAY FREE",
+      "body": "cptnope.github.io/Rotline"
+     }
+    }
+   ],
+   "note": "7 slides at 1080 × 1440. Letter the copy in the brand fonts inside the safe zone."
+  },
+  {
+   "id": "carousel_dead",
+   "group": "Social posts",
+   "kind": "layout",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "title": "Meet the dead",
+   "files": [
+    "promo/social/carousel_dead/01.png",
+    "promo/social/carousel_dead/02.png",
+    "promo/social/carousel_dead/03.png",
+    "promo/social/carousel_dead/04.png",
+    "promo/social/carousel_dead/05.png",
+    "promo/social/carousel_dead/06.png",
+    "promo/social/carousel_dead/07.png",
+    "promo/social/carousel_dead/08.png",
+    "promo/social/carousel_dead/09.png",
+    "promo/social/carousel_dead/10.png",
+    "promo/social/carousel_dead/11.png",
+    "promo/social/carousel_dead/12.png"
+   ],
+   "slides": [
+    {
+     "art": "backdrop_z3, the Shambler HD sprite large in the centre",
+     "copy": {
+      "headline": "MEET THE DEAD",
+      "body": "Know them before they know you. Swipe."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_shambler HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "SHAMBLER",
+      "body": "Slow, and never alone.\nCounter: Anything works. Count them."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_runner HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "RUNNER",
+      "body": "Fast and fragile.\nCounter: Shotgun, or back into a corridor."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_crawler HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "CRAWLER",
+      "body": "Low and hard to hit.\nCounter: Aim down. Explosives."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_bloater HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "BLOATER",
+      "body": "Bursts into acid.\nCounter: Kill it at range. Never up close."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_spitter HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "SPITTER",
+      "body": "Spits acid from range.\nCounter: Close the gap or use cover."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_screamer HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "SCREAMER",
+      "body": "Calls the horde.\nCounter: Shoot it first."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_brute HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "RIOT BRUTE",
+      "body": "Armoured. Shield up front.\nCounter: Flank it. Blow it up. Burn it."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_hazmat HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "HAZMAT",
+      "body": "Leaves a toxic cloud.\nCounter: Gas mask, or kill it far away."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_dog HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "ROT HOUND",
+      "body": "Fast, lunging bite.\nCounter: Shotgun."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_raider_gun HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "RAIDER GUNNER",
+      "body": "Alive, armed, and smarter than the dead.\nCounter: Cover, then fire."
+     }
+    },
+    {
+     "art": "a zone backdrop behind the enm_raider_fire HD sprite (assets-hd/), scaled up by a whole number, feet on the bottom third",
+     "copy": {
+      "headline": "RAIDER FIREBUG",
+      "body": "Throws firebombs.\nCounter: Close the distance."
+     }
+    }
+   ],
+   "note": "12 slides at 1080 × 1440. Letter the copy in the brand fonts inside the safe zone."
+  },
+  {
+   "id": "carousel_zones",
+   "group": "Social posts",
+   "kind": "layout",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "title": "Seven zones",
+   "files": [
+    "promo/social/carousel_zones/01.png",
+    "promo/social/carousel_zones/02.png",
+    "promo/social/carousel_zones/03.png",
+    "promo/social/carousel_zones/04.png",
+    "promo/social/carousel_zones/05.png",
+    "promo/social/carousel_zones/06.png",
+    "promo/social/carousel_zones/07.png",
+    "promo/social/carousel_zones/08.png"
+   ],
+   "slides": [
+    {
+     "art": "key_portrait",
+     "copy": {
+      "headline": "SEVEN ZONES",
+      "body": "One way out. Swipe the route."
+     }
+    },
+    {
+     "art": "backdrop_z1 with screenshot from Main Street inset in a Concrete frame",
+     "copy": {
+      "headline": "Z1 · MAIN STREET",
+      "body": "Where it starts. Sooty storefronts and the first of the dead."
+     }
+    },
+    {
+     "art": "backdrop_z2 with screenshot from The Overpass inset in a Concrete frame",
+     "copy": {
+      "headline": "Z2 · THE OVERPASS",
+      "body": "A highway of wrecks above a city on fire."
+     }
+    },
+    {
+     "art": "backdrop_z3 with screenshot from St. Agnes Hospital inset in a Concrete frame",
+     "copy": {
+      "headline": "Z3 · ST. AGNES HOSPITAL",
+      "body": "Where the Rot was born. The lights still flicker."
+     }
+    },
+    {
+     "art": "backdrop_z4 with screenshot from The Underline inset in a Concrete frame",
+     "copy": {
+      "headline": "Z4 · THE UNDERLINE",
+      "body": "Flooded tunnels. Something big lives down here."
+     }
+    },
+    {
+     "art": "backdrop_z5 with screenshot from The Foundry inset in a Concrete frame",
+     "copy": {
+      "headline": "Z5 · THE FOUNDRY",
+      "body": "A dead power plant. Raiders run it now."
+     }
+    },
+    {
+     "art": "backdrop_z6 with screenshot from The Rotline inset in a Concrete frame",
+     "copy": {
+      "headline": "Z6 · THE ROTLINE",
+      "body": "The wall that kept us in. Its commander never left."
+     }
+    },
+    {
+     "art": "backdrop_z7 with screenshot from The Bloom inset in a Concrete frame",
+     "copy": {
+      "headline": "Z7 · THE BLOOM",
+      "body": "The city is being eaten. The heart of it is waiting."
+     }
+    }
+   ],
+   "note": "8 slides at 1080 × 1440. Letter the copy in the brand fonts inside the safe zone."
+  },
+  {
+   "id": "carousel_arsenal",
+   "group": "Social posts",
+   "kind": "layout",
+   "format": "ig_portrait",
+   "size": [
+    1080,
+    1440
+   ],
+   "title": "Arsenal",
+   "files": [
+    "promo/social/carousel_arsenal/01.png",
+    "promo/social/carousel_arsenal/02.png",
+    "promo/social/carousel_arsenal/03.png",
+    "promo/social/carousel_arsenal/04.png",
+    "promo/social/carousel_arsenal/05.png",
+    "promo/social/carousel_arsenal/06.png",
+    "promo/social/carousel_arsenal/07.png",
+    "promo/social/carousel_arsenal/08.png",
+    "promo/social/carousel_arsenal/09.png"
+   ],
+   "slides": [
+    {
+     "art": "backdrop_z5",
+     "copy": {
+      "headline": "ARSENAL",
+      "body": "Eight ways to argue with the dead."
+     }
+    },
+    {
+     "art": "backdrop behind the wpn_axe idle frame (assets-hd/weapons/), hands and all, scaled up by a whole number",
+     "copy": {
+      "headline": "FIRE AXE",
+      "body": "Silent. Pairs with Rage serum."
+     }
+    },
+    {
+     "art": "backdrop behind the wpn_pistol idle frame (assets-hd/weapons/), hands and all, scaled up by a whole number",
+     "copy": {
+      "headline": "SERVICE PISTOL",
+      "body": "Accurate. Your first friend."
+     }
+    },
+    {
+     "art": "backdrop behind the wpn_shotgun idle frame (assets-hd/weapons/), hands and all, scaled up by a whole number",
+     "copy": {
+      "headline": "PUMP SHOTGUN",
+      "body": "The workhorse."
+     }
+    },
+    {
+     "art": "backdrop behind the wpn_dbl idle frame (assets-hd/weapons/), hands and all, scaled up by a whole number",
+     "copy": {
+      "headline": "SAWN-OFF",
+      "body": "Two barrels. No regrets."
+     }
+    },
+    {
+     "art": "backdrop behind the wpn_rifle idle frame (assets-hd/weapons/), hands and all, scaled up by a whole number",
+     "copy": {
+      "headline": "ASSAULT RIFLE",
+      "body": "Mid-range, all day."
+     }
+    },
+    {
+     "art": "backdrop behind the wpn_nailgun idle frame (assets-hd/weapons/), hands and all, scaled up by a whole number",
+     "copy": {
+      "headline": "NAIL GUN",
+      "body": "Fast and cheap."
+     }
+    },
+    {
+     "art": "backdrop behind the wpn_flamer idle frame (assets-hd/weapons/), hands and all, scaled up by a whole number",
+     "copy": {
+      "headline": "FLAMETHROWER",
+      "body": "Crowd control."
+     }
+    },
+    {
+     "art": "backdrop behind the wpn_pipebomb idle frame (assets-hd/weapons/), hands and all, scaled up by a whole number",
+     "copy": {
+      "headline": "PIPE BOMBS",
+      "body": "Throw. Count. Duck."
+     }
+    }
+   ],
+   "note": "9 slides at 1080 × 1440. Letter the copy in the brand fonts inside the safe zone."
+  },
+  {
+   "id": "story_play",
+   "group": "Social posts",
+   "kind": "layout",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Story: play now",
+   "files": [
+    "promo/social/story_play/01.png"
+   ],
+   "slides": [
+    {
+     "art": "key_vertical + logo",
+     "copy": {
+      "headline": "PLAY FREE",
+      "body": "Link in bio"
+     }
+    }
+   ],
+   "note": "1 slide at 1080 × 1920. Letter the copy in the brand fonts inside the safe zone."
+  },
+  {
+   "id": "story_poll",
+   "group": "Social posts",
+   "kind": "layout",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Story: poll",
+   "files": [
+    "promo/social/story_poll/01.png"
+   ],
+   "slides": [
+    {
+     "art": "screenshot s12_extract, reframed tall",
+     "copy": {
+      "headline": "EXTRACT OR GO DEEPER?",
+      "body": "Add a poll sticker in the middle third."
+     }
+    }
+   ],
+   "note": "1 slide at 1080 × 1920. Letter the copy in the brand fonts inside the safe zone."
+  },
+  {
+   "id": "story_comic",
+   "group": "Social posts",
+   "kind": "layout",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Story: new comic issue",
+   "files": [
+    "promo/social/story_comic/01.png"
+   ],
+   "slides": [
+    {
+     "art": "the issue cover, centred on Night",
+     "copy": {
+      "headline": "ISSUE #1 OUT NOW",
+      "body": "Day Zero. Swipe up to read."
+     }
+    }
+   ],
+   "note": "1 slide at 1080 × 1920. Letter the copy in the brand fonts inside the safe zone."
+  },
+  {
+   "id": "reel_trailer",
+   "group": "Short videos",
+   "kind": "capture",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Trailer (30 s)",
+   "file": "promo/video/reel_trailer.mp4",
+   "cover": "key_vertical",
+   "shots": [
+    [
+     "0–2 s",
+     "Black. A shambler steps into a floodlight, eyes glowing.",
+     "ELEVEN YEARS AFTER THE ROT"
+    ],
+    [
+     "2–6 s",
+     "Main Street: shotgun blast, the shambler flies back.",
+     ""
+    ],
+    [
+     "6–10 s",
+     "Fast cuts, one per zone: Overpass hound, St. Agnes ward, Underline flamethrower.",
+     "SEVEN ZONES"
+    ],
+    [
+     "10–15 s",
+     "The Abomination rears up; the boss bar appears.",
+     "THREE BOSSES"
+    ],
+    [
+     "15–21 s",
+     "Scavenge: a generated floor, then the Go deeper / Extract choice.",
+     "EXTRACT OR GO DEEPER?"
+    ],
+    [
+     "21–26 s",
+     "The Warden under the floodlights, tracers everywhere.",
+     ""
+    ],
+    [
+     "26–30 s",
+     "Key art with the logo.",
+     "PLAY FREE IN YOUR BROWSER"
+    ]
+   ],
+   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+  },
+  {
+   "id": "reel_extract",
+   "group": "Short videos",
+   "kind": "capture",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Extract or go deeper? (20 s)",
+   "file": "promo/video/reel_extract.mp4",
+   "cover": "key_vertical",
+   "shots": [
+    [
+     "0–3 s",
+     "The floor-cleared screen, cursor hovering between Go deeper and Extract.",
+     "YOU HAVE 4,200 POINTS"
+    ],
+    [
+     "3–14 s",
+     "Go deeper: floor 3, things go wrong fast.",
+     "GO DEEPER?"
+    ],
+    [
+     "14–20 s",
+     "Death; the Run lost screen with the points lost.",
+     "SHOULD HAVE EXTRACTED"
+    ]
+   ],
+   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+  },
+  {
+   "id": "reel_hires",
+   "group": "Short videos",
+   "kind": "capture",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Classic vs High (15 s)",
+   "file": "promo/video/reel_hires.mp4",
+   "cover": "key_vertical",
+   "shots": [
+    [
+     "0–3 s",
+     "A zombie close-up with Art detail on Classic.",
+     "CLASSIC"
+    ],
+    [
+     "3–6 s",
+     "Same frame with Art detail on High (hard cut or a wipe).",
+     "HIGH"
+    ],
+    [
+     "6–15 s",
+     "Walking through St. Agnes on High at 4×.",
+     "YOUR CALL. SETTINGS → ART DETAIL"
+    ]
+   ],
+   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+  },
+  {
+   "id": "reel_hallway",
+   "group": "Short videos",
+   "kind": "capture",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "One shotgun, one hallway (15 s)",
+   "file": "promo/video/reel_hallway.mp4",
+   "cover": "key_vertical",
+   "shots": [
+    [
+     "0–15 s",
+     "One unbroken take in a St. Agnes corridor: runners pouring in, the shotgun pumping, the last one dropping at your feet.",
+     "ONE SHOTGUN. ONE HALLWAY."
+    ]
+   ],
+   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+  },
+  {
+   "id": "reel_warden",
+   "group": "Short videos",
+   "kind": "capture",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Meet the Warden (20 s)",
+   "file": "promo/video/reel_warden.mp4",
+   "cover": "key_vertical",
+   "shots": [
+    [
+     "0–4 s",
+     "The Rotline courtyard in the dark; floodlights snap on.",
+     "HE NEVER LEFT HIS POST"
+    ],
+    [
+     "4–20 s",
+     "The Warden fight: rotary gun, cover among sandbags, enrage at half health.",
+     "THE WARDEN"
+    ]
+   ],
+   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+  },
+  {
+   "id": "reel_comic",
+   "group": "Short videos",
+   "kind": "capture",
+   "format": "vertical",
+   "size": [
+    1080,
+    1920
+   ],
+   "title": "Motion comic teaser (20 s)",
+   "file": "promo/video/reel_comic.mp4",
+   "cover": "cover_01",
+   "shots": [
+    [
+     "0–20 s",
+     "Issue #1 panels one by one with slow pans and zooms, balloons popping in, the game's music under it.",
+     "ROTLINE #1: DAY ZERO"
+    ]
+   ],
+   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+  },
+  {
+   "id": "cover_01",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "2:3 (for example 1024 × 1536)",
+   "size": [
+    2063,
+    3131
+   ],
+   "file": "promo/comic/issue-01/cover.png",
+   "raw": "art-source/promo/cover_01/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/dana.png",
+    "promo/comic/references/place_st_agnes_out.png"
+   ],
+   "title": "Issue #1 cover: Day Zero",
+   "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, Morrow and Dana back to back in the ambulance bay, Morrow gripping a fire axe, Dana holding a trauma bag, the dead with glowing green eyes closing in from every side, a pale green spore cloud rising from the hospital behind them. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "masthead": "ROTLINE",
+    "issue": "#1",
+    "title": "DAY ZERO"
+   },
+   "note": "Masthead (the logo), issue number and title are added in layout, never generated."
+  },
+  {
+   "id": "i01_p01_1",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "2:3 (for example 1024 × 1536)",
+   "file": "promo/comic/issue-01/panels/i01_p01_1.png",
+   "raw": "art-source/promo/i01_p01_1/",
+   "references": [
+    "promo/comic/references/place_st_agnes_out.png"
+   ],
+   "title": "Issue #1, page 1, panel 1",
+   "prompt": "full-page splash panel, tall vertical composition, wide establishing shot: an ambulance races through rain-soaked city streets toward St. Agnes Hospital, its lights streaking; a faint pale green haze rises from the hospital roof. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: tense, rain, night, red siren light against green haze. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "ELEVEN YEARS AGO.",
+     "The night the city stopped breathing."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p01_2",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p01_2.png",
+   "raw": "art-source/promo/i01_p01_2/",
+   "references": [
+    "promo/comic/references/dana.png",
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/place_ambulance.png"
+   ],
+   "title": "Issue #1, page 1, panel 2",
+   "prompt": "wide landscape panel, medium shot: Dana drives one-handed with a crooked grin; Morrow in the passenger seat holds the radio handset, frowning. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: inside a city ambulance cab at night, dashboard lights, rain on the windscreen, siren light flashing red across the cab. Mood and light: warm cab light, rain on glass. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "RADIO",
+      "All units, St. Agnes. Mass casualty. Respiratory. Unknown cause."
+     ],
+     [
+      "MORROW",
+      "Third call there tonight."
+     ],
+     [
+      "DANA",
+      "Then we're the cavalry. Hold on."
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p02_1",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p02_1.png",
+   "raw": "art-source/promo/i01_p02_1/",
+   "references": [
+    "promo/comic/references/place_st_agnes_out.png"
+   ],
+   "title": "Issue #1, page 2, panel 1",
+   "prompt": "wide landscape panel, wide establishing shot: the ambulance bay is chaos: coughing people on the kerb, nurses running, an ambulance with its doors open. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: harsh white floodlight and red emergency light. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "St. Agnes. Every bed full by ten."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p02_2",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p02_2.png",
+   "raw": "art-source/promo/i01_p02_2/",
+   "references": [
+    "promo/comic/references/dana.png",
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 2, panel 2",
+   "prompt": "square panel, medium shot: Dana and Morrow wheel a gurney through a crowded corridor; the patient on it has grey skin and pale threads growing on his neck. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: flickering fluorescent light, grim. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "DANA",
+      "That's not a rash."
+     ],
+     [
+      "MORROW",
+      "Gloves. Masks. Don't touch the growths."
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p02_3",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p02_3.png",
+   "raw": "art-source/promo/i01_p02_3/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 2, panel 3",
+   "prompt": "square panel, close-up: Morrow stops and stares down at a floor vent: faint green light pulses up through the grille. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: green underglow on the face, unease. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "MORROW",
+      "...Dana. The vents are glowing."
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p02_4",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:1 if your tool allows it, else 3:2 cropped",
+   "file": "promo/comic/issue-01/panels/i01_p02_4.png",
+   "raw": "art-source/promo/i01_p02_4/",
+   "references": [
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 2, panel 4",
+   "prompt": "very wide letterbox panel, wide shot: a long corridor; at the far end an orderly backs out of a stairwell door marked only by a yellow hazard stripe, screaming. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: sudden alarm. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": "AAAAH!"
+   }
+  },
+  {
+   "id": "i01_p03_1",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "2:3 (for example 1024 × 1536)",
+   "file": "promo/comic/issue-01/panels/i01_p03_1.png",
+   "raw": "art-source/promo/i01_p03_1/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/dana.png",
+    "promo/comic/references/place_st_agnes_basement.png"
+   ],
+   "title": "Issue #1, page 3, panel 1",
+   "prompt": "tall narrow vertical panel, high-angle shot looking down: Morrow and Dana descend a narrow stairwell into the basement with torches; pale fungus creeps up the walls toward them. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air. Mood and light: torch beams cutting through spore haze. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "Under the hospital, something had been growing for a long time."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p03_2",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p03_2.png",
+   "raw": "art-source/promo/i01_p03_2/",
+   "references": [
+    "promo/comic/references/place_st_agnes_basement.png"
+   ],
+   "title": "Issue #1, page 3, panel 2",
+   "prompt": "wide landscape panel, wide establishing shot: the boiler room: a huge pulsing mass of pale fungus wrapped around the boilers like a beating heart, veins running into the walls, glowing faint green. Setting: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air. Mood and light: awe and dread, the heart is enormous. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p03_3",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p03_3.png",
+   "raw": "art-source/promo/i01_p03_3/",
+   "references": [
+    "promo/comic/references/dana.png",
+    "promo/comic/references/place_st_agnes_basement.png"
+   ],
+   "title": "Issue #1, page 3, panel 3",
+   "prompt": "square panel, close-up: Dana pulls her red bandana down over her nose and mouth, eyes wide above it. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air. Mood and light: green glow, spores drifting. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "DANA",
+      "It's breathing."
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p03_4",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p03_4.png",
+   "raw": "art-source/promo/i01_p03_4/",
+   "references": [
+    "promo/comic/references/place_st_agnes_basement.png"
+   ],
+   "title": "Issue #1, page 3, panel 4",
+   "prompt": "square panel, extreme close-up: a pod on the fungus mass bursts, releasing a cloud of glowing green spores straight at the viewer. Setting: the boiler room under St. Agnes: dripping pipes and old boilers, walls and ceiling overgrown with a pale pulsing fungus that glows faint green, spores hanging in the air. Mood and light: violent, sudden. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": "PFFSSHH"
+   }
+  },
+  {
+   "id": "i01_p04_1",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p04_1.png",
+   "raw": "art-source/promo/i01_p04_1/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/dana.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 4, panel 1",
+   "prompt": "wide landscape panel, medium shot: back in the corridor, coughing; behind them a body under a sheet on a gurney sits up. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: calm before the horror, the sheet slipping. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "MORROW",
+      "We need to clear the building. Now."
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p04_2",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p04_2.png",
+   "raw": "art-source/promo/i01_p04_2/",
+   "references": [
+    "promo/comic/references/shambler.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 4, panel 2",
+   "prompt": "square panel, close-up: the sheet falls away: a dead man in a torn office shirt and tie, his eyes snapping open and glowing green. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: cold fluorescent light, the eyes are the only colour. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p04_3",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p04_3.png",
+   "raw": "art-source/promo/i01_p04_3/",
+   "references": [
+    "promo/comic/references/shambler.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 4, panel 3",
+   "prompt": "square panel, medium shot: the dead man lunges and bites the shoulder of a fleeing orderly. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: chaos, blood. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": "KRNCH"
+   }
+  },
+  {
+   "id": "i01_p04_4",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:1 if your tool allows it, else 3:2 cropped",
+   "file": "promo/comic/issue-01/panels/i01_p04_4.png",
+   "raw": "art-source/promo/i01_p04_4/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/dana.png",
+    "promo/comic/references/shambler.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 4, panel 4",
+   "prompt": "very wide letterbox panel, wide shot: Morrow drags Dana backward down the corridor as more covered bodies sit up on gurneys behind. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: mounting panic. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "DANA",
+      "He was dead! I bagged him myself!"
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p05_1",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p05_1.png",
+   "raw": "art-source/promo/i01_p05_1/",
+   "references": [
+    "promo/comic/references/shambler.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 5, panel 1",
+   "prompt": "wide landscape panel, wide establishing shot: the emergency room overrun: dead patients and a dead nurse in blood-stained scrubs attacking staff, overturned trolleys. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: red emergency light, carnage. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "By midnight the ER belonged to the dead."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p05_2",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p05_2.png",
+   "raw": "art-source/promo/i01_p05_2/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 5, panel 2",
+   "prompt": "square panel, close-up: Morrow smashes the glass of a wall-mounted fire-axe case with an elbow. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: decisive, glass flying. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": "KSSH"
+   }
+  },
+  {
+   "id": "i01_p05_3",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "2:3 (for example 1024 × 1536)",
+   "file": "promo/comic/issue-01/panels/i01_p05_3.png",
+   "raw": "art-source/promo/i01_p05_3/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/shambler.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 5, panel 3",
+   "prompt": "tall narrow vertical panel, low-angle shot looking up: Morrow swings the red-headed fire axe two-handed into a lunging zombie nurse in scrubs. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Shambler: a rotting zombie in torn everyday clothes (an office shirt and tie, a hi-vis vest or hospital scrubs), grey-green skin, glowing green eyes, arms reaching forward, slack jaw. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: raw, brutal, motion lines. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": "THUNK"
+   }
+  },
+  {
+   "id": "i01_p05_4",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p05_4.png",
+   "raw": "art-source/promo/i01_p05_4/",
+   "references": [
+    "promo/comic/references/dana.png",
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/place_st_agnes.png"
+   ],
+   "title": "Issue #1, page 5, panel 4",
+   "prompt": "square panel, medium shot: Dana stares at Morrow, axe still raised, both breathing hard. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: St. Agnes Hospital: a grey 1970s concrete city hospital, white tiled corridors with a green stripe, flickering fluorescent ceiling lights, linoleum floors, gurneys and IV stands. Mood and light: shock, a beat of silence. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "DANA",
+      "Where did you learn that?"
+     ],
+     [
+      "MORROW",
+      "Just now."
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p06_1",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p06_1.png",
+   "raw": "art-source/promo/i01_p06_1/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/dana.png",
+    "promo/comic/references/runner.png",
+    "promo/comic/references/place_st_agnes_out.png"
+   ],
+   "title": "Issue #1, page 6, panel 1",
+   "prompt": "wide landscape panel, wide shot: the two burst out into the ambulance bay; runners in tracksuits sprint toward them across the car park. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Runner: an emaciated zombie in a ripped tracksuit, hunched forward mid-sprint, jaw hanging open, glowing green eyes. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: night, rain, floodlight glare. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "MORROW",
+      "Run!"
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p06_2",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p06_2.png",
+   "raw": "art-source/promo/i01_p06_2/",
+   "references": [
+    "promo/comic/references/dana.png",
+    "promo/comic/references/runner.png",
+    "promo/comic/references/place_st_agnes_out.png"
+   ],
+   "title": "Issue #1, page 6, panel 2",
+   "prompt": "square panel, close-up: Dana holds the ambulance back door shut against the dead as a runner's hand grabs her forearm and teeth sink in. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Runner: an emaciated zombie in a ripped tracksuit, hunched forward mid-sprint, jaw hanging open, glowing green eyes. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. Mood and light: pain, rain, the moment everything changes. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p06_3",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p06_3.png",
+   "raw": "art-source/promo/i01_p06_3/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/dana.png",
+    "promo/comic/references/place_ambulance_back.png"
+   ],
+   "title": "Issue #1, page 6, panel 3",
+   "prompt": "square panel, medium shot: Morrow hauls Dana into the back of the ambulance and slams the doors; her forearm is bleeding. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: cramped, red light. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": "SLAM"
+   }
+  },
+  {
+   "id": "i01_p06_4",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:1 if your tool allows it, else 3:2 cropped",
+   "file": "promo/comic/issue-01/panels/i01_p06_4.png",
+   "raw": "art-source/promo/i01_p06_4/",
+   "references": [
+    "promo/comic/references/place_main_street.png"
+   ],
+   "title": "Issue #1, page 6, panel 4",
+   "prompt": "very wide letterbox panel, wide shot: the ambulance tears out of the bay and down Main Street past burning cars and running people. Setting: Main Street: a run-down city high street of sooty red-brick shopfronts with steel shutters, burnt-out cars, street lamps, overflowing dumpsters. Mood and light: speed, fire, rain. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "Main Street was already burning."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p07_1",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p07_1.png",
+   "raw": "art-source/promo/i01_p07_1/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/dana.png",
+    "promo/comic/references/place_ambulance_back.png"
+   ],
+   "title": "Issue #1, page 7, panel 1",
+   "prompt": "wide landscape panel, medium shot: in the back of the parked ambulance, Morrow bandages Dana's forearm; she is pale and sweating. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: quiet, dim red light, rain on the roof. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "DANA",
+      "You know what this means."
+     ],
+     [
+      "MORROW",
+      "It means you need a hospital."
+     ],
+     [
+      "DANA",
+      "We just left the hospital, Morrow."
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p07_2",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p07_2.png",
+   "raw": "art-source/promo/i01_p07_2/",
+   "references": [
+    "promo/comic/references/dana.png",
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/place_ambulance_back.png"
+   ],
+   "title": "Issue #1, page 7, panel 2",
+   "prompt": "square panel, close-up: Dana unties the red bandana from her hair and presses it into Morrow's gloved hand. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: tender, heartbreaking. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [
+     [
+      "DANA",
+      "Keep it. Find the way out."
+     ]
+    ],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p07_3",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p07_3.png",
+   "raw": "art-source/promo/i01_p07_3/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/place_ambulance_back.png"
+   ],
+   "title": "Issue #1, page 7, panel 3",
+   "prompt": "square panel, extreme close-up: Morrow's hand closing around the red bandana. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: the bandana is the only bright colour. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p07_4",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p07_4.png",
+   "raw": "art-source/promo/i01_p07_4/",
+   "references": [
+    "promo/comic/references/dana.png",
+    "promo/comic/references/place_ambulance_back.png"
+   ],
+   "title": "Issue #1, page 7, panel 4",
+   "prompt": "wide landscape panel, medium shot: Dana lies still, eyes closed, a faint green glow beginning under her eyelids. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the back of a city ambulance at night: a stretcher, oxygen bottles, steel cabinets, dim red interior light, rain drumming on the roof. Mood and light: dread, stillness. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "She asked me not to wait.",
+     "I waited anyway."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p08_1",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p08_1.png",
+   "raw": "art-source/promo/i01_p08_1/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/place_rooftop.png"
+   ],
+   "title": "Issue #1, page 8, panel 1",
+   "prompt": "wide landscape panel, wide establishing shot: dawn: Morrow alone on a rooftop, the red bandana knotted around their neck, looking out over the smoking city. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: a flat city rooftop with water tanks and air vents at dawn, the whole city spread out below, smoke rising from many fires. Mood and light: cold dawn light, grief, smoke. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "By dawn, the army had come."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p08_2",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:2 or wider (for example 1536 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p08_2.png",
+   "raw": "art-source/promo/i01_p08_2/",
+   "references": [
+    "promo/comic/references/place_rotline.png"
+   ],
+   "title": "Issue #1, page 8, panel 2",
+   "prompt": "wide landscape panel, wide establishing shot: far below, military trucks and cranes lower the first concrete slabs of a wall across the city streets; soldiers in gas masks. Setting: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences. Mood and light: grey morning, machinery, scale. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "Not to get us out.",
+     "To keep us in."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p08_3",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "3:1 if your tool allows it, else 3:2 cropped",
+   "file": "promo/comic/issue-01/panels/i01_p08_3.png",
+   "raw": "art-source/promo/i01_p08_3/",
+   "references": [
+    "promo/comic/references/place_rotline.png"
+   ],
+   "title": "Issue #1, page 8, panel 3",
+   "prompt": "very wide letterbox panel, low-angle shot looking up: the first floodlight tower switches on against the dawn sky, its beam stabbing over the city. Setting: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences. Mood and light: cold white light, ominous. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "By nightfall they had a name for it."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "i01_p08_4",
+   "group": "Comic issue 1",
+   "kind": "generate",
+   "at": "1:1 (for example 1024 × 1024)",
+   "file": "promo/comic/issue-01/panels/i01_p08_4.png",
+   "raw": "art-source/promo/i01_p08_4/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/place_rooftop.png"
+   ],
+   "title": "Issue #1, page 8, panel 4",
+   "prompt": "square panel, close-up: Morrow's face lit by the distant floodlight, the red bandana at the throat, eyes hard. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Setting: a flat city rooftop with water tanks and air vents at dawn, the whole city spread out below, smoke rising from many fires. Mood and light: resolve. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "caption": [
+     "THE ROTLINE.",
+     "NEXT: THE WALL."
+    ],
+    "dialogue": [],
+    "sfx": null
+   }
+  },
+  {
+   "id": "pages_01",
+   "group": "Comic issue 1",
+   "kind": "layout",
+   "size": [
+    2063,
+    3131
+   ],
+   "title": "Issue #1: lettered pages",
+   "files": [
+    "promo/comic/issue-01/pages/page-01.png",
+    "promo/comic/issue-01/pages/page-02.png",
+    "promo/comic/issue-01/pages/page-03.png",
+    "promo/comic/issue-01/pages/page-04.png",
+    "promo/comic/issue-01/pages/page-05.png",
+    "promo/comic/issue-01/pages/page-06.png",
+    "promo/comic/issue-01/pages/page-07.png",
+    "promo/comic/issue-01/pages/page-08.png"
+   ],
+   "note": "8 pages from the panels above, laid out and lettered per docs/COMIC_BIBLE.md, plus the cover and the back-cover ad."
+  },
+  {
+   "id": "social_01",
+   "group": "Comic issue 1",
+   "kind": "layout",
+   "format": "comic_slide",
+   "size": [
+    1080,
+    1440
+   ],
+   "title": "Issue #1: carousel slides",
+   "files": [
+    "promo/comic/issue-01/social/slide-01.png",
+    "promo/comic/issue-01/social/slide-02.png",
+    "promo/comic/issue-01/social/slide-03.png",
+    "promo/comic/issue-01/social/slide-04.png",
+    "promo/comic/issue-01/social/slide-05.png",
+    "promo/comic/issue-01/social/slide-06.png",
+    "promo/comic/issue-01/social/slide-07.png",
+    "promo/comic/issue-01/social/slide-08.png",
+    "promo/comic/issue-01/social/slide-09.png",
+    "promo/comic/issue-01/social/slide-10.png",
+    "promo/comic/issue-01/social/slide-11.png",
+    "promo/comic/issue-01/social/slide-12.png",
+    "promo/comic/issue-01/social/slide-13.png",
+    "promo/comic/issue-01/social/slide-14.png",
+    "promo/comic/issue-01/social/slide-15.png",
+    "promo/comic/issue-01/social/slide-16.png",
+    "promo/comic/issue-01/social/slide-17.png",
+    "promo/comic/issue-01/social/slide-18.png",
+    "promo/comic/issue-01/social/slide-19.png",
+    "promo/comic/issue-01/social/slide-20.png",
+    "promo/comic/issue-01/social/slide-21.png",
+    "promo/comic/issue-01/social/slide-22.png",
+    "promo/comic/issue-01/social/slide-23.png",
+    "promo/comic/issue-01/social/slide-24.png",
+    "promo/comic/issue-01/social/slide-25.png",
+    "promo/comic/issue-01/social/slide-26.png",
+    "promo/comic/issue-01/social/slide-27.png",
+    "promo/comic/issue-01/social/slide-28.png",
+    "promo/comic/issue-01/social/slide-29.png",
+    "promo/comic/issue-01/social/slide-30.png"
+   ],
+   "note": "30 panels, one per slide, lettered; post as carousels of up to 20 slides (cover first, \"to be continued\" last)."
+  },
+  {
+   "id": "cover_02",
+   "group": "Comic issue 2",
+   "kind": "generate",
+   "at": "2:3 (for example 1024 × 1536)",
+   "size": [
+    2063,
+    3131
+   ],
+   "file": "promo/comic/issue-02/cover.png",
+   "raw": "art-source/promo/cover_02/",
+   "references": [
+    "promo/comic/references/morrow_then.png",
+    "promo/comic/references/marsh.png",
+    "promo/comic/references/place_rotline.png"
+   ],
+   "title": "Issue #2 cover: The Wall",
+   "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, Colonel Marsh on top of the wall in a floodlight, gloved hand raised to halt, Morrow below at the gate among desperate survivors, razor wire between them. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Colonel Marsh: a severe army colonel in his fifties, square jaw, grey moustache, peaked officer's cap, long olive greatcoat with shoulder boards, black leather gloves, a pistol holstered at the hip. Setting: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "masthead": "ROTLINE",
+    "issue": "#2",
+    "title": "THE WALL"
+   },
+   "note": "Masthead (the logo), issue number and title are added in layout, never generated."
+  },
+  {
+   "id": "cover_03",
+   "group": "Comic issue 3",
+   "kind": "generate",
+   "at": "2:3 (for example 1024 × 1536)",
+   "size": [
+    2063,
+    3131
+   ],
+   "file": "promo/comic/issue-03/cover.png",
+   "raw": "art-source/promo/cover_03/",
+   "references": [
+    "promo/comic/references/morrow_now.png",
+    "promo/comic/references/brann.png",
+    "promo/comic/references/place_foundry.png"
+   ],
+   "title": "Issue #3 cover: Eleven Winters",
+   "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, the Scavenger crouched on a rusted catwalk, axe ready, while below Brann lifts a lit firebomb, raider fires glowing in the yard. The Scavenger (Morrow, now): a weathered survivor in their early forties, lean and wiry, shaved head, a pale diagonal scar across the left cheek, grey stubble, hard tired eyes, a faded red bandana knotted around the neck, olive-drab field jacket over a grey hooded top, black fingerless gloves with grey duct tape around the wrists, dark cargo trousers, worn brown combat boots, a patched canvas rucksack, a fire axe with a red head. Brann, raider boss: a broad raider in his forties, scrap-metal plate armour strapped over a leather apron, a welding mask pushed up on his head, burn scars down the neck, a red sash tied on the left arm, a lit firebomb bottle in one hand. Setting: the Foundry: a dead power plant of rusted corrugated metal, riveted plate, pipes, hazard stripes and cold furnaces, raider camp fires in the yard. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "masthead": "ROTLINE",
+    "issue": "#3",
+    "title": "ELEVEN WINTERS"
+   },
+   "note": "Masthead (the logo), issue number and title are added in layout, never generated."
+  },
+  {
+   "id": "cover_04",
+   "group": "Comic issue 4",
+   "kind": "generate",
+   "at": "2:3 (for example 1024 × 1536)",
+   "size": [
+    2063,
+    3131
+   ],
+   "file": "promo/comic/issue-04/cover.png",
+   "raw": "art-source/promo/cover_04/",
+   "references": [
+    "promo/comic/references/warden.png",
+    "promo/comic/references/place_rotline.png"
+   ],
+   "title": "Issue #4 cover: The Warden",
+   "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, the Warden looming in the floodlit checkpoint, rotary gun arm raised, fungus bursting from the shoulders, sandbags and spent shell casings around his boots. The Warden (Marsh, infected): Colonel Marsh years after infection: towering and swollen, grey rotting skin, glowing green eyes under the peaked cap, the torn olive greatcoat spotted with mould, red-capped fungus bursting through the uniform at the shoulders, his right arm fused into a heavy rotary machine gun. Setting: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "masthead": "ROTLINE",
+    "issue": "#4",
+    "title": "THE WARDEN"
+   },
+   "note": "Masthead (the logo), issue number and title are added in layout, never generated."
+  },
+  {
+   "id": "cover_05",
+   "group": "Comic issue 5",
+   "kind": "generate",
+   "at": "2:3 (for example 1024 × 1536)",
+   "size": [
+    2063,
+    3131
+   ],
+   "file": "promo/comic/issue-05/cover.png",
+   "raw": "art-source/promo/cover_05/",
+   "references": [
+    "promo/comic/references/morrow_now.png",
+    "promo/comic/references/abomination.png",
+    "promo/comic/references/place_underline.png"
+   ],
+   "title": "Issue #5 cover: The Underline",
+   "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, the Scavenger waist-deep in green-black water lighting a flare, the Abomination rising out of the dark behind a derailed train car. The Scavenger (Morrow, now): a weathered survivor in their early forties, lean and wiry, shaved head, a pale diagonal scar across the left cheek, grey stubble, hard tired eyes, a faded red bandana knotted around the neck, olive-drab field jacket over a grey hooded top, black fingerless gloves with grey duct tape around the wrists, dark cargo trousers, worn brown combat boots, a patched canvas rucksack, a fire axe with a red head. The Abomination: a fused mass of a dozen rotting bodies with many arms and several heads, dragging itself forward on its hands, glowing green eyes, dripping green acid. Setting: the Underline: a flooded subway station of cracked cream tiles, standing green-black water, dead trains, near darkness. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "masthead": "ROTLINE",
+    "issue": "#5",
+    "title": "THE UNDERLINE"
+   },
+   "note": "Masthead (the logo), issue number and title are added in layout, never generated."
+  },
+  {
+   "id": "cover_06",
+   "group": "Comic issue 6",
+   "kind": "generate",
+   "at": "2:3 (for example 1024 × 1536)",
+   "size": [
+    2063,
+    3131
+   ],
+   "file": "promo/comic/issue-06/cover.png",
+   "raw": "art-source/promo/cover_06/",
+   "references": [
+    "promo/comic/references/morrow_now.png",
+    "promo/comic/references/place_main_street.png"
+   ],
+   "title": "Issue #6 cover: Last Call",
+   "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, the Scavenger walking away from the viewer down Main Street at dusk, axe in hand, red bandana, the floodlit wall far ahead on the horizon, the Bloom glowing green over the rooftops. The Scavenger (Morrow, now): a weathered survivor in their early forties, lean and wiry, shaved head, a pale diagonal scar across the left cheek, grey stubble, hard tired eyes, a faded red bandana knotted around the neck, olive-drab field jacket over a grey hooded top, black fingerless gloves with grey duct tape around the wrists, dark cargo trousers, worn brown combat boots, a patched canvas rucksack, a fire axe with a red head. Setting: Main Street: a run-down city high street of sooty red-brick shopfronts with steel shutters, burnt-out cars, street lamps, overflowing dumpsters. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
+   "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
+   "copy": {
+    "masthead": "ROTLINE",
+    "issue": "#6",
+    "title": "LAST CALL"
+   },
+   "note": "Masthead (the logo), issue number and title are added in layout, never generated."
+  }
+ ]
+}
