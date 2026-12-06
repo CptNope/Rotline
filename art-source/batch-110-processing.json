@@ -1,0 +1,138 @@
+[
+  {
+    "id": "fx_flame_stream",
+    "file": "assets/sprites/fx/fx_flame_stream_f1.png",
+    "raw": "art-source/fx_flame_stream/raw.png",
+    "normalPalette": [
+      11,
+      12,
+      13
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      0,
+      90.5,
+      543,
+      633.5
+    ],
+    "sourceBox": [
+      50.90625,
+      158.375,
+      475.125,
+      565.625
+    ],
+    "placed": [
+      3,
+      4,
+      25,
+      24
+    ],
+    "opaquePixels": 439,
+    "fullbrightPixels": 328
+  },
+  {
+    "id": "fx_flame_stream",
+    "file": "assets/sprites/fx/fx_flame_stream_f2.png",
+    "raw": "art-source/fx_flame_stream/raw.png",
+    "normalPalette": [
+      11,
+      12,
+      13
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      543,
+      90.5,
+      1086,
+      633.5
+    ],
+    "sourceBox": [
+      610.875,
+      107.46875,
+      1018.125,
+      565.625
+    ],
+    "placed": [
+      4,
+      1,
+      24,
+      27
+    ],
+    "opaquePixels": 463,
+    "fullbrightPixels": 343
+  },
+  {
+    "id": "fx_flame_stream",
+    "file": "assets/sprites/fx/fx_flame_stream_f3.png",
+    "raw": "art-source/fx_flame_stream/raw.png",
+    "normalPalette": [
+      11,
+      12,
+      13
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      1086,
+      90.5,
+      1629,
+      633.5
+    ],
+    "sourceBox": [
+      1136.90625,
+      158.375,
+      1578.09375,
+      565.625
+    ],
+    "placed": [
+      3,
+      4,
+      26,
+      24
+    ],
+    "opaquePixels": 444,
+    "fullbrightPixels": 336
+  },
+  {
+    "id": "fx_flame_stream",
+    "file": "assets/sprites/fx/fx_flame_stream_f4.png",
+    "raw": "art-source/fx_flame_stream/raw.png",
+    "normalPalette": [
+      11,
+      12,
+      13
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      1629,
+      90.5,
+      2172,
+      633.5
+    ],
+    "sourceBox": [
+      1679.90625,
+      158.375,
+      2104.125,
+      565.625
+    ],
+    "placed": [
+      3,
+      4,
+      25,
+      24
+    ],
+    "opaquePixels": 433,
+    "fullbrightPixels": 323
+  }
+]

@@ -1,0 +1,262 @@
+{
+  "baselineCommit": "66dca61ad508675751e070ce130669aa65ede3d6",
+  "unchangedExistingHD": 493,
+  "preservedMapEntries": 474,
+  "fixedScaleAndCenterOrigin": true,
+  "transitions": [
+    {
+      "resolution": 32,
+      "adjacentSilhouetteIoU_includingWrap": [
+        0.783,
+        0.818,
+        0.82,
+        0.824
+      ]
+    },
+    {
+      "resolution": 128,
+      "adjacentSilhouetteIoU_includingWrap": [
+        0.793,
+        0.83,
+        0.835,
+        0.824
+      ]
+    }
+  ],
+  "newMatches": {
+    "assets/sprites/fx/fx_flame_stream_f1.png": {
+      "raw": "art-source/fx_flame_stream/raw.png",
+      "box": [
+        50.90625,
+        158.375,
+        475.125,
+        565.625
+      ],
+      "at": [
+        3,
+        4,
+        25,
+        24
+      ],
+      "score": 0.107,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed floating flame-stream crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        11,
+        12,
+        13
+      ]
+    },
+    "assets/sprites/fx/fx_flame_stream_f2.png": {
+      "raw": "art-source/fx_flame_stream/raw.png",
+      "box": [
+        610.875,
+        107.46875,
+        1018.125,
+        565.625
+      ],
+      "at": [
+        4,
+        1,
+        24,
+        27
+      ],
+      "score": 0.106,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed floating flame-stream crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        11,
+        12,
+        13
+      ]
+    },
+    "assets/sprites/fx/fx_flame_stream_f3.png": {
+      "raw": "art-source/fx_flame_stream/raw.png",
+      "box": [
+        1136.90625,
+        158.375,
+        1578.09375,
+        565.625
+      ],
+      "at": [
+        3,
+        4,
+        26,
+        24
+      ],
+      "score": 0.101,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed floating flame-stream crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        11,
+        12,
+        13
+      ]
+    },
+    "assets/sprites/fx/fx_flame_stream_f4.png": {
+      "raw": "art-source/fx_flame_stream/raw.png",
+      "box": [
+        1679.90625,
+        158.375,
+        2104.125,
+        565.625
+      ],
+      "at": [
+        3,
+        4,
+        25,
+        24
+      ],
+      "score": 0.105,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed floating flame-stream crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        11,
+        12,
+        13
+      ]
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/fx/fx_flame_stream_f1.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        3,
+        4,
+        28,
+        28
+      ],
+      "opaquePixels": 439,
+      "fullbrightPixels": 328,
+      "clearMargins": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_flame_stream_f2.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        4,
+        1,
+        28,
+        28
+      ],
+      "opaquePixels": 463,
+      "fullbrightPixels": 343,
+      "clearMargins": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_flame_stream_f3.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        3,
+        4,
+        29,
+        28
+      ],
+      "opaquePixels": 444,
+      "fullbrightPixels": 336,
+      "clearMargins": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_flame_stream_f4.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        3,
+        4,
+        28,
+        28
+      ],
+      "opaquePixels": 433,
+      "fullbrightPixels": 323,
+      "clearMargins": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_flame_stream_f1.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        13,
+        16,
+        112,
+        112
+      ],
+      "opaquePixels": 7067,
+      "fullbrightPixels": 5414,
+      "clearMargins": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_flame_stream_f2.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        16,
+        6,
+        111,
+        112
+      ],
+      "opaquePixels": 7402,
+      "fullbrightPixels": 5649,
+      "clearMargins": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_flame_stream_f3.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        13,
+        16,
+        115,
+        112
+      ],
+      "opaquePixels": 7134,
+      "fullbrightPixels": 5533,
+      "clearMargins": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_flame_stream_f4.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        12,
+        16,
+        112,
+        112
+      ],
+      "opaquePixels": 6979,
+      "fullbrightPixels": 5314,
+      "clearMargins": true,
+      "palette": "warm flame ramps only"
+    }
+  ]
+}
