@@ -23,3 +23,4 @@ Each ADR records one decision: the context, what was decided, and what it costs.
 | [0017](0017-high-res-art-from-raw-sources.md) | Cut a 4× high-res art set from the raw AI generations | Accepted | 2026-12-05 |
 | [0018](0018-detail-levels-for-high-res-art.md) | Draw high-res art through detail levels, kept as palette indices | Accepted | 2026-12-05 |
 | [0019](0019-scavenge-runs.md) | Scavenge runs: generated floors, extract or go deeper | Accepted | 2026-12-05 |
+| [0020](0020-decals-painted-into-floors-and-walls.md) | Paint decals into the floor and wall passes, kept per cell and per face | Accepted | 2026-12-06 |

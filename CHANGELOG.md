@@ -8,6 +8,7 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- Decals. Shots leave bullet holes in walls, the dead leave blood on the floor, hits sometimes spray blood on the wall behind, and explosions scorch the ground. Levels can place blood, scorch marks and puddles on floors and walls (the editor has a Decals group, with turn, size and height). They're drawn as part of the floor and wall, lit like them, and cost nothing where there are none; play-made ones are kept in pools per kind, oldest first. Placeholder decals are flat splats, holes and soot until the art exists. See [ADR 0020](docs/adr/0020-decals-painted-into-floors-and-walls.md).
 - The media kit, captured from the game itself:
   - **Capture:** `npm run capture` steps the real game frame by frame in Chrome and records 14 screenshots and gameplay clips with their sound. A script plays each shot, seeded so it can be redone.
   - **Videos:** `npm run promo:video` cuts the clips into six vertical short videos for Reels, TikTok and Shorts, plus a 16:9 trailer. Captions are in the game's own font and the sound is at -14 LUFS.

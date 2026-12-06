@@ -4,6 +4,7 @@
 import { EYE, PROJ, USE_RANGE } from '../config.js';
 import { Level } from '../engine/level.js';
 import { castRay, lineOfSight } from '../engine/raycast.js';
+import { Decals, faceOf } from '../engine/decals.js';
 import { PICKUPS, WEAPONS, rollDamage } from './defs.js';
 import { Effect, Enemy, Marker, Pickup, Projectile, Prop, createThing } from './entities.js';
 import { Player } from './player.js';
@@ -15,6 +16,7 @@ export const ALWAYS_LOAD = [
   'fx_puff', 'fx_blood', 'fx_explosion', 'fx_spawn_dirt', 'fx_ceiling_dust', 'fx_pipebomb_fly', 'fx_flame_stream',
   'fx_acid_spit', 'fx_acid_splash', 'fx_firebomb_fly', 'fx_fire_loop', 'fx_toxic_cloud', 'fx_scream_ring', 'fx_spore', 'fx_tracer',
   'tex_z0_collapse', 'int_door_jamb',
+  'dcl_bullethole', 'dcl_blood_floor_a', 'dcl_blood_floor_b', 'dcl_blood_wall_a', 'dcl_blood_wall_b', 'dcl_scorch', // left in play
   'ui_statusbar', 'ui_face_hp_c', 'ui_face_hp_l', 'ui_face_hp_r', 'ui_face_special', 'ui_key_icons', 'ui_crosshair', 'ui_overlay_gasmask',
 ];
 
@@ -36,7 +38,10 @@ export class World {
     this.alarm = false;
     this.collapsing = [];
     this.rand = opts.rand || Math.random;
-    this.things = this.level.things.map((spec) => createThing(spec, assets));
+    // Decals placed in the level lie on its floors and walls; the rest of the things live.
+    this.decals = new Decals(this.level);
+    for (const spec of this.level.things) if (spec.type.startsWith('dcl_')) this.placeDecal(spec);
+    this.things = this.level.things.filter((spec) => !spec.type.startsWith('dcl_')).map((spec) => createThing(spec, assets));
     this.totalEnemies = this.things.filter((t) => t instanceof Enemy).length;
     this.triggers = new TriggerRunner(this, this.level.triggers);
     this.flow = new Int16Array(this.level.w * this.level.h).fill(-1);
@@ -44,6 +49,36 @@ export class World {
     this.flowTimer = 0;
     // Alarm lights stay dark until an alarm action turns them on.
     this.level.walls.forEach((id, i) => { if (id === 'int_alarm') this.level.wallFrame[i] = 1; });
+  }
+
+  /**
+   * A decal from the level file: on the floor at its x, y turned to its angle, or for a wall
+   * decal on the wall it faces (its angle points at the wall, its z is the height, 0 to 1).
+   * `size`: cells for a floor decal, wall heights for a wall decal.
+   */
+  placeDecal(spec) {
+    if (!this.assets.has(spec.type)) return null;
+    const a = this.assets.asset(spec.type);
+    const angle = ((spec.angle || 0) * Math.PI) / 180;
+    const base = (a.canvas?.[0] || 64) / 64;
+    if (a.tags?.surface === 'wall') {
+      return this.decals.onWall(spec.type, spec.x, spec.y, angle, { reach: 1.5, height: spec.z ?? 0.5, size: spec.size ?? base * 0.6 });
+    }
+    return this.decals.addFloor(spec.type, spec.x, spec.y, { size: spec.size ?? base, angle });
+  }
+
+  /** Blood on the floor where a body falls: bigger for big things and for a burst body. */
+  bleed(t, { gib = false } = {}) {
+    const size = Math.min(2.6, 0.7 + t.radius * 1.3) * (gib ? 1.4 : 1);
+    this.decals.addFloor(this.rand() < 0.5 ? 'dcl_blood_floor_a' : 'dcl_blood_floor_b', t.x, t.y,
+      { size, angle: this.rand() * Math.PI * 2, dynamic: 'blood' });
+  }
+
+  /** Sometimes blood sprays onto a wall close behind something that's hit, along the hit. */
+  spatter(t, angle, chance = 0.3) {
+    if (this.rand() >= chance) return;
+    this.decals.onWall(this.rand() < 0.75 ? 'dcl_blood_wall_a' : 'dcl_blood_wall_b', t.x, t.y, angle,
+      { reach: 1.4, height: 0.3 + this.rand() * 0.35, size: 0.4 + this.rand() * 0.3, dynamic: 'blood' });
   }
 
   static assetIds(levelJson) {
@@ -335,12 +370,21 @@ export class World {
       if (shot.thing) {
         shot.thing.damage(rollDamage(d.damage, this.rand), this);
         const z = Math.max(0.1, Math.min(0.9, EYE + this.aimSlope() * shot.dist));
-        if (shot.thing instanceof Enemy) this.spawnEffect('fx_blood', shot.x, shot.y, { z });
+        if (shot.thing instanceof Enemy) {
+          this.spawnEffect('fx_blood', shot.x, shot.y, { z });
+          this.spatter(shot.thing, ang, 0.3 / Math.sqrt(d.pellets));
+        }
       } else if (shot.wallHit) {
         const back = Math.max(0, shot.dist - 0.05);
         if (i === 0) this.sfx('impact', p.x + Math.cos(ang) * back, p.y + Math.sin(ang) * back);
         const z = Math.max(0.05, Math.min(0.95, EYE + this.aimSlope() * shot.dist));
         this.spawnEffect('fx_puff', p.x + Math.cos(ang) * back, p.y + Math.sin(ang) * back, { z });
+        const w = shot.wallHit;
+        if (!w.door && !w.jamb && this.level.inside(w.cellX, w.cellY)) {
+          // Shots spread sideways only, so give each hole a little height of its own.
+          const v = Math.max(0.04, Math.min(0.96, 1 - z + (this.rand() - 0.5) * d.spread * shot.dist));
+          this.decals.addWall('dcl_bullethole', w.cellX, w.cellY, faceOf(w.side, Math.cos(ang), Math.sin(ang)), w.u, v, { size: 0.1, dynamic: 'holes' });
+        }
       }
     }
     this.noise(p.x, p.y, 14);
@@ -360,7 +404,10 @@ export class World {
     this.sfx('axe_hit', best.x, best.y);
     const mult = p.power.rage > 0 ? 5 : 1;
     best.damage(rollDamage(d.damage, this.rand) * mult, this);
-    if (best instanceof Enemy) this.spawnEffect('fx_blood', best.x, best.y, { z: 0.5 });
+    if (best instanceof Enemy) {
+      this.spawnEffect('fx_blood', best.x, best.y, { z: 0.5 });
+      this.spatter(best, p.angle, 0.5);
+    }
   }
 
   playerFlame(d) {
@@ -436,7 +483,10 @@ export class World {
   // ---------------------------------------------------------------- area damage
   explode(x, y, damage, radius, { fx = 'fx_explosion', acid = false, source = null } = {}) {
     if (fx) this.spawnEffect(fx, x, y, { z: 0.6, fullbright: !acid, fps: 14 });
-    if (!acid) this.sfx('explosion', x, y);
+    if (!acid) {
+      this.sfx('explosion', x, y);
+      this.decals.addFloor('dcl_scorch', x, y, { size: Math.min(2.4, radius * 0.8), angle: this.rand() * Math.PI * 2, dynamic: 'scorch' });
+    }
     const hurt = (t, dist) => Math.round(rollDamage(damage, this.rand) * (1 - dist / radius));
     const p = this.player;
     const pd = Math.hypot(p.x - x, p.y - y);

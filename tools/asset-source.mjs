@@ -267,9 +267,14 @@ const PICKUPS = [
 const prop = (id, canvas, subject, tier, extra = {}) => ({
   id, cat: 'props', tier, canvas, template: 'sprite', subject, ...extra,
 });
-const decal = (id, canvas, subject) => ({
-  id, cat: 'props', tier: 3, canvas, template: 'decal', subject,
-  note: 'Decals need engine support for flat sprites. Skip them if the engine lacks it.',
+// Decals lie flat on a floor or stick flat to a wall (docs/ENGINE.md#decals). The game places,
+// turns and sizes them, and leaves more in play: blood, bullet holes, scorch marks.
+const DECAL_NOTE = {
+  floor: 'Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.',
+  wall: 'Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.',
+};
+const decal = (id, canvas, subject, surface) => ({
+  id, cat: 'props', tier: 3, canvas, template: 'decal', subject, surface, note: DECAL_NOTE[surface],
 });
 const TALL = [64, 128];
 const WIDE = [128, 64];
@@ -312,13 +317,13 @@ const PROPS = [
   prop('prp_hive_pod', T64, 'fleshy pod with something moving inside', 2, { frames: 2, note: LOOP_NOTE }),
   prop('prp_hive_stalk', TALL, 'tall fungal stalk with a glowing cap', 2, { glow: true }),
   prop('prp_hive_cocoon', TALL, 'upright human shape wrapped in white mycelium', 3),
-  decal('dcl_blood_floor_a', T64, 'blood splatter seen from directly above'),
-  decal('dcl_blood_floor_b', T64, 'blood pool with drag marks seen from directly above'),
-  decal('dcl_blood_wall_a', T64, 'blood spray, flat on a wall'),
-  decal('dcl_blood_wall_b', T64, 'bloody handprint smear, flat on a wall'),
-  decal('dcl_scorch', T64, 'black scorch mark from an explosion, seen from directly above'),
-  decal('dcl_bullethole', [16, 16], 'single bullet hole with cracks'),
-  decal('dcl_puddle', T64, 'dark water puddle seen from directly above'),
+  decal('dcl_blood_floor_a', T64, 'blood splatter seen from directly above', 'floor'),
+  decal('dcl_blood_floor_b', T64, 'blood pool with drag marks seen from directly above', 'floor'),
+  decal('dcl_blood_wall_a', T64, 'blood spray, flat on a wall', 'wall'),
+  decal('dcl_blood_wall_b', T64, 'bloody handprint smear, flat on a wall', 'wall'),
+  decal('dcl_scorch', T64, 'black scorch mark from an explosion, seen from directly above', 'floor'),
+  decal('dcl_bullethole', [16, 16], 'single bullet hole with cracks', 'wall'),
+  decal('dcl_puddle', T64, 'dark water puddle seen from directly above', 'floor'),
 ];
 
 // ---------------------------------------------------------------- doors, switches

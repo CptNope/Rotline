@@ -146,6 +146,7 @@ function tagsFor(a) {
     tags.weight = 1;
   }
   if (role === 'prop') tags.blocks = !['prp_corpse_a', 'prp_bodybag'].includes(a.id);
+  if (role === 'decal') tags.surface = a.surface; // 'floor' or 'wall'
   return tags;
 }
 

@@ -561,6 +561,75 @@ function pickup(t, a) {
   t.set(W - 4, base - 12, P('x2'));
 }
 
+// Decals lie on floors and walls, so they're drawn flat: splats, holes, burns. Ragged
+// edges (no outline) so they sit in the surface rather than on it.
+function decal(t, a, s, rand) {
+  const W = t.w, H = t.h, cx = W / 2, cy = H / 2;
+  const blob = (x, y, r, c) => {
+    // A lumpy disc: a few overlapping circles with a speckled rim.
+    t.circle(x, y, r, c);
+    for (let i = 0; i < 4; i++) t.circle(x + (rand() - 0.5) * r, y + (rand() - 0.5) * r, r * (0.4 + rand() * 0.4), c);
+  };
+  if (has(s, 'bullet')) {
+    // Chipped ring, dark hole, a few cracks.
+    t.circle(cx, cy, W * 0.36, P('n3'));
+    for (let i = 0; i < 5; i++) {
+      const ang = rand() * Math.PI * 2, l = W * (0.3 + rand() * 0.2);
+      t.line(cx, cy, cx + Math.cos(ang) * l, cy + Math.sin(ang) * l, P('n2'));
+    }
+    t.circle(cx, cy, W * 0.22, P('n1'));
+    t.circle(cx, cy, W * 0.12, P('n0'));
+    return;
+  }
+  if (has(s, 'scorch', 'burn')) {
+    // Soot that thins out from the middle, with spokes from the blast.
+    for (let y = 0; y < H; y++) {
+      for (let x = 0; x < W; x++) {
+        const d = Math.hypot(x + 0.5 - cx, y + 0.5 - cy) / (W / 2);
+        const r = rand();
+        if (d < 0.35 + r * 0.1) t.set(x, y, P(r < 0.3 ? 'n1' : 'n0'));
+        else if (d < 0.9 && r > (d - 0.35) / 0.55) t.set(x, y, P(r < 0.5 ? 'n1' : 'n2'));
+      }
+    }
+    for (let i = 0; i < 10; i++) {
+      const ang = rand() * Math.PI * 2, l = W * (0.35 + rand() * 0.12);
+      t.line(cx, cy, cx + Math.cos(ang) * l, cy + Math.sin(ang) * l, P('n0'));
+    }
+    return;
+  }
+  if (has(s, 'water', 'puddle')) {
+    blob(cx, cy, W * 0.3, P('k0'));
+    blob(cx + W * 0.12, cy - H * 0.08, W * 0.18, P('k1'));
+    for (let i = 0; i < 6; i++) t.set(Math.floor(cx - W * 0.1 + rand() * W * 0.2), Math.floor(cy - H * 0.12 + rand() * H * 0.1), P('k3'));
+    return;
+  }
+  // Blood: an uneven pool, streaks flung outwards ending in drops; on a wall it runs down.
+  const wall = a.tags?.surface === 'wall' || has(s, 'wall');
+  const r = W * (wall ? 0.16 : 0.2);
+  const by = wall ? H * 0.38 : cy;
+  for (let i = 0; i < 9; i++) {
+    const ang = rand() * Math.PI * 2, d = r * rand() * 0.7;
+    t.circle(cx + Math.cos(ang) * d, by + Math.sin(ang) * d, r * (0.35 + rand() * 0.45), P(i < 6 ? 'b0' : 'b1'));
+  }
+  for (let i = 0; i < 9; i++) {
+    const ang = rand() * Math.PI * 2, d = r * (1.2 + rand() * 1.1);
+    const ex = cx + Math.cos(ang) * d, ey = by + Math.sin(ang) * d;
+    t.line(cx + Math.cos(ang) * r * 0.5, by + Math.sin(ang) * r * 0.5, ex, ey, P('b0'));
+    t.circle(ex, ey, 0.6 + rand() * W * 0.03, P('b1'));
+  }
+  for (let i = 0; i < 12; i++) {
+    const ang = rand() * Math.PI * 2, d = r * (1 + rand() * 1.6);
+    t.set(Math.floor(cx + Math.cos(ang) * d), Math.floor(by + Math.sin(ang) * d), P('b1'));
+  }
+  if (wall) {
+    for (let i = 0; i < 5; i++) {
+      const x = Math.floor(cx - r * 0.7 + rand() * r * 1.4), len = H * (0.15 + rand() * 0.35);
+      t.rect(x, Math.floor(by), 1, Math.floor(len), P('b0'));
+      t.set(x, Math.floor(by + len), P('b1'));
+    }
+  }
+}
+
 function prop(t, a, frame) {
   const s = `${a.id} ${a.subject}`.toLowerCase();
   const W = t.w, Hh = t.h, base = Hh - 1, cx = W / 2;
@@ -569,11 +638,7 @@ function prop(t, a, frame) {
     for (let i = 0; i < 5; i++) t.circle(x - r + i * (r / 2) + ((i + frame) % 2), y - 4 - ((i * 3 + frame * 5) % 9), r * 0.5, P(i % 2 ? 'x0' : 'x1'));
     t.circle(x, y - 2, r * 0.4, P('x2'));
   };
-  if (a.id.startsWith('dcl_')) {
-    const c = has(s, 'blood') ? P('b1') : has(s, 'water', 'puddle') ? P('k1') : P('n0');
-    for (let i = 0; i < 8; i++) t.circle(cx + (rand() - 0.5) * W * 0.6, Hh / 2 + (rand() - 0.5) * Hh * 0.6, 2 + rand() * W * 0.1, c);
-    return;
-  }
+  if (a.id.startsWith('dcl_')) return decal(t, a, s, rand);
   if (has(s, 'sedan', 'van')) {
     t.rect(6, base - 30, W - 12, 22, has(s, 'van') ? P('n5') : P('r1'));
     t.rect(16, base - 42, W - 32, 14, has(s, 'van') ? P('n5') : P('r0'));

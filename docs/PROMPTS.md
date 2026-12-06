@@ -2814,7 +2814,7 @@ upright human shape wrapped in white mycelium, single sprite for a 1990s boomer-
 
 64×64 · `assets/sprites/props/dcl_blood_floor_a.png`
 
-Note: Decals need engine support for flat sprites. Skip them if the engine lacks it.
+Note: Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.
 
 ```text
 blood splatter seen from directly above, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, solid flat magenta #FF00FF background
@@ -2824,7 +2824,7 @@ blood splatter seen from directly above, retro pixel art decal for a 1990s boome
 
 64×64 · `assets/sprites/props/dcl_blood_floor_b.png`
 
-Note: Decals need engine support for flat sprites. Skip them if the engine lacks it.
+Note: Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.
 
 ```text
 blood pool with drag marks seen from directly above, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, solid flat magenta #FF00FF background
@@ -2834,7 +2834,7 @@ blood pool with drag marks seen from directly above, retro pixel art decal for a
 
 64×64 · `assets/sprites/props/dcl_blood_wall_a.png`
 
-Note: Decals need engine support for flat sprites. Skip them if the engine lacks it.
+Note: Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.
 
 ```text
 blood spray, flat on a wall, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, solid flat magenta #FF00FF background
@@ -2844,7 +2844,7 @@ blood spray, flat on a wall, retro pixel art decal for a 1990s boomer shooter, f
 
 64×64 · `assets/sprites/props/dcl_blood_wall_b.png`
 
-Note: Decals need engine support for flat sprites. Skip them if the engine lacks it.
+Note: Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.
 
 ```text
 bloody handprint smear, flat on a wall, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, solid flat magenta #FF00FF background
@@ -2854,7 +2854,7 @@ bloody handprint smear, flat on a wall, retro pixel art decal for a 1990s boomer
 
 64×64 · `assets/sprites/props/dcl_scorch.png`
 
-Note: Decals need engine support for flat sprites. Skip them if the engine lacks it.
+Note: Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.
 
 ```text
 black scorch mark from an explosion, seen from directly above, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, solid flat magenta #FF00FF background
@@ -2864,7 +2864,7 @@ black scorch mark from an explosion, seen from directly above, retro pixel art d
 
 16×16 · `assets/sprites/props/dcl_bullethole.png`
 
-Note: Decals need engine support for flat sprites. Skip them if the engine lacks it.
+Note: Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.
 
 ```text
 single bullet hole with cracks, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, solid flat magenta #FF00FF background
@@ -2874,7 +2874,7 @@ single bullet hole with cracks, retro pixel art decal for a 1990s boomer shooter
 
 64×64 · `assets/sprites/props/dcl_puddle.png`
 
-Note: Decals need engine support for flat sprites. Skip them if the engine lacks it.
+Note: Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.
 
 ```text
 dark water puddle seen from directly above, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, solid flat magenta #FF00FF background

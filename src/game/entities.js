@@ -255,6 +255,7 @@ export class Enemy extends Thing {
     world.kills++;
     const humanoid = this.type.startsWith('enm_') && !['enm_dog', 'enm_crawler', 'enm_bloater'].includes(this.type);
     world.sfx(overkill && humanoid ? 'gib' : `${this.voice}_die`, this.x, this.y);
+    if (!this.def.bloodless) world.bleed(this, { gib: overkill && humanoid });
     if (overkill && humanoid) {
       this.type = 'enm_gib';
       this.anim.set('enm_gib', 'gib', 12, false);
@@ -450,7 +451,7 @@ export function createThing(spec, assets) {
   if (t.startsWith('enm_') || t.startsWith('bos_')) return new Enemy(spec, assets);
   if (t.startsWith('pkp_') || t.startsWith('wpk_')) return new Pickup(spec);
   if (t.startsWith('prp_')) return new Prop(spec, assets);
-  if (t.startsWith('dcl_')) return new Marker(spec); // decals need flat sprites; not drawn in v1
+  if (t.startsWith('dcl_')) return new Marker(spec); // World turns decals into Decals; this is a fallback
   if (t.startsWith('fx_')) return new Effect(t, spec.x, spec.y, assets, { loopFor: 1e9 });
   return new Marker(spec);
 }

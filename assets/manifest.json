@@ -9458,13 +9458,14 @@
       "source": "ai",
       "subject": "blood splatter seen from directly above",
       "glow": false,
-      "note": "Decals need engine support for flat sprites. Skip them if the engine lacks it.",
+      "note": "Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.",
       "images": 1,
       "tags": {
         "role": "decal",
         "zone": null,
         "rooms": [],
-        "weight": 1
+        "weight": 1,
+        "surface": "floor"
       },
       "jobs": [
         {
@@ -9491,13 +9492,14 @@
       "source": "ai",
       "subject": "blood pool with drag marks seen from directly above",
       "glow": false,
-      "note": "Decals need engine support for flat sprites. Skip them if the engine lacks it.",
+      "note": "Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.",
       "images": 1,
       "tags": {
         "role": "decal",
         "zone": null,
         "rooms": [],
-        "weight": 1
+        "weight": 1,
+        "surface": "floor"
       },
       "jobs": [
         {
@@ -9524,13 +9526,14 @@
       "source": "ai",
       "subject": "blood spray, flat on a wall",
       "glow": false,
-      "note": "Decals need engine support for flat sprites. Skip them if the engine lacks it.",
+      "note": "Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.",
       "images": 1,
       "tags": {
         "role": "decal",
         "zone": null,
         "rooms": [],
-        "weight": 1
+        "weight": 1,
+        "surface": "wall"
       },
       "jobs": [
         {
@@ -9557,13 +9560,14 @@
       "source": "ai",
       "subject": "bloody handprint smear, flat on a wall",
       "glow": false,
-      "note": "Decals need engine support for flat sprites. Skip them if the engine lacks it.",
+      "note": "Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.",
       "images": 1,
       "tags": {
         "role": "decal",
         "zone": null,
         "rooms": [],
-        "weight": 1
+        "weight": 1,
+        "surface": "wall"
       },
       "jobs": [
         {
@@ -9590,13 +9594,14 @@
       "source": "ai",
       "subject": "black scorch mark from an explosion, seen from directly above",
       "glow": false,
-      "note": "Decals need engine support for flat sprites. Skip them if the engine lacks it.",
+      "note": "Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.",
       "images": 1,
       "tags": {
         "role": "decal",
         "zone": null,
         "rooms": [],
-        "weight": 1
+        "weight": 1,
+        "surface": "floor"
       },
       "jobs": [
         {
@@ -9623,13 +9628,14 @@
       "source": "ai",
       "subject": "single bullet hole with cracks",
       "glow": false,
-      "note": "Decals need engine support for flat sprites. Skip them if the engine lacks it.",
+      "note": "Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.",
       "images": 1,
       "tags": {
         "role": "decal",
         "zone": null,
         "rooms": [],
-        "weight": 1
+        "weight": 1,
+        "surface": "wall"
       },
       "jobs": [
         {
@@ -9656,13 +9662,14 @@
       "source": "ai",
       "subject": "dark water puddle seen from directly above",
       "glow": false,
-      "note": "Decals need engine support for flat sprites. Skip them if the engine lacks it.",
+      "note": "Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.",
       "images": 1,
       "tags": {
         "role": "decal",
         "zone": null,
         "rooms": [],
-        "weight": 1
+        "weight": 1,
+        "surface": "floor"
       },
       "jobs": [
         {

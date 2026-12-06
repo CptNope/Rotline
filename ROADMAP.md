@@ -102,7 +102,7 @@ Seeded runs of generated floors in the zones reached in the campaign ([ADR 0009]
 ## Phase 7: Polish (tier 3: 76 images)
 
 - [ ] Screamer and Raider firebug
-- [ ] Decals (if the engine supports flat sprites)
+- [x] Decals: placed in levels and left by play (bullet holes, blood, scorch), drawn into the floor and wall passes ([ADR 0020](docs/adr/0020-decals-painted-into-floors-and-walls.md))
 - [ ] Remaining textures, props and FX
 - [x] Sound and music, synthesized ([ADR 0014](docs/adr/0014-synthesized-audio-with-overrides.md))
 - [ ] Recorded or generated sounds to replace the synthesized ones where they fall short (`assets/audio/sounds.json`)
