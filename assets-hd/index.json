@@ -1346,6 +1346,18 @@
    256,
    256
   ],
+  "assets/sprites/props/prp_hive_pod_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_hive_pod_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/props/prp_hive_stalk.png": [
+   256,
+   512
+  ],
   "assets/sprites/props/prp_hydrant.png": [
    256,
    256

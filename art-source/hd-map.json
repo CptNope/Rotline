@@ -5164,6 +5164,63 @@
   "score": 0.212,
   "status": "ok"
  },
+ "assets/sprites/props/prp_hive_pod_f1.png": {
+  "raw": "art-source/prp_hive_pod/raw.png",
+  "box": [
+   167,
+   99,
+   710,
+   794
+  ],
+  "at": [
+   8,
+   4,
+   47,
+   60
+  ],
+  "score": 0.126,
+  "status": "ok",
+  "locked": true,
+  "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
+ },
+ "assets/sprites/props/prp_hive_pod_f2.png": {
+  "raw": "art-source/prp_hive_pod/raw.png",
+  "box": [
+   1054,
+   99,
+   1597,
+   794
+  ],
+  "at": [
+   8,
+   4,
+   47,
+   60
+  ],
+  "score": 0.126,
+  "status": "ok",
+  "locked": true,
+  "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
+ },
+ "assets/sprites/props/prp_hive_stalk.png": {
+  "raw": "art-source/prp_hive_stalk/raw.png",
+  "box": [
+   272,
+   56,
+   849,
+   1336
+  ],
+  "at": [
+   4,
+   4,
+   56,
+   124
+  ],
+  "score": 0.125,
+  "status": "ok",
+  "locked": true,
+  "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
+ },
  "assets/sprites/props/prp_hydrant.png": {
   "raw": "art-source/prp_hydrant/raw.png",
   "box": [

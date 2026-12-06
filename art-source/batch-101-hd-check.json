@@ -1,0 +1,175 @@
+{
+  "baselineCommit": "ed495b978d49120dbf974e2626df4ace89c864e9",
+  "unchangedExistingHD": 465,
+  "preservedMapEntries": 447,
+  "newMatches": {
+    "assets/sprites/props/prp_hive_pod_f1.png": {
+      "raw": "art-source/prp_hive_pod/raw.png",
+      "box": [
+        167,
+        99,
+        710,
+        794
+      ],
+      "at": [
+        8,
+        4,
+        47,
+        60
+      ],
+      "score": 0.126,
+      "status": "ok",
+      "locked": true,
+      "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
+    },
+    "assets/sprites/props/prp_hive_pod_f2.png": {
+      "raw": "art-source/prp_hive_pod/raw.png",
+      "box": [
+        1054,
+        99,
+        1597,
+        794
+      ],
+      "at": [
+        8,
+        4,
+        47,
+        60
+      ],
+      "score": 0.126,
+      "status": "ok",
+      "locked": true,
+      "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
+    },
+    "assets/sprites/props/prp_hive_stalk.png": {
+      "raw": "art-source/prp_hive_stalk/raw.png",
+      "box": [
+        272,
+        56,
+        849,
+        1336
+      ],
+      "at": [
+        4,
+        4,
+        56,
+        124
+      ],
+      "score": 0.125,
+      "status": "ok",
+      "locked": true,
+      "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/props/prp_hive_pod_f1.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "bounds": [
+        8,
+        4,
+        55,
+        64
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "none"
+    },
+    {
+      "file": "assets/sprites/props/prp_hive_pod_f2.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "bounds": [
+        8,
+        4,
+        55,
+        64
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "none"
+    },
+    {
+      "file": "assets/sprites/props/prp_hive_stalk.png",
+      "canvas": [
+        64,
+        128
+      ],
+      "bounds": [
+        4,
+        4,
+        60,
+        128
+      ],
+      "fullbrightPixels": 211,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "cap only"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_hive_pod_f1.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "bounds": [
+        32,
+        16,
+        220,
+        256
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "none"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_hive_pod_f2.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "bounds": [
+        32,
+        16,
+        220,
+        256
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "none"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_hive_stalk.png",
+      "canvas": [
+        256,
+        512
+      ],
+      "bounds": [
+        16,
+        16,
+        240,
+        512
+      ],
+      "fullbrightPixels": 3522,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "cap only"
+    }
+  ],
+  "podPulse": "two distinct poses at a common scale and baseline; preview GIF decodes as two frames"
+}

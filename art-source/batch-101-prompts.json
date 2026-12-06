@@ -1,0 +1,21 @@
+{
+  "batch": 101,
+  "method": "built-in image_gen",
+  "referenceRoles": {
+    "assets/palette/rotline-swatch.png": "colour palette for both generations"
+  },
+  "jobs": [
+    {
+      "id": "prp_hive_pod",
+      "raw": "art-source/prp_hive_pod/raw.png",
+      "generatedFilename": "exec-632e96e1-b1b0-4888-ac7a-0cb87dfd3336.png",
+      "prompt": "fleshy pod with something moving inside, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap\n\nProduction: exactly TWO equal-width cells in one horizontal strip. One sealed organic fungal pod in each cell, the SAME original rounded pod, muted rust/dried-red leathery membrane with dull olive fungal veins and a small rooted base. The membrane stays fully CLOSED and opaque: an indistinct dark bulge pressing from within suggests movement, with no identifiable person or creature visible. Frame 1 is resting; frame 2 has a clearly readable but small pulse/bulge on its side and shifted membrane folds, then returns smoothly to frame 1. Keep the rooted foot fixed, colour palette and overall scale unchanged; no jumping or large size change. Entire pod, folds and root tips fit inside each cell with generous uninterrupted pure #FF00FF magenta margins above, below and between figures. Place both root bases around 80 percent of source height, leaving a broad magenta band below. Chunky simple shapes readable at 64x64. No emission, glowing veins, exposed anatomy, wounds, fluids, extra objects, scenery, cast shadow, text, labels or logos. Attached image is the palette reference.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+    },
+    {
+      "id": "prp_hive_stalk",
+      "raw": "art-source/prp_hive_stalk/raw.png",
+      "generatedFilename": "exec-c34fbece-21e3-4064-b5cc-4474a3c26b97.png",
+      "prompt": "tall fungal stalk with a glowing cap, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\n\nProduction: one complete upright fungal stalk rooted in a small knotted foot, with a crooked muted olive/brown stem and a broad rounded mushroom-like cap near the top. The underside gills and a few small patches of the cap emit toxic green light; the stem, roots and cap rim stay dull/non-emissive. Chunky original organic shapes and dark selective outlines, readable at 64x128, using muted rot greens and rust/dried-red accents. Entire cap edge and every root tip must fit inside generous uninterrupted pure #FF00FF magenta margins on ALL sides, particularly under the root base. Set the root base around 80 percent of source height so nothing meets the image edge. No bloom painted into the magenta, no floor plane, cast light pool, shadows, people, creatures, exposed anatomy, spores floating away, text, labels, symbols or logos. Attached image is the palette reference.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+    }
+  ]
+}

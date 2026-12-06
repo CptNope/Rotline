@@ -1,0 +1,108 @@
+[
+  {
+    "id": "prp_hive_pod",
+    "file": "assets/sprites/props/prp_hive_pod_f1.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": [
+      167,
+      99,
+      710,
+      794
+    ],
+    "commonSampleBox": [
+      167,
+      99,
+      710,
+      794
+    ],
+    "uniformScale": 0.08633093525179857,
+    "commonPlaced": [
+      8,
+      4,
+      47,
+      60
+    ],
+    "opaqueBounds": [
+      8,
+      4,
+      55,
+      64
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 0
+  },
+  {
+    "id": "prp_hive_pod",
+    "file": "assets/sprites/props/prp_hive_pod_f2.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": [
+      1054,
+      99,
+      1597,
+      794
+    ],
+    "commonSampleBox": [
+      1054,
+      99,
+      1597,
+      794
+    ],
+    "uniformScale": 0.08633093525179857,
+    "commonPlaced": [
+      8,
+      4,
+      47,
+      60
+    ],
+    "opaqueBounds": [
+      8,
+      4,
+      55,
+      64
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 0
+  },
+  {
+    "id": "prp_hive_stalk",
+    "file": "assets/sprites/props/prp_hive_stalk.png",
+    "canvas": [
+      64,
+      128
+    ],
+    "sourceBox": [
+      272,
+      56,
+      849,
+      1336
+    ],
+    "commonSampleBox": [
+      272,
+      56,
+      849,
+      1336
+    ],
+    "uniformScale": 0.096875,
+    "commonPlaced": [
+      4,
+      4,
+      56,
+      124
+    ],
+    "opaqueBounds": [
+      4,
+      4,
+      60,
+      128
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 211,
+    "capEmissionSourceMaxY": 410
+  }
+]
