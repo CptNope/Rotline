@@ -1138,6 +1138,44 @@
   "score": 0.117,
   "status": "ok"
  },
+ "assets/sprites/doors/int_door_garage.png": {
+  "raw": "art-source/int_door_garage/raw.png",
+  "box": [
+   5.016,
+   89.60582400000001,
+   1254,
+   1168.728
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.148,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed full-tile source crop preserves opaque surface coverage and door layout."
+ },
+ "assets/sprites/doors/int_door_hosp.png": {
+  "raw": "art-source/int_door_hosp/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.17,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed full-tile source crop preserves opaque surface coverage and door layout."
+ },
  "assets/sprites/doors/int_door_jamb.png": {
   "raw": "art-source/int_door_jamb/raw.png",
   "box": [

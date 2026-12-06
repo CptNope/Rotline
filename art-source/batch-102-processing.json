@@ -1,0 +1,62 @@
+[
+  {
+    "id": "int_door_garage",
+    "file": "assets/sprites/doors/int_door_garage.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": [
+      5.016,
+      89.60582400000001,
+      1254,
+      1168.728
+    ],
+    "opaquePixels": 4096,
+    "fullbrightPixels": 0,
+    "nativeSeamScore": 0.968415620893358,
+    "sourceSeamScore": 0.3459692510617101
+  },
+  {
+    "id": "int_door_hosp",
+    "file": "assets/sprites/doors/int_door_hosp.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "opaquePixels": 4096,
+    "fullbrightPixels": 0,
+    "nativeSeamScore": 0.4126385441160654,
+    "sourceSeamScore": null
+  },
+  {
+    "id": "int_door_yellow",
+    "file": "assets/sprites/doors/int_door_yellow.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "type": "recolour",
+    "source": "assets/sprites/doors/int_door_red.png",
+    "sourceSnapshot": "art-source/int_door_yellow/source-red.png",
+    "stripeColumns": [
+      30,
+      31,
+      32,
+      33
+    ],
+    "paletteMap": {
+      "25": 13,
+      "26": 36
+    },
+    "changedPixels": 256,
+    "fullbrightPixels": 128,
+    "opaquePixels": 4096
+  }
+]

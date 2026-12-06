@@ -1,0 +1,125 @@
+{
+  "baselineCommit": "5cfbbfefc4b95c6b7315a2de8cc94db433f4a0ae",
+  "unchangedExistingHD": 468,
+  "preservedMapEntries": 450,
+  "newMatches": {
+    "assets/sprites/doors/int_door_garage.png": {
+      "raw": "art-source/int_door_garage/raw.png",
+      "box": [
+        5.016,
+        89.60582400000001,
+        1254,
+        1168.728
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.148,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed full-tile source crop preserves opaque surface coverage and door layout."
+    },
+    "assets/sprites/doors/int_door_hosp.png": {
+      "raw": "art-source/int_door_hosp/raw.png",
+      "box": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.17,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed full-tile source crop preserves opaque surface coverage and door layout."
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/doors/int_door_yellow.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 4096,
+      "fullbrightPixels": 128,
+      "recolourChangedPixels": 256,
+      "palette": "pass",
+      "coverage": "full tile",
+      "recolour": "stripe only; other pixels identical to red base"
+    },
+    {
+      "file": "assets/sprites/doors/int_door_garage.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 4096,
+      "fullbrightPixels": 0,
+      "recolourChangedPixels": null,
+      "palette": "pass",
+      "coverage": "full tile",
+      "recolour": null
+    },
+    {
+      "file": "assets/sprites/doors/int_door_hosp.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 4096,
+      "fullbrightPixels": 0,
+      "recolourChangedPixels": null,
+      "palette": "pass",
+      "coverage": "full tile",
+      "recolour": null
+    },
+    {
+      "file": "assets-hd/sprites/doors/int_door_yellow.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaquePixels": 65536,
+      "fullbrightPixels": 1852,
+      "recolourChangedPixels": 4096,
+      "palette": "pass",
+      "coverage": "full tile",
+      "recolour": "stripe only; other pixels identical to red base"
+    },
+    {
+      "file": "assets-hd/sprites/doors/int_door_garage.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaquePixels": 65536,
+      "fullbrightPixels": 0,
+      "recolourChangedPixels": null,
+      "palette": "pass",
+      "coverage": "full tile",
+      "recolour": null
+    },
+    {
+      "file": "assets-hd/sprites/doors/int_door_hosp.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaquePixels": 65536,
+      "fullbrightPixels": 0,
+      "recolourChangedPixels": null,
+      "palette": "pass",
+      "coverage": "full tile",
+      "recolour": null
+    }
+  ]
+}

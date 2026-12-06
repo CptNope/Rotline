@@ -1,0 +1,18 @@
+[
+  {
+    "file": "assets/sprites/doors/int_door_garage.png",
+    "seamScore": 0.968415620893358
+  },
+  {
+    "file": "assets/sprites/doors/int_door_hosp.png",
+    "seamScore": 0.4126385441160654
+  },
+  {
+    "file": "assets-hd/sprites/doors/int_door_garage.png",
+    "seamScore": 0.2528261517452669
+  },
+  {
+    "file": "assets-hd/sprites/doors/int_door_hosp.png",
+    "seamScore": 0.6623818637498122
+  }
+]

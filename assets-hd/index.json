@@ -274,6 +274,14 @@
    256,
    256
   ],
+  "assets/sprites/doors/int_door_garage.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_door_hosp.png": [
+   256,
+   256
+  ],
   "assets/sprites/doors/int_door_jamb.png": [
    256,
    256
@@ -287,6 +295,10 @@
    256
   ],
   "assets/sprites/doors/int_door_wood.png": [
+   256,
+   256
+  ],
+  "assets/sprites/doors/int_door_yellow.png": [
    256,
    256
   ],

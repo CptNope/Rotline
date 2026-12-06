@@ -1,0 +1,38 @@
+{
+  "batch": 102,
+  "method": "built-in image_gen for new door textures; exact palette recolour for yellow security door",
+  "referenceRoles": {
+    "assets/palette/rotline-swatch.png": "colour palette for both generations",
+    "art-source/int_door_yellow/source-red.png": "unmodified finished red-door basis for recolour"
+  },
+  "jobs": [
+    {
+      "id": "int_door_garage",
+      "raw": "art-source/int_door_garage/raw.png",
+      "generatedFilename": "exec-9346ee21-cd0f-4e34-ba9c-dd7e41ad2e90.png",
+      "prompt": "seamless tileable rusty roll-up garage door texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\n\nProduction: one fully opaque square wall-door texture, with CLOSED horizontal corrugated steel shutter slats, dull rusty metal, restrained grime and a few worn bolts. Full front orthographic view; texture reaches every image edge with no outer frame, empty margin or surrounding wall. The slats line up across the left and right tile boundaries; top and bottom continue the same slat spacing. No floor, ceiling, perspective, handles projecting into a scene, cast shadows, spotlight, vignette, transparency, text, signs, markings or brands. Avoid a dark border around the tile. Large readable slats and coarse hard pixel clusters suitable for a 64x64 tile. Only non-emissive rust and neutral colours. Attached image is the palette reference.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+    },
+    {
+      "id": "int_door_hosp",
+      "raw": "art-source/int_door_hosp/raw.png",
+      "generatedFilename": "exec-c4335475-a290-48fb-99c6-149dc0cc3a3f.png",
+      "prompt": "seamless tileable double hospital doors with round windows texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\n\nProduction: one fully opaque square door-surface texture. Two CLOSED worn grey-green metal hospital swing-door leaves fill the square, with a straight vertical centre seam, ONE dark round porthole window per leaf, and a plain horizontal push plate on each leaf. Symmetrical readable layout, windows at matching height, simple details that survive 64x64 pixels. Dark opaque glass, no view of a room beyond. Straight-on orthographic front, flat even upper-left lighting, no perspective or surrounding architecture. Door surfaces continue all the way to every edge; no empty margin, floor, wall, ceiling, scenery, cast shadow, vignette, spotlight, transparency, signs, writing, labels, medical emblems or logos. Use non-emissive neutral grey, khaki, rust and cold dark glass colours only. Attached image is the palette reference.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+    },
+    {
+      "id": "int_door_yellow",
+      "type": "recolour",
+      "instructions": "Recolour the finished int_door_red frames: recolour of the red security door with a yellow light strip. Keep every pixel position; change only colours, staying inside the palette.",
+      "source": "assets/sprites/doors/int_door_red.png",
+      "stripeColumns": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "paletteMap": {
+        "25": 13,
+        "26": 36
+      }
+    }
+  ]
+}
