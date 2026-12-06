@@ -136,6 +136,8 @@ Art direction in [ART_BIBLE.md](docs/ART_BIBLE.md#intro-and-title-screen) ([menu
 - [x] Menus and UI: art direction, asset jobs, and the menus dressed in them (placeholders until the art exists) ([ADR 0021](docs/adr/0021-dress-the-html-menus-in-ui-art.md))
 - [ ] Menu art (`ui_panel`, `ui_button`, `ui_slider`, `ui_slider_knob`, `ui_checkbox`, `ui_menu_cursor`, `ui_icons_touch`), `ui_intermission_bg`, `ui_ending_bg`
 - [ ] Gamepad button prompts (A, B, X, Y…) drawn as icons in the HUD and the Controls screen
+- [x] Logo direction, "The Line": construction, mark, one-colour version, sketch ([ART_BIBLE.md](docs/ART_BIBLE.md#logo)); browser icon from the mark
+- [ ] Redraw `ui_logo` to the new direction; draw `ui_logo_mark`, `ui_logo_mark_small` and `ui_logo_mono`
 - [x] Press kit: fact sheet, descriptions, brand, formats, social posts and video storyboards
 - [x] Logo and avatar exports (`npm run promo:export`)
 - [ ] Key art (five compositions) and zone backdrops; platform images

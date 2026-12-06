@@ -66,7 +66,7 @@ Rotline is a 1990s-style first-person shooter that runs in any modern browser. F
 
 ## Brand
 
-**Logo.** Always the hand-lettered pixel wordmark (`assets/ui/ui_logo.png`), never redrawn or typed. Use the exports in `promo/out/` (×4: 1024 × 256, ×8: 2048 × 512). Scale only by whole numbers with nearest-neighbour. Keep clear space of one letter height on every side. Smallest use: ×2 (512 px wide). On busy art, put a band of Night (#0B0A0C) at 70% behind it.
+**Logo.** "The Line": concrete capitals cut by a hazard-striped quarantine line, rotting below it, breached under the I ([construction in the art bible](ART_BIBLE.md#logo)). Always the hand-lettered pixel wordmark (`assets/ui/ui_logo.png`), never redrawn or typed. Use the exports in `promo/out/`: the wordmark ×4 (1024 × 256) and ×8 (2048 × 512), the one-colour version (`logo_mono_*`) for watermarks and merch, and the mark (`mark_x16`, `mark_avatar`) for app icons and profile pictures. Scale only by whole numbers with nearest-neighbour. Keep clear space of one stroke (9 px at 1×, so 36 px at ×4) on every side. Smallest use: ×2 (512 px wide) for the wordmark; below that, the mark. The 2 px outline lets it sit on busy art; don't add bands, glows or shadows.
 
 **Colours.** All from the game palette:
 

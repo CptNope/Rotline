@@ -1543,6 +1543,49 @@
    "title": "Export assets/ui/ui_logo.png × 4"
   },
   {
+   "id": "logo_mono_x4",
+   "group": "Brand",
+   "kind": "export",
+   "from": "assets/ui/ui_logo_mono.png",
+   "scale": 4,
+   "background": null,
+   "file": "promo/out/logo_mono_x4.png",
+   "title": "Export assets/ui/ui_logo_mono.png × 4",
+   "note": "One colour, transparent: watermarks, the corner of videos, merch."
+  },
+  {
+   "id": "logo_mono_x8",
+   "group": "Brand",
+   "kind": "export",
+   "from": "assets/ui/ui_logo_mono.png",
+   "scale": 8,
+   "background": null,
+   "file": "promo/out/logo_mono_x8.png",
+   "title": "Export assets/ui/ui_logo_mono.png × 8"
+  },
+  {
+   "id": "mark_x16",
+   "group": "Brand",
+   "kind": "export",
+   "from": "assets/ui/ui_logo_mark.png",
+   "scale": 16,
+   "background": null,
+   "file": "promo/out/mark_x16.png",
+   "title": "Export assets/ui/ui_logo_mark.png × 16",
+   "note": "512 × 512 app icon, transparent."
+  },
+  {
+   "id": "mark_avatar",
+   "group": "Brand",
+   "kind": "export",
+   "from": "assets/ui/ui_logo_mark.png",
+   "scale": 32,
+   "background": "#1A1820",
+   "file": "promo/out/mark_avatar.png",
+   "title": "Export assets/ui/ui_logo_mark.png × 32",
+   "note": "1024 × 1024 brand avatar on Ash; the mark is centred, so a circle crop keeps it."
+  },
+  {
    "id": "avatar",
    "group": "Brand",
    "kind": "export",

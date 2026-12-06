@@ -2,7 +2,7 @@
 
 The rules every sprite and texture follows. The full asset list is in [ASSETS.md](ASSETS.md), every ready-to-paste prompt is in [PROMPTS.md](PROMPTS.md), and both are generated from [`tools/asset-source.mjs`](../tools/asset-source.mjs).
 
-**At a glance:** 675 images, 151 of them in the tier 1 vertical slice. One 40-colour palette. 64 × 64 textures. Billboard sprites anchored bottom-centre. Front-facing enemies only in version 1. Every image starts as an AI generation and is finished by hand.
+**At a glance:** 678 images, 151 of them in the tier 1 vertical slice. One 40-colour palette. 64 × 64 textures. Billboard sprites anchored bottom-centre. Front-facing enemies only in version 1. Every image starts as an AI generation and is finished by hand.
 
 - [Art direction](#art-direction)
 - [Palette](#palette)
@@ -12,6 +12,7 @@ The rules every sprite and texture follows. The full asset list is in [ASSETS.md
 - [High-res art](#high-res-art)
 - [Intro and title screen](#intro-and-title-screen)
 - [Menus and UI](#menus-and-ui)
+- [Logo](#logo)
 - [Promotional art](#promotional-art)
 - [Prompt templates](#prompt-templates)
 - [Rules for level systems](#rules-for-level-systems)
@@ -247,6 +248,40 @@ The menus should feel like part of the same machine as the status bar: a riveted
 - **Placeholders** draw every piece in the same colours until the art exists, so the menus look like this from the start; real art drops in without code changes.
 
 **In the game.** `src/ui/skin.js` turns these into CSS when the menus open: nine-slice frames as `border-image`, pixel text as masks that take the button's colour, so the chosen button's label turns dark on amber. The pieces are drawn at whole-number scales with no smoothing.
+
+## Logo
+
+**The idea: The Line.** The name is the wall. The logo is heavy concrete capitals cut across by a hazard-striped quarantine line: above the line the letters are clean, below it they rot. In one place, under the I, the line has failed and the rot is climbing through. It says the whole game in one picture: a line, what it's holding back, and that it won't hold.
+
+The first wordmark (thin capitals, olive drips) is replaced; `npm run check:assets` lists it as to redraw until the new file lands, and the game shows the old one until then.
+
+![Direction sketch: the wordmark, the one-colour version, the 32 px mark, and the 16 px mark at 4× and at true size](img/logo-direction.png)
+
+*A direction sketch, not the finished art: it fixes the construction, sizes and colours. The finished logo should be cleaner (fewer specks, more deliberate cracks and drips).*
+
+**Wordmark (`ui_logo`, 256 × 64).**
+
+| Part | Rule |
+| --- | --- |
+| Letters | ROTLINE in capitals 40 px tall (y 5 to 44), strokes 9 px, gaps 5 px, centred. Square slabs with the outer corners chamfered 3 px, like cast concrete; no serifs, no italics. |
+| The line | 5 px tall at y 27 to 31, running 6 px past both ends of the word. Night (`n0`) top and bottom rows; between them diagonal hazard stripes 3 px wide, amber (`x1`) and Ash (`n1`). It passes just under the E's middle bar and the R's bowl, so every letter still reads from its top. |
+| Above the line | Concrete: face `n6`, top and left edges `n7`, bottom and right edges `n4`. A few hairline cracks (`n4`), not a pattern. |
+| Below the line | Rot: face `g3`, light edges `g4`, dark edges `g1`; the outer edges eaten in places (never more than a third of a stroke). Where rot meets concrete, a one-pixel rim of rot green (`x3`), the only glowing colour in the logo. |
+| The breach | Under the I the line is torn out (ends frayed in `x0`) and the rot climbs 9 to 12 px up the I. Only there. |
+| Drips | From the rotten feet only: uneven, 1 to 3 px wide, 2 to 14 px long, each ending in an `x3` bead. Never evenly spaced, never all the same length. |
+| Outline | 2 px Night (`n0`) round everything, so it holds on bright key art and busy skies. |
+
+**Small mark (`ui_logo_mark`, 32 × 32; `ui_logo_mark_small`, 16 × 16).** The R alone, built the same way: a concrete slab, the line just under its bowl, the leg rotting with two short drips. It's the browser tab icon, the app icon and the brand avatar. The 16 px version is redrawn at that size, not shrunk: the R silhouette in `n6`/`n7`, a 2 px amber line, the leg `g3`, one `x3` pixel at each foot. At 16 px nothing else survives.
+
+**One colour (`ui_logo_mono`, 256 × 64).** Same shapes as the wordmark, pixel for pixel, in one ink (`n7` on dark, `n0` on light): the concrete solid, the line as cut stripes, and the rot hollow, only its outline and drips inked, so the half that's rotted away still reads as different. For watermarks, the corner of videos and merch.
+
+**Using it.**
+
+- **Clear space:** one stroke (9 px at 1×) on every side; nothing else inside it.
+- **Smallest size:** the wordmark at 1× (256 px wide). Smaller than that, use the mark.
+- **Scale by whole numbers** with nearest-neighbour, like all the art.
+- **Don't** redraw it in a font, recolour the line, straighten the drips, add a glow, bevel or drop shadow in a layout tool, or move the breach.
+- **Hand-lettered.** AI can't spell; draw it directly, by hand or by an agent that writes pixels, from the construction above.
 
 ## Promotional art
 

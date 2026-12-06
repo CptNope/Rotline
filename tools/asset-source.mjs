@@ -382,6 +382,8 @@ const FX = [
 ];
 
 // ---------------------------------------------------------------- ui
+// The logo family shares one construction; see docs/ART_BIBLE.md#logo.
+const LOGO_NOTE = 'Logo: follow the construction in the art bible (Logo section) and the sketch in docs/img/logo-direction.png. Palette only, 1 px Night (n0) outline, hard pixels, no text other than the word. ';
 // Menu pieces are worn by the HTML menus at 2× or 3×, so every pixel shows.
 const MENU_NOTE = 'Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. ';
 const INTRO_NOTE = 'Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: ';
@@ -406,8 +408,21 @@ const UI = [
     subject: 'tiny keycard icon', frames: 3, note: 'Frames: red, blue, yellow. Make one and recolour the others.' },
   { id: 'ui_crosshair', cat: 'ui', tier: 1, canvas: [16, 16], source: 'hand',
     subject: 'three crosshair styles: dot, cross, open brackets', frames: 3 },
+  // The logo: "The Line". Hand-lettered (AI can't spell); construction in docs/ART_BIBLE.md#logo,
+  // with a direction sketch in docs/img/logo-direction.png.
   { id: 'ui_logo', cat: 'ui', tier: 1, canvas: [256, 64], source: 'hand',
-    subject: 'ROTLINE wordmark, chunky pixel capitals with dripping rot-green edges', note: 'Hand-lettered: AI cannot spell reliably.' },
+    subject: 'ROTLINE wordmark: heavy chamfered concrete capitals cut by a hazard-striped quarantine line across their lower third; clean concrete above the line, rotting green below it with drips, and one breach under the I where the rot climbs through',
+    note: `${LOGO_NOTE}Cap height 40 px, strokes 9 px, the line 5 px tall at y 27 to 31.`,
+    redraw: { replaces: 'f69f3d08c41c1f54e312b82d29a5c599cbb58788b050d93419abf896330746c4', why: 'the first wordmark (thin capitals, olive drips) is replaced by "The Line"' } },
+  { id: 'ui_logo_mark', cat: 'ui', tier: 2, canvas: [32, 32], source: 'hand',
+    subject: 'the logo\'s R alone as a concrete slab, the hazard line just under its bowl, the leg rotting green below with two short drips',
+    note: `${LOGO_NOTE}The game's browser icon and app icon; exported ×16 and ×32 for avatars.` },
+  { id: 'ui_logo_mark_small', cat: 'ui', tier: 2, canvas: [16, 16], source: 'hand',
+    subject: 'the logo mark redrawn for 16 pixels: the R silhouette in light grey, a 2-pixel amber line under the bowl, the leg green',
+    note: `${LOGO_NOTE}Drawn at this size, not shrunk from ui_logo_mark: a browser tab is too small for cracks or drips.` },
+  { id: 'ui_logo_mono', cat: 'ui', tier: 3, canvas: [256, 64], source: 'hand',
+    subject: 'the wordmark in one colour (f2ece0): the concrete solid, the line as cut stripes, the rot hollow (outline and drips only)',
+    note: `${LOGO_NOTE}For watermarks, merch and anywhere one ink is all there is. Same shapes as ui_logo, pixel for pixel.` },
   { id: 'ui_title_bg', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene',
     subject: 'lone survivor silhouette facing the floodlit quarantine wall at dusk, burning city behind' },
   // Intro: six story cards before the first New game (skippable, replayable from the title).
@@ -530,10 +545,10 @@ export const ASSETS = [
 
 // Totals the art bible promises. build-assets.mjs fails if the data drifts from these.
 export const EXPECTED = {
-  total: 675,
-  tiers: { 1: 151, 2: 448, 3: 76 },
+  total: 678,
+  tiers: { 1: 151, 2: 450, 3: 77 },
   categories: {
     walls: 53, flats: 35, weapons: 60, enemies: 199, bosses: 66, pickups: 35,
-    props: 52, doors: 21, fx: 63, ui: 60, levels: 31,
+    props: 52, doors: 21, fx: 63, ui: 63, levels: 31,
   },
 };

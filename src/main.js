@@ -33,6 +33,7 @@ import { PAD } from './engine/input.js';
 import { INTRO_CARDS, Intro } from './ui/intro.js';
 import { TITLE_IDS, TitleScene } from './ui/title-scene.js';
 import { MENU_IDS, url as textureURL } from './ui/skin.js';
+import { FAVICON_IDS, setFavicon } from './ui/favicon.js';
 
 const params = new URLSearchParams(location.search);
 const canvas = document.getElementById('screen');
@@ -534,7 +535,8 @@ async function boot() {
   const loadImage = params.has('placeholders') ? null
     : present ? (file) => (present.has(file) ? load(file) : Promise.resolve(null)) : load;
   const assets = new AssetStore({ manifest, loadImage });
-  await assets.load(['ui_title_bg', 'ui_logo', 'ui_ending_bg', ...TITLE_IDS, ...MENU_IDS]);
+  await assets.load(['ui_title_bg', 'ui_logo', 'ui_ending_bg', ...TITLE_IDS, ...MENU_IDS, ...FAVICON_IDS]);
+  setFavicon(assets);
   const levels = await fetchJson('levels/index.json');
   // assets-hd/index.json (written by `npm run build:hd`) lists the high-res frames.
   const hdIndex = params.has('placeholders') ? null : await fetchJson('assets-hd/index.json').catch(() => null);
