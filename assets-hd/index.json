@@ -1298,6 +1298,10 @@
    512,
    256
   ],
+  "assets/sprites/props/prp_crate.png": [
+   256,
+   256
+  ],
   "assets/sprites/props/prp_dumpster.png": [
    256,
    256
@@ -1349,6 +1353,14 @@
   "assets/sprites/props/prp_van.png": [
    512,
    256
+  ],
+  "assets/sprites/props/prp_vending_f1.png": [
+   256,
+   512
+  ],
+  "assets/sprites/props/prp_vending_f2.png": [
+   256,
+   512
   ],
   "assets/textures/flats/cel_conc.png": [
    256,

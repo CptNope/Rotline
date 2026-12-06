@@ -1,0 +1,169 @@
+{
+  "baselineCommit": "5f4e83bd475f81cab54bd837fb23a78a8b110395",
+  "unchangedExistingHD": 456,
+  "preservedMapEntries": 438,
+  "newMatches": {
+    "assets/sprites/props/prp_crate.png": {
+      "raw": "art-source/prp_crate/raw.png",
+      "box": [
+        197,
+        207,
+        1057,
+        1108
+      ],
+      "at": [
+        3,
+        4,
+        57,
+        60
+      ],
+      "score": 0.107,
+      "status": "ok",
+      "locked": true,
+      "note": "Exact native source bounds preserve bottom anchoring."
+    },
+    "assets/sprites/props/prp_vending_f1.png": {
+      "raw": "art-source/prp_vending/raw.png",
+      "box": [
+        237,
+        75,
+        650,
+        797
+      ],
+      "at": [
+        2,
+        23,
+        60,
+        105
+      ],
+      "score": 0.153,
+      "status": "ok",
+      "locked": true,
+      "note": "Fixed shared geometry crop; frame 2 is a lighting-only palette edit of frame 1."
+    },
+    "assets/sprites/props/prp_vending_f2.png": {
+      "raw": "art-source/prp_vending/raw.png",
+      "box": [
+        237,
+        75,
+        650,
+        797
+      ],
+      "at": [
+        2,
+        23,
+        60,
+        105
+      ],
+      "score": 0.181,
+      "status": "ok",
+      "locked": true,
+      "note": "Fixed shared geometry crop; frame 2 is a lighting-only palette edit of frame 1."
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/props/prp_vending_f1.png",
+      "canvas": [
+        64,
+        128
+      ],
+      "bounds": [
+        2,
+        23,
+        62,
+        128
+      ],
+      "fullbrightPixels": 118,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets/sprites/props/prp_vending_f2.png",
+      "canvas": [
+        64,
+        128
+      ],
+      "bounds": [
+        2,
+        23,
+        62,
+        128
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets/sprites/props/prp_crate.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "bounds": [
+        3,
+        4,
+        60,
+        64
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_vending_f1.png",
+      "canvas": [
+        256,
+        512
+      ],
+      "bounds": [
+        8,
+        92,
+        248,
+        512
+      ],
+      "fullbrightPixels": 2279,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_vending_f2.png",
+      "canvas": [
+        256,
+        512
+      ],
+      "bounds": [
+        8,
+        92,
+        248,
+        512
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_crate.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "bounds": [
+        12,
+        16,
+        240,
+        256
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    }
+  ],
+  "flicker": "native and HD alpha identical; pixel changes confined to recorded lamp/glass mask"
+}
