@@ -1,0 +1,170 @@
+[
+  {
+    "file": "assets/sprites/props/prp_campfire_f1.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceCellBounds": {
+      "x0": 24,
+      "y0": 225,
+      "x1": 523,
+      "y1": 637,
+      "w": 499,
+      "h": 412
+    },
+    "sourceBox": [
+      23.5,
+      221.21052631578948,
+      523.5,
+      637
+    ],
+    "commonSampleBox": [
+      23.5,
+      163,
+      523.5,
+      637
+    ],
+    "uniformScale": 0.12,
+    "commonPlaced": [
+      2,
+      7,
+      60,
+      57
+    ],
+    "opaqueBounds": [
+      2,
+      14,
+      62,
+      64
+    ],
+    "fullbrightPixels": 388,
+    "flameEmissionLimitRow": 49
+  },
+  {
+    "file": "assets/sprites/props/prp_campfire_f2.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceCellBounds": {
+      "x0": 568,
+      "y0": 163,
+      "x1": 1063,
+      "y1": 637,
+      "w": 495,
+      "h": 474
+    },
+    "sourceBox": [
+      565.5,
+      163,
+      1065.5,
+      637
+    ],
+    "commonSampleBox": [
+      565.5,
+      163,
+      1065.5,
+      637
+    ],
+    "uniformScale": 0.12,
+    "commonPlaced": [
+      2,
+      7,
+      60,
+      57
+    ],
+    "opaqueBounds": [
+      2,
+      7,
+      62,
+      64
+    ],
+    "fullbrightPixels": 569,
+    "flameEmissionLimitRow": 49
+  },
+  {
+    "file": "assets/sprites/props/prp_campfire_f3.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceCellBounds": {
+      "x0": 1110,
+      "y0": 217,
+      "x1": 1607,
+      "y1": 637,
+      "w": 497,
+      "h": 420
+    },
+    "sourceBox": [
+      1108.5,
+      221.21052631578948,
+      1608.5,
+      637
+    ],
+    "commonSampleBox": [
+      1108.5,
+      163,
+      1608.5,
+      637
+    ],
+    "uniformScale": 0.12,
+    "commonPlaced": [
+      2,
+      7,
+      60,
+      57
+    ],
+    "opaqueBounds": [
+      2,
+      14,
+      62,
+      64
+    ],
+    "fullbrightPixels": 379,
+    "flameEmissionLimitRow": 49
+  },
+  {
+    "file": "assets/sprites/props/prp_campfire_f4.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceCellBounds": {
+      "x0": 1651,
+      "y0": 312,
+      "x1": 2151,
+      "y1": 637,
+      "w": 500,
+      "h": 325
+    },
+    "sourceBox": [
+      1651,
+      312.6842105263158,
+      2151,
+      637
+    ],
+    "commonSampleBox": [
+      1651,
+      163,
+      2151,
+      637
+    ],
+    "uniformScale": 0.12,
+    "commonPlaced": [
+      2,
+      7,
+      60,
+      57
+    ],
+    "opaqueBounds": [
+      2,
+      25,
+      62,
+      64
+    ],
+    "fullbrightPixels": 276,
+    "flameEmissionLimitRow": 49
+  }
+]

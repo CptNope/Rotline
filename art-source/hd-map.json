@@ -4863,6 +4863,82 @@
   "locked": true,
   "note": "Exact opaque source bounds from native processing; removes the matcher padding below the bottom anchor."
  },
+ "assets/sprites/props/prp_campfire_f1.png": {
+  "raw": "art-source/prp_campfire/raw.png",
+  "box": [
+   23.5,
+   221.21052631578948,
+   523.5,
+   637
+  ],
+  "at": [
+   2,
+   14,
+   60,
+   50
+  ],
+  "score": 0.153,
+  "status": "ok",
+  "locked": true,
+  "note": "Common scale and registered source crop preserve the flame height variation and ground baseline."
+ },
+ "assets/sprites/props/prp_campfire_f2.png": {
+  "raw": "art-source/prp_campfire/raw.png",
+  "box": [
+   565.5,
+   163,
+   1065.5,
+   637
+  ],
+  "at": [
+   2,
+   7,
+   60,
+   57
+  ],
+  "score": 0.149,
+  "status": "ok",
+  "locked": true,
+  "note": "Common scale and registered source crop preserve the flame height variation and ground baseline."
+ },
+ "assets/sprites/props/prp_campfire_f3.png": {
+  "raw": "art-source/prp_campfire/raw.png",
+  "box": [
+   1108.5,
+   221.21052631578948,
+   1608.5,
+   637
+  ],
+  "at": [
+   2,
+   14,
+   60,
+   50
+  ],
+  "score": 0.149,
+  "status": "ok",
+  "locked": true,
+  "note": "Common scale and registered source crop preserve the flame height variation and ground baseline."
+ },
+ "assets/sprites/props/prp_campfire_f4.png": {
+  "raw": "art-source/prp_campfire/raw.png",
+  "box": [
+   1651,
+   312.6842105263158,
+   2151,
+   637
+  ],
+  "at": [
+   2,
+   25,
+   60,
+   39
+  ],
+  "score": 0.143,
+  "status": "ok",
+  "locked": true,
+  "note": "Common scale and registered source crop preserve the flame height variation and ground baseline."
+ },
  "assets/sprites/props/prp_car_burnt.png": {
   "raw": "art-source/prp_car_burnt/raw.png",
   "box": [

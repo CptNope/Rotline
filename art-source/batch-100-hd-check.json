@@ -1,0 +1,230 @@
+{
+  "baselineCommit": "ab35dd23e77efc7fb67211331d05ec9a8d6e6ff1",
+  "unchangedExistingHD": 461,
+  "preservedMapEntries": 443,
+  "newMatches": {
+    "assets/sprites/props/prp_campfire_f1.png": {
+      "raw": "art-source/prp_campfire/raw.png",
+      "box": [
+        23.5,
+        221.21052631578948,
+        523.5,
+        637
+      ],
+      "at": [
+        2,
+        14,
+        60,
+        50
+      ],
+      "score": 0.153,
+      "status": "ok",
+      "locked": true,
+      "note": "Common scale and registered source crop preserve the flame height variation and ground baseline."
+    },
+    "assets/sprites/props/prp_campfire_f2.png": {
+      "raw": "art-source/prp_campfire/raw.png",
+      "box": [
+        565.5,
+        163,
+        1065.5,
+        637
+      ],
+      "at": [
+        2,
+        7,
+        60,
+        57
+      ],
+      "score": 0.149,
+      "status": "ok",
+      "locked": true,
+      "note": "Common scale and registered source crop preserve the flame height variation and ground baseline."
+    },
+    "assets/sprites/props/prp_campfire_f3.png": {
+      "raw": "art-source/prp_campfire/raw.png",
+      "box": [
+        1108.5,
+        221.21052631578948,
+        1608.5,
+        637
+      ],
+      "at": [
+        2,
+        14,
+        60,
+        50
+      ],
+      "score": 0.149,
+      "status": "ok",
+      "locked": true,
+      "note": "Common scale and registered source crop preserve the flame height variation and ground baseline."
+    },
+    "assets/sprites/props/prp_campfire_f4.png": {
+      "raw": "art-source/prp_campfire/raw.png",
+      "box": [
+        1651,
+        312.6842105263158,
+        2151,
+        637
+      ],
+      "at": [
+        2,
+        25,
+        60,
+        39
+      ],
+      "score": 0.143,
+      "status": "ok",
+      "locked": true,
+      "note": "Common scale and registered source crop preserve the flame height variation and ground baseline."
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/props/prp_campfire_f1.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "bounds": [
+        2,
+        14,
+        62,
+        64
+      ],
+      "fullbrightPixels": 388,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "flames only"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_campfire_f1.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "bounds": [
+        8,
+        58,
+        248,
+        256
+      ],
+      "fullbrightPixels": 6114,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "flames only"
+    },
+    {
+      "file": "assets/sprites/props/prp_campfire_f2.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "bounds": [
+        2,
+        7,
+        62,
+        64
+      ],
+      "fullbrightPixels": 569,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "flames only"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_campfire_f2.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "bounds": [
+        9,
+        28,
+        247,
+        256
+      ],
+      "fullbrightPixels": 9023,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "flames only"
+    },
+    {
+      "file": "assets/sprites/props/prp_campfire_f3.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "bounds": [
+        2,
+        14,
+        62,
+        64
+      ],
+      "fullbrightPixels": 379,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "flames only"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_campfire_f3.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "bounds": [
+        9,
+        56,
+        248,
+        256
+      ],
+      "fullbrightPixels": 6069,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "flames only"
+    },
+    {
+      "file": "assets/sprites/props/prp_campfire_f4.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "bounds": [
+        2,
+        25,
+        62,
+        64
+      ],
+      "fullbrightPixels": 276,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "flames only"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_campfire_f4.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "bounds": [
+        8,
+        100,
+        248,
+        256
+      ],
+      "fullbrightPixels": 4321,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "flames only"
+    }
+  ],
+  "loop": "four distinct poses, common native scale and ground baseline; both native and HD previews decode as four frames"
+}
