@@ -1,0 +1,30 @@
+{
+  "kind": "workspace AssetStore with upstream four-layer title compositing",
+  "upstreamCommit": "d4946cbe81284705c4a5c22bd95d6f743ea30610",
+  "real": 5,
+  "placeholders": 0,
+  "canvas": [
+    384,
+    216
+  ],
+  "fullbrightPixels": 0,
+  "foregroundClearsLogo": true,
+  "rubbleTouchesBottom": true,
+  "checkedCameraPositions": [
+    -1,
+    0,
+    1
+  ],
+  "driftPixels": [
+    2,
+    4,
+    7,
+    1
+  ],
+  "edgeGaps": 0,
+  "transparentAreasPreserveBackground": true,
+  "layeredTitleReady": false,
+  "remainingLayer": "ui_title_beam",
+  "fallbackBackdropPreserved": true,
+  "browserCapture": false
+}

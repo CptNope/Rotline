@@ -1,0 +1,55 @@
+{
+  "tool": "built-in imagegen",
+  "references": [
+    "assets/ui/ui_intro_road.png",
+    "art-source/ui_title_survivor/reference-three-layers.png"
+  ],
+  "transparentBackground": true,
+  "asset": {
+    "id": "ui_title_survivor",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      384,
+      216
+    ],
+    "source": "ai",
+    "subject": "a lone survivor in dark silhouette standing on a heap of rubble in the foreground just left of centre, back to the viewer, red bandana catching the light, fire axe in hand",
+    "glow": false,
+    "note": "Title layer 4 of 4 (front). The logo sits in the top third: keep it empty.",
+    "images": 1,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_title_survivor",
+        "state": null,
+        "frames": 1,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_title_survivor.png"
+        ],
+        "prompt": "a lone survivor in dark silhouette standing on a heap of rubble in the foreground just left of centre, back to the viewer, red bandana catching the light, fire axe in hand, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+      }
+    ]
+  },
+  "prompt": "a lone survivor in dark silhouette standing on a heap of rubble in the foreground just left of centre, back to the viewer, red bandana catching the light, fire axe in hand, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters\n\nProduction layout for a 384x216 title screen: ONE full-body survivor viewed strictly from behind, standing solidly on a low heap of broken concrete in the lower-left foreground. Centre the person near native x=116. Head near y=92, boots near y=202. Both arms, both hands, both legs and boots fully visible; relaxed grounded stance, feet apart. Right hand holds one small red-headed fire axe lowered beside him, with a visible connected wooden handle and a clear gap from his leg. Do not crop any anatomy or the axe. Character continuity reference 1: short close-cropped hair, worn brown jacket, brown backpack, red bandana at neck, dark trousers and boots; keep his back to camera, no face visible. Mostly dark silhouette, with restrained warm edge highlights and a readable small red bandana. Rubble mound supports both boots and extends into bottom edge, tapering to the sides; right half above the bottom strip stays empty for the menu. Entire upper third must be fully transparent for the separate logo. Reference 2 is the completed sky/city/wall ONLY for scene scale and lighting; do not copy sky, wall, skyline, lamps, beams or logo into this layer. Only survivor, axe and rubble. Bold clean stepped pixel clusters, readable at native size, no soft shading or glow. All negative space genuinely transparent. Magenta in base prompt means pipeline transparency key, no visible magenta.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "nativeFraming": {
+    "sampleWholeRawInto": [
+      288,
+      162
+    ],
+    "placeAt": [
+      48,
+      54
+    ],
+    "canvas": [
+      384,
+      216
+    ],
+    "reason": "Fit the full source into the foreground, preserving anatomy and axe while keeping the logo area clear."
+  }
+}

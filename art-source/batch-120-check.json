@@ -1,0 +1,23 @@
+{
+  "canvas": [
+    384,
+    216
+  ],
+  "opaquePixels": 5421,
+  "offPalettePixels": 0,
+  "softAlphaPixels": 0,
+  "fullbrightPixels": 0,
+  "firstOpaqueRow": 93,
+  "logoAreaClear": true,
+  "rubbleTouchesBottom": true,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_title_survivor.png"
+  ],
+  "tier2": [
+    400,
+    448
+  ],
+  "preview": "All four scene layers, with logo at engine position; beam still missing and layered title not yet activated"
+}
