@@ -10,10 +10,10 @@
       "panel": "i01_p01_1",
       "kind": "caption",
       "box": [
-        112,
-        112,
-        1951,
-        336
+        134,
+        140,
+        946,
+        263
       ],
       "canvas": [
         2063,
@@ -23,584 +23,670 @@
         "ELEVEN YEARS AGO.",
         "THE NIGHT THE CITY STOPPED BREATHING."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p01_2",
       "kind": "radio",
       "box": [
-        26,
-        26,
-        1813,
-        140
+        67,
+        27,
+        801,
+        149
       ],
       "canvas": [
-        1839,
-        1000
+        1919,
+        1080
       ],
       "text": [
-        "ALL UNITS, ST. AGNES. MASS CASUALTY. RESPIRATORY. UNKNOWN CAUSE."
+        "ALL UNITS, ST. AGNES. MASS CASUALTY.",
+        "RESPIRATORY. UNKNOWN CAUSE."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p01_2",
       "kind": "dialogue",
       "box": [
-        1067,
-        161,
-        1801,
-        276
+        1189,
+        162,
+        1692,
+        305
       ],
       "canvas": [
-        1839,
-        1000
+        1919,
+        1080
       ],
       "text": [
-        "THIRD CALL THERE TONIGHT."
+        "THIRD CALL THERE",
+        "TONIGHT."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p01_2",
       "kind": "dialogue",
       "box": [
-        26,
-        297,
-        949,
-        412
+        67,
+        248,
+        905,
+        391
       ],
       "canvas": [
-        1839,
-        1000
+        1919,
+        1080
       ],
       "text": [
-        "THEN WE'RE THE CAVALRY. HOLD ON."
+        "THEN WE'RE THE CAVALRY. HOLD",
+        "ON."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p02_1",
       "kind": "caption",
       "box": [
-        26,
-        26,
-        1813,
-        100
+        113,
+        113,
+        800,
+        192
       ],
       "canvas": [
-        1839,
-        1160
+        2063,
+        1170
       ],
       "text": [
         "ST. AGNES. EVERY BED FULL BY TEN."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p02_2",
       "kind": "dialogue",
       "box": [
-        26,
-        26,
-        437,
-        224
+        113,
+        42,
+        478,
+        185
       ],
       "canvas": [
-        901,
-        900
+        1020,
+        1060
       ],
       "text": [
         "THAT'S NOT A",
         "RASH."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p02_2",
       "kind": "dialogue",
       "box": [
-        463,
-        26,
-        875,
-        224
+        571,
+        42,
+        979,
+        228
       ],
       "canvas": [
-        901,
-        900
+        1020,
+        1060
       ],
       "text": [
         "GLOVES. MASKS.",
         "DON'T TOUCH",
         "THE GROWTHS."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p02_3",
       "kind": "dialogue",
       "box": [
-        158,
-        26,
-        742,
-        182
+        46,
+        47,
+        908,
+        147
       ],
       "canvas": [
-        901,
-        900
+        1021,
+        1060
       ],
       "text": [
-        "...DANA. THE VENTS ARE",
-        "GLOWING."
+        "...DANA. THE VENTS ARE GLOWING."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p02_4",
       "kind": "sfx",
       "box": [
-        1525,
-        561,
-        1807,
-        677
+        1636,
+        606,
+        1945,
+        732
       ],
       "canvas": [
-        1839,
-        715
+        2063,
+        857
       ],
       "text": [
         "AAAAH!"
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 126
     },
     {
       "panel": "i01_p03_1",
       "kind": "caption",
       "box": [
-        26,
-        26,
-        875,
-        142
+        113,
+        113,
+        863,
+        235
       ],
       "canvas": [
-        901,
-        1790
+        1020,
+        1940
       ],
       "text": [
         "UNDER THE HOSPITAL, SOMETHING HAD",
         "BEEN GROWING FOR A LONG TIME."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p03_3",
       "kind": "dialogue",
       "box": [
-        240,
-        26,
-        660,
-        140
+        113,
+        46,
+        551,
+        146
       ],
       "canvas": [
-        901,
-        1022
+        1020,
+        1169
       ],
       "text": [
         "IT'S BREATHING."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p03_4",
       "kind": "sfx",
       "box": [
-        543,
-        868,
-        869,
-        984
+        549,
+        918,
+        903,
+        1044
       ],
       "canvas": [
-        901,
-        1022
+        1021,
+        1169
       ],
       "text": [
         "PFFSSHH"
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 126
     },
     {
       "panel": "i01_p04_1",
       "kind": "dialogue",
       "box": [
-        496,
-        26,
-        1526,
-        140
+        866,
+        113,
+        1904,
+        213
       ],
       "canvas": [
-        1839,
-        1160
+        2063,
+        1170
       ],
       "text": [
         "WE NEED TO CLEAR THE BUILDING. NOW."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p04_3",
       "kind": "sfx",
       "box": [
-        611,
-        746,
-        869,
-        862
+        624,
+        879,
+        903,
+        1005
       ],
       "canvas": [
-        901,
-        900
+        1021,
+        1060
       ],
       "text": [
         "KRNCH"
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 126
     },
     {
       "panel": "i01_p04_4",
       "kind": "dialogue",
       "box": [
-        428,
-        26,
-        1410,
-        140
+        113,
+        34,
+        1104,
+        134
       ],
       "canvas": [
-        1839,
-        715
+        2063,
+        857
       ],
       "text": [
         "HE WAS DEAD! I BAGGED HIM MYSELF!"
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p05_1",
       "kind": "caption",
       "box": [
-        26,
-        26,
-        1813,
-        100
+        113,
+        113,
+        1001,
+        192
       ],
       "canvas": [
-        1839,
-        1020
+        2063,
+        1050
       ],
       "text": [
         "BY MIDNIGHT THE ER BELONGED TO THE DEAD."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p05_2",
       "kind": "sfx",
       "box": [
-        664,
-        746,
-        869,
-        862
+        758,
+        799,
+        980,
+        925
       ],
       "canvas": [
-        901,
-        900
+        1020,
+        980
       ],
       "text": [
         "KSSH"
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 126
     },
     {
       "panel": "i01_p05_3",
       "kind": "sfx",
       "box": [
-        620,
-        1638,
-        869,
-        1754
+        633,
+        1808,
+        903,
+        1934
       ],
       "canvas": [
-        901,
-        1792
+        1021,
+        2059
       ],
       "text": [
         "THUNK"
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 126
     },
     {
       "panel": "i01_p05_4",
       "kind": "dialogue",
       "box": [
-        26,
-        26,
-        437,
-        182
+        113,
+        42,
+        552,
+        185
       ],
       "canvas": [
-        901,
-        855
+        1020,
+        1057
       ],
       "text": [
         "WHERE DID YOU",
         "LEARN THAT?"
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p05_4",
       "kind": "dialogue",
       "box": [
-        463,
-        26,
-        875,
-        182
+        673,
+        47,
+        971,
+        147
       ],
       "canvas": [
-        901,
-        855
+        1020,
+        1057
       ],
       "text": [
         "JUST NOW."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p06_1",
       "kind": "dialogue",
       "box": [
-        1103,
-        26,
-        1544,
-        140
+        1340,
+        113,
+        1497,
+        213
       ],
       "canvas": [
-        1839,
-        1160
+        2063,
+        1170
       ],
       "text": [
         "RUN!"
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p06_3",
       "kind": "sfx",
       "box": [
-        662,
-        746,
-        869,
-        862
+        678,
+        879,
+        903,
+        1005
       ],
       "canvas": [
-        901,
-        900
+        1021,
+        1060
       ],
       "text": [
         "SLAM"
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 126
     },
     {
       "panel": "i01_p06_4",
       "kind": "caption",
       "box": [
-        26,
-        26,
-        1813,
-        100
+        113,
+        34,
+        830,
+        113
       ],
       "canvas": [
-        1839,
-        715
+        2063,
+        857
       ],
       "text": [
         "MAIN STREET WAS ALREADY BURNING."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p07_1",
       "kind": "dialogue",
       "box": [
-        26,
-        26,
-        906,
-        140
+        113,
+        113,
+        855,
+        213
       ],
       "canvas": [
-        1839,
-        955
+        2063,
+        1040
       ],
       "text": [
         "YOU KNOW WHAT THIS MEANS."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p07_1",
       "kind": "dialogue",
       "box": [
-        932,
-        26,
-        1813,
-        140
+        1217,
+        113,
+        1807,
+        256
       ],
       "canvas": [
-        1839,
-        955
+        2063,
+        1040
       ],
       "text": [
-        "IT MEANS YOU NEED A HOSPITAL."
+        "IT MEANS YOU NEED A",
+        "HOSPITAL."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p07_1",
       "kind": "dialogue",
       "box": [
-        26,
-        161,
-        1021,
-        276
+        113,
+        821,
+        1082,
+        921
       ],
       "canvas": [
-        1839,
-        955
+        2063,
+        1040
       ],
       "text": [
         "WE JUST LEFT THE HOSPITAL, MORROW."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p07_2",
       "kind": "dialogue",
       "box": [
-        26,
-        26,
-        625,
-        182
+        113,
+        35,
+        728,
+        178
       ],
       "canvas": [
-        901,
-        900
+        1020,
+        1020
       ],
       "text": [
         "KEEP IT. FIND THE WAY",
         "OUT."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p07_4",
       "kind": "caption",
       "box": [
-        26,
-        26,
-        1813,
-        142
+        113,
+        41,
+        670,
+        163
       ],
       "canvas": [
-        1839,
-        920
+        2063,
+        1027
       ],
       "text": [
         "SHE ASKED ME NOT TO WAIT.",
         "I WAITED ANYWAY."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p08_1",
       "kind": "caption",
       "box": [
-        26,
-        26,
-        1813,
-        100
+        113,
+        113,
+        727,
+        192
       ],
       "canvas": [
-        1839,
-        940
+        2063,
+        1020
       ],
       "text": [
         "BY DAWN, THE ARMY HAD COME."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p08_2",
       "kind": "caption",
       "box": [
-        26,
-        26,
-        1813,
-        142
+        113,
+        40,
+        518,
+        163
       ],
       "canvas": [
-        1839,
-        940
+        2063,
+        1020
       ],
       "text": [
         "NOT TO GET US OUT.",
         "TO KEEP US IN."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p08_3",
       "kind": "caption",
       "box": [
-        26,
-        26,
-        875,
-        100
+        113,
+        41,
+        892,
+        121
       ],
       "canvas": [
-        901,
-        895
+        1020,
+        1047
       ],
       "text": [
         "BY NIGHTFALL THEY HAD A NAME FOR IT."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 38
     },
     {
       "panel": "i01_p08_4",
       "kind": "caption",
       "box": [
-        26,
-        26,
-        875,
-        142
+        71,
+        52,
+        347,
+        151
       ],
       "canvas": [
-        901,
-        895
+        1021,
+        1047
       ],
       "text": [
-        "THE ROTLINE.",
+        "THE ROTLINE."
+      ],
+      "phone": false,
+      "overArt": true,
+      "fontSize": 56
+    },
+    {
+      "panel": "i01_p08_4",
+      "kind": "caption",
+      "box": [
+        102,
+        834,
+        434,
+        934
+      ],
+      "canvas": [
+        1021,
+        1047
+      ],
+      "text": [
         "NEXT: THE WALL."
       ],
-      "phone": false
+      "phone": false,
+      "overArt": true,
+      "fontSize": 56
     },
     {
       "panel": "i01_p01_1",
       "kind": "caption",
       "box": [
-        24,
-        24,
-        936,
-        201
+        62,
+        51,
+        721,
+        226
       ],
       "canvas": [
         960,
@@ -611,115 +697,127 @@
         "THE NIGHT THE CITY STOPPED",
         "BREATHING."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p01_2",
       "kind": "radio",
       "box": [
+        33,
         24,
-        24,
-        936,
-        238
+        835,
+        110
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
-        "ALL UNITS, ST. AGNES. MASS",
-        "CASUALTY. RESPIRATORY.",
-        "UNKNOWN CAUSE."
+        "ALL UNITS, ST. AGNES. MASS CASUALTY. RESPIRATORY. UNKNOWN",
+        "CAUSE."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 26
     },
     {
       "panel": "i01_p01_2",
       "kind": "dialogue",
       "box": [
-        382,
-        257,
-        936,
-        422
+        595,
+        115,
+        921,
+        217
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
         "THIRD CALL THERE",
         "TONIGHT."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 26
     },
     {
       "panel": "i01_p01_2",
       "kind": "dialogue",
       "box": [
-        24,
-        441,
-        580,
-        607
+        33,
+        115,
+        475,
+        217
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
-        "THEN WE'RE THE",
-        "CAVALRY. HOLD ON."
+        "THEN WE'RE THE CAVALRY.",
+        "HOLD ON."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 26
     },
     {
       "panel": "i01_p02_1",
       "kind": "caption",
       "box": [
-        24,
-        24,
-        936,
-        103
+        43,
+        25,
+        716,
+        151
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
-        "ST. AGNES. EVERY BED FULL BY TEN."
+        "ST. AGNES. EVERY BED FULL BY",
+        "TEN."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p02_2",
       "kind": "dialogue",
       "box": [
-        24,
-        24,
-        468,
-        287
+        33,
+        38,
+        417,
+        180
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
         "THAT'S NOT A",
         "RASH."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p02_2",
       "kind": "dialogue",
       "box": [
-        492,
-        24,
-        936,
-        287
+        537,
+        38,
+        921,
+        278
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
         "GLOVES.",
@@ -727,201 +825,225 @@
         "TOUCH THE",
         "GROWTHS."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p02_3",
       "kind": "dialogue",
       "box": [
-        146,
-        24,
-        813,
-        189
+        57,
+        43,
+        729,
+        185
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
         "...DANA. THE VENTS ARE",
         "GLOWING."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p02_4",
       "kind": "sfx",
       "box": [
-        686,
-        1002,
-        928,
-        1102
+        678,
+        485,
+        920,
+        585
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
         "AAAAH!"
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 100
     },
     {
       "panel": "i01_p03_1",
       "kind": "caption",
       "box": [
-        24,
-        24,
-        936,
-        152
+        67,
+        51,
+        814,
+        226
       ],
       "canvas": [
         960,
         1140
       ],
       "text": [
-        "UNDER THE HOSPITAL, SOMETHING HAD",
-        "BEEN GROWING FOR A LONG TIME."
+        "UNDER THE HOSPITAL, SOMETHING",
+        "HAD BEEN GROWING FOR A LONG",
+        "TIME."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p03_3",
       "kind": "dialogue",
       "box": [
-        239,
-        24,
-        720,
-        140
+        57,
+        38,
+        547,
+        131
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
         "IT'S BREATHING."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p03_4",
       "kind": "sfx",
       "box": [
-        648,
-        1002,
-        928,
-        1102
+        640,
+        805,
+        920,
+        905
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
         "PFFSSHH"
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 100
     },
     {
       "panel": "i01_p04_1",
       "kind": "dialogue",
       "box": [
-        182,
-        24,
-        873,
-        189
+        403,
+        25,
+        886,
+        216
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
-        "WE NEED TO CLEAR THE",
+        "WE NEED TO",
+        "CLEAR THE",
         "BUILDING. NOW."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p04_3",
       "kind": "sfx",
       "box": [
-        708,
-        1002,
-        928,
-        1102
+        700,
+        805,
+        920,
+        905
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
         "KRNCH"
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 100
     },
     {
       "panel": "i01_p04_4",
       "kind": "dialogue",
       "box": [
-        155,
-        24,
-        804,
-        189
+        38,
+        25,
+        681,
+        167
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
         "HE WAS DEAD! I",
         "BAGGED HIM MYSELF!"
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p05_1",
       "kind": "caption",
       "box": [
+        38,
         24,
-        24,
-        936,
-        152
+        580,
+        150
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
-        "BY MIDNIGHT THE ER BELONGED TO THE",
-        "DEAD."
+        "BY MIDNIGHT THE ER",
+        "BELONGED TO THE DEAD."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p05_2",
       "kind": "sfx",
       "box": [
-        752,
-        1002,
-        928,
-        1102
+        744,
+        805,
+        920,
+        905
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
         "KSSH"
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 100
     },
     {
       "panel": "i01_p05_3",
       "kind": "sfx",
       "box": [
-        715,
-        1002,
-        928,
-        1102
+        707,
+        985,
+        920,
+        1085
       ],
       "canvas": [
         960,
@@ -930,270 +1052,1228 @@
       "text": [
         "THUNK"
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 100
     },
     {
       "panel": "i01_p05_4",
       "kind": "dialogue",
       "box": [
-        24,
-        24,
-        468,
-        238
+        38,
+        38,
+        392,
+        229
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
         "WHERE DID",
         "YOU LEARN",
         "THAT?"
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p05_4",
       "kind": "dialogue",
       "box": [
-        492,
-        24,
-        936,
-        238
+        633,
+        43,
+        807,
+        185
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
-        "JUST NOW."
+        "JUST",
+        "NOW."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p06_1",
       "kind": "dialogue",
       "box": [
-        576,
-        24,
-        806,
-        140
+        624,
+        28,
+        788,
+        122
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
         "RUN!"
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p06_3",
       "kind": "sfx",
       "box": [
-        750,
-        1002,
-        928,
-        1102
+        742,
+        805,
+        920,
+        905
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
         "SLAM"
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 100
     },
     {
       "panel": "i01_p06_4",
       "kind": "caption",
       "box": [
-        24,
-        24,
-        936,
-        103
+        38,
+        25,
+        635,
+        151
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
-        "MAIN STREET WAS ALREADY BURNING."
+        "MAIN STREET WAS ALREADY",
+        "BURNING."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p07_1",
       "kind": "dialogue",
       "box": [
+        38,
         24,
-        24,
-        468,
-        238
+        314,
+        182
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
         "YOU KNOW",
         "WHAT THIS",
         "MEANS."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 34
     },
     {
       "panel": "i01_p07_1",
       "kind": "dialogue",
       "box": [
-        492,
+        566,
         24,
-        936,
-        238
+        912,
+        182
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
         "IT MEANS YOU",
         "NEED A",
         "HOSPITAL."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 34
     },
     {
       "panel": "i01_p07_1",
       "kind": "dialogue",
       "box": [
-        24,
-        257,
-        608,
-        422
+        499,
+        457,
+        921,
+        616
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
         "WE JUST LEFT THE",
-        "HOSPITAL, MORROW."
+        "HOSPITAL,",
+        "MORROW."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 34
     },
     {
       "panel": "i01_p07_2",
       "kind": "dialogue",
       "box": [
-        24,
-        24,
-        711,
-        189
+        38,
+        33,
+        590,
+        175
       ],
       "canvas": [
         960,
-        1140
+        960
       ],
       "text": [
-        "KEEP IT. FIND THE WAY",
-        "OUT."
+        "KEEP IT. FIND THE",
+        "WAY OUT."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p07_4",
       "kind": "caption",
       "box": [
-        24,
-        24,
-        936,
-        152
+        38,
+        25,
+        661,
+        151
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
         "SHE ASKED ME NOT TO WAIT.",
         "I WAITED ANYWAY."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p08_1",
       "kind": "caption",
       "box": [
-        24,
-        24,
-        936,
-        103
+        43,
+        25,
+        592,
+        151
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
-        "BY DAWN, THE ARMY HAD COME."
+        "BY DAWN, THE ARMY HAD",
+        "COME."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p08_2",
       "kind": "caption",
       "box": [
-        24,
-        24,
-        936,
-        152
+        43,
+        25,
+        493,
+        151
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
         "NOT TO GET US OUT.",
         "TO KEEP US IN."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p08_3",
       "kind": "caption",
       "box": [
-        24,
-        24,
-        936,
-        103
+        48,
+        25,
+        769,
+        151
       ],
       "canvas": [
         960,
-        1140
+        640
       ],
       "text": [
-        "BY NIGHTFALL THEY HAD A NAME FOR IT."
+        "BY NIGHTFALL THEY HAD A NAME",
+        "FOR IT."
       ],
-      "phone": true
+      "phone": true,
+      "overArt": true,
+      "fontSize": 44
     },
     {
       "panel": "i01_p08_4",
       "kind": "caption",
       "box": [
-        24,
-        24,
-        936,
-        152
+        67,
+        48,
+        299,
+        130
       ],
+      "canvas": [
+        960,
+        960
+      ],
+      "text": [
+        "THE ROTLINE."
+      ],
+      "phone": true,
+      "overArt": true,
+      "fontSize": 48
+    },
+    {
+      "panel": "i01_p08_4",
+      "kind": "caption",
+      "box": [
+        96,
+        844,
+        376,
+        926
+      ],
+      "canvas": [
+        960,
+        960
+      ],
+      "text": [
+        "NEXT: THE WALL."
+      ],
+      "phone": true,
+      "overArt": true,
+      "fontSize": 48
+    }
+  ],
+  "artPanels": [
+    {
+      "panel": "i01_p01_1",
+      "phone": false,
+      "canvas": [
+        2063,
+        3131
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        3131
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p01_2",
+      "phone": false,
+      "canvas": [
+        1919,
+        1080
+      ],
+      "artBox": [
+        0,
+        0,
+        1919,
+        1080
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p02_1",
+      "phone": false,
+      "canvas": [
+        2063,
+        1170
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        1170
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p02_2",
+      "phone": false,
+      "canvas": [
+        1020,
+        1060
+      ],
+      "artBox": [
+        0,
+        0,
+        1020,
+        1060
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p02_3",
+      "phone": false,
+      "canvas": [
+        1021,
+        1060
+      ],
+      "artBox": [
+        0,
+        0,
+        1021,
+        1060
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p02_4",
+      "phone": false,
+      "canvas": [
+        2063,
+        857
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        857
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p03_1",
+      "phone": false,
+      "canvas": [
+        1020,
+        1940
+      ],
+      "artBox": [
+        0,
+        0,
+        1020,
+        1940
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p03_2",
+      "phone": false,
+      "canvas": [
+        1021,
+        1940
+      ],
+      "artBox": [
+        0,
+        0,
+        1021,
+        1940
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p03_3",
+      "phone": false,
+      "canvas": [
+        1020,
+        1169
+      ],
+      "artBox": [
+        0,
+        0,
+        1020,
+        1169
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p03_4",
+      "phone": false,
+      "canvas": [
+        1021,
+        1169
+      ],
+      "artBox": [
+        0,
+        0,
+        1021,
+        1169
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p04_1",
+      "phone": false,
+      "canvas": [
+        2063,
+        1170
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        1170
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p04_2",
+      "phone": false,
+      "canvas": [
+        1020,
+        1060
+      ],
+      "artBox": [
+        0,
+        0,
+        1020,
+        1060
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p04_3",
+      "phone": false,
+      "canvas": [
+        1021,
+        1060
+      ],
+      "artBox": [
+        0,
+        0,
+        1021,
+        1060
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p04_4",
+      "phone": false,
+      "canvas": [
+        2063,
+        857
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        857
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p05_1",
+      "phone": false,
+      "canvas": [
+        2063,
+        1050
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        1050
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p05_2",
+      "phone": false,
+      "canvas": [
+        1020,
+        980
+      ],
+      "artBox": [
+        0,
+        0,
+        1020,
+        980
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p05_3",
+      "phone": false,
+      "canvas": [
+        1021,
+        2059
+      ],
+      "artBox": [
+        0,
+        0,
+        1021,
+        2059
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p05_4",
+      "phone": false,
+      "canvas": [
+        1020,
+        1057
+      ],
+      "artBox": [
+        0,
+        0,
+        1020,
+        1057
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p06_1",
+      "phone": false,
+      "canvas": [
+        2063,
+        1170
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        1170
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p06_2",
+      "phone": false,
+      "canvas": [
+        1020,
+        1060
+      ],
+      "artBox": [
+        0,
+        0,
+        1020,
+        1060
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p06_3",
+      "phone": false,
+      "canvas": [
+        1021,
+        1060
+      ],
+      "artBox": [
+        0,
+        0,
+        1021,
+        1060
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p06_4",
+      "phone": false,
+      "canvas": [
+        2063,
+        857
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        857
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p07_1",
+      "phone": false,
+      "canvas": [
+        2063,
+        1040
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        1040
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p07_2",
+      "phone": false,
+      "canvas": [
+        1020,
+        1020
+      ],
+      "artBox": [
+        0,
+        0,
+        1020,
+        1020
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p07_3",
+      "phone": false,
+      "canvas": [
+        1021,
+        1020
+      ],
+      "artBox": [
+        0,
+        0,
+        1021,
+        1020
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p07_4",
+      "phone": false,
+      "canvas": [
+        2063,
+        1027
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        1027
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p08_1",
+      "phone": false,
+      "canvas": [
+        2063,
+        1020
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        1020
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p08_2",
+      "phone": false,
+      "canvas": [
+        2063,
+        1020
+      ],
+      "artBox": [
+        0,
+        0,
+        2063,
+        1020
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p08_3",
+      "phone": false,
+      "canvas": [
+        1020,
+        1047
+      ],
+      "artBox": [
+        0,
+        0,
+        1020,
+        1047
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p08_4",
+      "phone": false,
+      "canvas": [
+        1021,
+        1047
+      ],
+      "artBox": [
+        0,
+        0,
+        1021,
+        1047
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p01_1",
+      "phone": true,
       "canvas": [
         960,
         1140
       ],
-      "text": [
-        "THE ROTLINE.",
-        "NEXT: THE WALL."
+      "artBox": [
+        0,
+        0,
+        960,
+        1140
       ],
-      "phone": true
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p01_2",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p02_1",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p02_2",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p02_3",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p02_4",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p03_1",
+      "phone": true,
+      "canvas": [
+        960,
+        1140
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        1140
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p03_2",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p03_3",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p03_4",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p04_1",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p04_2",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p04_3",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p04_4",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p05_1",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p05_2",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p05_3",
+      "phone": true,
+      "canvas": [
+        960,
+        1140
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        1140
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p05_4",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p06_1",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p06_2",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p06_3",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p06_4",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p07_1",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p07_2",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p07_3",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p07_4",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p08_1",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p08_2",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p08_3",
+      "phone": true,
+      "canvas": [
+        960,
+        640
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        640
+      ],
+      "reservedHeader": 0
+    },
+    {
+      "panel": "i01_p08_4",
+      "phone": true,
+      "canvas": [
+        960,
+        960
+      ],
+      "artBox": [
+        0,
+        0,
+        960,
+        960
+      ],
+      "reservedHeader": 0
     }
-  ]
+  ],
+  "version": 2,
+  "reservedHeader": 0
 }

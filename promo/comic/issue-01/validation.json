@@ -19,7 +19,9 @@
   ],
   "scriptText": "all captions, dialogue and SFX match source in print and phone layouts",
   "letteringBounds": "all within panel bounds",
+  "layoutVersion": 2,
+  "artCoverage": "all 60 print and phone panels fill their frames; no reserved lettering headers",
   "pdfPagesRendered": 10,
-  "pdfBytes": 47561045,
+  "pdfBytes": 59668000,
   "note": "RGB artwork at300dpi page dimensions; native generated panels are resampled for print."
 }

@@ -14,3 +14,5 @@ Art was created with the built-in image-generation tool, then reviewed and corre
 
 The print-sized export is2063x3131 pixels per page (300dpi including bleed). The high-quality print PDF is produced by build.py; the smaller reading PDF is committed here for easy viewing. All generated source candidates are retained under art-source/promo/. validation.json records the completed export checks.
 
+
+Revision 2 establishes the issue layout standard: a 1990s comic cover, illustrated back-cover ad, page-filling panel grids, and speech balloons placed directly over the artwork. The final story page retains its closing-caption sequence over art. Original art and scripted dialogue are preserved.

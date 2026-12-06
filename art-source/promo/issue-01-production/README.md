@@ -23,3 +23,9 @@ validate.py checks all required art, dimensions, script-text coverage and text-b
 
 This delivery is the first comic issue and its reading slides. The separate motion-comic Reel job remains a promotional capture/editing task.
 
+
+## Layout standard, revision 2
+
+The cover uses a 1990s comic corner box, enlarged native ROTLINE masthead, red issue title, cover lines and a first-issue burst. The back cover is an illustrated house ad. All eight story pages use art to the page edges with black panel borders and narrow gutters. Lettering is composited directly over the illustration; no black lettering header is reserved. layout_v2.py contains the shared print and phone renderer. The original unlettered artwork and script remain unchanged.
+
+Validation now also checks full-frame artwork coverage and over-art lettering for all 60 print and phone panel layouts.
