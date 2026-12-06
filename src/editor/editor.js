@@ -71,6 +71,7 @@ function paletteGroups() {
       ['Weapons', all.filter((id) => id.startsWith('wpk_') && keep(id))],
       ['Pickups', all.filter((id) => id.startsWith('pkp_') && keep(id))],
       ['Props', all.filter((id) => id.startsWith('prp_') && keep(id))],
+      ['Decals', all.filter((id) => id.startsWith('dcl_') && keep(id))],
     ];
   }
   return [];
@@ -240,13 +241,22 @@ function renderInspector() {
 
 function inspectThing(box, t) {
   box.append(el('h2', {}, isDoor(t.type) ? 'Door' : t.type.startsWith('ed_') ? 'Marker' : 'Thing'));
-  const types = S.manifest.assets.map((a) => a.id).filter((id) => /^(enm|bos|pkp|wpk|prp)_/.test(id) || isDoor(id)).concat(MARKERS);
+  const types = S.manifest.assets.map((a) => a.id).filter((id) => /^(enm|bos|pkp|wpk|prp|dcl)_/.test(id) || isDoor(id)).concat(MARKERS);
   box.append(field('type', input(t.type, (v) => { t.type = v; }, { list: datalist('dl-things', types) })));
   box.append(field('id', input(t.id, (v) => { if (v) t.id = v; else delete t.id; }, { placeholder: 'only needed if a trigger refers to it' })));
   box.append(field('x, y', el('div', { class: 'row' },
     input(t.x, (v) => { t.x = v; }, { type: 'number', step: isDoor(t.type) ? 1 : 0.25 }),
     input(t.y, (v) => { t.y = v; }, { type: 'number', step: isDoor(t.type) ? 1 : 0.25 }))));
-  if ('angle' in t || /^(enm|bos)_/.test(t.type) || t.type === 'ed_player_start') {
+  if (t.type.startsWith('dcl_')) {
+    // Decals turn to any angle; a wall decal sticks to the wall its facing points at.
+    const wallDecal = S.manifest.assets.find((a) => a.id === t.type)?.tags?.surface === 'wall';
+    box.append(field(wallDecal ? 'faces wall at' : 'turned', input(t.angle || 0, (v) => { t.angle = ((v % 360) + 360) % 360; }, { type: 'number', step: 15 })));
+    box.append(field('size', input(t.size ?? '', (v) => { if (v > 0) t.size = v; else delete t.size; }, { type: 'number', step: 0.1, min: 0, placeholder: wallDecal ? 'wall heights' : 'cells' })));
+    if (wallDecal) {
+      box.append(field('height', input(t.z ?? 0.5, (v) => { t.z = Math.max(0, Math.min(1, v)); }, { type: 'number', step: 0.05, min: 0, max: 1 })));
+      box.append(el('p', { class: 'hint' }, 'Sticks to the first wall within 1.5 cells in the direction it faces (Q/E turns it). Height 0 is the floor, 1 the ceiling.'));
+    }
+  } else if ('angle' in t || /^(enm|bos)_/.test(t.type) || t.type === 'ed_player_start') {
     box.append(field('facing', select(ANGLES.map((a) => [String(a), `${a}° ${['E', 'SE', 'S', 'SW', 'W', 'NW', 'N', 'NE'][a / 45]}`]), String(t.angle || 0), (v) => { t.angle = Number(v); })));
   }
   const flag = (name, label) => check((t.flags || []).includes(name), (on) => {

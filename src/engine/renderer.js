@@ -15,8 +15,37 @@ import { shade } from './color.js';
 import { flickerFrame } from './assets.js';
 import { detailFrame, pickDetail } from './detail.js';
 import { castRay } from './raycast.js';
+import { faceOf, floorUV } from './decals.js';
 
 const TAU = Math.PI * 2;
+
+/**
+ * Draw the newest floor decal covering floor point (fx, fy) into pixel k, lit `s`.
+ * True if one did; false leaves the floor to be drawn.
+ */
+// A decal's texture, looked up once a frame (art can arrive mid-game, so not once for good).
+let decalFrame = 0;
+function decalTex(dc, assets) {
+  if (dc.frameNo !== decalFrame) { dc.frameNo = decalFrame; dc.t0 = assets.frame(dc.id); }
+  return dc.t0;
+}
+
+function floorDecal(list, fx, fy, pxPerUnit, assets, buf, glow, k, s) {
+  for (let n = list.length - 1; n >= 0; n--) {
+    const dc = list[n];
+    const uv = floorUV(dc, fx, fy);
+    if (!uv) continue;
+    const t0 = decalTex(dc, assets);
+    const t = t0.detail ? pickDetail(t0, (pxPerUnit * dc.size) / t0.w) : t0;
+    const i = Math.min(t.h - 1, (uv[1] * t.h) | 0) * t.w + Math.min(t.w - 1, (uv[0] * t.w) | 0);
+    const c = t.data[i];
+    if ((c >>> 24) < 128) continue;
+    if (t.bright[i]) buf[k] = glow[k] = c | 0xff000000;
+    else buf[k] = shade(c, s);
+    return true;
+  }
+  return false;
+}
 
 export class Renderer {
   constructor(scale = 1) {
@@ -69,6 +98,8 @@ export class Renderer {
 
   render(world) {
     const { level, assets, player, time } = world;
+    const decals = world.decals || null;
+    decalFrame++;
     if (level !== this.level || (level.version || 0) !== this.levelVersion) this.prepare(level);
     detailFrame();
     this.buf.fill(0); // the HUD layer starts transparent
@@ -142,6 +173,26 @@ export class Renderer {
           else buf[k] = shade(c, s);
         }
       }
+      // Decals on this face of the wall, over the column just drawn, lit like the wall.
+      const wallDecals = decals && ci >= 0 && !hit.door && !hit.jamb ? decals.wallAt(ci, faceOf(hit.side, rdx, rdy)) : undefined;
+      if (wallDecals) {
+        for (const dc of wallDecals) {
+          const du = (hit.u - dc.u) / dc.size + 0.5;
+          if (du < 0 || du >= 1) continue;
+          const dt0 = decalTex(dc, assets);
+          const dt = dt0.detail ? pickDetail(dt0, (lineH * dc.size) / dt0.h) : dt0;
+          const dTop = top + (dc.v - dc.half) * lineH, dH = dc.size * lineH;
+          const ys = Math.max(y0, Math.ceil(dTop)), ye = Math.min(y1, Math.ceil(dTop + dH));
+          const dcol = Math.min(dt.w - 1, Math.floor(du * dt.w)), ddata = dt.data, dbright = dt.bright;
+          for (let y = ys, k = ys * VW + x; y < ye; y++, k += VW) {
+            const i = Math.min(dt.h - 1, Math.floor(((y - dTop) / dH) * dt.h)) * dt.w + dcol;
+            const c = ddata[i];
+            if ((c >>> 24) < 128) continue;
+            if (dbright[i]) buf[k] = glow[k] = c | 0xff000000;
+            else { buf[k] = shade(c, s); glow[k] = 0; }
+          }
+        }
+      }
     }
 
     // ---------------------------------------------------------------- sky + flats
@@ -185,6 +236,7 @@ export class Renderer {
       // so it's looked up again only when the cell changes.
       let lastCx = -0x7fffffff, lastCy = -0x7fffffff;
       let ti = -1, s = 0, t = null, tdata = null, tbright = null, tw = 0, th = 0, inside = false;
+      let flatDecals; // floor decals touching this cell, if any
       const row = y * VW;
       for (let x = 0; x < VW; x++, fx += stepX, fy += stepY) {
         if (y >= wallTop[x] && y < wallBot[x]) continue; // a wall is drawn here
@@ -200,12 +252,14 @@ export class Renderer {
             if (t.detail) t = pickDetail(t, pxPerUnit / t.w);
             tdata = t.data; tbright = t.bright; tw = t.w; th = t.h;
             s = Math.max(0, Math.min(256, Math.round(fall * light[ci])));
-          }
+            flatDecals = floor && decals ? decals.floorAt(ci) : undefined;
+          } else flatDecals = undefined;
         }
         if (ti < 0) {
           buf[row + x] = floor ? 0xff0b0a0c : (skyData[skyRow + skyU[x]] | 0xff000000) >>> 0;
           continue;
         }
+        if (flatDecals && floorDecal(flatDecals, fx, fy, pxPerUnit, assets, buf, glow, row + x, s)) continue;
         // (fx - cx) is in [0, 1), so truncating with | 0 is the same as Math.floor.
         const i = ((((fy - cy) * th) | 0) & (th - 1)) * tw + ((((fx - cx) * tw) | 0) & (tw - 1));
         const c = tdata[i];

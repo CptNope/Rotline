@@ -252,13 +252,13 @@ Make these first. Attach each one as the image or character reference when gener
 | `prp_hive_pod` | 64×64 | 2 | ai | 2 | fleshy pod with something moving inside <br><sub>Generate as one strip so the frames match.</sub> |
 | `prp_hive_stalk` | 64×128 | 1 | ai | 2 | tall fungal stalk with a glowing cap <br><sub>glow</sub> |
 | `prp_hive_cocoon` | 64×128 | 1 | ai | 3 | upright human shape wrapped in white mycelium |
-| `dcl_blood_floor_a` | 64×64 | 1 | ai | 3 | blood splatter seen from directly above <br><sub>Decals need engine support for flat sprites. Skip them if the engine lacks it.</sub> |
-| `dcl_blood_floor_b` | 64×64 | 1 | ai | 3 | blood pool with drag marks seen from directly above <br><sub>Decals need engine support for flat sprites. Skip them if the engine lacks it.</sub> |
-| `dcl_blood_wall_a` | 64×64 | 1 | ai | 3 | blood spray, flat on a wall <br><sub>Decals need engine support for flat sprites. Skip them if the engine lacks it.</sub> |
-| `dcl_blood_wall_b` | 64×64 | 1 | ai | 3 | bloody handprint smear, flat on a wall <br><sub>Decals need engine support for flat sprites. Skip them if the engine lacks it.</sub> |
-| `dcl_scorch` | 64×64 | 1 | ai | 3 | black scorch mark from an explosion, seen from directly above <br><sub>Decals need engine support for flat sprites. Skip them if the engine lacks it.</sub> |
-| `dcl_bullethole` | 16×16 | 1 | ai | 3 | single bullet hole with cracks <br><sub>Decals need engine support for flat sprites. Skip them if the engine lacks it.</sub> |
-| `dcl_puddle` | 64×64 | 1 | ai | 3 | dark water puddle seen from directly above <br><sub>Decals need engine support for flat sprites. Skip them if the engine lacks it.</sub> |
+| `dcl_blood_floor_a` | 64×64 | 1 | ai | 3 | blood splatter seen from directly above <br><sub>Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.</sub> |
+| `dcl_blood_floor_b` | 64×64 | 1 | ai | 3 | blood pool with drag marks seen from directly above <br><sub>Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.</sub> |
+| `dcl_blood_wall_a` | 64×64 | 1 | ai | 3 | blood spray, flat on a wall <br><sub>Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.</sub> |
+| `dcl_blood_wall_b` | 64×64 | 1 | ai | 3 | bloody handprint smear, flat on a wall <br><sub>Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.</sub> |
+| `dcl_scorch` | 64×64 | 1 | ai | 3 | black scorch mark from an explosion, seen from directly above <br><sub>Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.</sub> |
+| `dcl_bullethole` | 16×16 | 1 | ai | 3 | single bullet hole with cracks <br><sub>Sticks flat to a wall: seen straight on, centred, with clear magenta all round so no edge touches the canvas.</sub> |
+| `dcl_puddle` | 64×64 | 1 | ai | 3 | dark water puddle seen from directly above <br><sub>Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.</sub> |
 
 ## Doors, switches and interactive walls
 

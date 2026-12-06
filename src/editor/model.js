@@ -126,7 +126,7 @@ export class EditorLevel {
 
   addThing(type, x, y) {
     const t = isDoor(type) ? { type, x: Math.floor(x), y: Math.floor(y) } : { type, x: snap(x), y: snap(y) };
-    if (type.startsWith('enm_') || type.startsWith('bos_') || type === 'ed_player_start') t.angle = 0;
+    if (type.startsWith('enm_') || type.startsWith('bos_') || type.startsWith('dcl_') || type === 'ed_player_start') t.angle = 0;
     if (isDoor(type) || type === 'ed_spawner') t.id = this.uniqueId(isDoor(type) ? 'door' : 'sp');
     if (type === 'ed_player_start') this.things = this.things.filter((o) => o.type !== 'ed_player_start');
     this.things.push(t);

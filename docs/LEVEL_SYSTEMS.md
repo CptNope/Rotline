@@ -71,6 +71,13 @@ A trigger's `requires` can hold `key` (a keycard colour), `kills` (a kill count)
   "actions": [{ "do": "open", "target": "gate_main" }] }
 ```
 
+**Decals** (`dcl_*`) are things that become part of a surface ([Decals in ENGINE.md](ENGINE.md#decals)). A floor decal lies at its x, y turned to `angle` (any number of degrees). A wall decal sticks to the first wall within 1.5 cells in the direction `angle` points, at height `z` (0 = floor, 1 = ceiling, default 0.5); place it just in front of the wall, facing it. Both take an optional `size`: cells for a floor decal, wall heights for a wall decal (default: from the art's canvas).
+
+```json
+{ "type": "dcl_blood_floor_a", "x": 8.5, "y": 4.25, "angle": 30 },
+{ "type": "dcl_blood_wall_a", "x": 3.5, "y": 1.4, "angle": 270, "z": 0.6 }
+```
+
 Each breaker's own actions end with `{ "do": "trigger", "target": "t_power" }`. Editor markers are `ed_player_start`, `ed_spawner`, `ed_item_spawn`, `ed_trigger`, `ed_script`, `ed_light`, `ed_sound`, `ed_secret`, `ed_exit` and `ed_waypoint`. They're invisible in the game, and spawn actions refer to them by `id`.
 
 **Floors** can do something to the player: `flr_water` slows you to 70% and splashes, `flr_mud` and `flr_flesh` slow you a little, and `flr_acid` slows you and burns 6 health every half second. The numbers are in `FLOORS` in `src/game/defs.js`.
