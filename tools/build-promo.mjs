@@ -40,11 +40,14 @@ const master = (id) => `promo/master/${id}.png`;
 // ------------------------------------------------------------------ 1. comic references (make these first)
 const REF_STYLE = S.COMIC_STYLE.replace(', no panel borders', '');
 for (const [id, c] of Object.entries(S.CAST)) {
+  if (c.from) check(S.CAST[c.from], `${id}: from ${c.from} isn't in the cast`);
+  const earlier = c.from ? S.CAST[c.from] : null;
   add({ id: `ref_${id}`, group: 'Comic references', kind: 'generate', at: S.GENERATE_AT.landscape, file: `promo/comic/references/${id}.png`, raw: `art-source/promo/ref_${id}/`,
     title: `${c.name}: character sheet`,
-    prompt: `character reference sheet of ${c.canon}, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background, ${REF_STYLE}`,
+    ...(earlier && { references: [`promo/comic/references/${c.from}.png`] }),
+    prompt: `character reference sheet of ${c.canon}, the same person shown full figure from the front, three-quarter, side and back, plus three head close-ups (neutral, angry, afraid), on a plain light grey background${earlier ? `. This is ${earlier.name} at a later time: the same face and build as the attached sheet, changed only as described` : ''}, ${REF_STYLE}`,
     negative: S.COMIC_NEGATIVE.replace('multiple panels, comic page layout, ', ''),
-    note: 'Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character.' });
+    note: `Generate until the face, scar side, hair and costume match the canon exactly. This sheet is attached to every panel with this character.${earlier ? ` Attach ${earlier.name}'s locked sheet: same face, older or changed only as the canon says.` : ''}` });
 }
 for (const [id, p] of Object.entries(S.PLACES)) {
   add({ id: `ref_place_${id}`, group: 'Comic references', kind: 'generate', at: S.GENERATE_AT.landscape, file: `promo/comic/references/place_${id}.png`, raw: `art-source/promo/ref_place_${id}/`,
@@ -120,7 +123,7 @@ for (const issue of S.ISSUES) {
       add({ id, group: `Comic issue ${issue.n}`, kind: 'generate', at: S.GENERATE_AT[S.SHAPES[p.shape].at], file: `${dir}/panels/${id}.png`, raw: `art-source/promo/${id}/`,
         references: [...p.cast.map((cid) => `promo/comic/references/${cid}.png`), `promo/comic/references/place_${p.place}.png`],
         title: `Issue #${issue.n}, page ${page.n}, panel ${i + 1}`,
-        prompt: `${S.SHAPES[p.shape].what}, ${S.SHOTS[p.shot]}: ${p.action}. ${p.cast.map(castLine).join('. ')}${p.cast.length ? '. ' : ''}Setting: ${S.PLACES[p.place]}. Mood and light: ${p.mood}${words ? '. Leave a calm, uncluttered area along the top of the panel for lettering' : ''}. ${S.COMIC_STYLE}`,
+        prompt: `${S.SHAPES[p.shape].what}, ${S.SHOTS[p.shot]}: ${p.action}. ${p.cast.map(castLine).join('. ')}${p.cast.length ? '. ' : ''}Setting: ${S.PLACES[p.place]}. Mood and light: ${p.mood}${p.continuity ? `. Continuity: ${p.continuity}` : ''}${words ? '. Leave a calm, uncluttered area along the top of the panel for lettering' : ''}. ${S.COMIC_STYLE}`,
         negative: S.COMIC_NEGATIVE, copy: { caption: p.caption || [], dialogue: p.dialogue || [], sfx: p.sfx || null } });
     });
   });
