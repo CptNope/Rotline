@@ -1,0 +1,25 @@
+{
+  "method": "hand-authored native pixel grids",
+  "assets": [
+    {
+      "id": "fx_nail",
+      "canvas": [
+        16,
+        16
+      ],
+      "glow": false,
+      "instructions": "Draw by hand at 16 x 16: single steel nail in flight, side view.",
+      "note": "Quicker to draw by hand in Aseprite than to generate at this size."
+    },
+    {
+      "id": "fx_tracer",
+      "canvas": [
+        16,
+        16
+      ],
+      "glow": true,
+      "instructions": "Draw by hand at 16 x 16: enemy bullet tracer, short bright streak.",
+      "note": "Quicker to draw by hand in Aseprite than to generate at this size."
+    }
+  ]
+}

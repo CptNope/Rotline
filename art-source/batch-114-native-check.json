@@ -1,0 +1,43 @@
+{
+  "baselineCommit": "f62a5d85414c79485cb6914dbb4c6b4ecb2c03bd",
+  "unchangedExistingHD": 507,
+  "hdIndexUnchanged": true,
+  "hdMapUnchanged": true,
+  "preservedMapEntries": 488,
+  "frames": [
+    {
+      "file": "assets/sprites/fx/fx_nail.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "box": [
+        1,
+        5,
+        14,
+        10
+      ],
+      "opaquePixels": 33,
+      "fullbrightPixels": 0,
+      "clearMargins": true,
+      "hd": "native hand art, intentionally absent from HD index"
+    },
+    {
+      "file": "assets/sprites/fx/fx_tracer.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "box": [
+        2,
+        7,
+        14,
+        9
+      ],
+      "opaquePixels": 20,
+      "fullbrightPixels": 20,
+      "clearMargins": true,
+      "hd": "native hand art, intentionally absent from HD index"
+    }
+  ]
+}

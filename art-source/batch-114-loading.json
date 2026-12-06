@@ -1,0 +1,31 @@
+{
+  "kind": "workspace engine texture-loading check",
+  "real": 2,
+  "placeholders": 0,
+  "frames": [
+    {
+      "id": "fx_nail",
+      "canvas": [
+        16,
+        16
+      ],
+      "frames": 1,
+      "opaquePixels": 33,
+      "fullbrightPixels": 0,
+      "placeholder": false,
+      "source": "hand"
+    },
+    {
+      "id": "fx_tracer",
+      "canvas": [
+        16,
+        16
+      ],
+      "frames": 1,
+      "opaquePixels": 20,
+      "fullbrightPixels": 20,
+      "placeholder": false,
+      "source": "hand"
+    }
+  ]
+}

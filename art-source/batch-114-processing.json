@@ -1,0 +1,40 @@
+{
+  "symbols": {
+    "0": 0,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "a": 35,
+    "b": 36,
+    "c": 37
+  },
+  "frames": [
+    {
+      "id": "fx_nail",
+      "file": "assets/sprites/fx/fx_nail.png",
+      "source": "art-source/fx_nail/source-grid.txt",
+      "canvas": [
+        16,
+        16
+      ],
+      "method": "hand-authored native pixel grid",
+      "opaquePixels": 33,
+      "fullbrightPixels": 0,
+      "hd": "intentionally native: manifest hand job"
+    },
+    {
+      "id": "fx_tracer",
+      "file": "assets/sprites/fx/fx_tracer.png",
+      "source": "art-source/fx_tracer/source-grid.txt",
+      "canvas": [
+        16,
+        16
+      ],
+      "method": "hand-authored native pixel grid",
+      "opaquePixels": 20,
+      "fullbrightPixels": 20,
+      "hd": "intentionally native: manifest hand job"
+    }
+  ]
+}
