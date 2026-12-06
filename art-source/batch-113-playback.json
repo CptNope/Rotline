@@ -1,0 +1,61 @@
+{
+  "kind": "engine looping effect playback with real native PNGs",
+  "engineReference": {
+    "commit": "26d274173b13d5d33274f17b1a1a810402eab661",
+    "file": "src/game/entities.js",
+    "blob": "89b394b1f021e5b229a91e6d4ae47cab0b2748f7",
+    "effectClassSHA256": "6ce0bf801cef4a65f13f78aca7442f54f10113ad4489a0bf75a194206238f698"
+  },
+  "effect": "fx_toxic_cloud",
+  "animationFps": 14,
+  "loop": true,
+  "lifetime": 5,
+  "nonEmissive": true,
+  "firstTwoCycles": [
+    {
+      "frameIndex": 0,
+      "time": 0,
+      "pixelsSHA256": "e1f235cd93e6506b45e52e62970ea9bbf1dca3ce8d7609c9f57b375b50f110f8"
+    },
+    {
+      "frameIndex": 1,
+      "time": 0.08333333333333333,
+      "pixelsSHA256": "1b76cbd55b88f2a6ba734473ed2ef63b7647f3563bc502500c8c264c5c9fda25"
+    },
+    {
+      "frameIndex": 2,
+      "time": 0.15,
+      "pixelsSHA256": "b71c7a22042e4996f184366673feb278301c52474dfffd86908d17052021e381"
+    },
+    {
+      "frameIndex": 3,
+      "time": 0.21666666666666665,
+      "pixelsSHA256": "71debebc3b9bebb29f5962711fd2fd90fdf1629fb74ca6421e944eb2a6664080"
+    },
+    {
+      "frameIndex": 0,
+      "time": 0.3,
+      "pixelsSHA256": "e1f235cd93e6506b45e52e62970ea9bbf1dca3ce8d7609c9f57b375b50f110f8"
+    },
+    {
+      "frameIndex": 1,
+      "time": 0.36666666666666664,
+      "pixelsSHA256": "1b76cbd55b88f2a6ba734473ed2ef63b7647f3563bc502500c8c264c5c9fda25"
+    },
+    {
+      "frameIndex": 2,
+      "time": 0.4333333333333333,
+      "pixelsSHA256": "b71c7a22042e4996f184366673feb278301c52474dfffd86908d17052021e381"
+    },
+    {
+      "frameIndex": 3,
+      "time": 0.5166666666666666,
+      "pixelsSHA256": "71debebc3b9bebb29f5962711fd2fd90fdf1629fb74ca6421e944eb2a6664080"
+    }
+  ],
+  "frameChanges": 70,
+  "hazardCallbacks": 10,
+  "removedAfterLifetime": true,
+  "removedAt": 5.016666666666654,
+  "hdValidatedSeparately": true
+}
