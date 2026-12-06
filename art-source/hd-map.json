@@ -1356,6 +1356,45 @@
   "note": "Sparse crack edit on the existing brick HD tile.",
   "variantOf": "assets/textures/walls/tex_z1_brick_a.png"
  },
+ "assets/sprites/doors/int_switch_breaker_f1.png": {
+  "raw": "art-source/int_switch_breaker/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.116,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed full-tile source crop."
+ },
+ "assets/sprites/doors/int_switch_breaker_f2.png": {
+  "raw": "art-source/int_switch_breaker/raw.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.123,
+  "status": "ok",
+  "locked": true,
+  "note": "Raised grip and contact sparks on the exact off-state breaker HD base.",
+  "variantOf": "assets/sprites/doors/int_switch_breaker_f1.png"
+ },
  "assets/sprites/doors/int_switch_button_f1.png": {
   "raw": "art-source/int_switch_button/raw.png",
   "box": [

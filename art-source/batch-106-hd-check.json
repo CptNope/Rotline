@@ -1,0 +1,91 @@
+{
+  "baselineCommit": "1f2edb7896ac6921c50ea9a1a45b4cf3ba1fe75d",
+  "unchangedExistingHD": 477,
+  "preservedMapEntries": 458,
+  "changedNativePixels": 67,
+  "unchangedOutsideSwitch": true,
+  "tileEdgesUnchanged": true,
+  "newMatches": {
+    "assets/sprites/doors/int_switch_breaker_f1.png": {
+      "raw": "art-source/int_switch_breaker/raw.png",
+      "box": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.116,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed full-tile source crop."
+    },
+    "assets/sprites/doors/int_switch_breaker_f2.png": {
+      "raw": "art-source/int_switch_breaker/raw.png",
+      "box": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.123,
+      "status": "ok",
+      "locked": true,
+      "note": "Raised grip and contact sparks on the exact off-state breaker HD base.",
+      "variantOf": "assets/sprites/doors/int_switch_breaker_f1.png"
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/doors/int_switch_breaker_f1.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaque": true,
+      "palette": "pass",
+      "fullbrightPixels": 0
+    },
+    {
+      "file": "assets/sprites/doors/int_switch_breaker_f2.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaque": true,
+      "palette": "pass",
+      "fullbrightPixels": 11
+    },
+    {
+      "file": "assets-hd/sprites/doors/int_switch_breaker_f1.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaque": true,
+      "palette": "pass",
+      "fullbrightPixels": 0
+    },
+    {
+      "file": "assets-hd/sprites/doors/int_switch_breaker_f2.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaque": true,
+      "palette": "pass",
+      "fullbrightPixels": 176
+    }
+  ]
+}
