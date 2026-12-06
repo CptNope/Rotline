@@ -1,0 +1,12 @@
+{
+  "kind": "workspace AssetStore texture loading; no browser capture",
+  "id": "ui_title_bg",
+  "real": 1,
+  "placeholders": 0,
+  "canvas": [
+    384,
+    216
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0
+}

@@ -1,0 +1,35 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "assets/ui/ui_intro_road.png",
+  "asset": {
+    "id": "ui_title_bg",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      384,
+      216
+    ],
+    "source": "ai",
+    "subject": "lone survivor silhouette facing the floodlit quarantine wall at dusk, burning city behind",
+    "glow": false,
+    "images": 1,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_title_bg",
+        "state": null,
+        "frames": 1,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_title_bg.png"
+        ],
+        "prompt": "lone survivor silhouette facing the floodlit quarantine wall at dusk, burning city behind, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+      }
+    ]
+  },
+  "prompt": "lone survivor silhouette facing the floodlit quarantine wall at dusk, burning city behind, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters\n\nComposition for this project's 384x216 title screen: one wide 16:9 picture, fully opaque. Leave the entire top third dark, quiet smoky sky for a separately drawn logo. Keep the right middle relatively calm for a separately drawn menu. Survivor at lower left of centre, seen from behind on rubble, facing the quarantine wall. Two slender floodlight towers rise above the wall at mid-height; their beams sweep through smoke. A ruined burning skyline is visible beyond the wall. Warm dusk at the horizon; dark foreground. The survivor is a mostly dark silhouette with a small red bandana at his neck, worn brown jacket and backpack. Both arms present. Do not introduce weapons, text, symbols or lettering. Reference image is visual continuity for the survivor's clothes, rear silhouette, warm ruined-city palette and road leading toward the wall; compose a new, more open title view. Crisp 1990s pixel art, broad readable clusters, sparse highlights, no smooth painted shading.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+}

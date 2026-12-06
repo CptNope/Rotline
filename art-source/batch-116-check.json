@@ -1,0 +1,21 @@
+{
+  "canvas": [
+    384,
+    216
+  ],
+  "opaquePixels": 82944,
+  "offPalettePixels": 0,
+  "softAlphaPixels": 0,
+  "fullbrightPixels": 0,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_title_bg.png"
+  ],
+  "currentRemoteBase": "62fde699cce6a7bcbc44f84edbad0dada706d8d8",
+  "tier2": [
+    396,
+    448
+  ],
+  "logoPreview": "Existing logo at the engine drawTitle position: x=64,y=18; offline layout preview, no menu or browser capture"
+}

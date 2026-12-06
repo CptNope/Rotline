@@ -1,0 +1,42 @@
+{
+  "id": "ui_title_bg",
+  "file": "assets/ui/ui_title_bg.png",
+  "raw": "art-source/ui_title_bg/raw.png",
+  "rawCanvas": [
+    1672,
+    941
+  ],
+  "canvas": [
+    384,
+    216
+  ],
+  "method": "whole-image nearest-neighbour sampling, palette quantization without dithering",
+  "paletteIndices": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    30,
+    31
+  ],
+  "opaquePixels": 82944,
+  "fullbrightPixels": 0,
+  "hd": "UI stays native by the art bible and HD category policy"
+}
