@@ -4511,6 +4511,102 @@
   "score": 0.074,
   "status": "ok"
  },
+ "assets/sprites/fx/fx_fire_loop_f1.png": {
+  "raw": "art-source/fx_fire_loop/raw.png",
+  "box": [
+   50.90625,
+   192.65625,
+   483.609375,
+   549
+  ],
+  "at": [
+   6,
+   22,
+   51,
+   42
+  ],
+  "score": 0.092,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+  "normalPalette": [
+   11,
+   12,
+   13
+  ]
+ },
+ "assets/sprites/fx/fx_fire_loop_f2.png": {
+  "raw": "art-source/fx_fire_loop/raw.png",
+  "box": [
+   602.390625,
+   192.65625,
+   1018.125,
+   549
+  ],
+  "at": [
+   7,
+   22,
+   49,
+   42
+  ],
+  "score": 0.091,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+  "normalPalette": [
+   11,
+   12,
+   13
+  ]
+ },
+ "assets/sprites/fx/fx_fire_loop_f3.png": {
+  "raw": "art-source/fx_fire_loop/raw.png",
+  "box": [
+   1145.390625,
+   192.65625,
+   1569.609375,
+   549
+  ],
+  "at": [
+   7,
+   22,
+   50,
+   42
+  ],
+  "score": 0.098,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+  "normalPalette": [
+   11,
+   12,
+   13
+  ]
+ },
+ "assets/sprites/fx/fx_fire_loop_f4.png": {
+  "raw": "art-source/fx_fire_loop/raw.png",
+  "box": [
+   1679.90625,
+   226.59375,
+   2112.609375,
+   549
+  ],
+  "at": [
+   6,
+   26,
+   51,
+   38
+  ],
+  "score": 0.092,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+  "normalPalette": [
+   11,
+   12,
+   13
+  ]
+ },
  "assets/sprites/fx/fx_gibs_f1.png": {
   "raw": "art-source/fx_gibs/raw.png",
   "box": [

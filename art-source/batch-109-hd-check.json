@@ -1,0 +1,262 @@
+{
+  "baselineCommit": "f520e2007896fd0e5811b14bb3e64bb734a9a86c",
+  "unchangedExistingHD": 489,
+  "preservedMapEntries": 470,
+  "fixedScaleAndGroundBaseline": true,
+  "transitions": [
+    {
+      "resolution": 64,
+      "adjacentSilhouetteIoU_includingWrap": [
+        0.553,
+        0.569,
+        0.64,
+        0.8
+      ]
+    },
+    {
+      "resolution": 256,
+      "adjacentSilhouetteIoU_includingWrap": [
+        0.556,
+        0.577,
+        0.653,
+        0.802
+      ]
+    }
+  ],
+  "newMatches": {
+    "assets/sprites/fx/fx_fire_loop_f1.png": {
+      "raw": "art-source/fx_fire_loop/raw.png",
+      "box": [
+        50.90625,
+        192.65625,
+        483.609375,
+        549
+      ],
+      "at": [
+        6,
+        22,
+        51,
+        42
+      ],
+      "score": 0.092,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+      "normalPalette": [
+        11,
+        12,
+        13
+      ]
+    },
+    "assets/sprites/fx/fx_fire_loop_f2.png": {
+      "raw": "art-source/fx_fire_loop/raw.png",
+      "box": [
+        602.390625,
+        192.65625,
+        1018.125,
+        549
+      ],
+      "at": [
+        7,
+        22,
+        49,
+        42
+      ],
+      "score": 0.091,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+      "normalPalette": [
+        11,
+        12,
+        13
+      ]
+    },
+    "assets/sprites/fx/fx_fire_loop_f3.png": {
+      "raw": "art-source/fx_fire_loop/raw.png",
+      "box": [
+        1145.390625,
+        192.65625,
+        1569.609375,
+        549
+      ],
+      "at": [
+        7,
+        22,
+        50,
+        42
+      ],
+      "score": 0.098,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+      "normalPalette": [
+        11,
+        12,
+        13
+      ]
+    },
+    "assets/sprites/fx/fx_fire_loop_f4.png": {
+      "raw": "art-source/fx_fire_loop/raw.png",
+      "box": [
+        1679.90625,
+        226.59375,
+        2112.609375,
+        549
+      ],
+      "at": [
+        6,
+        26,
+        51,
+        38
+      ],
+      "score": 0.092,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+      "normalPalette": [
+        11,
+        12,
+        13
+      ]
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/fx/fx_fire_loop_f1.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "box": [
+        6,
+        22,
+        57,
+        64
+      ],
+      "opaquePixels": 1068,
+      "fullbrightPixels": 773,
+      "bottomAnchored": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_fire_loop_f2.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "box": [
+        7,
+        22,
+        56,
+        64
+      ],
+      "opaquePixels": 1064,
+      "fullbrightPixels": 811,
+      "bottomAnchored": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_fire_loop_f3.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "box": [
+        7,
+        22,
+        57,
+        64
+      ],
+      "opaquePixels": 1083,
+      "fullbrightPixels": 792,
+      "bottomAnchored": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_fire_loop_f4.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "box": [
+        6,
+        26,
+        57,
+        64
+      ],
+      "opaquePixels": 1047,
+      "fullbrightPixels": 777,
+      "bottomAnchored": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_fire_loop_f1.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "box": [
+        24,
+        89,
+        227,
+        256
+      ],
+      "opaquePixels": 17397,
+      "fullbrightPixels": 12626,
+      "bottomAnchored": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_fire_loop_f2.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "box": [
+        28,
+        89,
+        224,
+        256
+      ],
+      "opaquePixels": 17215,
+      "fullbrightPixels": 13032,
+      "bottomAnchored": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_fire_loop_f3.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "box": [
+        28,
+        89,
+        228,
+        256
+      ],
+      "opaquePixels": 17489,
+      "fullbrightPixels": 12865,
+      "bottomAnchored": true,
+      "palette": "warm flame ramps only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_fire_loop_f4.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "box": [
+        25,
+        104,
+        228,
+        256
+      ],
+      "opaquePixels": 16901,
+      "fullbrightPixels": 12514,
+      "bottomAnchored": true,
+      "palette": "warm flame ramps only"
+    }
+  ]
+}
