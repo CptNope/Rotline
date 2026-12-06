@@ -1,0 +1,37 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "assets/ui/ui_title_sky.png",
+  "transparentBackground": true,
+  "asset": {
+    "id": "ui_title_city",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      384,
+      216
+    ],
+    "source": "ai",
+    "subject": "a band of burning city skyline silhouettes across the lower half, ruined towers, fires and smoke columns",
+    "glow": true,
+    "note": "Title layer 2 of 4. Everything above the skyline must key out to transparent.",
+    "images": 1,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_title_city",
+        "state": null,
+        "frames": 1,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_title_city.png"
+        ],
+        "prompt": "a band of burning city skyline silhouettes across the lower half, ruined towers, fires and smoke columns, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+      }
+    ]
+  },
+  "prompt": "a band of burning city skyline silhouettes across the lower half, ruined towers, fires and smoke columns, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters\n\nProduction layout: this is ONLY the distant city layer for a 384x216 layered title screen. Entire upper half empty and transparent. A continuous dark ruined-city silhouette runs across the LOWER HALF, extending to left/right/bottom edges. Tallest broken towers begin at approximately y=108 of 216; most rooflines lower than that. Irregular ruined apartment blocks, shattered towers, sparse orange fires and attached smoke columns. Strong broad silhouettes, low detail at this small scale. Lower quarter dark continuous building mass. No foreground, street, ground, quarantine wall, floodlight towers, people, sky or beams. Reference is the already finished sky layer ONLY for lighting, palette and pixel-cluster style; do not copy the sky into this layer. Fire cores use pale warm yellow with orange edges; structures and smoke stay dark charcoal, rust and brown. Crisp stepped pixel edges, no soft halo or translucent smoke. The magenta mentioned in the base prompt is the pipeline's transparency key: deliver genuine transparent negative space, with clean opaque skyline pixels and no visible magenta. No text or logos.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+}

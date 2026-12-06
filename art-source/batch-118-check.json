@@ -1,0 +1,22 @@
+{
+  "canvas": [
+    384,
+    216
+  ],
+  "opaquePixels": 22319,
+  "offPalettePixels": 0,
+  "softAlphaPixels": 0,
+  "fullbrightPixels": 211,
+  "emptyTopHalf": true,
+  "firstOpaqueRow": 114,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_title_city.png"
+  ],
+  "tier2": [
+    398,
+    448
+  ],
+  "preview": "Sky and city only, with logo at engine position; layered title is not yet activated"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "workspace AssetStore with upstream title layer compositing",
+  "upstreamCommit": "ce2d759211d96fcd0d93e6380d06bb6d17d0b451",
+  "real": 3,
+  "placeholders": 0,
+  "canvas": [
+    384,
+    216
+  ],
+  "fullbrightPixels": 211,
+  "emptyTopHalf": true,
+  "checkedCameraPositions": [
+    -1,
+    0,
+    1
+  ],
+  "skyDrift": 2,
+  "cityDrift": 4,
+  "edgeGaps": 0,
+  "transparentAreasPreserveSky": true,
+  "layeredTitleReady": false,
+  "fallbackBackdropPreserved": true,
+  "browserCapture": false
+}
