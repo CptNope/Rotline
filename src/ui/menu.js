@@ -151,7 +151,8 @@ export class Menu {
         this.button('Levels', () => this.push('levels'), { quiet: true }),
         this.button('Level editor', () => g.openEditor()),
         this.button('Settings', () => this.push('settings'), { quiet: true }),
-        this.button('Controls', () => this.push('controls'), { quiet: true })),
+        this.button('Controls', () => this.push('controls'), { quiet: true }),
+        this.button('Intro', () => g.playIntro())),
       g.artCount.total ? el('p', { class: 'foot' }, `Art: ${g.artCount.done} of ${g.artCount.total} images finished`) : null);
   }
 

@@ -8,6 +8,7 @@
 //   ?god=1                  the player takes no damage (same as Settings → Invincible)
 //   ?video=arcade|clean|off  screen filter preset for this visit
 //   ?scale=1..4|auto        render resolution for this visit
+//   ?intro=1                play the story intro straight away (it plays before the first New game anyway)
 
 import { AudioSystem } from './audio/audio.js';
 import { ASSET_ROOT, TICK } from './config.js';
@@ -26,6 +27,8 @@ import { generatorContext } from './procgen/generate.js';
 import { Hud } from './game/hud.js';
 import { World } from './game/world.js';
 import { Menu } from './ui/menu.js';
+import { INTRO_CARDS, Intro } from './ui/intro.js';
+import { TITLE_IDS, TitleScene } from './ui/title-scene.js';
 
 const params = new URLSearchParams(location.search);
 const canvas = document.getElementById('screen');
@@ -65,7 +68,10 @@ class Game {
     this.input = new Input(canvas);
     this.menu = new Menu(this, document.getElementById('menu'));
     this.world = null;
-    this.mode = 'title'; // title | loading | ready (waiting for the mouse) | playing | paused
+    this.mode = 'title'; // title | intro | loading | ready (waiting for the mouse) | playing | paused
+    this.intro = null; // the story intro while it plays (src/ui/intro.js)
+    this.titleScene = new TitleScene(assets);
+    this.titleT = 0;
     this.acc = 0;
     this.last = performance.now();
     this.fps = { frames: 0, t: 0, value: 0 };
@@ -88,6 +94,13 @@ class Game {
 
     // Esc while waiting for a click opens the pause menu (while playing, the browser's Esc releases the mouse, which pauses).
     addEventListener('keydown', (e) => { if (e.key === 'Escape' && this.mode === 'ready' && !this.menu.isOpen) this.pause(); });
+    // During the intro: Esc skips it, any other key or a click skips a card.
+    addEventListener('keydown', (e) => {
+      if (this.mode !== 'intro' || e.repeat) return;
+      e.preventDefault();
+      if (e.key === 'Escape') this.intro.finish(); else this.intro.next();
+    });
+    canvas.addEventListener('pointerdown', () => { if (this.mode === 'intro') this.intro.next(); });
     canvas.addEventListener('click', () => {
       if (this.mode === 'ready' || (this.mode === 'paused' && !this.menu.isOpen)) this.input.lock();
     });
@@ -198,7 +211,33 @@ class Game {
 
   newGame() {
     progress.clear();
+    // The first New game in this browser opens with the story.
+    if (!store.get('rotline.introSeen')) {
+      this.playIntro(() => this.startLevel(this.levels[0].id));
+      return;
+    }
     this.startLevel(this.levels[0].id);
+  }
+
+  /**
+   * Play the story intro, then `then()`; with no `then`, back to the title.
+   * Cards without art yet are left out, and with none at all it goes straight on.
+   */
+  async playIntro(then = null) {
+    const done = then || (() => { this.mode = 'title'; this.menu.open('title'); });
+    this.menu.close();
+    this.mode = 'loading';
+    await this.assets.load(INTRO_CARDS.map((c) => c.id));
+    const cards = INTRO_CARDS.filter((c) => this.assets.has(c.id) && !this.assets.frame(c.id).placeholder)
+      .map((c) => ({ ...c, frame: this.assets.frame(c.id) }));
+    store.set('rotline.introSeen', '1');
+    if (!cards.length) { done(); return; }
+    this.intro = new Intro(cards, () => {
+      this.intro = null;
+      this.titleT = 0;
+      done();
+    });
+    this.mode = 'intro';
   }
 
   continueGame() {
@@ -348,6 +387,10 @@ class Game {
         this.updateMusic(dt);
         this.drawWorld(dt);
       }
+    } else if (this.mode === 'intro') {
+      this.input.snapshot();
+      this.intro.update(dt);
+      this.intro?.draw(this.renderer.buf);
     } else if (this.world && this.mode !== 'title') {
       this.input.snapshot();
       this.drawWorld(0);
@@ -356,10 +399,11 @@ class Game {
       if (this.mode === 'loading') this.hud.center(this.renderer.buf, 'LOADING', 84, P('n6'), 2);
     } else {
       this.input.snapshot();
+      this.titleT += dt;
       this.drawTitle();
     }
     this.countFps(dt);
-    this.presenter.present(this.renderer, { bloom: this.mode !== 'title' });
+    this.presenter.present(this.renderer, { bloom: this.mode !== 'title' && this.mode !== 'intro' });
     requestAnimationFrame((t) => this.frame(t));
   }
 
@@ -437,7 +481,9 @@ class Game {
 
   drawTitle() {
     const r = this.renderer;
-    r.blit(this.assets.frame('ui_title_bg'), 0, 0);
+    // The layered, moving title once all its art exists; the single picture until then.
+    if (this.titleScene.ready()) this.titleScene.draw(r.buf, this.titleT);
+    else r.blit(this.assets.frame('ui_title_bg'), 0, 0);
     const logo = this.assets.frame('ui_logo');
     if (!logo.placeholder) {
       r.blit(logo, Math.floor((384 - logo.w) / 2), 18);
@@ -454,7 +500,7 @@ async function boot() {
   const loadImage = params.has('placeholders') ? null
     : present ? (file) => (present.has(file) ? load(file) : Promise.resolve(null)) : load;
   const assets = new AssetStore({ manifest, loadImage });
-  await assets.load(['ui_title_bg', 'ui_logo']);
+  await assets.load(['ui_title_bg', 'ui_logo', ...TITLE_IDS]);
   const levels = await fetchJson('levels/index.json');
   // assets-hd/index.json (written by `npm run build:hd`) lists the high-res frames.
   const hdIndex = params.has('placeholders') ? null : await fetchJson('assets-hd/index.json').catch(() => null);
@@ -470,6 +516,8 @@ async function boot() {
   if (direct) {
     await game.loadLevel(direct);
     game.mode = 'ready';
+  } else if (params.has('intro')) {
+    game.playIntro();
   } else {
     game.menu.open('title');
   }

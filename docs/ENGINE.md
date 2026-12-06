@@ -122,7 +122,9 @@ Every sound is synthesized in code (`src/audio/synth.js`): about 80 effects and 
 
 ## Menus, settings and storage
 
-The menus (`src/ui/menu.js`) are HTML laid over the canvas, so they work with the keyboard (arrows, Enter, Esc), the mouse and screen readers, and can open files. The title menu offers Continue, New game, Levels, Level editor, Settings and Controls; Esc during play opens the pause menu.
+The menus (`src/ui/menu.js`) are HTML laid over the canvas, so they work with the keyboard (arrows, Enter, Esc), the mouse and screen readers, and can open files. The title menu offers Continue, New game, Scavenge, Levels, Level editor, Settings, Controls and Intro; Esc during play opens the pause menu.
+
+The first New game in a browser plays the story intro (`src/ui/intro.js`) first: six cards drawn into the 384 × 216 layer with a slow push-in, crossfades and a typed caption. Any key or click skips a card, Esc skips the rest, and Intro on the title replays it. The title screen is the single picture `ui_title_bg` until all the layered title art exists; then `src/ui/title-scene.js` drifts the four layers and sweeps two floodlight beams from the wall's lamps.
 
 Browser storage (`src/engine/storage.js`) keeps:
 
@@ -130,6 +132,7 @@ Browser storage (`src/engine/storage.js`) keeps:
 | --- | --- |
 | `rotline.settings` | Video preset, volumes, mouse sensitivity, invert, view bob, invincible, FPS counter |
 | `rotline.progress` | The campaign level you're on and the gear you arrived with, for Continue |
+| `rotline.introSeen` | The intro has played once, so New game goes straight to the level |
 | `rotline.customLevels` | Your levels: imported files and levels sent from the editor with Add to game |
 | `rotline.editor.autosave`, `rotline.editor.playtest` | The editor's work in progress and its playtest level |
 
@@ -188,6 +191,7 @@ For testing. Everything a player needs is in the menus.
 | `?scale=3` | Render resolution for this visit: `1` to `4`, or `auto` |
 | `?art=high` | Art detail for this visit: `auto`, `classic` or `high` |
 | `?unlock=all` | Open every zone in Scavenge, whatever the campaign has reached |
+| `?intro=1` | Play the story intro straight away, then go to the title |
 
 The editor page takes `?level=<id>` to open a campaign level and `?custom=<id>` to open one of your levels.
 
