@@ -1,0 +1,91 @@
+{
+  "baselineCommit": "59bcc467e586c2703b2e6b79292955c476c7d8db",
+  "unchangedExistingHD": 473,
+  "preservedMapEntries": 454,
+  "changedNativePixels": 383,
+  "unchangedOutsideDamage": true,
+  "tileEdgesUnchanged": true,
+  "newMatches": {
+    "assets/sprites/doors/int_boards_f1.png": {
+      "raw": "art-source/int_boards/raw.png",
+      "box": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.094,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed full-tile source crop."
+    },
+    "assets/sprites/doors/int_boards_f2.png": {
+      "raw": "art-source/int_boards/raw.png",
+      "box": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.114,
+      "status": "ok",
+      "locked": true,
+      "note": "Generated break silhouette on the exact intact doorway HD base.",
+      "variantOf": "assets/sprites/doors/int_boards_f1.png"
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/doors/int_boards_f1.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaque": true,
+      "palette": "pass",
+      "fullbrightPixels": 0
+    },
+    {
+      "file": "assets/sprites/doors/int_boards_f2.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaque": true,
+      "palette": "pass",
+      "fullbrightPixels": 0
+    },
+    {
+      "file": "assets-hd/sprites/doors/int_boards_f1.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaque": true,
+      "palette": "pass",
+      "fullbrightPixels": 0
+    },
+    {
+      "file": "assets-hd/sprites/doors/int_boards_f2.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaque": true,
+      "palette": "pass",
+      "fullbrightPixels": 0
+    }
+  ]
+}

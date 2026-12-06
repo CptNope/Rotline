@@ -1121,6 +1121,45 @@
   "score": 0.115,
   "status": "ok"
  },
+ "assets/sprites/doors/int_boards_f1.png": {
+  "raw": "art-source/int_boards/raw.png",
+  "box": [
+   0,
+   0,
+   887,
+   887
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.094,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed full-tile source crop."
+ },
+ "assets/sprites/doors/int_boards_f2.png": {
+  "raw": "art-source/int_boards/raw.png",
+  "box": [
+   0,
+   0,
+   887,
+   887
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.114,
+  "status": "ok",
+  "locked": true,
+  "note": "Generated break silhouette on the exact intact doorway HD base.",
+  "variantOf": "assets/sprites/doors/int_boards_f1.png"
+ },
  "assets/sprites/doors/int_door_blast.png": {
   "raw": "art-source/int_door_blast/raw.png",
   "box": [
