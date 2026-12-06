@@ -4844,6 +4844,25 @@
   "score": 0.194,
   "status": "ok"
  },
+ "assets/sprites/props/prp_bodybag.png": {
+  "raw": "art-source/prp_bodybag/raw.png",
+  "box": [
+   32,
+   654,
+   1542,
+   982
+  ],
+  "at": [
+   2,
+   51,
+   60,
+   13
+  ],
+  "score": 0.125,
+  "status": "ok",
+  "locked": true,
+  "note": "Exact opaque source bounds from native processing; removes the matcher padding below the bottom anchor."
+ },
  "assets/sprites/props/prp_car_burnt.png": {
   "raw": "art-source/prp_car_burnt/raw.png",
   "box": [
@@ -5012,6 +5031,23 @@
    62
   ],
   "score": 0.137,
+  "status": "ok"
+ },
+ "assets/sprites/props/prp_gurney.png": {
+  "raw": "art-source/prp_gurney/raw.png",
+  "box": [
+   79,
+   287,
+   1505,
+   992
+  ],
+  "at": [
+   2,
+   34,
+   60,
+   30
+  ],
+  "score": 0.212,
   "status": "ok"
  },
  "assets/sprites/props/prp_hydrant.png": {

@@ -1,0 +1,12 @@
+{
+  "job": "pkp_ammo_pipebomb",
+  "prompt": "single capped pipe bomb with a fuse, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\n\nGame artwork only: one isolated fictional inventory pickup, not a diagram or instructional image. Keep the silhouette simple and readable at 32x32, with complete end caps and a short visible unlit fuse. Leave pure magenta margins around the entire object so it can be cut out without clipping. No cutaway, internal mechanisms, labels, dimension lines, writing or additional objects. Input image: the game's palette reference.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "imageReturned": false,
+  "error": "moderation_blocked",
+  "stage": "output",
+  "categories": [
+    "illicit"
+  ],
+  "requestId": "cb23a795-acf0-4932-bcce-6b29ffe490eb",
+  "relatedThreePack": "Not attempted after rejection; both pipe-bomb ammo assets remain missing."
+}

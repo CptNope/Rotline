@@ -1,0 +1,22 @@
+{
+  "batch": 97,
+  "method": "built-in image_gen",
+  "references": {
+    "assets/palette/rotline-swatch.png": "colour palette reference for both props"
+  },
+  "jobs": [
+    {
+      "id": "prp_bodybag",
+      "raw": "art-source/prp_bodybag/raw.png",
+      "generatedFilename": "exec-3ee47a3c-3632-4752-94ed-d84dc5364413.png",
+      "prompt": "zipped black body bag on the ground, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\n\nAsset production: one completely CLOSED, fully zipped opaque black vinyl bag, lying horizontally, low broad silhouette with simple readable folds and a dark zipper seam. No visible person, face, skin, body parts, wounds or fluids. Use dark neutral grey highlights rather than pure black so folds remain readable at 64x64. Entire bag, zipper pull and every corner must fit inside the image with clear pure-magenta margins on every side. One isolated object, no floor plane, no cast shadow, no background elements. The attached image is the game's palette reference. Original fictional game prop; no writing or logos.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+    },
+    {
+      "id": "prp_gurney",
+      "raw": "art-source/prp_gurney/raw.png",
+      "generatedFilename": "exec-42d15adb-f410-42e6-b1df-d32638e22c19.png",
+      "prompt": "hospital gurney with a blood-stained sheet, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\n\nAsset production: one EMPTY hospital gurney, long side visible as a readable compact silhouette, with a worn steel stretcher frame, side rails, four connected supporting legs and small caster wheels. All legs and wheels belong to the same frame, with rear supports partially occluded naturally. A rumpled cream sheet lies on the mattress with a few small flat dried-red pixel stains; no patient, person, body parts, exposed wounds or pool of liquid. Entire gurney, rails and all wheels fit within the image with clear pure-magenta margins on every side. Keep frame geometry coherent and simple enough for a 64x64 sprite. Flat upper-left light, no cast shadow or floor plane. The attached image is the game's colour palette reference. No text or logos.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+    }
+  ],
+  "rejectedJob": "See batch-97-rejections.json; pipe-bomb ammo images remain pending."
+}

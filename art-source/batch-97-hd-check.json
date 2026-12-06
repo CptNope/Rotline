@@ -1,0 +1,114 @@
+{
+  "baselineCommit": "d6761e4b5e1521f9672467821d399e428e2e70d2",
+  "unchangedExistingHD": 454,
+  "changedExistingHD": [],
+  "preservedMapEntries": 436,
+  "newMatches": {
+    "assets/sprites/props/prp_bodybag.png": {
+      "raw": "art-source/prp_bodybag/raw.png",
+      "box": [
+        32,
+        654,
+        1542,
+        982
+      ],
+      "at": [
+        2,
+        51,
+        60,
+        13
+      ],
+      "score": 0.125,
+      "status": "ok",
+      "locked": true,
+      "note": "Exact opaque source bounds from native processing; removes the matcher padding below the bottom anchor."
+    },
+    "assets/sprites/props/prp_gurney.png": {
+      "raw": "art-source/prp_gurney/raw.png",
+      "box": [
+        79,
+        287,
+        1505,
+        992
+      ],
+      "at": [
+        2,
+        34,
+        60,
+        30
+      ],
+      "score": 0.212,
+      "status": "ok"
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/props/prp_bodybag.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "bounds": [
+        2,
+        51,
+        62,
+        64
+      ],
+      "palette": "passed",
+      "binaryAlpha": "passed",
+      "fullbrightPixels": 0,
+      "bottomAnchor": "passed"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_bodybag.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "bounds": [
+        8,
+        204,
+        248,
+        256
+      ],
+      "palette": "passed",
+      "binaryAlpha": "passed",
+      "fullbrightPixels": 0,
+      "bottomAnchor": "passed"
+    },
+    {
+      "file": "assets/sprites/props/prp_gurney.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "bounds": [
+        2,
+        34,
+        62,
+        64
+      ],
+      "palette": "passed",
+      "binaryAlpha": "passed",
+      "fullbrightPixels": 0,
+      "bottomAnchor": "passed"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_gurney.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "bounds": [
+        8,
+        136,
+        248,
+        256
+      ],
+      "palette": "passed",
+      "binaryAlpha": "passed",
+      "fullbrightPixels": 0,
+      "bottomAnchor": "passed"
+    }
+  ]
+}

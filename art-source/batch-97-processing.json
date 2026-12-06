@@ -1,0 +1,48 @@
+[
+  {
+    "file": "assets/sprites/props/prp_bodybag.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": [
+      32,
+      654,
+      1542,
+      982
+    ],
+    "scale": 0.039735099337748346,
+    "placed": [
+      2,
+      51,
+      60,
+      13
+    ],
+    "anchorShift": 0,
+    "bottomPixels": 59,
+    "fullbrightPixels": 0
+  },
+  {
+    "file": "assets/sprites/props/prp_gurney.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": [
+      79,
+      287,
+      1505,
+      989
+    ],
+    "scale": 0.04207573632538569,
+    "placed": [
+      2,
+      34,
+      60,
+      30
+    ],
+    "anchorShift": 0,
+    "bottomPixels": 6,
+    "fullbrightPixels": 0
+  }
+]
