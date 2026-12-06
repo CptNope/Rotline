@@ -1,0 +1,21 @@
+{
+  "kind": "workspace AssetStore plus upstream skin.url strip encoding; CSS timing inspected",
+  "upstreamCommit": "b0c507ef46aed46fd0bde63b50a4e28b5d10560e",
+  "real": 2,
+  "placeholders": 0,
+  "frames": 2,
+  "canvas": [
+    16,
+    16
+  ],
+  "stripCanvas": [
+    32,
+    16
+  ],
+  "stripPixelsMatchNative": true,
+  "animationPeriodMs": 360,
+  "frameDurationMs": 180,
+  "distinctFrames": true,
+  "indexWraps": true,
+  "browserCapture": false
+}

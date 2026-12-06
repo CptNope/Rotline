@@ -1,0 +1,38 @@
+{
+  "canvases": [
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      16
+    ]
+  ],
+  "paletteIndices": [
+    0,
+    36
+  ],
+  "offPalettePixels": 0,
+  "softAlphaPixels": 0,
+  "clearMargins": true,
+  "maxContentCanvas": [
+    13,
+    13
+  ],
+  "sourceRotationDegrees": 60,
+  "rotationBeforeNativeSampling": true,
+  "changedAmberPixels": 38,
+  "amberCentroidDistance": 0.03963857618511164,
+  "loopPeriodMs": 360,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_menu_cursor_f1.png",
+    "assets/ui/ui_menu_cursor_f2.png"
+  ],
+  "tier2": [
+    405,
+    450
+  ]
+}

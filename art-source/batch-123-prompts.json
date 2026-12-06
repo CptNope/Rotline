@@ -1,0 +1,38 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "assets/ui/ui_statusbar.png",
+  "transparentBackground": true,
+  "asset": {
+    "id": "ui_menu_cursor",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      16,
+      16
+    ],
+    "source": "ai",
+    "subject": "biohazard symbol in hazard amber with a dark outline, centred",
+    "glow": false,
+    "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Frame 2 is the same symbol turned 60 degrees, so the two frames spin. It marks the chosen menu item.",
+    "images": 2,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_menu_cursor",
+        "state": null,
+        "frames": 2,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_menu_cursor_f1.png",
+          "assets/ui/ui_menu_cursor_f2.png"
+        ],
+        "prompt": "retro pixel art game interface element, biohazard symbol in hazard amber with a dark outline, centred, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+      }
+    ]
+  },
+  "prompt": "retro pixel art game interface element, biohazard symbol in hazard amber with a dark outline, centred, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap\n\nProduction target: 32x16 horizontal strip, two equal square 16x16 cells. A recognisable THREE-LOBED BIOHAZARD symbol, not a cog, flower, skull, radiation trefoil or decorative badge. Frame 1 has one crescent arm oriented upward, two below; frame 2 is the EXACT same symbol rotated 60 degrees clockwise about its centre, so its orientation visibly alternates. Uniform hazard amber #FFD25A fill, a crisp thin near-black #0B0A0C outline. Maximum symbol size 13x13 within each 16x16 cell, one-pixel clear margin, both symbols same scale and centre. Simplify to bold chunky pixel clusters that remain readable at 16x16. No disc or rectangular backing, no added rivets inside the mark, no texture or gradient in the amber, no glow halo. Attached status bar is ONLY a dark gunmetal/edge lighting reference, not a shape reference. Both frames isolated on truly transparent negative space, with opaque symbol pixels only. Magenta in base prompt means the pipeline transparency key; no visible magenta. Do not draw dividers, captions, letters or numbers.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+}

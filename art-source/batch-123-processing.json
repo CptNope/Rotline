@@ -1,0 +1,67 @@
+{
+  "id": "ui_menu_cursor",
+  "raw": "art-source/ui_menu_cursor/raw.png",
+  "rawCanvas": [
+    1774,
+    887
+  ],
+  "sourceCell": 1,
+  "amberBox": [
+    133,
+    139,
+    754,
+    743
+  ],
+  "bodyFit": 11,
+  "palette": {
+    "#": 0,
+    "A": 36,
+    ".": "transparent"
+  },
+  "method": "nearest-neighbour extraction of first symbol, uniform hazard amber, one-pixel Night outline; frame 2 uses an exact 60 degree clockwise source-space rotation about the same centre BEFORE native sampling, then the same outline",
+  "generatedSecondCell": "orientation reference only; derive the final second frame to preserve identity",
+  "changedAmberPixels": 38,
+  "frames": [
+    {
+      "file": "assets/ui/ui_menu_cursor_f1.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "rotationDegrees": 0,
+      "opaquePixels": 106,
+      "amberPixels": 34,
+      "bounds": [
+        1,
+        2,
+        14,
+        14
+      ],
+      "amberCentroid": [
+        7.176470588235294,
+        7.735294117647059
+      ]
+    },
+    {
+      "file": "assets/ui/ui_menu_cursor_f2.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "rotationDegrees": 60,
+      "opaquePixels": 117,
+      "amberPixels": 42,
+      "bounds": [
+        1,
+        2,
+        14,
+        15
+      ],
+      "amberCentroid": [
+        7.142857142857143,
+        7.714285714285714
+      ]
+    }
+  ],
+  "hd": "native UI by the art bible"
+}
