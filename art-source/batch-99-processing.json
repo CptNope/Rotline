@@ -1,0 +1,56 @@
+[
+  {
+    "id": "prp_floodlight",
+    "file": "assets/sprites/props/prp_floodlight.png",
+    "canvas": [
+      64,
+      128
+    ],
+    "sourceBox": [
+      144,
+      84,
+      867,
+      1515
+    ],
+    "scale": 0.08298755186721991,
+    "placed": [
+      2,
+      9,
+      60,
+      119
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 206,
+    "bottomPixels": 31,
+    "lampSourceBox": [
+      368,
+      191,
+      650,
+      331
+    ]
+  },
+  {
+    "id": "prp_wire",
+    "file": "assets/sprites/props/prp_wire.png",
+    "canvas": [
+      128,
+      64
+    ],
+    "sourceBox": [
+      275,
+      266,
+      1495,
+      661
+    ],
+    "scale": 0.10163934426229508,
+    "placed": [
+      2,
+      24,
+      124,
+      40
+    ],
+    "anchorShift": 0,
+    "fullbrightPixels": 0,
+    "bottomPixels": 49
+  }
+]

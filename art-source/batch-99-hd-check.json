@@ -1,0 +1,119 @@
+{
+  "baselineCommit": "3667a83704fb7e30f97991d9952baa0c397b3cd0",
+  "unchangedExistingHD": 459,
+  "preservedMapEntries": 441,
+  "newMatches": {
+    "assets/sprites/props/prp_floodlight.png": {
+      "raw": "art-source/prp_floodlight/raw.png",
+      "box": [
+        144,
+        84,
+        867,
+        1515
+      ],
+      "at": [
+        2,
+        9,
+        60,
+        119
+      ],
+      "score": 0.159,
+      "status": "ok",
+      "locked": true,
+      "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
+    },
+    "assets/sprites/props/prp_wire.png": {
+      "raw": "art-source/prp_wire/raw.png",
+      "box": [
+        275,
+        266,
+        1495,
+        661
+      ],
+      "at": [
+        2,
+        24,
+        124,
+        40
+      ],
+      "score": 0.132,
+      "status": "ok",
+      "locked": true,
+      "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/props/prp_floodlight.png",
+      "canvas": [
+        64,
+        128
+      ],
+      "bounds": [
+        2,
+        9,
+        62,
+        128
+      ],
+      "fullbrightPixels": 206,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "lens only"
+    },
+    {
+      "file": "assets/sprites/props/prp_wire.png",
+      "canvas": [
+        128,
+        64
+      ],
+      "bounds": [
+        2,
+        24,
+        126,
+        64
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "none"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_floodlight.png",
+      "canvas": [
+        256,
+        512
+      ],
+      "bounds": [
+        8,
+        36,
+        248,
+        512
+      ],
+      "fullbrightPixels": 3642,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "lens only"
+    },
+    {
+      "file": "assets-hd/sprites/props/prp_wire.png",
+      "canvas": [
+        512,
+        256
+      ],
+      "bounds": [
+        8,
+        96,
+        504,
+        256
+      ],
+      "fullbrightPixels": 0,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass",
+      "emission": "none"
+    }
+  ]
+}

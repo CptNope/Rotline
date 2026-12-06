@@ -1322,6 +1322,10 @@
    256,
    256
   ],
+  "assets/sprites/props/prp_floodlight.png": [
+   256,
+   512
+  ],
   "assets/sprites/props/prp_gurney.png": [
    256,
    256
@@ -1361,6 +1365,10 @@
   "assets/sprites/props/prp_vending_f2.png": [
    256,
    512
+  ],
+  "assets/sprites/props/prp_wire.png": [
+   512,
+   256
   ],
   "assets/textures/flats/cel_conc.png": [
    256,

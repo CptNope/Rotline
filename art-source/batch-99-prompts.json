@@ -1,0 +1,24 @@
+{
+  "batch": 99,
+  "method": "built-in image_gen",
+  "referenceRoles": {
+    "assets/palette/rotline-swatch.png": "colour palette for both original generations",
+    "art-source/prp_wire/raw-attempt1.png": "target of framing correction"
+  },
+  "jobs": [
+    {
+      "id": "prp_floodlight",
+      "raw": "art-source/prp_floodlight/raw.png",
+      "generatedFilename": "exec-a05548bf-1d07-4e84-b400-7bd390eb13ac.png",
+      "prompt": "military floodlight on a tripod, beam lit, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\n\nProduction: one complete tall portable floodlight with a rectangular weathered metal lamp housing, protective rim, a warm yellow-white illuminated rectangular lens, upright support mast and THREE connected tripod legs. Stable three-foot stance, entire lamp, mast and all feet inside the frame with generous uninterrupted pure-magenta margins on ALL sides, including below the feet. No clipping. Keep the structure simple and chunky enough to read at 64x128. A lit lens represents the beam; do not paint a broad transparent cone or a light pool on the background. Only the lens emits light; casing, pole and legs stay muted and non-emissive. No scenery, floor plane, ground shadow, people, extra equipment, text, insignia or brands. Attached image is the colour palette reference.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+    },
+    {
+      "id": "prp_wire",
+      "raw": "art-source/prp_wire/raw.png",
+      "generatedFilename": "exec-850771a5-f597-449b-bc0e-b7230a6ddf11.png",
+      "originalGeneratedFilename": "exec-255b489e-e7de-489b-8236-2074b0119029.png",
+      "prompt": "coil of razor wire, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\n\nProduction: one low, wide horizontal coil of dull weathered steel razor wire. Four or five broad overlapping loops form a continuous connected spring, with a few small chunky barbs integrated into the wire. Keep the loop interiors open pure magenta so the silhouette is readable. Use thick hard pixel clusters that survive a 128x64 sprite rather than hair-thin lines, with dark outline and muted grey upper-left highlights. Show the entire coil and both wire ends within generous pure-magenta margins on all four sides, including below it. No posts, fence panels, scenery, floor plane, cast shadow, sparks, glow, people, text or logos. All metal is non-emissive. One isolated original game prop. Attached image is the palette reference.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+      "framingEditPrompt": "Use case: precise-object-edit. Edit this existing single razor-wire coil sprite for framing only. Keep the same four broad connected loops, same few small barbs, same weathered muted steel colours, proportions and pixel-art style. Make the COMPLETE coil slightly smaller in the frame and centre it with generous uninterrupted pure #FF00FF magenta margins on ALL four sides, especially BELOW the whole lower edge and beyond BOTH wire ends. Complete the lower wire outline where it currently meets the image edge; no part of the coil or its ends may touch any image edge. All loop interiors remain pure magenta. Do not introduce another coil, posts, fencing, objects, scenery, floor, shadows, glow, text, labels or logos. Preserve the single wide horizontal coil and chunky connected linework."
+    }
+  ]
+}

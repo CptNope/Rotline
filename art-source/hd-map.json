@@ -5052,6 +5052,25 @@
   "score": 0.137,
   "status": "ok"
  },
+ "assets/sprites/props/prp_floodlight.png": {
+  "raw": "art-source/prp_floodlight/raw.png",
+  "box": [
+   144,
+   84,
+   867,
+   1515
+  ],
+  "at": [
+   2,
+   9,
+   60,
+   119
+  ],
+  "score": 0.159,
+  "status": "ok",
+  "locked": true,
+  "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
+ },
  "assets/sprites/props/prp_gurney.png": {
   "raw": "art-source/prp_gurney/raw.png",
   "box": [
@@ -5225,6 +5244,25 @@
   "status": "ok",
   "locked": true,
   "note": "Fixed shared geometry crop; frame 2 is a lighting-only palette edit of frame 1."
+ },
+ "assets/sprites/props/prp_wire.png": {
+  "raw": "art-source/prp_wire/raw.png",
+  "box": [
+   275,
+   266,
+   1495,
+   661
+  ],
+  "at": [
+   2,
+   24,
+   124,
+   40
+  ],
+  "score": 0.132,
+  "status": "ok",
+  "locked": true,
+  "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
  },
  "assets/textures/flats/cel_conc.png": {
   "raw": "art-source/cel_conc/raw.png",
