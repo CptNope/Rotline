@@ -1,0 +1,33 @@
+{
+  "canvas": [
+    96,
+    216
+  ],
+  "opaquePixels": 9992,
+  "fullbrightPixels": 9992,
+  "paletteIndices": [
+    37
+  ],
+  "offPalettePixels": 0,
+  "softAlphaPixels": 0,
+  "hollowRows": 0,
+  "topWidth": 96,
+  "tipWidth": 1,
+  "enginePivot": [
+    48,
+    215
+  ],
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_title_beam.png"
+  ],
+  "tier2": [
+    401,
+    448
+  ],
+  "animatedTitleAssetsComplete": true,
+  "previewFrames": 80,
+  "previewSeconds": 8,
+  "preview": "Current upstream TitleScene rendered offline with logo; repeated excerpt, not a browser capture"
+}

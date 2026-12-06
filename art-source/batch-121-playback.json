@@ -1,0 +1,41 @@
+{
+  "kind": "workspace AssetStore with current upstream complete TitleScene animation",
+  "upstreamCommit": "a6394bb1376fcff0ff29d34eee32f0f38f8a0873",
+  "real": 6,
+  "currentPlaceholderTextures": 0,
+  "temporaryPlaceholdersDuringReadinessProbe": 1,
+  "beamCanvas": [
+    96,
+    216
+  ],
+  "beamOpaquePixels": 9992,
+  "beamFullbrightPixels": 9992,
+  "enginePivot": [
+    48,
+    215
+  ],
+  "lamps": [
+    {
+      "x": 118,
+      "y": 146
+    },
+    {
+      "x": 285,
+      "y": 146
+    }
+  ],
+  "readyBeforeBeam": false,
+  "readyAfterBeam": true,
+  "frames": 80,
+  "framesPerSecond": 10,
+  "durationSeconds": 8,
+  "uniqueFrames": 80,
+  "brightenedPixelsRange": [
+    8580,
+    10260
+  ],
+  "survivorOccludesBeams": true,
+  "additiveLightOnly": true,
+  "edgeGaps": 0,
+  "browserCapture": false
+}

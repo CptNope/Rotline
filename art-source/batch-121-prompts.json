@@ -1,0 +1,48 @@
+{
+  "tool": "built-in imagegen",
+  "transparentBackground": true,
+  "asset": {
+    "id": "ui_title_beam",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      96,
+      216
+    ],
+    "source": "ai",
+    "subject": "one long floodlight beam, a pale yellow cone of light widening from a point at the bottom to the top of the frame",
+    "glow": true,
+    "note": "The game rotates and sweeps it from the tower lamps. Fullbright colours only.",
+    "images": 1,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_title_beam",
+        "state": null,
+        "frames": 1,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_title_beam.png"
+        ],
+        "prompt": "one long floodlight beam, a pale yellow cone of light widening from a point at the bottom to the top of the frame, visual effect sprite for a 1990s boomer-shooter first-person game, retro pixel art, centred in the frame, bold simple shapes, chunky hard-edged pixels, limited palette, solid flat magenta #FF00FF background",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "raw": "art-source/ui_title_beam/raw-v1.png",
+      "prompt": "one long floodlight beam, a pale yellow cone of light widening from a point at the bottom to the top of the frame, visual effect sprite for a 1990s boomer-shooter first-person game, retro pixel art, centred in the frame, bold simple shapes, chunky hard-edged pixels, limited palette, solid flat magenta #FF00FF background\n\nProduction layout: one isolated long narrow searchlight cone on a tall 4:9 transparent canvas, to export at exactly 96x216 pixels. Broad horizontal opening fills the top edge from left to right, straight tapered stepped sides meet at ONE tiny point at bottom centre, touching the very last row. The beam shines UPWARD from that bottom-centre pivot; do not reverse the triangle. Uniform pale warm yellow interior, a very thin slightly stronger yellow edge, chunky crisp pixel steps. Only warm bright yellow/pale-yellow colours. No dark core, black outline, orange, stripes, texture, holes, gradients, dithering, transparency inside the solid cone or soft glow. Outside the triangle is genuinely transparent. No flashlight, spotlight hardware, lamp, tower, sky, scenery, people, extra beams, radial flare, starburst, text or logo. The magenta mentioned in the base prompt is the pipeline transparency key: deliver genuine transparent negative space, no visible magenta. This cone will be added to the scene by the renderer and rotated from its bottom-centre point.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+      "status": "rejected: hollow cone"
+    },
+    {
+      "raw": "art-source/ui_title_beam/raw-v2.png",
+      "editTarget": "art-source/ui_title_beam/raw-v1.png",
+      "prompt": "Correct this isolated light-cone sprite. Preserve the tall narrow canvas and downward-pointing triangle silhouette: broad flat top edge, one point at bottom centre. Replace the ENTIRE inside of that triangular silhouette with ONE flat opaque pale-yellow colour #FFF3B0, alpha 255 throughout. Remove the large hollow area, every gradient, every dark patch, every soft edge and the yellow outline. It must be a solid filled triangle of pale-yellow pixels with crisp stair-step side edges, not an outline and not a glowing frame. Absolutely no transparency anywhere INSIDE the triangle, including its upper centre. Transparency belongs ONLY OUTSIDE the triangular silhouette. No new objects, hardware, lamps, rays, text or logo. Keep the bottom-centre tip touching the last row. Retro pixel sprite intended for nearest-neighbour reduction to 96x216.",
+      "status": "selected"
+    }
+  ]
+}
