@@ -1,0 +1,80 @@
+{
+  "captureBase": "66dca61ad508675751e070ce130669aa65ede3d6",
+  "overlay": "fx_flame_stream native/HD frames and availability indices",
+  "commands": [
+    "npm run capture -- s05_underline c_flamer c_street c_shotgun c_overpass c_ward c_abomination c_scavenge c_warden m_title",
+    "npm run promo:video -- reel_trailer"
+  ],
+  "tests": {
+    "passed": 115,
+    "failed": 0,
+    "skipped": 1,
+    "skipReason": "raw source directory excluded from isolated checkout",
+    "separateRawExistenceCheck": {
+      "sources": 228,
+      "missing": 0
+    }
+  },
+  "files": [
+    {
+      "path": "promo/screenshots/s05_underline.png",
+      "sha": "0430e1b8ee5af7da06cbad0fdba736394ab74931",
+      "bytes": 961810
+    },
+    {
+      "path": "promo/screenshots/thumbs/s05_underline.jpg",
+      "sha": "456e0a5a4cc1c031ec7e47a1b497d734db84d415",
+      "bytes": 35064
+    },
+    {
+      "path": "promo/video/reel_trailer.mp4",
+      "sha": "da1e33d15df7f93a544c0cdc58553a579a752815",
+      "bytes": 7959306
+    },
+    {
+      "path": "promo/video/reel_trailer.jpg",
+      "sha": "c7dac34cbf90351d59f09f12239bff1ebccc5862",
+      "bytes": 46104
+    },
+    {
+      "path": "promo/video/trailer_16x9.mp4",
+      "sha": "14a62bce4d4b8b367c9646a4ddccb1e661d69578",
+      "bytes": 11704007
+    },
+    {
+      "path": "promo/video/trailer_16x9.jpg",
+      "sha": "43c36c0d5d2d3159c03b512c5bcd131a76684782",
+      "bytes": 54533
+    }
+  ],
+  "videos": [
+    {
+      "file": "promo/video/reel_trailer.mp4",
+      "size": [
+        1080,
+        1920
+      ],
+      "nominalFps": 30,
+      "averageFps": 29.6,
+      "duration": 27.69,
+      "audio": "AAC",
+      "fullDecode": "pass",
+      "reviewFrameAtSeconds": 10.3
+    },
+    {
+      "file": "promo/video/trailer_16x9.mp4",
+      "size": [
+        1920,
+        1080
+      ],
+      "nominalFps": 30,
+      "averageFps": 29.6,
+      "duration": 27.69,
+      "audio": "AAC",
+      "fullDecode": "pass",
+      "reviewFrameAtSeconds": 10.3
+    }
+  ],
+  "artCommit": "8aa55f410cc8e2eca6aa6c8584d6b469694eb7e9",
+  "notes": "Captured at the recorded baseline with the new native/HD effect overlaid. Later unrelated decals and audio merges are preserved in the publishing commit."
+}
