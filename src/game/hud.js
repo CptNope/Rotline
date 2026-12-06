@@ -91,6 +91,9 @@ export class Hud {
       this.center(buf, world.runMode ? this.next() : `${this.confirm} TO TRY AGAIN`, 96, P('n7'));
     }
     if (world.state === 'complete' && !world.tallied) {
+      // The intermission: the city map, and the tally on a panel in the middle of it.
+      r.blit(assets.frame('ui_intermission_bg'), 0, 0);
+      this.panel(r, assets.frame('ui_panel'), 72, 40, 240, 96);
       const s = world.stats();
       const t = Math.floor(s.time);
       this.center(buf, world.runMode ? 'FLOOR CLEARED' : 'LEVEL COMPLETE', 52, P('g3'), 3);
@@ -98,6 +101,23 @@ export class Hud {
       this.center(buf, `SECRETS  ${s.secrets} / ${s.totalSecrets}`, 92, P('n7'));
       this.center(buf, `TIME  ${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`, 102, P('n7'));
       this.center(buf, this.next(), 120, P('x1'));
+    }
+  }
+
+  /** Draw a nine-slice panel (ui_panel: 8 px border) stretched to w × h. */
+  panel(r, t, x0, y0, w, h, b = 8) {
+    const buf = r.buf;
+    const src = (d, size, n) => (d < b ? d : d >= size - b ? n - (size - d) : b + ((d - b) % Math.max(1, n - 2 * b)));
+    for (let y = 0; y < h; y++) {
+      const sy = y0 + y;
+      if (sy < 0 || sy >= SCREEN_H) continue;
+      const ty = src(y, h, t.h);
+      for (let x = 0; x < w; x++) {
+        const sx = x0 + x;
+        if (sx < 0 || sx >= SCREEN_W) continue;
+        const c = t.data[ty * t.w + src(x, w, t.w)];
+        if ((c >>> 24) >= 128) buf[sy * SCREEN_W + sx] = c | 0xff000000;
+      }
     }
   }
 

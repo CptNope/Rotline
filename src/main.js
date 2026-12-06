@@ -32,6 +32,7 @@ import { TouchControls } from './ui/touch.js';
 import { PAD } from './engine/input.js';
 import { INTRO_CARDS, Intro } from './ui/intro.js';
 import { TITLE_IDS, TitleScene } from './ui/title-scene.js';
+import { MENU_IDS, url as textureURL } from './ui/skin.js';
 
 const params = new URLSearchParams(location.search);
 const canvas = document.getElementById('screen');
@@ -119,6 +120,7 @@ class Game {
     // Switching apps or tabs pauses (on a phone there's no Esc).
     document.addEventListener('visibilitychange', () => { if (document.hidden && this.mode === 'playing') this.pause(); });
     this.touch = new TouchControls(this.input, () => { if (this.mode === 'playing') this.pause(); });
+    this.touch.icons((i) => textureURL(assets.frame('ui_icons_touch', null, i)));
     window.rotline = this; // handy from the dev console
   }
 
@@ -510,6 +512,9 @@ class Game {
 
   drawTitle() {
     const r = this.renderer;
+    // The ending has its own dawn scene once that art exists.
+    const ending = this.assets.frame('ui_ending_bg');
+    if (this.menu.screen === 'ending' && !ending.placeholder) { r.blit(ending, 0, 0); return; }
     // The layered, moving title once all its art exists; the single picture until then.
     if (this.titleScene.ready()) this.titleScene.draw(r.buf, this.titleT);
     else r.blit(this.assets.frame('ui_title_bg'), 0, 0);
@@ -529,7 +534,7 @@ async function boot() {
   const loadImage = params.has('placeholders') ? null
     : present ? (file) => (present.has(file) ? load(file) : Promise.resolve(null)) : load;
   const assets = new AssetStore({ manifest, loadImage });
-  await assets.load(['ui_title_bg', 'ui_logo', ...TITLE_IDS]);
+  await assets.load(['ui_title_bg', 'ui_logo', 'ui_ending_bg', ...TITLE_IDS, ...MENU_IDS]);
   const levels = await fetchJson('levels/index.json');
   // assets-hd/index.json (written by `npm run build:hd`) lists the high-res frames.
   const hdIndex = params.has('placeholders') ? null : await fetchJson('assets-hd/index.json').catch(() => null);

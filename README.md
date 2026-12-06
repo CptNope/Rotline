@@ -56,7 +56,7 @@ The game is plain ES modules with no build step, so edit and reload.
 | Engine | Grid raycaster with floor and ceiling casting, HTML5 canvas ([ADR 0001](docs/adr/0001-raycaster-engine.md)) |
 | Resolution | 384 × 216 pixel-art HUD ([ADR 0002](docs/adr/0002-internal-resolution-384x216.md)); the 3D view renders at 1× to 4× of that, chosen automatically or in Settings ([ADR 0016](docs/adr/0016-render-scale-for-the-3d-view.md)). Shown through a WebGL filter pass: sharp pixel scaling to any screen, bloom on glowing colours, optional scanlines ([ADR 0012](docs/adr/0012-webgl-presenter-with-fallback.md)) |
 | Art | AI-generated, hand-finished pixel art in one 40-colour palette ([ADR 0003](docs/adr/0003-fixed-40-colour-palette.md), [ADR 0005](docs/adr/0005-ai-art-with-cleanup-pipeline.md)) |
-| Assets | 660 images in 253 assets; 151 for the vertical slice |
+| Assets | 675 images in 260 assets; 151 for the vertical slice |
 | Levels | Hand-built scripted campaign plus procedural Scavenge runs, one level format ([ADR 0007](docs/adr/0007-shared-level-file-format.md), [ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md)) |
 | Content | 7 zones, 8 weapons, 11 enemy types, 3 bosses |
 | Levels built | Z1 Main Street, Z2 The Overpass, Z3 St. Agnes Hospital, Z4 The Underline with the first boss, Z5 The Foundry, Z6 The Rotline with the second boss, Z7 The Bloom with the final boss: the whole campaign, start to ending (gear carries over between levels) |
@@ -92,7 +92,7 @@ Every image has an ID, a size, a frame count and a ready-made prompt.
 
 ```mermaid
 pie showData
-    title Images by category (660)
+    title Images by category (675)
     "Enemies" : 199
     "Bosses" : 66
     "FX" : 63
@@ -101,7 +101,7 @@ pie showData
     "Props and decals" : 52
     "Floors, ceilings, sky" : 35
     "Pickups" : 35
-    "HUD and UI" : 45
+    "HUD and UI" : 60
     "Level systems" : 31
     "Doors and switches" : 21
 ```
@@ -109,10 +109,10 @@ pie showData
 | Tier | Images | What it gets you |
 | --- | ---: | --- |
 | 1 | 151 | A playable, scripted Main Street level: 3 weapons, Shambler and Runner, Z1 textures, HUD. **72 done** |
-| 2 | 422 | The full campaign: zones Z2–Z7, every weapon, enemy and boss, and the Scavenge kits |
+| 2 | 448 | The full campaign: zones Z2–Z7, every weapon, enemy and boss, the Scavenge kits, the intro, title and menus |
 | 3 | 76 | Polish: extra textures, decals, two more enemies, small FX |
 
-588 images come from the image AI (308 generation jobs plus 16 reference sheets), 34 are recolours and 27 are drawn by hand.
+614 images come from the image AI (326 generation jobs plus 18 reference sheets), 34 are recolours and 27 are drawn by hand.
 
 ### Making art
 

@@ -1,7 +1,7 @@
 // A 3 x 5 bitmap font, so text stays crisp at 384 x 216. Placeholder until
 // the hand-drawn ui_font_small / ui_font_big sheets exist.
 
-const GLYPHS = {
+export const GLYPHS = {
   0: '111101101101111', 1: '010110010010111', 2: '111001111100111', 3: '111001111001111',
   4: '101101111001001', 5: '111100111001111', 6: '111100111101111', 7: '111001010010010',
   8: '111101111101111', 9: '111101111001111',

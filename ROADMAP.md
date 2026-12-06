@@ -126,13 +126,16 @@ Seeded runs of generated floors in the zones reached in the campaign ([ADR 0009]
 
 ## Launch: intro, press kit, comic
 
-Art direction in [ART_BIBLE.md](docs/ART_BIBLE.md#intro-and-title-screen), [PRESS_KIT.md](docs/PRESS_KIT.md) and [COMIC_BIBLE.md](docs/COMIC_BIBLE.md); jobs in [PROMO_PROMPTS.md](docs/PROMO_PROMPTS.md).
+Art direction in [ART_BIBLE.md](docs/ART_BIBLE.md#intro-and-title-screen) ([menus](docs/ART_BIBLE.md#menus-and-ui)), [PRESS_KIT.md](docs/PRESS_KIT.md) and [COMIC_BIBLE.md](docs/COMIC_BIBLE.md); jobs in [PROMO_PROMPTS.md](docs/PROMO_PROMPTS.md).
 
 - [x] Intro (six story cards) and layered title screen: art direction and asset jobs
 - [x] Intro art (`ui_intro_*`)
 - [ ] Layered title art (`ui_title_*`)
 - [x] Game: play the intro before the first New game, and the layered title with sweeping floodlights
 - [ ] Title polish: scrolling clouds, flickering fires, the bandana catching the light
+- [x] Menus and UI: art direction, asset jobs, and the menus dressed in them (placeholders until the art exists) ([ADR 0021](docs/adr/0021-dress-the-html-menus-in-ui-art.md))
+- [ ] Menu art (`ui_panel`, `ui_button`, `ui_slider`, `ui_slider_knob`, `ui_checkbox`, `ui_menu_cursor`, `ui_icons_touch`), `ui_intermission_bg`, `ui_ending_bg`
+- [ ] Gamepad button prompts (A, B, X, Y…) drawn as icons in the HUD and the Controls screen
 - [x] Press kit: fact sheet, descriptions, brand, formats, social posts and video storyboards
 - [x] Logo and avatar exports (`npm run promo:export`)
 - [ ] Key art (five compositions) and zone backdrops; platform images

@@ -132,6 +132,8 @@ Every sound is synthesized in code (`src/audio/synth.js`): about 80 effects and 
 
 The menus (`src/ui/menu.js`) are HTML laid over the canvas, so they work with the keyboard (arrows, Enter, Esc), the mouse, touch, a gamepad and screen readers, and can open files. The title menu offers Continue, New game, Scavenge, Levels, Level editor, Settings, Controls and Intro; Esc during play opens the pause menu.
 
+They wear the game's UI art (`src/ui/skin.js`, [ADR 0021](adr/0021-dress-the-html-menus-in-ui-art.md)): `ui_panel`, `ui_button` and `ui_slider` as nine-slice frames, the knob, switches and spinning cursor, and labels set in the `ui_font_small` pixel font as masks over the text colour, with the words kept for screen readers. The level-complete tally is drawn on a panel over `ui_intermission_bg`, the ending over `ui_ending_bg`, and the touch buttons use `ui_icons_touch`. The art direction is in [ART_BIBLE.md](ART_BIBLE.md#menus-and-ui).
+
 The first New game in a browser plays the story intro (`src/ui/intro.js`) first: six cards drawn into the 384 × 216 layer with a slow push-in, crossfades and a typed caption. Any key or click skips a card, Esc skips the rest, and Intro on the title replays it. The title screen is the single picture `ui_title_bg` until all the layered title art exists; then `src/ui/title-scene.js` drifts the four layers and sweeps two floodlight beams from the wall's lamps.
 
 Browser storage (`src/engine/storage.js`) keeps:
@@ -203,6 +205,7 @@ For testing. Everything a player needs is in the menus.
 | `?art=high` | Art detail for this visit: `auto`, `classic` or `high` |
 | `?unlock=all` | Open every zone in Scavenge, whatever the campaign has reached |
 | `?intro=1` | Play the story intro straight away, then go to the title |
+| `?plainmenus` | Menus as plain HTML, without the UI art and pixel font |
 | `?capture=1` | No frame loop: `npm run capture` steps the game one frame at a time and records it, sound included ([PRESS_KIT.md](PRESS_KIT.md#screenshots-and-video)) |
 
 The editor page takes `?level=<id>` to open a campaign level and `?custom=<id>` to open one of your levels.
