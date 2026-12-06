@@ -20,7 +20,8 @@ export class AudioSystem {
     this.music = { zone: null, nodes: null, cache: new Map() };
     this.listener = { x: 0, y: 0, angle: 0 };
     this.last = new Map(); // id -> ctx time, to stop the same sound stacking in one instant
-    this.voices = 0;
+    this.voices = []; // end times of the sounds playing now
+    this.clock = null; // in a capture: the capture's time, which drives an offline context (startOffline)
     this.overrideList = null;
     this.worker = null;
     this.jobs = new Map();
@@ -31,29 +32,53 @@ export class AudioSystem {
     if (!this.ctx) {
       const Ctx = globalThis.AudioContext || globalThis.webkitAudioContext;
       if (!Ctx) return false;
-      this.ctx = new Ctx();
-      const c = this.ctx;
-      this.master = c.createGain();
-      this.sfxBus = c.createGain();
-      this.musicBus = c.createGain();
-      this.duckGain = c.createGain();
-      this.reverb = c.createConvolver();
-      this.reverb.buffer = this.impulse(1.6);
-      this.reverbIn = c.createGain();
-      this.reverbIn.gain.value = 0.35;
-      this.sfxBus.connect(this.master);
-      this.musicBus.connect(this.duckGain).connect(this.master);
-      this.reverbIn.connect(this.reverb).connect(this.master);
-      this.master.connect(c.destination);
-      this.applyVolumes();
-      this.loadOverrides();
+      this.build(new Ctx());
     }
-    if (this.ctx.state === 'suspended') this.ctx.resume();
+    if (this.ctx.state === 'suspended' && this.clock === null) this.ctx.resume();
     return true;
   }
 
+  /**
+   * For a capture (tools/capture/): everything is scheduled on `this.clock`, which the
+   * capture advances frame by frame, into an offline context `seconds` long.
+   * finishOffline() then renders the whole soundtrack at once.
+   */
+  startOffline(seconds, rate = 48000) {
+    this.clock = 0;
+    this.build(new OfflineAudioContext(2, Math.ceil(seconds * rate), rate));
+  }
+
+  /** Render a capture's soundtrack: an AudioBuffer as long as startOffline asked for. */
+  finishOffline() {
+    return this.ctx.startRendering();
+  }
+
+  /** The time to schedule at: the context's clock, or the capture's. */
+  now() {
+    return this.clock ?? this.ctx.currentTime;
+  }
+
+  /** The mixing graph: master, effects and music buses, ducking and reverb. */
+  build(c) {
+    this.ctx = c;
+    this.master = c.createGain();
+    this.sfxBus = c.createGain();
+    this.musicBus = c.createGain();
+    this.duckGain = c.createGain();
+    this.reverb = c.createConvolver();
+    this.reverb.buffer = this.impulse(1.6);
+    this.reverbIn = c.createGain();
+    this.reverbIn.gain.value = 0.35;
+    this.sfxBus.connect(this.master);
+    this.musicBus.connect(this.duckGain).connect(this.master);
+    this.reverbIn.connect(this.reverb).connect(this.master);
+    this.master.connect(c.destination);
+    this.applyVolumes();
+    this.loadOverrides();
+  }
+
   get ready() {
-    return Boolean(this.ctx && this.ctx.state === 'running');
+    return Boolean(this.ctx && (this.ctx.state === 'running' || this.clock !== null));
   }
 
   setVolumes(v) {
@@ -63,7 +88,7 @@ export class AudioSystem {
 
   applyVolumes() {
     if (!this.ctx) return;
-    const t = this.ctx.currentTime;
+    const t = this.now();
     // Squared, so the sliders feel even to the ear.
     this.master.gain.setTargetAtTime(this.vol.master ** 2, t, 0.02);
     this.sfxBus.gain.setTargetAtTime(this.vol.sfx ** 2, t, 0.02);
@@ -72,7 +97,7 @@ export class AudioSystem {
 
   /** Quieter music while a menu is open over the game. */
   duck(on) {
-    if (this.ctx) this.duckGain.gain.setTargetAtTime(on ? 0.35 : 1, this.ctx.currentTime, 0.15);
+    if (this.ctx) this.duckGain.gain.setTargetAtTime(on ? 0.35 : 1, this.now(), 0.15);
   }
 
   setListener(x, y, angle) {
@@ -137,11 +162,13 @@ export class AudioSystem {
    * panned by direction from where the player faces, and wetter far away.
    */
   play(id, { x, y, volume = 1, rate = 1 } = {}) {
-    if (!this.ready || this.voices >= MAX_VOICES) return;
+    if (!this.ready) return;
     const rid = this.resolve(id);
     if (!rid) { if (!this.warned?.has(id)) { (this.warned ||= new Set()).add(id); console.warn(`No sound "${id}"`); } return; }
     const c = this.ctx;
-    const now = c.currentTime;
+    const now = this.now();
+    this.voices = this.voices.filter((end) => end > now);
+    if (this.voices.length >= MAX_VOICES) return;
     if (now - (this.last.get(rid) ?? -1) < 0.03) return;
     this.last.set(rid, now);
 
@@ -168,9 +195,9 @@ export class AudioSystem {
     const send = c.createGain();
     send.gain.value = wet;
     g.connect(send).connect(this.reverbIn);
-    this.voices++;
-    src.onended = () => { this.voices--; src.disconnect(); g.disconnect(); send.disconnect(); };
-    src.start();
+    this.voices.push(now + src.buffer.duration / src.playbackRate.value);
+    src.onended = () => { src.disconnect(); g.disconnect(); send.disconnect(); };
+    src.start(now);
   }
 
   // ---------------------------------------------------------------- music
@@ -182,7 +209,7 @@ export class AudioSystem {
     if (this.music.zone !== zone) return; // changed while rendering
     this.stopMusicNodes(1.2);
     const c = this.ctx;
-    const start = c.currentTime + 0.05;
+    const start = this.now() + 0.05;
     const nodes = {};
     for (const [name, buf] of Object.entries(stems)) {
       if (!buf) continue;
@@ -208,7 +235,7 @@ export class AudioSystem {
     const old = this.music.nodes;
     this.music.nodes = null;
     if (!old || !this.ctx) return;
-    const t = this.ctx.currentTime;
+    const t = this.now();
     for (const { src, g } of Object.values(old)) {
       g.gain.setTargetAtTime(0, t, fade / 4);
       src.stop(t + fade + 0.1);
@@ -218,7 +245,7 @@ export class AudioSystem {
   /** 0 = calm (ambient only) .. 1 = fighting (drums and guitar at full). */
   setThreat(level) {
     const n = this.music.nodes?.combat;
-    if (n) n.g.gain.setTargetAtTime(Math.max(0, Math.min(1, level)), this.ctx.currentTime, level > (this.threat || 0) ? 0.4 : 2.5);
+    if (n) n.g.gain.setTargetAtTime(Math.max(0, Math.min(1, level)), this.now(), level > (this.threat || 0) ? 0.4 : 2.5);
     this.threat = level;
   }
 

@@ -30,7 +30,8 @@ Promo art (key art, social media, the comic) has its own job list: [`promo/manif
   - **Pixel-art jobs** (they have a `canvas`): downscale to the canvas, quantise to the palette and clean up like a sprite. Save to `job.master` and run `npm run promo:export`, which scales it to `job.file`.
   - **Comic jobs:** save the chosen image to `job.file`. Check it against the canon (scar on the **left** cheek, red bandana, costume) and generate again if it's wrong.
 - **export:** `npm run promo:export` does these.
-- **capture** (real screenshots and video) and **layout** (slides, comic pages, lettering) are for a human or an agent with a browser. Never generate them.
+- **capture** (real screenshots and video): `npm run capture`, then `npm run promo:video`, whenever new art lands in a zone the shots show. The scripts are in `tools/capture/` (see [PRESS_KIT.md](docs/PRESS_KIT.md#screenshots-and-video)). Never generate them.
+- **layout** (slides, comic pages, lettering) is for a human or an agent with a browser.
 - **Never** put text, logos or speech balloons in an image. Every word is in `job.copy` and is added afterwards.
 - `npm run build:promo` after editing `tools/promo-source.mjs`; never edit `promo/manifest.json` or `docs/PROMO_PROMPTS.md` by hand.
 
@@ -88,4 +89,6 @@ npm run build:hd       # cut the 4× high-res set into assets-hd/
 npm run merge:hd       # during a merge that conflicts in the high-res files: combine and rebuild
 npm run build:promo    # after editing tools/promo-source.mjs (promo/manifest.json, docs/PROMO_PROMPTS.md)
 npm run promo:export   # scale finished promo masters and game art to platform sizes into promo/out/
+npm run capture        # screenshots and gameplay clips from the real game (needs Chrome and ffmpeg)
+npm run promo:video    # cut the clips into the short videos and the 16:9 trailer
 ```

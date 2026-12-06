@@ -9,6 +9,7 @@
 //   ?video=arcade|clean|off  screen filter preset for this visit
 //   ?scale=1..4|auto        render resolution for this visit
 //   ?intro=1                play the story intro straight away (it plays before the first New game anyway)
+//   ?capture=1              no frame loop: tools/capture/ steps the game frame by frame and records it
 
 import { AudioSystem } from './audio/audio.js';
 import { ASSET_ROOT, TICK } from './config.js';
@@ -60,7 +61,8 @@ class Game {
     this.assetIds = new Set(assets.manifest.assets.map((a) => a.id));
     this.settings = loadSettings();
     if (params.get('video') && PRESETS[params.get('video')]) this.settings.video = params.get('video');
-    this.presenter = new Presenter(canvas, PRESETS[this.settings.video] ? this.settings.video : 'arcade');
+    this.capture = params.has('capture'); // driven frame by frame by tools/capture/, not by the browser
+    this.presenter = new Presenter(canvas, PRESETS[this.settings.video] ? this.settings.video : 'arcade', { readable: this.capture });
     this.audio = new AudioSystem({ root: ASSET_ROOT });
     if (['auto', 'classic', 'high'].includes(params.get('art'))) this.settings.artDetail = params.get('art');
     if (params.get('scale')) this.settings.renderScale = params.get('scale') === 'auto' ? 'auto' : Number(params.get('scale'));
@@ -377,7 +379,7 @@ class Game {
 
   // ---------------------------------------------------------------- loop
   start() {
-    requestAnimationFrame((t) => this.frame(t));
+    if (!this.capture) requestAnimationFrame((t) => this.frame(t));
   }
 
   frame(now) {
@@ -431,7 +433,7 @@ class Game {
     }
     this.countFps(dt);
     this.presenter.present(this.renderer, { bloom: this.mode !== 'title' && this.mode !== 'intro' });
-    requestAnimationFrame((t) => this.frame(t));
+    if (!this.capture) requestAnimationFrame((t) => this.frame(t));
   }
 
   /** Play the tick's sound events, placed relative to the player. */

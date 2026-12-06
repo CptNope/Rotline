@@ -136,13 +136,14 @@ Art direction in [ART_BIBLE.md](docs/ART_BIBLE.md#intro-and-title-screen), [PRES
 - [x] Press kit: fact sheet, descriptions, brand, formats, social posts and video storyboards
 - [x] Logo and avatar exports (`npm run promo:export`)
 - [ ] Key art (five compositions) and zone backdrops; platform images
-- [ ] Screenshots and the six short videos
+- [x] Screenshots and the six short videos, captured from the game (`npm run capture`, `npm run promo:video`)
+- [ ] Capture again once St. Agnes and the Bloom have their last walls and props
 - [ ] Carousels and Stories
 - [x] Comic: series plan, look, cast, Issue #1 script (30 panels)
 - [ ] Comic reference sheets; Issue #1 cover, panels, pages and social cut
 - [x] Script Issues #2–#6 (144 panels, plus covers)
 - [ ] Comic issues #2–#6: new reference sheets, covers, panels, pages
-- [ ] Press kit page on the site (`/press/`)
+- [x] Press kit page on the site (`/press/`)
 
 ## Phase 8: Optional
 
