@@ -1,0 +1,18 @@
+[
+  {
+    "file": "assets/sprites/doors/int_door_blast.png",
+    "seamScore": 0.8031942885208474
+  },
+  {
+    "file": "assets/sprites/doors/int_secret_crack.png",
+    "seamScore": 0.48471480002046824
+  },
+  {
+    "file": "assets-hd/sprites/doors/int_door_blast.png",
+    "seamScore": 0.8907857624437416
+  },
+  {
+    "file": "assets-hd/sprites/doors/int_secret_crack.png",
+    "seamScore": 1.0770921232355368
+  }
+]

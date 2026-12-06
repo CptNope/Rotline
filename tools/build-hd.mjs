@@ -170,13 +170,27 @@ export function handVariant(src, srcLo, varLo, cw) {
   return { ...src, idx: out, changed };
 }
 
+/** Transfer a sparse native edit onto an explicitly selected HD base asset. */
+export function mappedVariant(base, target) {
+  if (!base || !target || base.cw !== target.cw || base.lo.length !== target.lo.length ||
+      base.frame.w !== target.frame.w || base.frame.h !== target.frame.h) {
+    throw new Error('HD variant and base must have matching canvases');
+  }
+  const v = handVariant(base.frame, base.lo, target.lo, base.cw);
+  if (v) return v;
+  if (base.lo.every((value, i) => value === target.lo[i])) return { ...base.frame, changed: 0 };
+  throw new Error('HD variant must be a sparse native edit of its base');
+}
+
 function main() {
   const map = JSON.parse(readFileSync(join(ROOT, MAP_FILE), 'utf8'));
   const files = shippedFiles().filter((f) => HD_CATEGORIES.has(f.asset.category));
   if (existsSync(join(ROOT, HD_DIR))) rmSync(join(ROOT, HD_DIR), { recursive: true });
   const built = new Map(); // shipped path -> high-res frame
+  const writtenFrames = new Map();
   const index = {}, report = { built: 0, recoloured: 0, kept: [], offset: [], seams: [], glowAdded: [], bytes: 0 };
   const write = (file, frame) => {
+    writtenFrames.set(file, frame);
     const out = join(ROOT, HD_DIR, file.replace(/^assets\//, ''));
     mkdirSync(dirname(out), { recursive: true });
     const png = encodeIndexedPng(frame.w, frame.h, frame.idx);
@@ -218,6 +232,25 @@ function main() {
     write(a.file, v);
     report.variants.push([a.file, src.file, v.changed]);
   }
+
+  // Explicit map variants can cross asset IDs, e.g. a secret wall with one crack.
+  // Use the latest written base so automatic same-asset edits are retained too.
+  const resolved = new Set(), resolving = new Set();
+  const resolveVariant = (file) => {
+    const target = built.get(file), baseFile = map[file]?.variantOf;
+    if (!baseFile || resolved.has(file)) return target;
+    if (resolving.has(file)) throw new Error(`Cyclic HD variant: ${file}`);
+    resolving.add(file);
+    const source = resolveVariant(baseFile);
+    const base = source && { ...source, frame: writtenFrames.get(baseFile) || source.frame };
+    const frame = mappedVariant(base, target);
+    built.set(file, { ...target, frame });
+    write(file, frame);
+    report.variants.push([file, baseFile, frame.changed]);
+    resolving.delete(file); resolved.add(file);
+    return built.get(file);
+  };
+  for (const file of built.keys()) if (map[file]?.variantOf) resolveVariant(file);
 
   for (const f of files.filter((f) => f.job.type === 'recolour')) {
     const baseId = recolourBase(f.job);

@@ -171,6 +171,8 @@ flowchart LR
 - **Glow carries over:** a high-res pixel can only glow where the shipped frame glows, and every glowing shipped pixel stays glowing.
 - **Frames that don't match** (drawn by hand, or made from a generation that wasn't saved) stay 1×. So do the HUD, fonts and menus.
 
+An HD map entry can set `variantOf` to another shipped asset path for a sparse native edit that must retain its base, such as a secret-wall crack. The builder copies the finished HD base and applies the changed native texels as 4 × 4 blocks. Base and variant must have matching canvases; edits affecting more than a quarter of the image content are rejected.
+
 On the review page, tick **Keep at 1×** for any frame whose high-res version looks wrong, download the map over `art-source/hd-map.json`, and run `npm run build:hd`. To fix a match by hand, edit its `raw` and `box` in the map and add `"locked": true`.
 
 Every art batch rewrites `art-source/hd-map.json` and `assets-hd/index.json`, so two branches that both add art conflict there. Don't resolve those by hand: during the merge, run `npm run merge:hd`. It keeps both sides' entries, rebuilds the set and stages it. (`assets-hd/report.json`, which only the review page reads, isn't committed; `npm run build:hd` writes it.)

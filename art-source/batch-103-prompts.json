@@ -1,0 +1,25 @@
+{
+  "batch": 103,
+  "method": "built-in image_gen for blast texture and crack guide; sparse native cleanup onto the unchanged brick basis",
+  "referenceRoles": {
+    "assets/palette/rotline-swatch.png": "colour palette",
+    "assets-hd/textures/walls/tex_z1_brick_a.png": "edit target for the crack guide",
+    "art-source/int_secret_crack/source-brick.png": "unmodified native brick basis"
+  },
+  "jobs": [
+    {
+      "id": "int_door_blast",
+      "raw": "art-source/int_door_blast/raw.png",
+      "generatedFilename": "exec-7be22683-d59a-4b6e-ab23-13ac0d305369.png",
+      "prompt": "seamless tileable heavy military blast door with locking bolts texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\n\nProduction: one fully opaque square closed blast-door surface. Thick battered grey/khaki steel plate leaves with a straight vertical centre seam, broad reinforcing ribs and large clearly readable mechanical locking bolts anchored into the door. Chunky simple original design suitable for 64x64 pixels. Door material fills every edge; no surrounding wall, floor, ceiling, perspective, empty margin, cast shadow, spotlight or vignette. Flat even upper-left surface lighting. Rust and worn metal, no glowing indicators or emissive colours. No writing, numbers, warning signs, logos, insignia, labels, brands or transparency. Opposite boundaries should meet cleanly as a tile. Attached image is the colour palette reference.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+    },
+    {
+      "id": "int_secret_crack",
+      "guide": "art-source/int_secret_crack/guide-raw.png",
+      "generatedFilename": "exec-daabc9ae-3c4b-4a61-9466-50c989f93ca7.png",
+      "prompt": "seamless tileable brick wall with a faint hairline crack texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\n\nEDIT TARGET: attached existing ROTLINE brick tile. Preserve its brick courses, mortar, chips, stains, colours, pixel grid, lighting and every image boundary. Add ONLY one faint narrow irregular hairline crack near the middle, crossing about three brick courses with a tiny short side branch. It should be easy to miss, approximately one native texel wide at 64x64, with no glow, white highlight, outline of a door, broken bricks, missing pieces, gap, hole or changed mortar layout. Keep the crack well away from every image edge so the original tile repeat remains unchanged. No text, symbols, labels or logos. No new elements or general repainting. This is a minimal secret-wall cue, not a damaged-wall redesign. Second image is the palette reference.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+      "nativeCleanup": "21 changed texels traced from the generated guide; every other brick pixel is retained",
+      "hdVariantOf": "assets/textures/walls/tex_z1_brick_a.png"
+    }
+  ]
+}

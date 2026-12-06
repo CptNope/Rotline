@@ -1,0 +1,175 @@
+[
+  {
+    "id": "int_door_blast",
+    "file": "assets/sprites/doors/int_door_blast.png",
+    "raw": "art-source/int_door_blast/raw.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "sourceBox": [
+      5.016,
+      45.144,
+      1248.984,
+      1208.856
+    ],
+    "sourceSeamScore": 0.6873092601355494,
+    "fullbrightPixels": 0
+  },
+  {
+    "id": "int_secret_crack",
+    "file": "assets/sprites/doors/int_secret_crack.png",
+    "raw": "art-source/tex_z1_brick_a/raw.png",
+    "sourceBox": [
+      5,
+      0,
+      1249,
+      1254
+    ],
+    "canvas": [
+      64,
+      64
+    ],
+    "variantOf": "assets/textures/walls/tex_z1_brick_a.png",
+    "guide": "art-source/int_secret_crack/guide-raw.png",
+    "sourceSnapshot": "art-source/int_secret_crack/source-brick.png",
+    "crackWaypoints": [
+      [
+        31,
+        29
+      ],
+      [
+        32,
+        31
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        32,
+        35
+      ],
+      [
+        32,
+        36
+      ],
+      [
+        31,
+        38
+      ],
+      [
+        31,
+        39
+      ],
+      [
+        30,
+        41
+      ],
+      [
+        31,
+        42
+      ],
+      [
+        30,
+        44
+      ],
+      [
+        30,
+        46
+      ]
+    ],
+    "changedPixels": [
+      [
+        31,
+        29
+      ],
+      [
+        32,
+        30
+      ],
+      [
+        32,
+        31
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        31,
+        33
+      ],
+      [
+        32,
+        34
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        32,
+        35
+      ],
+      [
+        32,
+        36
+      ],
+      [
+        31,
+        37
+      ],
+      [
+        31,
+        38
+      ],
+      [
+        31,
+        39
+      ],
+      [
+        30,
+        40
+      ],
+      [
+        30,
+        41
+      ],
+      [
+        31,
+        42
+      ],
+      [
+        30,
+        43
+      ],
+      [
+        30,
+        44
+      ],
+      [
+        30,
+        45
+      ],
+      [
+        30,
+        46
+      ],
+      [
+        33,
+        35
+      ],
+      [
+        34,
+        35
+      ]
+    ],
+    "fullbrightPixels": 0,
+    "unchangedOutsideCrack": true
+  }
+]

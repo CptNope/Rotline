@@ -1,0 +1,121 @@
+{
+  "baselineCommit": "cbe8adf5962ce5f8888abd73ceef5fc8f219a460",
+  "unchangedExistingHD": 471,
+  "preservedMapEntries": 452,
+  "newMatches": {
+    "assets/sprites/doors/int_door_blast.png": {
+      "raw": "art-source/int_door_blast/raw.png",
+      "box": [
+        5.016,
+        45.144,
+        1248.984,
+        1208.856
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.167,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed full-tile source crop."
+    },
+    "assets/sprites/doors/int_secret_crack.png": {
+      "raw": "art-source/tex_z1_brick_a/raw.png",
+      "box": [
+        5,
+        0,
+        1249,
+        1254
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.084,
+      "status": "ok",
+      "locked": true,
+      "note": "Sparse crack edit on the existing brick HD tile.",
+      "variantOf": "assets/textures/walls/tex_z1_brick_a.png"
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/textures/walls/tex_z1_brick_a.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 4096,
+      "fullbrightPixels": 0,
+      "palette": "pass"
+    },
+    {
+      "file": "assets/sprites/doors/int_secret_crack.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 4096,
+      "fullbrightPixels": 0,
+      "palette": "pass"
+    },
+    {
+      "file": "assets/sprites/doors/int_door_blast.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 4096,
+      "fullbrightPixels": 0,
+      "palette": "pass"
+    },
+    {
+      "resolution": 64,
+      "changedSecretPixels": 21,
+      "unchangedOutsideCrack": true,
+      "tileEdgesUnchanged": true
+    },
+    {
+      "file": "assets-hd/textures/walls/tex_z1_brick_a.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaquePixels": 65536,
+      "fullbrightPixels": 0,
+      "palette": "pass"
+    },
+    {
+      "file": "assets-hd/sprites/doors/int_secret_crack.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaquePixels": 65536,
+      "fullbrightPixels": 0,
+      "palette": "pass"
+    },
+    {
+      "file": "assets-hd/sprites/doors/int_door_blast.png",
+      "canvas": [
+        256,
+        256
+      ],
+      "opaquePixels": 65536,
+      "fullbrightPixels": 0,
+      "palette": "pass"
+    },
+    {
+      "resolution": 256,
+      "changedSecretPixels": 302,
+      "unchangedOutsideCrack": true,
+      "tileEdgesUnchanged": true
+    }
+  ],
+  "buildFeature": "explicit variantOf base with sparse native edits, automatically rebuilt"
+}
