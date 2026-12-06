@@ -2,7 +2,7 @@
 
 The rules every sprite and texture follows. The full asset list is in [ASSETS.md](ASSETS.md), every ready-to-paste prompt is in [PROMPTS.md](PROMPTS.md), and both are generated from [`tools/asset-source.mjs`](../tools/asset-source.mjs).
 
-**At a glance:** 660 images, 151 of them in the tier 1 vertical slice. One 40-colour palette. 64 × 64 textures. Billboard sprites anchored bottom-centre. Front-facing enemies only in version 1. Every image starts as an AI generation and is finished by hand.
+**At a glance:** 675 images, 151 of them in the tier 1 vertical slice. One 40-colour palette. 64 × 64 textures. Billboard sprites anchored bottom-centre. Front-facing enemies only in version 1. Every image starts as an AI generation and is finished by hand.
 
 - [Art direction](#art-direction)
 - [Palette](#palette)
@@ -11,6 +11,7 @@ The rules every sprite and texture follows. The full asset list is in [ASSETS.md
 - [Pipeline](#pipeline)
 - [High-res art](#high-res-art)
 - [Intro and title screen](#intro-and-title-screen)
+- [Menus and UI](#menus-and-ui)
 - [Promotional art](#promotional-art)
 - [Prompt templates](#prompt-templates)
 - [Rules for level systems](#rules-for-level-systems)
@@ -211,6 +212,41 @@ The last card cuts to the title on the same view, so the intro hands straight ov
 The logo sits over the empty top third. Layers 2–4 are generated on magenta like sprites (the `layer` template) and keyed out. Until all of them exist, the title uses `ui_title_bg`.
 
 **In the game.** `src/ui/intro.js` plays the intro and `src/ui/title-scene.js` draws the layered title. A card without art is left out of the intro, and with none it's skipped. The beams start from the lamps on `ui_title_wall`: the game takes the highest bright pixel in each half of that layer, so keep the lamps the brightest things at the top of their towers. Cloud scrolling, fire flicker and the bandana glint aren't done yet; the layers drift and the beams sweep. Until every layer exists, the title shows `ui_title_bg`.
+
+## Menus and UI
+
+The menus should feel like part of the same machine as the status bar: a riveted gunmetal console, stencilled lettering, and one hot colour for whatever you're about to choose. Not a web page and not a fantasy scroll.
+
+**Look.**
+
+- **Material:** the status bar's gunmetal (`n1`–`n4`), scuffed paint, rust in the corners (`r1`–`r2`). Lit from the top-left, like everything else.
+- **One accent:** hazard amber (`x1`) means "this one". The chosen item, the knob you're dragging, a switch that's on. Nothing else in a menu is amber, so the eye always finds it.
+- **Danger is red, success is green:** `b3` for "you died" and destructive choices (abandon run), `g3` for "level complete" and banked scores. Rot green stays the logo's colour.
+- **Lettering:** labels, buttons and headings are in `ui_font_small`, all capitals, drawn 2× (3× on a tall screen), never smaller. Headings are the same font, larger, not a second typeface. Sentences of explanation (setting hints, the story) stay in the browser's own font, small and grey, because a pixel font is slow to read in paragraphs.
+- **Behind the menus:** the game keeps running, dimmed. The title has its layered scene, the ending its own (`ui_ending_bg`), the level-complete tally the city map (`ui_intermission_bg`).
+
+**Pieces.** Every piece is in the asset list and is worn by the HTML menus, so they stay usable with a keyboard, a pad and a screen reader ([ADR 0015](adr/0015-html-menus-over-the-canvas.md)). Panels, buttons and the slider groove are **nine-slice**: the corners are drawn as they are, the edges stretch along the sides and the centre fills the rest, so one small image makes a frame of any size. Keep their borders exactly the width below, and their centres flat.
+
+| ID | Size | Frames | Nine-slice border | Used for |
+| --- | --- | --- | --- | --- |
+| `ui_panel` | 48 × 48 | 1 | 8 px | Every menu panel |
+| `ui_button` | 48 × 16 | idle, chosen, switched on | 4 px | Buttons, the seed field, options in a row (the one that's on) |
+| `ui_menu_cursor` | 16 × 16 | 2 (spins) | | Beside the chosen button |
+| `ui_slider` | 32 × 8 | 1 | 3 px | Slider groove |
+| `ui_slider_knob` | 8 × 12 | 1 | | Slider knob |
+| `ui_checkbox` | 12 × 12 | off, on | | Switches (invert mouse, view bob) |
+| `ui_icons_touch` | 24 × 24 | fire, use, reload, next weapon, map, pause | | The touchscreen buttons |
+| `ui_intermission_bg` | 384 × 216 | 1 | | Behind the level-complete tally |
+| `ui_ending_bg` | 384 × 216 | 1 | | Behind the ending |
+
+**Rules.**
+
+- **No text in any piece.** The game writes every label in the pixel font, so it can change wording, translate and read it out to a screen reader.
+- **Faces stay flat.** The middle of a button or panel is stretched and written over; a texture there smears.
+- **Attach `ui_statusbar` as the reference** for every menu piece, so the metal matches.
+- **Placeholders** draw every piece in the same colours until the art exists, so the menus look like this from the start; real art drops in without code changes.
+
+**In the game.** `src/ui/skin.js` turns these into CSS when the menus open: nine-slice frames as `border-image`, pixel text as masks that take the button's colour, so the chosen button's label turns dark on amber. The pieces are drawn at whole-number scales with no smoothing.
 
 ## Promotional art
 

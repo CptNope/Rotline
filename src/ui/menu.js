@@ -9,6 +9,7 @@ import { scavengeRecords, unlocks } from '../game/scavenge.js';
 import { KITS, ZONES } from '../procgen/kits.js';
 import { cleanSeed, newSeed } from '../procgen/rng.js';
 import { validateLevel } from '../engine/validate.js';
+import { Skin } from './skin.js';
 
 const CONTROLS = [
   ['W A S D / arrows', 'Move and strafe / turn'],
@@ -70,6 +71,8 @@ export class Menu {
     this.root = root;
     this.stack = [];
     this.note = null; // { text, kind } shown on the levels screen after an import
+    // The menus wear the game's UI art and pixel font (?plainmenus for the unstyled HTML).
+    this.skin = game.assets && !new URLSearchParams(location.search).has('plainmenus') ? new Skin(game.assets, root) : null;
     addEventListener('keydown', (e) => this.onKey(e), true);
     root.addEventListener('focusin', (e) => {
       if (e.target.matches('button, input, select') && this.pointerFocus !== e.target) this.sound('ui_move');
@@ -175,6 +178,7 @@ export class Menu {
     this.root.replaceChildren(panel);
     this.root.classList.add('open');
     this.root.dataset.screen = this.screen;
+    this.skin?.dress(panel);
     // Focus the first control, so the keyboard works straight away.
     (panel.querySelector('[autofocus]') || panel.querySelector('button, input, select'))?.focus({ preventScroll: true });
   }
@@ -241,7 +245,10 @@ export class Menu {
       const out = el('output', {}, fmt(s[key]));
       const input = el('input', { type: 'range', min, max, step, 'aria-label': label });
       input.value = s[key];
-      input.oninput = () => { set(key, Number(input.value)); out.textContent = fmt(s[key]); };
+      input.oninput = () => {
+        set(key, Number(input.value));
+        if (this.skin) this.skin.set(out, fmt(s[key])); else out.textContent = fmt(s[key]);
+      };
       input.onchange = () => { if (key === 'sfx' || key === 'master') g.audio.play('pickup_item'); };
       return el('label', { class: 'setting' }, el('span', {}, label), input, out);
     };

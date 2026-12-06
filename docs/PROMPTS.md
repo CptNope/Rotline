@@ -2390,16 +2390,90 @@ one long floodlight beam, a pale yellow cone of light widening from a point at t
 
 16×16 · 2 frames, `assets/ui/ui_menu_cursor_f1.png` to `ui_menu_cursor_f2.png`
 
+Note: Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Frame 2 is the same symbol turned 60 degrees, so the two frames spin. It marks the chosen menu item.
+
 ```text
-retro pixel art game interface element, spinning biohazard-symbol cursor, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap
+retro pixel art game interface element, biohazard symbol in hazard amber with a dark outline, centred, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap
+```
+
+### `ui_panel`
+
+48×48 · `assets/ui/ui_panel.png`
+
+Note: Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Nine-slice: the corners (8 × 8) are drawn as they are, the edges stretch, and the centre fills the panel. Keep the border exactly 8 px and the centre one flat dark colour (n0 or n1), no rivets or marks in it.
+
+```text
+retro pixel art game interface element, square riveted gunmetal frame plate, a raised border 8 pixels wide with a rivet in each corner and scuffed rust at the edges, around a flat dark recessed centre, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background
+```
+
+### `ui_button`
+
+48×16 · 3 frames, `assets/ui/ui_button_f1.png` to `ui_button_f3.png`
+
+Note: Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Nine-slice with a 4 px border. Frames: idle (dark face, dull border), chosen (the face hazard amber x1, border lit), switched on (dark amber face, amber border) for the selected option in a row. The game writes the label over the face, so keep it flat.
+
+```text
+retro pixel art game interface element, long flat gunmetal button plate with a bevelled border 4 pixels wide and a dark flat face, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 3 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap
+```
+
+### `ui_slider`
+
+32×8 · `assets/ui/ui_slider.png`
+
+Note: Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Nine-slice with a 3 px border; it stretches to the width of the slider.
+
+```text
+retro pixel art game interface element, thin recessed metal slot, a dark groove with a bevelled rim 3 pixels wide, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background
+```
+
+### `ui_slider_knob`
+
+8×12 · `assets/ui/ui_slider_knob.png`
+
+Note: Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. 
+
+```text
+retro pixel art game interface element, small upright metal slider knob with hazard-amber grip lines, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background
+```
+
+### `ui_checkbox`
+
+12×12 · 2 frames, `assets/ui/ui_checkbox_f1.png` to `ui_checkbox_f2.png`
+
+Note: Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Frames: off (dark, empty), on (a lit hazard-amber lamp in the middle).
+
+```text
+retro pixel art game interface element, small square riveted metal switch box, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap
+```
+
+### `ui_icons_touch`
+
+24×24 · 6 frames, `assets/ui/ui_icons_touch_f1.png` to `ui_icons_touch_f6.png`
+
+Note: Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. One icon per frame, read at a glance under a thumb: fire (a muzzle burst), use (an open hand), reload (a magazine), next weapon (a pistol with a curved arrow), map (a folded map), pause (two upright bars). Transparent around the icon; the game draws the round button.
+
+```text
+retro pixel art game interface element, simple bold touchscreen button icon, light grey with a dark outline, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 6 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap
 ```
 
 ### `ui_intermission_bg`
 
 384×216 · `assets/ui/ui_intermission_bg.png`
 
+Note: Behind the level-complete tally. The game prints the tally in the middle third, so keep the middle calm (open paper, few lines).
+
 ```text
 hand-drawn top-down city map on stained paper, a red route marked through the districts, no text, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
+```
+
+### `ui_ending_bg`
+
+384×216 · `assets/ui/ui_ending_bg.png`
+
+Note: Behind the ending screen, which sits on the bottom third: keep that strip dark and calm. The one hopeful image in the game: cold dawn colours, the fire glow fading.
+
+```text
+dawn over the quarantine wall, a military evac helicopter lifting off from a rooftop helipad in the foreground, rotor wash flattening dead grass, the smoking dead city behind, first pale sunlight on the wall, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
 ```
 
 ### `ui_overlay_gasmask`

@@ -21,7 +21,9 @@ const CSS = `
 #touch.active .hint { display: none; }
 #touch button { position: absolute; border-radius: 50%; border: 2px solid rgba(207, 203, 208, .45); background: rgba(11, 10, 12, .35);
   color: rgba(242, 236, 224, .85); font: inherit; letter-spacing: inherit; padding: 0; text-align: center; touch-action: none; }
-#touch button.down { background: rgba(255, 210, 90, .35); border-color: rgba(255, 210, 90, .9); }
+#touch button.down { background-color: rgba(255, 210, 90, .35); border-color: rgba(255, 210, 90, .9); }
+#touch.icons button { font-size: 0; background-image: var(--icon); background-repeat: no-repeat; background-position: center; background-size: 48px 48px; image-rendering: pixelated; }
+#touch.icons .map, #touch.icons .pause, #touch.icons .reload { background-size: 24px 24px; }
 #touch .fire { right: max(4%, env(safe-area-inset-right)); bottom: 20%; width: 96px; height: 96px; border-color: rgba(224, 83, 63, .7); }
 #touch .use { right: calc(max(4%, env(safe-area-inset-right)) + 106px); bottom: 19%; width: 64px; height: 64px; }
 #touch .reload { right: calc(max(4%, env(safe-area-inset-right)) + 84px); bottom: calc(20% + 94px); width: 52px; height: 52px; }
@@ -78,6 +80,17 @@ export class TouchControls {
     this.bindTap(zone('.pause'), () => this.onPause());
     // Nothing on the overlay should scroll, zoom or open a context menu.
     root.addEventListener('contextmenu', (e) => e.preventDefault());
+  }
+
+  /**
+   * Draw the buttons with ui_icons_touch (frames: fire, use, reload, next weapon, map,
+   * pause) instead of their words. `frameURL(i)` gives a data URL for frame i.
+   */
+  icons(frameURL) {
+    ['fire', 'use', 'reload', 'next', 'map', 'pause'].forEach((k, i) => {
+      this.root.querySelector(`.${k}`).style.setProperty('--icon', `url("${frameURL(i)}")`);
+    });
+    this.root.classList.add('icons');
   }
 
   show(on) {

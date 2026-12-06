@@ -794,8 +794,76 @@ function ui(t, a, state, frame, n) {
     const big = id === 'ui_font_big';
     t.text(big ? '0123456789%' : 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 0, 0, P('n7'), big ? 3 : 1);
   } else if (id === 'ui_menu_cursor') {
-    t.circle(8, 8, 6, P('x3')); t.circle(8, 8, 3, P('n0'));
-    t.rect(frame ? 7 : 2, frame ? 2 : 7, frame ? 2 : 12, frame ? 12 : 2, P('n0'));
+    // Three amber lobes round a dark hub; frame 2 is turned 60°, so the two spin.
+    for (let i = 0; i < 3; i++) {
+      const ang = (i * 2 * Math.PI) / 3 + (frame ? Math.PI / 3 : 0) - Math.PI / 2;
+      t.circle(8 + Math.cos(ang) * 3.6, 8 + Math.sin(ang) * 3.6, 3.6, P('n0'));
+    }
+    for (let i = 0; i < 3; i++) {
+      const ang = (i * 2 * Math.PI) / 3 + (frame ? Math.PI / 3 : 0) - Math.PI / 2;
+      t.circle(8 + Math.cos(ang) * 3.6, 8 + Math.sin(ang) * 3.6, 2.6, P('x1'));
+    }
+    t.circle(8, 8, 2, P('n0'));
+    t.set(8, 8, P('x1'));
+  } else if (id === 'ui_panel' || id === 'ui_button' || id === 'ui_slider') {
+    // Nine-slice plates: a bevelled border of the stated width round a flat face.
+    const b = id === 'ui_panel' ? 8 : id === 'ui_button' ? 4 : 3;
+    const on = id === 'ui_button' && frame > 0;
+    const face = id === 'ui_slider' ? P('n0') : !on ? P('n1') : frame === 1 ? P('x1') : P('r0');
+    const [hi, mid, lo] = on ? [P('x2'), P('x1'), P('x0')] : [P('n4'), P('n3'), P('n2')];
+    t.fill(mid);
+    t.rect(0, 0, t.w, 1, hi); t.rect(0, 0, 1, t.h, hi);
+    t.rect(0, t.h - 1, t.w, 1, lo); t.rect(t.w - 1, 0, 1, t.h, lo);
+    t.rect(b - 1, b - 1, t.w - 2 * b + 2, t.h - 2 * b + 2, id === 'ui_slider' ? P('n2') : P('n0')); // the recess
+    t.rect(b, b, t.w - 2 * b, t.h - 2 * b, face);
+    if (frame === 1 && id === 'ui_button') t.rect(b, b, t.w - 2 * b, 1, P('x2'));
+    if (id === 'ui_panel') {
+      for (const [x, y] of [[3, 3], [t.w - 5, 3], [3, t.h - 5], [t.w - 5, t.h - 5]]) {
+        t.rect(x, y, 2, 2, P('n5')); t.set(x + 1, y + 1, P('n2'));
+      }
+      for (const [x, y] of [[1, 6], [2, 7], [t.w - 3, t.h - 8], [6, t.h - 2], [t.w - 8, 1]]) t.set(x, y, P('r2'));
+      t.set(2, 6, P('r1')); t.set(t.w - 2, t.h - 7, P('r1'));
+    }
+  } else if (id === 'ui_slider_knob') {
+    t.rect(0, 0, 8, 12, P('n0'));
+    t.rect(1, 1, 6, 10, P('n4')); t.rect(1, 1, 6, 1, P('n5')); t.rect(1, 1, 1, 10, P('n5')); t.rect(1, 10, 6, 1, P('n2'));
+    for (const y of [4, 6, 8]) t.rect(2, y - 1, 4, 1, P('x1'));
+  } else if (id === 'ui_checkbox') {
+    t.fill(P('n3'));
+    t.rect(0, 0, 12, 1, P('n4')); t.rect(0, 0, 1, 12, P('n4')); t.rect(0, 11, 12, 1, P('n2')); t.rect(11, 0, 1, 12, P('n2'));
+    t.rect(2, 2, 8, 8, P('n0'));
+    if (frame) { t.rect(3, 3, 6, 6, P('x0')); t.rect(4, 4, 4, 4, P('x1')); t.rect(4, 4, 2, 1, P('x2')); }
+    else t.rect(3, 3, 6, 6, P('n1'));
+  } else if (id === 'ui_icons_touch') {
+    // Fire, use, reload, next weapon, map, pause: light shapes with a dark rim, drawn
+    // dark one pixel off in each direction first.
+    const icon = (dx, dy, c, inner) => {
+      const R = (x, y, w, h, k = c) => t.rect(x + dx, y + dy, w, h, k);
+      const L = (x0, y0, x1, y1, k = c) => t.line(x0 + dx, y0 + dy, x1 + dx, y1 + dy, k);
+      const C = (x, y, r, k = c) => t.circle(x + dx, y + dy, r, k);
+      switch (frame % 6) {
+        case 0: for (let i = 0; i < 8; i++) { const ang = (i * Math.PI) / 4; L(12, 12, 12 + Math.round(Math.cos(ang) * 9), 12 + Math.round(Math.sin(ang) * 9)); } C(12, 12, 4); break;
+        case 1: R(7, 11, 10, 8); for (let i = 0; i < 4; i++) R(7 + i * 3, 4 + (i === 0 || i === 3 ? 2 : 0), 2, 8); R(17, 12, 2, 4); break;
+        case 2: R(9, 4, 7, 16); R(10, 8, 5, 1, inner); R(10, 12, 5, 1, inner); R(10, 16, 5, 1, inner); break;
+        case 3: R(4, 13, 13, 4); R(5, 16, 4, 4); for (let k = 0; k <= 8; k++) { const ang = Math.PI * (k / 8); R(Math.round(13 - Math.cos(ang) * 6), Math.round(9 - Math.sin(ang) * 4), 1, 1); } R(18, 7, 2, 4); break;
+        case 4: R(4, 6, 16, 13); L(9, 6, 9, 18, inner); L(14, 6, 14, 18, inner); L(5, 13, 19, 10, P('b2')); break;
+        default: R(7, 5, 4, 14); R(13, 5, 4, 14);
+      }
+    };
+    for (const [dx, dy] of [[-1, 0], [1, 0], [0, -1], [0, 1]]) icon(dx, dy, P('n0'), P('n0'));
+    icon(0, 0, P('n6'), P('n3'));
+  } else if (id === 'ui_intermission_bg') {
+    const rand = rng(hash(id));
+    // A stained paper map: blocks, streets, the river and a red route.
+    t.fill(P('c3'));
+    for (let i = 0; i < 2600; i++) t.set(Math.floor(rand() * t.w), Math.floor(rand() * t.h), P(rand() < 0.5 ? 'c2' : 'f3'));
+    for (let i = 0; i < 7; i++) t.circle(rand() * t.w, rand() * t.h, 8 + rand() * 22, P('c2'));
+    for (let x = 18; x < t.w; x += 34 + Math.floor(rand() * 10)) t.rect(x, 0, 2, t.h, P('c1'));
+    for (let y = 14; y < t.h; y += 26 + Math.floor(rand() * 10)) t.rect(0, y, t.w, 2, P('c1'));
+    for (let x = 0; x < t.w; x++) t.rect(x, Math.round(150 + Math.sin(x / 40) * 12), 1, 8, P('k2'));
+    let rx = 20, ry = 190;
+    for (let i = 0; i < 16; i++) { const nx = rx + 20 + rand() * 6, ny = ry - 8 - rand() * 6; t.line(rx, ry, nx, ny, P('b2')); t.line(rx, ry + 1, nx, ny + 1, P('b2')); rx = nx; ry = ny; }
+    t.circle(rx, ry, 4, P('b3'));
   } else if (id === 'ui_overlay_gasmask') {
     for (let y = 0; y < t.h; y++) for (let x = 0; x < t.w; x++) {
       const dl = Math.hypot((x - 130) / 110, (y - 100) / 95), dr = Math.hypot((x - 254) / 110, (y - 100) / 95);

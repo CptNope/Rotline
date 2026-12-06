@@ -382,6 +382,8 @@ const FX = [
 ];
 
 // ---------------------------------------------------------------- ui
+// Menu pieces are worn by the HTML menus at 2× or 3×, so every pixel shows.
+const MENU_NOTE = 'Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. ';
 const INTRO_NOTE = 'Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: ';
 
 const UI = [
@@ -445,10 +447,33 @@ const UI = [
   { id: 'ui_title_beam', cat: 'ui', tier: 2, canvas: [96, 216], template: 'fx', glow: true,
     subject: 'one long floodlight beam, a pale yellow cone of light widening from a point at the bottom to the top of the frame',
     note: 'The game rotates and sweeps it from the tower lamps. Fullbright colours only.' },
+  // Menus: the HTML menus wear these as frames, see docs/ART_BIBLE.md#menus-and-ui.
   { id: 'ui_menu_cursor', cat: 'ui', tier: 2, canvas: [16, 16], template: 'ui',
-    subject: 'spinning biohazard-symbol cursor', frames: 2 },
+    subject: 'biohazard symbol in hazard amber with a dark outline, centred', frames: 2,
+    note: `${MENU_NOTE}Frame 2 is the same symbol turned 60 degrees, so the two frames spin. It marks the chosen menu item.` },
+  { id: 'ui_panel', cat: 'ui', tier: 2, canvas: [48, 48], template: 'ui',
+    subject: 'square riveted gunmetal frame plate, a raised border 8 pixels wide with a rivet in each corner and scuffed rust at the edges, around a flat dark recessed centre',
+    note: `${MENU_NOTE}Nine-slice: the corners (8 × 8) are drawn as they are, the edges stretch, and the centre fills the panel. Keep the border exactly 8 px and the centre one flat dark colour (n0 or n1), no rivets or marks in it.` },
+  { id: 'ui_button', cat: 'ui', tier: 2, canvas: [48, 16], template: 'ui',
+    subject: 'long flat gunmetal button plate with a bevelled border 4 pixels wide and a dark flat face', frames: 3,
+    note: `${MENU_NOTE}Nine-slice with a 4 px border. Frames: idle (dark face, dull border), chosen (the face hazard amber x1, border lit), switched on (dark amber face, amber border) for the selected option in a row. The game writes the label over the face, so keep it flat.` },
+  { id: 'ui_slider', cat: 'ui', tier: 2, canvas: [32, 8], template: 'ui',
+    subject: 'thin recessed metal slot, a dark groove with a bevelled rim 3 pixels wide',
+    note: `${MENU_NOTE}Nine-slice with a 3 px border; it stretches to the width of the slider.` },
+  { id: 'ui_slider_knob', cat: 'ui', tier: 2, canvas: [8, 12], template: 'ui',
+    subject: 'small upright metal slider knob with hazard-amber grip lines', note: MENU_NOTE },
+  { id: 'ui_checkbox', cat: 'ui', tier: 2, canvas: [12, 12], template: 'ui',
+    subject: 'small square riveted metal switch box', frames: 2,
+    note: `${MENU_NOTE}Frames: off (dark, empty), on (a lit hazard-amber lamp in the middle).` },
+  { id: 'ui_icons_touch', cat: 'ui', tier: 2, canvas: [24, 24], template: 'ui',
+    subject: 'simple bold touchscreen button icon, light grey with a dark outline', frames: 6,
+    note: `${MENU_NOTE}One icon per frame, read at a glance under a thumb: fire (a muzzle burst), use (an open hand), reload (a magazine), next weapon (a pistol with a curved arrow), map (a folded map), pause (two upright bars). Transparent around the icon; the game draws the round button.` },
   { id: 'ui_intermission_bg', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene',
-    subject: 'hand-drawn top-down city map on stained paper, a red route marked through the districts, no text' },
+    subject: 'hand-drawn top-down city map on stained paper, a red route marked through the districts, no text',
+    note: 'Behind the level-complete tally. The game prints the tally in the middle third, so keep the middle calm (open paper, few lines).' },
+  { id: 'ui_ending_bg', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene',
+    subject: 'dawn over the quarantine wall, a military evac helicopter lifting off from a rooftop helipad in the foreground, rotor wash flattening dead grass, the smoking dead city behind, first pale sunlight on the wall',
+    note: 'Behind the ending screen, which sits on the bottom third: keep that strip dark and calm. The one hopeful image in the game: cold dawn colours, the fire glow fading.' },
   { id: 'ui_overlay_gasmask', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene',
     subject: 'first-person view through a gas mask: two round lenses, dark rubber edges, clear transparent centre',
     note: 'The centre must be fully transparent.' },
@@ -505,10 +530,10 @@ export const ASSETS = [
 
 // Totals the art bible promises. build-assets.mjs fails if the data drifts from these.
 export const EXPECTED = {
-  total: 660,
-  tiers: { 1: 151, 2: 433, 3: 76 },
+  total: 675,
+  tiers: { 1: 151, 2: 448, 3: 76 },
   categories: {
     walls: 53, flats: 35, weapons: 60, enemies: 199, bosses: 66, pickups: 35,
-    props: 52, doors: 21, fx: 63, ui: 45, levels: 31,
+    props: 52, doors: 21, fx: 63, ui: 60, levels: 31,
   },
 };

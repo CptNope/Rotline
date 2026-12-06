@@ -2,10 +2,10 @@
   "name": "Rotline",
   "generatedBy": "tools/build-assets.mjs - do not edit by hand; edit tools/asset-source.mjs",
   "totals": {
-    "total": 660,
+    "total": 675,
     "tiers": {
       "1": 151,
-      "2": 433,
+      "2": 448,
       "3": 76
     },
     "categories": {
@@ -18,15 +18,15 @@
       "props": 52,
       "doors": 21,
       "fx": 63,
-      "ui": 45,
+      "ui": 60,
       "levels": 31
     },
     "sources": {
-      "ai": 599,
+      "ai": 614,
       "recolour": 34,
       "hand": 27
     },
-    "jobs": 319
+    "jobs": 326
   },
   "palette": {
     "file": "assets/palette/rotline.gpl",
@@ -8039,8 +8039,9 @@
         16
       ],
       "source": "ai",
-      "subject": "spinning biohazard-symbol cursor",
+      "subject": "biohazard symbol in hazard amber with a dark outline, centred",
       "glow": false,
+      "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Frame 2 is the same symbol turned 60 degrees, so the two frames spin. It marks the chosen menu item.",
       "images": 2,
       "tags": {
         "role": "ui",
@@ -8056,7 +8057,201 @@
             "assets/ui/ui_menu_cursor_f1.png",
             "assets/ui/ui_menu_cursor_f2.png"
           ],
-          "prompt": "retro pixel art game interface element, spinning biohazard-symbol cursor, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap",
+          "prompt": "retro pixel art game interface element, biohazard symbol in hazard amber with a dark outline, centred, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+        }
+      ]
+    },
+    {
+      "id": "ui_panel",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        48,
+        48
+      ],
+      "source": "ai",
+      "subject": "square riveted gunmetal frame plate, a raised border 8 pixels wide with a rivet in each corner and scuffed rust at the edges, around a flat dark recessed centre",
+      "glow": false,
+      "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Nine-slice: the corners (8 × 8) are drawn as they are, the edges stretch, and the centre fills the panel. Keep the border exactly 8 px and the centre one flat dark colour (n0 or n1), no rivets or marks in it.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_panel",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_panel.png"
+          ],
+          "prompt": "retro pixel art game interface element, square riveted gunmetal frame plate, a raised border 8 pixels wide with a rivet in each corner and scuffed rust at the edges, around a flat dark recessed centre, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_button",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        48,
+        16
+      ],
+      "source": "ai",
+      "subject": "long flat gunmetal button plate with a bevelled border 4 pixels wide and a dark flat face",
+      "glow": false,
+      "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Nine-slice with a 4 px border. Frames: idle (dark face, dull border), chosen (the face hazard amber x1, border lit), switched on (dark amber face, amber border) for the selected option in a row. The game writes the label over the face, so keep it flat.",
+      "images": 3,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_button",
+          "state": null,
+          "frames": 3,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_button_f1.png",
+            "assets/ui/ui_button_f2.png",
+            "assets/ui/ui_button_f3.png"
+          ],
+          "prompt": "retro pixel art game interface element, long flat gunmetal button plate with a bevelled border 4 pixels wide and a dark flat face, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 3 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+        }
+      ]
+    },
+    {
+      "id": "ui_slider",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        32,
+        8
+      ],
+      "source": "ai",
+      "subject": "thin recessed metal slot, a dark groove with a bevelled rim 3 pixels wide",
+      "glow": false,
+      "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Nine-slice with a 3 px border; it stretches to the width of the slider.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_slider",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_slider.png"
+          ],
+          "prompt": "retro pixel art game interface element, thin recessed metal slot, a dark groove with a bevelled rim 3 pixels wide, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_slider_knob",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        8,
+        12
+      ],
+      "source": "ai",
+      "subject": "small upright metal slider knob with hazard-amber grip lines",
+      "glow": false,
+      "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. ",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_slider_knob",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_slider_knob.png"
+          ],
+          "prompt": "retro pixel art game interface element, small upright metal slider knob with hazard-amber grip lines, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_checkbox",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        12,
+        12
+      ],
+      "source": "ai",
+      "subject": "small square riveted metal switch box",
+      "glow": false,
+      "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Frames: off (dark, empty), on (a lit hazard-amber lamp in the middle).",
+      "images": 2,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_checkbox",
+          "state": null,
+          "frames": 2,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_checkbox_f1.png",
+            "assets/ui/ui_checkbox_f2.png"
+          ],
+          "prompt": "retro pixel art game interface element, small square riveted metal switch box, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+        }
+      ]
+    },
+    {
+      "id": "ui_icons_touch",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        24,
+        24
+      ],
+      "source": "ai",
+      "subject": "simple bold touchscreen button icon, light grey with a dark outline",
+      "glow": false,
+      "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. One icon per frame, read at a glance under a thumb: fire (a muzzle burst), use (an open hand), reload (a magazine), next weapon (a pistol with a curved arrow), map (a folded map), pause (two upright bars). Transparent around the icon; the game draws the round button.",
+      "images": 6,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_icons_touch",
+          "state": null,
+          "frames": 6,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_icons_touch_f1.png",
+            "assets/ui/ui_icons_touch_f2.png",
+            "assets/ui/ui_icons_touch_f3.png",
+            "assets/ui/ui_icons_touch_f4.png",
+            "assets/ui/ui_icons_touch_f5.png",
+            "assets/ui/ui_icons_touch_f6.png"
+          ],
+          "prompt": "retro pixel art game interface element, simple bold touchscreen button icon, light grey with a dark outline, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 6 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap",
           "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
         }
       ]
@@ -8072,6 +8267,7 @@
       "source": "ai",
       "subject": "hand-drawn top-down city map on stained paper, a red route marked through the districts, no text",
       "glow": false,
+      "note": "Behind the level-complete tally. The game prints the tally in the middle third, so keep the middle calm (open paper, few lines).",
       "images": 1,
       "tags": {
         "role": "ui",
@@ -8087,6 +8283,37 @@
             "assets/ui/ui_intermission_bg.png"
           ],
           "prompt": "hand-drawn top-down city map on stained paper, a red route marked through the districts, no text, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+          "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+        }
+      ]
+    },
+    {
+      "id": "ui_ending_bg",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        384,
+        216
+      ],
+      "source": "ai",
+      "subject": "dawn over the quarantine wall, a military evac helicopter lifting off from a rooftop helipad in the foreground, rotor wash flattening dead grass, the smoking dead city behind, first pale sunlight on the wall",
+      "glow": false,
+      "note": "Behind the ending screen, which sits on the bottom third: keep that strip dark and calm. The one hopeful image in the game: cold dawn colours, the fire glow fading.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_ending_bg",
+          "state": null,
+          "frames": 1,
+          "type": "generate",
+          "files": [
+            "assets/ui/ui_ending_bg.png"
+          ],
+          "prompt": "dawn over the quarantine wall, a military evac helicopter lifting off from a rooftop helipad in the foreground, rotor wash flattening dead grass, the smoking dead city behind, first pale sunlight on the wall, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
           "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
         }
       ]

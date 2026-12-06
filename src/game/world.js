@@ -17,7 +17,7 @@ export const ALWAYS_LOAD = [
   'fx_acid_spit', 'fx_acid_splash', 'fx_firebomb_fly', 'fx_fire_loop', 'fx_toxic_cloud', 'fx_scream_ring', 'fx_spore', 'fx_tracer',
   'tex_z0_collapse', 'int_door_jamb',
   'dcl_bullethole', 'dcl_blood_floor_a', 'dcl_blood_floor_b', 'dcl_blood_wall_a', 'dcl_blood_wall_b', 'dcl_scorch', // left in play
-  'ui_statusbar', 'ui_face_hp_c', 'ui_face_hp_l', 'ui_face_hp_r', 'ui_face_special', 'ui_key_icons', 'ui_crosshair', 'ui_overlay_gasmask',
+  'ui_statusbar', 'ui_face_hp_c', 'ui_face_hp_l', 'ui_face_hp_r', 'ui_face_special', 'ui_key_icons', 'ui_crosshair', 'ui_overlay_gasmask', 'ui_intermission_bg', 'ui_panel',
 ];
 
 export class World {
