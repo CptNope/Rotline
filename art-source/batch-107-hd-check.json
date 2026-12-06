@@ -1,0 +1,328 @@
+{
+  "baselineCommit": "f6de6bd78540a55464eb657c90fe6256cafaf377",
+  "unchangedExistingHD": 479,
+  "preservedMapEntries": 460,
+  "separatePhysicsPieces": 6,
+  "newMatches": {
+    "assets/sprites/fx/fx_gibs_f1.png": {
+      "raw": "art-source/fx_gibs/raw.png",
+      "box": [
+        89,
+        299,
+        274,
+        426
+      ],
+      "at": [
+        2,
+        4,
+        12,
+        8
+      ],
+      "score": 0.139,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed isolated debris source crop."
+    },
+    "assets/sprites/fx/fx_gibs_f2.png": {
+      "raw": "art-source/fx_gibs/raw.png",
+      "box": [
+        424,
+        268,
+        660,
+        459
+      ],
+      "at": [
+        2,
+        3,
+        12,
+        10
+      ],
+      "score": 0.103,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed isolated debris source crop."
+    },
+    "assets/sprites/fx/fx_gibs_f3.png": {
+      "raw": "art-source/fx_gibs/raw.png",
+      "box": [
+        785,
+        250,
+        1024,
+        462
+      ],
+      "at": [
+        2,
+        2,
+        12,
+        11
+      ],
+      "score": 0.173,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed isolated debris source crop."
+    },
+    "assets/sprites/fx/fx_gibs_f4.png": {
+      "raw": "art-source/fx_gibs/raw.png",
+      "box": [
+        1146,
+        269,
+        1382,
+        456
+      ],
+      "at": [
+        2,
+        3,
+        12,
+        10
+      ],
+      "score": 0.18,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed isolated debris source crop."
+    },
+    "assets/sprites/fx/fx_gibs_f5.png": {
+      "raw": "art-source/fx_gibs/raw.png",
+      "box": [
+        1512,
+        265,
+        1738,
+        455
+      ],
+      "at": [
+        2,
+        3,
+        12,
+        10
+      ],
+      "score": 0.169,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed isolated debris source crop."
+    },
+    "assets/sprites/fx/fx_gibs_f6.png": {
+      "raw": "art-source/fx_gibs/raw.png",
+      "box": [
+        1898,
+        276,
+        2070,
+        442
+      ],
+      "at": [
+        2,
+        2,
+        12,
+        12
+      ],
+      "score": 0.131,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed isolated debris source crop."
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/fx/fx_gibs_f1.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "opaquePixels": 68,
+      "box": [
+        2,
+        4,
+        14,
+        12
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets/sprites/fx/fx_gibs_f2.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "opaquePixels": 80,
+      "box": [
+        2,
+        3,
+        14,
+        13
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets/sprites/fx/fx_gibs_f3.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "opaquePixels": 79,
+      "box": [
+        2,
+        2,
+        14,
+        13
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets/sprites/fx/fx_gibs_f4.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "opaquePixels": 69,
+      "box": [
+        2,
+        3,
+        14,
+        13
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets/sprites/fx/fx_gibs_f5.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "opaquePixels": 50,
+      "box": [
+        2,
+        3,
+        14,
+        13
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets/sprites/fx/fx_gibs_f6.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "opaquePixels": 116,
+      "box": [
+        2,
+        2,
+        14,
+        14
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_gibs_f1.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 1048,
+      "box": [
+        8,
+        16,
+        56,
+        48
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_gibs_f2.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 1292,
+      "box": [
+        8,
+        12,
+        56,
+        52
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_gibs_f3.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 1331,
+      "box": [
+        8,
+        8,
+        56,
+        52
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_gibs_f4.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 1140,
+      "box": [
+        8,
+        12,
+        56,
+        52
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_gibs_f5.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 848,
+      "box": [
+        8,
+        12,
+        56,
+        52
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_gibs_f6.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "opaquePixels": 1809,
+      "box": [
+        8,
+        8,
+        56,
+        56
+      ],
+      "palette": "pass",
+      "fullbrightPixels": 0,
+      "clearMargins": true
+    }
+  ]
+}

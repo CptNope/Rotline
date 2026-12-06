@@ -47,8 +47,23 @@ function raw(path) {
   return rawCache.get(path);
 }
 
+/** Optional non-emissive ramp restriction; existing entries keep their quantizer. */
+export function normalQuantizer(indices) {
+  if (indices === undefined) return (r, g, b) => nearest(r, g, b, 'normal');
+  if (!Array.isArray(indices) || !indices.length || indices.some(i => !Number.isInteger(i) || i < 0 || i >= PAL.length || IS_GLOW[i])) throw new Error('normalPalette must contain non-emissive palette indices');
+  return (r, g, b) => {
+    let best = indices[0], error = Infinity;
+    for (const i of indices) {
+      const p = PAL[i], e = (p[0] - r) ** 2 + (p[1] - g) ** 2 + (p[2] - b) ** 2;
+      if (e < error) { error = e; best = i; }
+    }
+    return best;
+  };
+}
+
 /** Cut one frame at D times its size. Returns palette indices on the D x canvas. */
 export function buildFrame(entry, shipped) {
+  const normal = normalQuantizer(entry.normalPalette);
   const cw = shipped.w, ch = shipped.h, W = cw * D, H = ch * D;
   const lo = indexed(shipped);
   const fb = opaqueBox(shipped);
@@ -79,7 +94,7 @@ export function buildFrame(entry, shipped) {
     // Inside a glowing 1× pixel, anything nearly as bright as that glow colour glows too
     // (raws draw fire and screens a little duller than the fullbright ramp).
     else if (v !== 255 && IS_GLOW[v] && luma(r0, g0, b0) >= luma(...PAL[v]) * GLOW_LUMA) out[o] = nearest(r0, g0, b0, 'glow');
-    else out[o] = nearest(r0, g0, b0, 'normal');
+    else out[o] = normal(r0, g0, b0);
   }
 
   // Every glowing 1× pixel keeps its glow: if its block came out without any (the raw's

@@ -189,26 +189,10 @@ export const ZONE_BACKDROPS = [
   ['Z7', 'The Bloom', 'city streets swallowed by living fungus, flesh-like walls with glowing pustules, a toxic green sky'],
 ];
 
-// ------------------------------------------------------------------ screenshots (real captures only)
-// Capture in Chrome at a 1920 × 1080 window with the URL options below (?video=clean hides
-// scanlines; ?art=high&scale=4 is the sharpest). Hide the mouse. PNG, no compression.
-const CAP = 'video=clean&art=high&scale=4';
-export const SCREENSHOTS = [
-  ['s01_main_street', `?level=z1_main_street&${CAP}`, 'Main Street at dusk from the start: storefronts, burning cars, the first shamblers coming down the street.'],
-  ['s02_shotgun', `?level=z1_main_street&${CAP}&god=1`, 'The pump shotgun firing at a shambler at close range: muzzle flash and gore in the same frame.'],
-  ['s03_overpass', `?level=z2_overpass&${CAP}`, 'The Overpass wreck field at night with a Rot Hound mid-lunge.'],
-  ['s04_ward', `?level=z3_st_agnes&${CAP}`, 'St. Agnes ward: drop-ceiling lights, gurneys, a scrubs shambler in the doorway.'],
-  ['s05_underline', `?level=z4_underline&${CAP}`, 'Flooded Underline tunnel lit by a flamethrower burst.'],
-  ['s06_abomination', `?level=z4_underline&${CAP}&god=1`, 'The Abomination filling the frame, boss bar on screen.'],
-  ['s07_foundry', `?level=z5_foundry&${CAP}`, 'Raiders in the Foundry yard, a firebomb in the air.'],
-  ['s08_warden', `?level=z6_rotline&${CAP}&god=1`, 'The Warden under the floodlights, tracers flying.'],
-  ['s09_bloom', `?level=z7_bloom&${CAP}`, 'The Bloom: flesh walls, toxic sky, glowing pustules.'],
-  ['s10_hive_heart', `?level=z7_bloom&${CAP}&god=1`, 'The Hive Heart with its core exposed.'],
-  ['s11_scavenge', `?${CAP}&unlock=all`, 'A Scavenge floor (any zone): the HUD shows FLOOR and the run score.'],
-  ['s12_extract', `?${CAP}&unlock=all`, 'The Scavenge floor-cleared screen: Go deeper or Extract.'],
-  ['s13_classic_vs_high', `?level=z3_st_agnes&video=clean&scale=4`, 'The same view twice, ?art=classic then ?art=high, for a side-by-side.'],
-  ['s14_editor', 'editor/?level=z1_main_street', 'The level editor with Main Street open and a playtest tab beside it.'],
-];
+// ------------------------------------------------------------------ screenshots and short videos
+// Real captures only, made by `npm run capture` from the scripts in tools/capture/shots.js and
+// cut into short videos by `npm run promo:video` from tools/capture/reels.js. Those files are
+// the list; build-promo reads them.
 
 // ------------------------------------------------------------------ social posts (layout)
 const ENEMIES = [
@@ -265,42 +249,6 @@ export const POSTS = [
   { id: 'story_play', format: 'vertical', title: 'Story: play now', slides: [{ art: 'key_vertical + logo', copy: { headline: 'PLAY FREE', body: 'Link in bio' } }] },
   { id: 'story_poll', format: 'vertical', title: 'Story: poll', slides: [{ art: 'screenshot s12_extract, reframed tall', copy: { headline: 'EXTRACT OR GO DEEPER?', body: 'Add a poll sticker in the middle third.' } }] },
   { id: 'story_comic', format: 'vertical', title: 'Story: new comic issue', slides: [{ art: 'the issue cover, centred on Night', copy: { headline: 'ISSUE #1 OUT NOW', body: 'Day Zero. Swipe up to read.' } }] },
-];
-
-// ------------------------------------------------------------------ short videos (capture + edit)
-// 9:16 1080 × 1920, 30 fps. Record the game at 1920 × 1080 and crop the middle, or play in a
-// tall 1080 × 1920 window (the view scales). Burn in captions inside the safe zone. Music:
-// the game's own (record the tab audio). First two seconds must hook without sound.
-export const REELS = [
-  { id: 'reel_trailer', title: 'Trailer', seconds: 30, cover: 'key_vertical', shots: [
-    ['0–2 s', 'Black. A shambler steps into a floodlight, eyes glowing.', 'ELEVEN YEARS AFTER THE ROT'],
-    ['2–6 s', 'Main Street: shotgun blast, the shambler flies back.', ''],
-    ['6–10 s', 'Fast cuts, one per zone: Overpass hound, St. Agnes ward, Underline flamethrower.', 'SEVEN ZONES'],
-    ['10–15 s', 'The Abomination rears up; the boss bar appears.', 'THREE BOSSES'],
-    ['15–21 s', 'Scavenge: a generated floor, then the Go deeper / Extract choice.', 'EXTRACT OR GO DEEPER?'],
-    ['21–26 s', 'The Warden under the floodlights, tracers everywhere.', ''],
-    ['26–30 s', 'Key art with the logo.', 'PLAY FREE IN YOUR BROWSER'],
-  ] },
-  { id: 'reel_extract', title: 'Extract or go deeper?', seconds: 20, cover: 'key_vertical', shots: [
-    ['0–3 s', 'The floor-cleared screen, cursor hovering between Go deeper and Extract.', 'YOU HAVE 4,200 POINTS'],
-    ['3–14 s', 'Go deeper: floor 3, things go wrong fast.', 'GO DEEPER?'],
-    ['14–20 s', 'Death; the Run lost screen with the points lost.', 'SHOULD HAVE EXTRACTED'],
-  ] },
-  { id: 'reel_hires', title: 'Classic vs High', seconds: 15, cover: 'key_vertical', shots: [
-    ['0–3 s', 'A zombie close-up with Art detail on Classic.', 'CLASSIC'],
-    ['3–6 s', 'Same frame with Art detail on High (hard cut or a wipe).', 'HIGH'],
-    ['6–15 s', 'Walking through St. Agnes on High at 4×.', 'YOUR CALL. SETTINGS → ART DETAIL'],
-  ] },
-  { id: 'reel_hallway', title: 'One shotgun, one hallway', seconds: 15, cover: 'key_vertical', shots: [
-    ['0–15 s', 'One unbroken take in a St. Agnes corridor: runners pouring in, the shotgun pumping, the last one dropping at your feet.', 'ONE SHOTGUN. ONE HALLWAY.'],
-  ] },
-  { id: 'reel_warden', title: 'Meet the Warden', seconds: 20, cover: 'key_vertical', shots: [
-    ['0–4 s', 'The Rotline courtyard in the dark; floodlights snap on.', 'HE NEVER LEFT HIS POST'],
-    ['4–20 s', 'The Warden fight: rotary gun, cover among sandbags, enrage at half health.', 'THE WARDEN'],
-  ] },
-  { id: 'reel_comic', title: 'Motion comic teaser', seconds: 20, cover: 'cover_01', shots: [
-    ['0–20 s', 'Issue #1 panels one by one with slow pans and zooms, balloons popping in, the game\'s music under it.', 'ROTLINE #1: DAY ZERO'],
-  ] },
 ];
 
 // ------------------------------------------------------------------ the comic

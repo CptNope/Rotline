@@ -24,9 +24,12 @@
     "merge:hd": "node tools/hd-merge.mjs",
     "procgen": "node tools/procgen.mjs",
     "build:promo": "node tools/build-promo.mjs",
-    "promo:export": "node tools/promo-export.mjs"
+    "promo:export": "node tools/promo-export.mjs",
+    "capture": "node tools/capture.mjs",
+    "promo:video": "node tools/promo-video.mjs"
   },
   "devDependencies": {
+    "playwright-core": "1.57",
     "pngjs": "^7.0.0"
   }
 }

@@ -1,0 +1,256 @@
+{
+  "baselineCommit": "8fbfe0f9afc8a6912dfed11b1c0b22cf191a2242",
+  "unchangedExistingHD": 485,
+  "preservedMapEntries": 466,
+  "expandingBounds": true,
+  "finalCoverageBelowHalfPeak": true,
+  "fixedCellScaleAndOrigin": true,
+  "newMatches": {
+    "assets/sprites/fx/fx_smoke_f1.png": {
+      "raw": "art-source/fx_smoke/raw.png",
+      "box": [
+        186.65625,
+        277.15625,
+        373.3125,
+        463.8125
+      ],
+      "at": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "score": 0.13,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+      "normalPalette": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "assets/sprites/fx/fx_smoke_f2.png": {
+      "raw": "art-source/fx_smoke/raw.png",
+      "box": [
+        644.8125,
+        209.28125,
+        1001.15625,
+        531.6875
+      ],
+      "at": [
+        6,
+        7,
+        21,
+        19
+      ],
+      "score": 0.15,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+      "normalPalette": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "assets/sprites/fx/fx_smoke_f3.png": {
+      "raw": "art-source/fx_smoke/raw.png",
+      "box": [
+        1119.9375,
+        141.40625,
+        1578.09375,
+        582.59375
+      ],
+      "at": [
+        2,
+        3,
+        27,
+        26
+      ],
+      "score": 0.118,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+      "normalPalette": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "assets/sprites/fx/fx_smoke_f4.png": {
+      "raw": "art-source/fx_smoke/raw.png",
+      "box": [
+        1679.90625,
+        141.40625,
+        2121.09375,
+        582.59375
+      ],
+      "at": [
+        3,
+        3,
+        26,
+        26
+      ],
+      "score": 0.14,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+      "normalPalette": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/fx/fx_smoke_f1.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "opaquePixels": 85,
+      "box": [
+        11,
+        11,
+        22,
+        22
+      ],
+      "palette": "neutral n0-n7",
+      "clearMargins": true
+    },
+    {
+      "file": "assets/sprites/fx/fx_smoke_f2.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "opaquePixels": 269,
+      "box": [
+        6,
+        7,
+        27,
+        26
+      ],
+      "palette": "neutral n0-n7",
+      "clearMargins": true
+    },
+    {
+      "file": "assets/sprites/fx/fx_smoke_f3.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "opaquePixels": 342,
+      "box": [
+        2,
+        3,
+        29,
+        29
+      ],
+      "palette": "neutral n0-n7",
+      "clearMargins": true
+    },
+    {
+      "file": "assets/sprites/fx/fx_smoke_f4.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "opaquePixels": 64,
+      "box": [
+        3,
+        3,
+        29,
+        29
+      ],
+      "palette": "neutral n0-n7",
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_smoke_f1.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "opaquePixels": 1332,
+      "box": [
+        45,
+        44,
+        88,
+        88
+      ],
+      "palette": "neutral n0-n7",
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_smoke_f2.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "opaquePixels": 4247,
+      "box": [
+        24,
+        28,
+        107,
+        104
+      ],
+      "palette": "neutral n0-n7",
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_smoke_f3.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "opaquePixels": 5370,
+      "box": [
+        8,
+        12,
+        115,
+        116
+      ],
+      "palette": "neutral n0-n7",
+      "clearMargins": true
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_smoke_f4.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "opaquePixels": 973,
+      "box": [
+        12,
+        12,
+        115,
+        114
+      ],
+      "palette": "neutral n0-n7",
+      "clearMargins": true
+    }
+  ]
+}

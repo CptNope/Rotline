@@ -203,6 +203,7 @@ For testing. Everything a player needs is in the menus.
 | `?art=high` | Art detail for this visit: `auto`, `classic` or `high` |
 | `?unlock=all` | Open every zone in Scavenge, whatever the campaign has reached |
 | `?intro=1` | Play the story intro straight away, then go to the title |
+| `?capture=1` | No frame loop: `npm run capture` steps the game one frame at a time and records it, sound included ([PRESS_KIT.md](PRESS_KIT.md#screenshots-and-video)) |
 
 The editor page takes `?level=<id>` to open a campaign level and `?custom=<id>` to open one of your levels.
 

@@ -4511,6 +4511,332 @@
   "score": 0.074,
   "status": "ok"
  },
+ "assets/sprites/fx/fx_fire_loop_f1.png": {
+  "raw": "art-source/fx_fire_loop/raw.png",
+  "box": [
+   50.90625,
+   192.65625,
+   483.609375,
+   549
+  ],
+  "at": [
+   6,
+   22,
+   51,
+   42
+  ],
+  "score": 0.092,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+  "normalPalette": [
+   11,
+   12,
+   13
+  ]
+ },
+ "assets/sprites/fx/fx_fire_loop_f2.png": {
+  "raw": "art-source/fx_fire_loop/raw.png",
+  "box": [
+   602.390625,
+   192.65625,
+   1018.125,
+   549
+  ],
+  "at": [
+   7,
+   22,
+   49,
+   42
+  ],
+  "score": 0.091,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+  "normalPalette": [
+   11,
+   12,
+   13
+  ]
+ },
+ "assets/sprites/fx/fx_fire_loop_f3.png": {
+  "raw": "art-source/fx_fire_loop/raw.png",
+  "box": [
+   1145.390625,
+   192.65625,
+   1569.609375,
+   549
+  ],
+  "at": [
+   7,
+   22,
+   50,
+   42
+  ],
+  "score": 0.098,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+  "normalPalette": [
+   11,
+   12,
+   13
+  ]
+ },
+ "assets/sprites/fx/fx_fire_loop_f4.png": {
+  "raw": "art-source/fx_fire_loop/raw.png",
+  "box": [
+   1679.90625,
+   226.59375,
+   2112.609375,
+   549
+  ],
+  "at": [
+   6,
+   26,
+   51,
+   38
+  ],
+  "score": 0.092,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed flame crop retaining fixed scale and common ground baseline.",
+  "normalPalette": [
+   11,
+   12,
+   13
+  ]
+ },
+ "assets/sprites/fx/fx_gibs_f1.png": {
+  "raw": "art-source/fx_gibs/raw.png",
+  "box": [
+   89,
+   299,
+   274,
+   426
+  ],
+  "at": [
+   2,
+   4,
+   12,
+   8
+  ],
+  "score": 0.139,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed isolated debris source crop."
+ },
+ "assets/sprites/fx/fx_gibs_f2.png": {
+  "raw": "art-source/fx_gibs/raw.png",
+  "box": [
+   424,
+   268,
+   660,
+   459
+  ],
+  "at": [
+   2,
+   3,
+   12,
+   10
+  ],
+  "score": 0.103,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed isolated debris source crop."
+ },
+ "assets/sprites/fx/fx_gibs_f3.png": {
+  "raw": "art-source/fx_gibs/raw.png",
+  "box": [
+   785,
+   250,
+   1024,
+   462
+  ],
+  "at": [
+   2,
+   2,
+   12,
+   11
+  ],
+  "score": 0.173,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed isolated debris source crop."
+ },
+ "assets/sprites/fx/fx_gibs_f4.png": {
+  "raw": "art-source/fx_gibs/raw.png",
+  "box": [
+   1146,
+   269,
+   1382,
+   456
+  ],
+  "at": [
+   2,
+   3,
+   12,
+   10
+  ],
+  "score": 0.18,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed isolated debris source crop."
+ },
+ "assets/sprites/fx/fx_gibs_f5.png": {
+  "raw": "art-source/fx_gibs/raw.png",
+  "box": [
+   1512,
+   265,
+   1738,
+   455
+  ],
+  "at": [
+   2,
+   3,
+   12,
+   10
+  ],
+  "score": 0.169,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed isolated debris source crop."
+ },
+ "assets/sprites/fx/fx_gibs_f6.png": {
+  "raw": "art-source/fx_gibs/raw.png",
+  "box": [
+   1898,
+   276,
+   2070,
+   442
+  ],
+  "at": [
+   2,
+   2,
+   12,
+   12
+  ],
+  "score": 0.131,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed isolated debris source crop."
+ },
+ "assets/sprites/fx/fx_smoke_f1.png": {
+  "raw": "art-source/fx_smoke/raw.png",
+  "box": [
+   186.65625,
+   277.15625,
+   373.3125,
+   463.8125
+  ],
+  "at": [
+   11,
+   11,
+   11,
+   11
+  ],
+  "score": 0.13,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "assets/sprites/fx/fx_smoke_f2.png": {
+  "raw": "art-source/fx_smoke/raw.png",
+  "box": [
+   644.8125,
+   209.28125,
+   1001.15625,
+   531.6875
+  ],
+  "at": [
+   6,
+   7,
+   21,
+   19
+  ],
+  "score": 0.15,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "assets/sprites/fx/fx_smoke_f3.png": {
+  "raw": "art-source/fx_smoke/raw.png",
+  "box": [
+   1119.9375,
+   141.40625,
+   1578.09375,
+   582.59375
+  ],
+  "at": [
+   2,
+   3,
+   27,
+   26
+  ],
+  "score": 0.118,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "assets/sprites/fx/fx_smoke_f4.png": {
+  "raw": "art-source/fx_smoke/raw.png",
+  "box": [
+   1679.90625,
+   141.40625,
+   2121.09375,
+   582.59375
+  ],
+  "at": [
+   3,
+   3,
+   26,
+   26
+  ],
+  "score": 0.14,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
  "assets/sprites/pickups/pkp_adrenaline.png": {
   "raw": "art-source/pkp_adrenaline/raw.png",
   "box": [

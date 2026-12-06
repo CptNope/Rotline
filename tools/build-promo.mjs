@@ -12,6 +12,8 @@ import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as S from './promo-source.mjs';
+import { SHOTS } from './capture/shots.js';
+import { REELS as CUTS } from './capture/reels.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const problems = [];
@@ -83,18 +85,31 @@ for (const e of S.EXPORTS) {
 }
 
 // ------------------------------------------------------------------ 3. screenshots and social
-for (const [id, url, what] of S.SCREENSHOTS) {
-  add({ id, group: 'Screenshots', kind: 'capture', size: [1920, 1080], file: `promo/screenshots/${id}.png`, url: `${S.BRAND.url}${url}`, title: what,
-    note: 'A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden.' });
+// Screenshots and short videos are made from the game itself: the capture scripts
+// (tools/capture/shots.js) and the cut (tools/capture/reels.js) are the list.
+for (const [id, shot] of Object.entries(SHOTS)) {
+  if (shot.kind === 'clip' || shot.kind === 'audio') continue;
+  add({ id, group: 'Screenshots', kind: 'capture', size: [1920, 1080], file: `promo/screenshots/${id}.png`, title: shot.title,
+    note: `A real capture from the game, never AI: \`npm run capture -- ${id}\`.` });
 }
 for (const p of S.POSTS) {
   const f = S.FORMATS[p.format];
   add({ id: p.id, group: 'Social posts', kind: 'layout', format: p.format, size: f.size, title: p.title, files: p.slides.map((_, i) => `promo/social/${p.id}/${String(i + 1).padStart(2, '0')}.png`),
     slides: p.slides, note: `${p.slides.length} slide${p.slides.length === 1 ? '' : 's'} at ${f.size.join(' × ')}. Letter the copy in the brand fonts inside the safe zone.` });
 }
-for (const r of S.REELS) {
-  add({ id: r.id, group: 'Short videos', kind: 'capture', format: 'vertical', size: S.FORMATS.vertical.size, title: `${r.title} (${r.seconds} s)`, file: `promo/video/${r.id}.mp4`,
-    cover: r.cover, shots: r.shots, note: 'H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts.' });
+for (const [id, r] of Object.entries(CUTS)) {
+  const seconds = r.segments.reduce((t, x) => t + x.seconds, 0);
+  let t = 0;
+  const shots = r.segments.map((x) => {
+    const from = t; t += x.seconds;
+    const what = x.clip ? `${SHOTS[x.clip]?.title || x.clip} (clip ${x.clip})` : x.still ? `Screenshot ${x.still}, slowly pushed in` : x.slide ? `Comic slide ${x.slide.split('/').slice(-2).join('/')}` : 'End card: the logo on Night';
+    const words = (x.captions || []).map((c) => (Array.isArray(c) ? c[0] : c).replaceAll('|', ' ')).join(' / ');
+    return [`${from.toFixed(1)}–${t.toFixed(1)} s`, what, words];
+  });
+  add({ id, group: 'Short videos', kind: 'capture', format: 'vertical', size: S.FORMATS.vertical.size, title: `${r.title} (${Math.round(seconds)} s)`, file: `promo/video/${id}.mp4`,
+    shots, note: 'Cut from real gameplay by `npm run capture` then `npm run promo:video`. H.264 MP4, 30 fps, captions lettered in the game font, sound at -14 LUFS. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts.' });
+  if (r.wide) add({ id: 'trailer_16x9', group: 'Short videos', kind: 'capture', format: 'wide', size: [1920, 1080], title: `${r.title}, 16:9 (${Math.round(seconds)} s)`, file: 'promo/video/trailer_16x9.mp4',
+    note: 'The same cut at 1920 × 1080, for YouTube and the press page (press/index.html).' });
 }
 
 // ------------------------------------------------------------------ 4. the comic
@@ -195,7 +210,7 @@ function writeAll() {
         md.push('');
       }
       if (j.shots) {
-        md.push(`Cover: \`${j.cover}\``, '', '| Time | Shot | On-screen text |', '| --- | --- | --- |');
+        md.push(...(j.cover ? [`Cover: \`${j.cover}\``, ''] : []), '| Time | Shot | On-screen text |', '| --- | --- | --- |');
         for (const [t, shot, text] of j.shots) md.push(`| ${t} | ${shot} | ${text} |`);
         md.push('');
       }

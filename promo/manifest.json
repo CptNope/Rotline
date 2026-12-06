@@ -1562,9 +1562,8 @@
     1080
    ],
    "file": "promo/screenshots/s01_main_street.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z1_main_street&video=clean&art=high&scale=4",
-   "title": "Main Street at dusk from the start: storefronts, burning cars, the first shamblers coming down the street.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "Main Street at dusk, the first shamblers coming",
+   "note": "A real capture from the game, never AI: `npm run capture -- s01_main_street`."
   },
   {
    "id": "s02_shotgun",
@@ -1575,9 +1574,8 @@
     1080
    ],
    "file": "promo/screenshots/s02_shotgun.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z1_main_street&video=clean&art=high&scale=4&god=1",
-   "title": "The pump shotgun firing at a shambler at close range: muzzle flash and gore in the same frame.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The pump shotgun at close range",
+   "note": "A real capture from the game, never AI: `npm run capture -- s02_shotgun`."
   },
   {
    "id": "s03_overpass",
@@ -1588,9 +1586,8 @@
     1080
    ],
    "file": "promo/screenshots/s03_overpass.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z2_overpass&video=clean&art=high&scale=4",
-   "title": "The Overpass wreck field at night with a Rot Hound mid-lunge.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The Overpass wreck field, the dead closing in",
+   "note": "A real capture from the game, never AI: `npm run capture -- s03_overpass`."
   },
   {
    "id": "s04_ward",
@@ -1601,9 +1598,8 @@
     1080
    ],
    "file": "promo/screenshots/s04_ward.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z3_st_agnes&video=clean&art=high&scale=4",
-   "title": "St. Agnes ward: drop-ceiling lights, gurneys, a scrubs shambler in the doorway.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "St. Agnes: a Riot Brute in the isolation wing",
+   "note": "A real capture from the game, never AI: `npm run capture -- s04_ward`."
   },
   {
    "id": "s05_underline",
@@ -1614,9 +1610,8 @@
     1080
    ],
    "file": "promo/screenshots/s05_underline.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z4_underline&video=clean&art=high&scale=4",
-   "title": "Flooded Underline tunnel lit by a flamethrower burst.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The Underline: a flamethrower against a crawler",
+   "note": "A real capture from the game, never AI: `npm run capture -- s05_underline`."
   },
   {
    "id": "s06_abomination",
@@ -1627,9 +1622,8 @@
     1080
    ],
    "file": "promo/screenshots/s06_abomination.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z4_underline&video=clean&art=high&scale=4&god=1",
-   "title": "The Abomination filling the frame, boss bar on screen.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The Abomination, boss bar on screen",
+   "note": "A real capture from the game, never AI: `npm run capture -- s06_abomination`."
   },
   {
    "id": "s07_foundry",
@@ -1640,9 +1634,8 @@
     1080
    ],
    "file": "promo/screenshots/s07_foundry.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z5_foundry&video=clean&art=high&scale=4",
-   "title": "Raiders in the Foundry yard, a firebomb in the air.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The Foundry yard: a Rot Hound off its chain",
+   "note": "A real capture from the game, never AI: `npm run capture -- s07_foundry`."
   },
   {
    "id": "s08_warden",
@@ -1653,9 +1646,8 @@
     1080
    ],
    "file": "promo/screenshots/s08_warden.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z6_rotline&video=clean&art=high&scale=4&god=1",
-   "title": "The Warden under the floodlights, tracers flying.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The Warden under the floodlights",
+   "note": "A real capture from the game, never AI: `npm run capture -- s08_warden`."
   },
   {
    "id": "s09_bloom",
@@ -1666,9 +1658,8 @@
     1080
    ],
    "file": "promo/screenshots/s09_bloom.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z7_bloom&video=clean&art=high&scale=4",
-   "title": "The Bloom: flesh walls, toxic sky, glowing pustules.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The Bloom: flesh walls and a toxic sky",
+   "note": "A real capture from the game, never AI: `npm run capture -- s09_bloom`."
   },
   {
    "id": "s10_hive_heart",
@@ -1679,9 +1670,8 @@
     1080
    ],
    "file": "promo/screenshots/s10_hive_heart.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z7_bloom&video=clean&art=high&scale=4&god=1",
-   "title": "The Hive Heart with its core exposed.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The Hive Heart with its core exposed",
+   "note": "A real capture from the game, never AI: `npm run capture -- s10_hive_heart`."
   },
   {
    "id": "s11_scavenge",
@@ -1692,9 +1682,8 @@
     1080
    ],
    "file": "promo/screenshots/s11_scavenge.png",
-   "url": "https://cptnope.github.io/Rotline/?video=clean&art=high&scale=4&unlock=all",
-   "title": "A Scavenge floor (any zone): the HUD shows FLOOR and the run score.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "A Scavenge floor, FLOOR and score on the HUD",
+   "note": "A real capture from the game, never AI: `npm run capture -- s11_scavenge`."
   },
   {
    "id": "s12_extract",
@@ -1705,9 +1694,8 @@
     1080
    ],
    "file": "promo/screenshots/s12_extract.png",
-   "url": "https://cptnope.github.io/Rotline/?video=clean&art=high&scale=4&unlock=all",
-   "title": "The Scavenge floor-cleared screen: Go deeper or Extract.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "Floor cleared: Go deeper or Extract",
+   "note": "A real capture from the game, never AI: `npm run capture -- s12_extract`."
   },
   {
    "id": "s13_classic_vs_high",
@@ -1718,9 +1706,8 @@
     1080
    ],
    "file": "promo/screenshots/s13_classic_vs_high.png",
-   "url": "https://cptnope.github.io/Rotline/?level=z3_st_agnes&video=clean&scale=4",
-   "title": "The same view twice, ?art=classic then ?art=high, for a side-by-side.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The same view in Classic and High art detail",
+   "note": "A real capture from the game, never AI: `npm run capture -- s13_classic_vs_high`."
   },
   {
    "id": "s14_editor",
@@ -1731,9 +1718,8 @@
     1080
    ],
    "file": "promo/screenshots/s14_editor.png",
-   "url": "https://cptnope.github.io/Rotline/editor/?level=z1_main_street",
-   "title": "The level editor with Main Street open and a playtest tab beside it.",
-   "note": "A real capture from the game, never AI. Chrome window 1920 × 1080, mouse hidden."
+   "title": "The level editor with Main Street open",
+   "note": "A real capture from the game, never AI: `npm run capture -- s14_editor`."
   },
   {
    "id": "carousel_launch",
@@ -2168,47 +2154,74 @@
     1080,
     1920
    ],
-   "title": "Trailer (30 s)",
+   "title": "Trailer (28 s)",
    "file": "promo/video/reel_trailer.mp4",
-   "cover": "key_vertical",
    "shots": [
     [
-     "0–2 s",
-     "Black. A shambler steps into a floodlight, eyes glowing.",
+     "0.0–3.4 s",
+     "Main Street: shamblers coming down the street at dusk (clip c_street)",
      "ELEVEN YEARS AFTER THE ROT"
     ],
     [
-     "2–6 s",
-     "Main Street: shotgun blast, the shambler flies back.",
+     "3.4–5.8 s",
+     "The shotgun on Main Street (clip c_shotgun)",
      ""
     ],
     [
-     "6–10 s",
-     "Fast cuts, one per zone: Overpass hound, St. Agnes ward, Underline flamethrower.",
+     "5.8–7.8 s",
+     "The Overpass: the dead and a Rot Hound (clip c_overpass)",
      "SEVEN ZONES"
     ],
     [
-     "10–15 s",
-     "The Abomination rears up; the boss bar appears.",
+     "7.8–9.6 s",
+     "St. Agnes: a Riot Brute (clip c_ward)",
+     "SEVEN ZONES"
+    ],
+    [
+     "9.6–11.1 s",
+     "The Underline: the flamethrower (clip c_flamer)",
+     "SEVEN ZONES"
+    ],
+    [
+     "11.1–14.5 s",
+     "The Abomination (clip c_abomination)",
      "THREE BOSSES"
     ],
     [
-     "15–21 s",
-     "Scavenge: a generated floor, then the Go deeper / Extract choice.",
+     "14.5–17.5 s",
+     "A Scavenge floor (clip c_scavenge)",
+     "ENDLESS RUNS"
+    ],
+    [
+     "17.5–19.7 s",
+     "Screenshot s12_extract, slowly pushed in",
      "EXTRACT OR GO DEEPER?"
     ],
     [
-     "21–26 s",
-     "The Warden under the floodlights, tracers everywhere.",
-     ""
+     "19.7–24.1 s",
+     "The Warden: floodlights on, then the fight (clip c_warden)",
+     "HE NEVER LEFT HIS POST"
     ],
     [
-     "26–30 s",
-     "Key art with the logo.",
+     "24.1–27.6 s",
+     "End card: the logo on Night",
      "PLAY FREE IN YOUR BROWSER"
     ]
    ],
-   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+   "note": "Cut from real gameplay by `npm run capture` then `npm run promo:video`. H.264 MP4, 30 fps, captions lettered in the game font, sound at -14 LUFS. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+  },
+  {
+   "id": "trailer_16x9",
+   "group": "Short videos",
+   "kind": "capture",
+   "format": "wide",
+   "size": [
+    1920,
+    1080
+   ],
+   "title": "Trailer, 16:9 (28 s)",
+   "file": "promo/video/trailer_16x9.mp4",
+   "note": "The same cut at 1920 × 1080, for YouTube and the press page (press/index.html)."
   },
   {
    "id": "reel_extract",
@@ -2219,27 +2232,31 @@
     1080,
     1920
    ],
-   "title": "Extract or go deeper? (20 s)",
+   "title": "Extract or go deeper? (15 s)",
    "file": "promo/video/reel_extract.mp4",
-   "cover": "key_vertical",
    "shots": [
     [
-     "0–3 s",
-     "The floor-cleared screen, cursor hovering between Go deeper and Extract.",
-     "YOU HAVE 4,200 POINTS"
+     "0.0–3.4 s",
+     "Screenshot s12_extract, slowly pushed in",
+     "FLOOR CLEARED. 650 POINTS."
     ],
     [
-     "3–14 s",
-     "Go deeper: floor 3, things go wrong fast.",
+     "3.4–7.2 s",
+     "A Scavenge floor (clip c_scavenge)",
      "GO DEEPER?"
     ],
     [
-     "14–20 s",
-     "Death; the Run lost screen with the points lost.",
-     "SHOULD HAVE EXTRACTED"
+     "7.2–11.5 s",
+     "Floor 3 goes wrong: the run ends (clip c_deeper)",
+     "FLOOR 3 / SHOULD HAVE EXTRACTED"
+    ],
+    [
+     "11.5–14.5 s",
+     "End card: the logo on Night",
+     "EXTRACT, OR GO DEEPER?"
     ]
    ],
-   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+   "note": "Cut from real gameplay by `npm run capture` then `npm run promo:video`. H.264 MP4, 30 fps, captions lettered in the game font, sound at -14 LUFS. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
   },
   {
    "id": "reel_hires",
@@ -2250,27 +2267,26 @@
     1080,
     1920
    ],
-   "title": "Classic vs High (15 s)",
+   "title": "Classic vs High (12 s)",
    "file": "promo/video/reel_hires.mp4",
-   "cover": "key_vertical",
    "shots": [
     [
-     "0–3 s",
-     "A zombie close-up with Art detail on Classic.",
-     "CLASSIC"
+     "0.0–5.0 s",
+     "Classic, then High art detail, on the same shambler (clip c_hires)",
+     "CLASSIC / HIGH"
     ],
     [
-     "3–6 s",
-     "Same frame with Art detail on High (hard cut or a wipe).",
-     "HIGH"
+     "5.0–9.0 s",
+     "Main Street: shamblers coming down the street at dusk (clip c_street)",
+     "EVERY FRAME AT 4X DETAIL"
     ],
     [
-     "6–15 s",
-     "Walking through St. Agnes on High at 4×.",
-     "YOUR CALL. SETTINGS → ART DETAIL"
+     "9.0–12.0 s",
+     "End card: the logo on Night",
+     "YOUR CALL. SETTINGS > ART"
     ]
    ],
-   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+   "note": "Cut from real gameplay by `npm run capture` then `npm run promo:video`. H.264 MP4, 30 fps, captions lettered in the game font, sound at -14 LUFS. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
   },
   {
    "id": "reel_hallway",
@@ -2281,17 +2297,21 @@
     1080,
     1920
    ],
-   "title": "One shotgun, one hallway (15 s)",
+   "title": "One shotgun, one street (17 s)",
    "file": "promo/video/reel_hallway.mp4",
-   "cover": "key_vertical",
    "shots": [
     [
-     "0–15 s",
-     "One unbroken take in a St. Agnes corridor: runners pouring in, the shotgun pumping, the last one dropping at your feet.",
-     "ONE SHOTGUN. ONE HALLWAY."
+     "0.0–14.5 s",
+     "One shotgun, one street: runners pouring down Main Street (clip c_hallway)",
+     "ONE SHOTGUN. / ONE SHOTGUN. ONE STREET."
+    ],
+    [
+     "14.5–17.0 s",
+     "End card: the logo on Night",
+     "PLAY FREE IN YOUR BROWSER"
     ]
    ],
-   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+   "note": "Cut from real gameplay by `npm run capture` then `npm run promo:video`. H.264 MP4, 30 fps, captions lettered in the game font, sound at -14 LUFS. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
   },
   {
    "id": "reel_warden",
@@ -2302,22 +2322,26 @@
     1080,
     1920
    ],
-   "title": "Meet the Warden (20 s)",
+   "title": "Meet the Warden (12 s)",
    "file": "promo/video/reel_warden.mp4",
-   "cover": "key_vertical",
    "shots": [
     [
-     "0–4 s",
-     "The Rotline courtyard in the dark; floodlights snap on.",
-     "HE NEVER LEFT HIS POST"
+     "0.0–2.4 s",
+     "The Warden: floodlights on, then the fight (clip c_warden)",
+     "THE ROTLINE"
     ],
     [
-     "4–20 s",
-     "The Warden fight: rotary gun, cover among sandbags, enrage at half health.",
-     "THE WARDEN"
+     "2.4–8.8 s",
+     "The Warden: floodlights on, then the fight (clip c_warden)",
+     "HE NEVER LEFT HIS POST / THE WARDEN"
+    ],
+    [
+     "8.8–11.8 s",
+     "End card: the logo on Night",
+     "PLAY FREE IN YOUR BROWSER"
     ]
    ],
-   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+   "note": "Cut from real gameplay by `npm run capture` then `npm run promo:video`. H.264 MP4, 30 fps, captions lettered in the game font, sound at -14 LUFS. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
   },
   {
    "id": "reel_comic",
@@ -2328,17 +2352,61 @@
     1080,
     1920
    ],
-   "title": "Motion comic teaser (20 s)",
+   "title": "Motion comic teaser (23 s)",
    "file": "promo/video/reel_comic.mp4",
-   "cover": "cover_01",
    "shots": [
     [
-     "0–20 s",
-     "Issue #1 panels one by one with slow pans and zooms, balloons popping in, the game's music under it.",
-     "ROTLINE #1: DAY ZERO"
+     "0.0–2.8 s",
+     "Comic slide part-01/slide-01.png",
+     ""
+    ],
+    [
+     "2.8–5.0 s",
+     "Comic slide part-01/slide-02.png",
+     ""
+    ],
+    [
+     "5.0–7.2 s",
+     "Comic slide part-01/slide-05.png",
+     ""
+    ],
+    [
+     "7.2–9.4 s",
+     "Comic slide part-01/slide-06.png",
+     ""
+    ],
+    [
+     "9.4–11.6 s",
+     "Comic slide part-01/slide-08.png",
+     ""
+    ],
+    [
+     "11.6–13.8 s",
+     "Comic slide part-01/slide-10.png",
+     ""
+    ],
+    [
+     "13.8–16.0 s",
+     "Comic slide part-01/slide-11.png",
+     ""
+    ],
+    [
+     "16.0–18.2 s",
+     "Comic slide part-01/slide-13.png",
+     ""
+    ],
+    [
+     "18.2–20.4 s",
+     "Comic slide part-01/slide-14.png",
+     ""
+    ],
+    [
+     "20.4–23.4 s",
+     "Comic slide part-01/slide-16.png",
+     ""
     ]
    ],
-   "note": "H.264 MP4, 30 fps, captions burned in inside the safe zone. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
+   "note": "Cut from real gameplay by `npm run capture` then `npm run promo:video`. H.264 MP4, 30 fps, captions lettered in the game font, sound at -14 LUFS. Post the same file to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts."
   },
   {
    "id": "cover_01",

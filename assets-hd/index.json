@@ -1186,6 +1186,62 @@
    384,
    384
   ],
+  "assets/sprites/fx/fx_fire_loop_f1.png": [
+   256,
+   256
+  ],
+  "assets/sprites/fx/fx_fire_loop_f2.png": [
+   256,
+   256
+  ],
+  "assets/sprites/fx/fx_fire_loop_f3.png": [
+   256,
+   256
+  ],
+  "assets/sprites/fx/fx_fire_loop_f4.png": [
+   256,
+   256
+  ],
+  "assets/sprites/fx/fx_gibs_f1.png": [
+   64,
+   64
+  ],
+  "assets/sprites/fx/fx_gibs_f2.png": [
+   64,
+   64
+  ],
+  "assets/sprites/fx/fx_gibs_f3.png": [
+   64,
+   64
+  ],
+  "assets/sprites/fx/fx_gibs_f4.png": [
+   64,
+   64
+  ],
+  "assets/sprites/fx/fx_gibs_f5.png": [
+   64,
+   64
+  ],
+  "assets/sprites/fx/fx_gibs_f6.png": [
+   64,
+   64
+  ],
+  "assets/sprites/fx/fx_smoke_f1.png": [
+   128,
+   128
+  ],
+  "assets/sprites/fx/fx_smoke_f2.png": [
+   128,
+   128
+  ],
+  "assets/sprites/fx/fx_smoke_f3.png": [
+   128,
+   128
+  ],
+  "assets/sprites/fx/fx_smoke_f4.png": [
+   128,
+   128
+  ],
   "assets/sprites/pickups/pkp_adrenaline.png": [
    128,
    128

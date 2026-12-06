@@ -1,0 +1,146 @@
+[
+  {
+    "id": "fx_gibs",
+    "piece": "bone",
+    "file": "assets/sprites/fx/fx_gibs_f1.png",
+    "raw": "art-source/fx_gibs/raw.png",
+    "canvas": [
+      16,
+      16
+    ],
+    "sourceBox": [
+      89,
+      299,
+      274,
+      426
+    ],
+    "placed": [
+      2,
+      4,
+      12,
+      8
+    ],
+    "opaquePixels": 68,
+    "fullbrightPixels": 0
+  },
+  {
+    "id": "fx_gibs",
+    "piece": "meat",
+    "file": "assets/sprites/fx/fx_gibs_f2.png",
+    "raw": "art-source/fx_gibs/raw.png",
+    "canvas": [
+      16,
+      16
+    ],
+    "sourceBox": [
+      424,
+      268,
+      660,
+      459
+    ],
+    "placed": [
+      2,
+      3,
+      12,
+      10
+    ],
+    "opaquePixels": 80,
+    "fullbrightPixels": 0
+  },
+  {
+    "id": "fx_gibs",
+    "piece": "hand",
+    "file": "assets/sprites/fx/fx_gibs_f3.png",
+    "raw": "art-source/fx_gibs/raw.png",
+    "canvas": [
+      16,
+      16
+    ],
+    "sourceBox": [
+      785,
+      250,
+      1024,
+      462
+    ],
+    "placed": [
+      2,
+      2,
+      12,
+      11
+    ],
+    "opaquePixels": 79,
+    "fullbrightPixels": 0
+  },
+  {
+    "id": "fx_gibs",
+    "piece": "jaw",
+    "file": "assets/sprites/fx/fx_gibs_f4.png",
+    "raw": "art-source/fx_gibs/raw.png",
+    "canvas": [
+      16,
+      16
+    ],
+    "sourceBox": [
+      1146,
+      269,
+      1382,
+      456
+    ],
+    "placed": [
+      2,
+      3,
+      12,
+      10
+    ],
+    "opaquePixels": 69,
+    "fullbrightPixels": 0
+  },
+  {
+    "id": "fx_gibs",
+    "piece": "rib",
+    "file": "assets/sprites/fx/fx_gibs_f5.png",
+    "raw": "art-source/fx_gibs/raw.png",
+    "canvas": [
+      16,
+      16
+    ],
+    "sourceBox": [
+      1512,
+      265,
+      1738,
+      455
+    ],
+    "placed": [
+      2,
+      3,
+      12,
+      10
+    ],
+    "opaquePixels": 50,
+    "fullbrightPixels": 0
+  },
+  {
+    "id": "fx_gibs",
+    "piece": "eyeball",
+    "file": "assets/sprites/fx/fx_gibs_f6.png",
+    "raw": "art-source/fx_gibs/raw.png",
+    "canvas": [
+      16,
+      16
+    ],
+    "sourceBox": [
+      1898,
+      276,
+      2070,
+      442
+    ],
+    "placed": [
+      2,
+      2,
+      12,
+      12
+    ],
+    "opaquePixels": 116,
+    "fullbrightPixels": 0
+  }
+]
