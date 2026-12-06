@@ -1,0 +1,37 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "assets/ui/ui_statusbar.png",
+  "transparentBackground": false,
+  "asset": {
+    "id": "ui_panel",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      48,
+      48
+    ],
+    "source": "ai",
+    "subject": "square riveted gunmetal frame plate, a raised border 8 pixels wide with a rivet in each corner and scuffed rust at the edges, around a flat dark recessed centre",
+    "glow": false,
+    "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Nine-slice: the corners (8 × 8) are drawn as they are, the edges stretch, and the centre fills the panel. Keep the border exactly 8 px and the centre one flat dark colour (n0 or n1), no rivets or marks in it.",
+    "images": 1,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_panel",
+        "state": null,
+        "frames": 1,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_panel.png"
+        ],
+        "prompt": "retro pixel art game interface element, square riveted gunmetal frame plate, a raised border 8 pixels wide with a rivet in each corner and scuffed rust at the edges, around a flat dark recessed centre, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+      }
+    ]
+  },
+  "prompt": "retro pixel art game interface element, square riveted gunmetal frame plate, a raised border 8 pixels wide with a rivet in each corner and scuffed rust at the edges, around a flat dark recessed centre, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background\n\nProduction asset: ONE square 48x48 nine-slice menu plate, filling the entire square image edge to edge, fully opaque. Reference is the existing game status bar for its dark gunmetal, restrained rust and hard pixel edges. Raised frame is EXACTLY 8 native pixels wide on all four sides. Interior is the central 32x32 square, exactly one flat Ash colour #1A1820 with absolutely no texture, gradients, highlights, marks or rivets. Frame upper and left edges subtly lighter, lower and right edges darker, matte worn metal; one small rivet in each 8x8 corner square, centred at native positions (4,4), (43,4), (4,43), (43,43). Sparse rust scuffs confined to those corner pieces. Along the middle of each side the metal bands stay straight and uniform, so they can stretch cleanly. No amber, green, lights, glow, symbols or lettering. No perspective, no cast shadow, no outer padding or objects beyond the square. Outer corners remain dark and square, not a cutout. The frame mentioned here is the intended UI component, not an unwanted decorative border around a separate picture. Magenta in base prompt is only the pipeline key; this complete plate should be fully opaque. Bold clean pixel clusters, no antialiasing or smooth painted shading.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+}

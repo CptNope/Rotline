@@ -1,0 +1,49 @@
+{
+  "id": "ui_panel",
+  "file": "assets/ui/ui_panel.png",
+  "raw": "art-source/ui_panel/raw.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    48,
+    48
+  ],
+  "sourceCutsX": [
+    0,
+    156,
+    1098,
+    1254
+  ],
+  "sourceCutsY": [
+    0,
+    156,
+    1098,
+    1254
+  ],
+  "nativeCuts": [
+    0,
+    8,
+    40,
+    48
+  ],
+  "border": 8,
+  "centrePaletteIndex": 1,
+  "centrePixels": 1024,
+  "method": "nine-slice nearest-neighbour sampling, non-emissive palette quantization without dithering, modal edge-band cleanup and flat Ash centre",
+  "paletteIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10
+  ],
+  "edgePixelsCleaned": 81,
+  "centrePixelsFlattened": 0,
+  "opaquePixels": 2304,
+  "fullbrightPixels": 0,
+  "hd": "UI stays native under the art bible and HD category policy"
+}

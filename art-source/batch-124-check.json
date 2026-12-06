@@ -1,0 +1,53 @@
+{
+  "canvas": [
+    48,
+    48
+  ],
+  "border": 8,
+  "centreCanvas": [
+    32,
+    32
+  ],
+  "centrePaletteIndex": 1,
+  "opaquePixels": 2304,
+  "fullbrightPixels": 0,
+  "offPalettePixels": 0,
+  "softAlphaPixels": 0,
+  "fourCornerRivetHighlights": true,
+  "rustOnlyInCorners": true,
+  "uniformStretchEdges": true,
+  "checkedPanelSizes": [
+    [
+      48,
+      48
+    ],
+    [
+      160,
+      72
+    ],
+    [
+      96,
+      128
+    ],
+    [
+      320,
+      128
+    ]
+  ],
+  "checkedUiScales": [
+    2,
+    3
+  ],
+  "cornersPreserved": true,
+  "flatCentresPreserved": true,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_panel.png"
+  ],
+  "tier2": [
+    406,
+    450
+  ],
+  "browserCapture": false
+}
