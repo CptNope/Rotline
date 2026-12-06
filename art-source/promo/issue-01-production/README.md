@@ -29,3 +29,7 @@ This delivery is the first comic issue and its reading slides. The separate moti
 The cover uses a 1990s comic corner box, enlarged native ROTLINE masthead, red issue title, cover lines and a first-issue burst. The back cover is an illustrated house ad. All eight story pages use art to the page edges with black panel borders and narrow gutters. Lettering is composited directly over the illustration; no black lettering header is reserved. layout_v2.py contains the shared print and phone renderer. The original unlettered artwork and script remain unchanged.
 
 Validation now also checks full-frame artwork coverage and over-art lettering for all 60 print and phone panel layouts.
+
+## Art corrections, revision 3
+
+Two targeted built-in image-generation edits correct page 4 panel 3 and page 5 panel 2. The supporting orderly now has a bald crown, grey moustache and glasses so readers cannot confuse him with Morrow. The axe-cabinet panel now shows Morrow's complete bent forearm and blue-gloved fist. Candidate 01 remains preserved for both panels; candidate 02 is selected. Exact edit prompts and visual-review notes are recorded in revision-03.json. Story, lettering and revision-2 layout are unchanged.

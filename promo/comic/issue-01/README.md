@@ -16,3 +16,5 @@ The print-sized export is2063x3131 pixels per page (300dpi including bleed). The
 
 
 Revision 2 establishes the issue layout standard: a 1990s comic cover, illustrated back-cover ad, page-filling panel grids, and speech balloons placed directly over the artwork. The final story page retains its closing-caption sequence over art. Original art and scripted dialogue are preserved.
+
+Revision 3 corrects the supporting orderly's likeness and Morrow's bent-arm anatomy at the axe cabinet. Both original and corrected source images are retained; exact edit prompts are in the production revision-03.json.
