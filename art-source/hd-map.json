@@ -4341,6 +4341,54 @@
   "score": 0.187,
   "status": "ok"
  },
+ "assets/sprites/fx/fx_acid_spit_f1.png": {
+  "raw": "art-source/fx_acid_spit/raw.png",
+  "box": [
+   166.3125,
+   166.3125,
+   720.6875,
+   720.6875
+  ],
+  "at": [
+   3,
+   3,
+   10,
+   10
+  ],
+  "score": 0.147,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed acid-glob crop retaining fixed scale and center origin.",
+  "normalPalette": [
+   19,
+   20,
+   21
+  ]
+ },
+ "assets/sprites/fx/fx_acid_spit_f2.png": {
+  "raw": "art-source/fx_acid_spit/raw.png",
+  "box": [
+   1053.3125,
+   166.3125,
+   1607.6875,
+   720.6875
+  ],
+  "at": [
+   3,
+   3,
+   10,
+   10
+  ],
+  "score": 0.145,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed acid-glob crop retaining fixed scale and center origin.",
+  "normalPalette": [
+   19,
+   20,
+   21
+  ]
+ },
  "assets/sprites/fx/fx_blood_f1.png": {
   "raw": "art-source/fx_blood/raw.png",
   "box": [

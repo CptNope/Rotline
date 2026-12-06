@@ -1,0 +1,48 @@
+{
+  "captureBase": "66dca61ad508675751e070ce130669aa65ede3d6",
+  "kind": "controlled gameplay validation, not a press capture",
+  "sourceEnemy": "enm_spitter",
+  "projectile": "fx_acid_spit",
+  "animationFps": 12,
+  "start": {
+    "x": 6,
+    "y": 12.5
+  },
+  "frames": [
+    {
+      "frameIndex": 0,
+      "age": 0.03333333333333333,
+      "x": 5.833333333333334,
+      "y": 12.5,
+      "native": [
+        16,
+        16
+      ],
+      "hd": [
+        64,
+        64
+      ],
+      "emissiveTexels": 47,
+      "placeholder": false,
+      "fullbright": true
+    },
+    {
+      "frameIndex": 1,
+      "age": 0.08333333333333333,
+      "x": 5.583333333333335,
+      "y": 12.5,
+      "native": [
+        16,
+        16
+      ],
+      "hd": [
+        64,
+        64
+      ],
+      "emissiveTexels": 48,
+      "placeholder": false,
+      "fullbright": true
+    }
+  ],
+  "pageErrors": []
+}

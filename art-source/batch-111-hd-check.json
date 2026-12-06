@@ -1,0 +1,140 @@
+{
+  "baselineCommit": "285d024aaf365c3022703af2637f656865767c4a",
+  "unchangedExistingHD": 497,
+  "preservedMapEntries": 478,
+  "fixedScaleAndCenterOrigin": true,
+  "transitions": [
+    {
+      "resolution": 16,
+      "changedPixels": 59,
+      "silhouetteChangedPixels": 18,
+      "silhouetteIoU": 0.795
+    },
+    {
+      "resolution": 64,
+      "changedPixels": 876,
+      "silhouetteChangedPixels": 296,
+      "silhouetteIoU": 0.783
+    }
+  ],
+  "newMatches": {
+    "assets/sprites/fx/fx_acid_spit_f1.png": {
+      "raw": "art-source/fx_acid_spit/raw.png",
+      "box": [
+        166.3125,
+        166.3125,
+        720.6875,
+        720.6875
+      ],
+      "at": [
+        3,
+        3,
+        10,
+        10
+      ],
+      "score": 0.147,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed acid-glob crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        19,
+        20,
+        21
+      ]
+    },
+    "assets/sprites/fx/fx_acid_spit_f2.png": {
+      "raw": "art-source/fx_acid_spit/raw.png",
+      "box": [
+        1053.3125,
+        166.3125,
+        1607.6875,
+        720.6875
+      ],
+      "at": [
+        3,
+        3,
+        10,
+        10
+      ],
+      "score": 0.145,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed acid-glob crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        19,
+        20,
+        21
+      ]
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/fx/fx_acid_spit_f1.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "box": [
+        3,
+        3,
+        13,
+        13
+      ],
+      "opaquePixels": 78,
+      "fullbrightPixels": 47,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_acid_spit_f2.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "box": [
+        3,
+        3,
+        13,
+        13
+      ],
+      "opaquePixels": 80,
+      "fullbrightPixels": 48,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_acid_spit_f1.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "box": [
+        12,
+        12,
+        50,
+        52
+      ],
+      "opaquePixels": 1219,
+      "fullbrightPixels": 814,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_acid_spit_f2.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "box": [
+        13,
+        14,
+        52,
+        52
+      ],
+      "opaquePixels": 1219,
+      "fullbrightPixels": 843,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    }
+  ]
+}

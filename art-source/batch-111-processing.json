@@ -1,0 +1,70 @@
+[
+  {
+    "id": "fx_acid_spit",
+    "file": "assets/sprites/fx/fx_acid_spit_f1.png",
+    "raw": "art-source/fx_acid_spit/raw.png",
+    "normalPalette": [
+      19,
+      20,
+      21
+    ],
+    "canvas": [
+      16,
+      16
+    ],
+    "cellBox": [
+      0,
+      0,
+      887,
+      887
+    ],
+    "sourceBox": [
+      166.3125,
+      166.3125,
+      720.6875,
+      720.6875
+    ],
+    "placed": [
+      3,
+      3,
+      10,
+      10
+    ],
+    "opaquePixels": 78,
+    "fullbrightPixels": 47
+  },
+  {
+    "id": "fx_acid_spit",
+    "file": "assets/sprites/fx/fx_acid_spit_f2.png",
+    "raw": "art-source/fx_acid_spit/raw.png",
+    "normalPalette": [
+      19,
+      20,
+      21
+    ],
+    "canvas": [
+      16,
+      16
+    ],
+    "cellBox": [
+      887,
+      0,
+      1774,
+      887
+    ],
+    "sourceBox": [
+      1053.3125,
+      166.3125,
+      1607.6875,
+      720.6875
+    ],
+    "placed": [
+      3,
+      3,
+      10,
+      10
+    ],
+    "opaquePixels": 80,
+    "fullbrightPixels": 48
+  }
+]
