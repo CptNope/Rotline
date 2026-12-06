@@ -1,0 +1,18 @@
+{
+  "kind": "workspace AssetStore plus upstream favicon and skin.url PNG functions with in-memory document/canvas adapter",
+  "upstreamCommit": "e5cfbe448f18086110567ec77a2b8f5ea9a1136a",
+  "real": 4,
+  "placeholders": 0,
+  "oldWordmarkArchived": true,
+  "redrawSatisfied": true,
+  "monoPalette": [
+    "F2ECE0"
+  ],
+  "faviconSizes": [
+    16,
+    32
+  ],
+  "staleIconsRemoved": 2,
+  "faviconPngPixelsMatchNative": true,
+  "browserCapture": false
+}

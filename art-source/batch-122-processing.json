@@ -1,0 +1,104 @@
+{
+  "method": "original hand-authored native pixel geometry; no AI generation or font rendering",
+  "construction": "art-source/ui_logo/the-line-construction.json",
+  "wordWidth": 229,
+  "letterPositions": {
+    "R": 13,
+    "O": 48,
+    "T": 83,
+    "L": 118,
+    "I": 150,
+    "N": 179,
+    "E": 214
+  },
+  "capFaceRows": [
+    5,
+    44
+  ],
+  "stroke": 9,
+  "lineRows": [
+    27,
+    31
+  ],
+  "outline": 2,
+  "breachOnly": "I",
+  "monoUsesSameLetterAndDripGeometry": true,
+  "frames": [
+    {
+      "id": "ui_logo",
+      "file": "assets/ui/ui_logo.png",
+      "canvas": [
+        256,
+        64
+      ],
+      "opaquePixels": 9074,
+      "paletteIndices": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        19,
+        21,
+        22,
+        35,
+        36,
+        38
+      ],
+      "source": "art-source/ui_logo/the-line-grid.txt"
+    },
+    {
+      "id": "ui_logo_mark",
+      "file": "assets/ui/ui_logo_mark.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "opaquePixels": 705,
+      "paletteIndices": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        19,
+        21,
+        22,
+        36,
+        38
+      ],
+      "source": "art-source/ui_logo_mark/the-line-grid.txt"
+    },
+    {
+      "id": "ui_logo_mark_small",
+      "file": "assets/ui/ui_logo_mark_small.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "opaquePixels": 177,
+      "paletteIndices": [
+        0,
+        6,
+        7,
+        21,
+        36,
+        38
+      ],
+      "source": "art-source/ui_logo_mark_small/the-line-grid.txt"
+    },
+    {
+      "id": "ui_logo_mono",
+      "file": "assets/ui/ui_logo_mono.png",
+      "canvas": [
+        256,
+        64
+      ],
+      "opaquePixels": 3734,
+      "paletteIndices": [
+        7
+      ],
+      "source": "art-source/ui_logo_mono/the-line-grid.txt"
+    }
+  ]
+}

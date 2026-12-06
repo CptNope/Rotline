@@ -1,0 +1,72 @@
+{
+  "nativeAssets": 4,
+  "exactPalette": true,
+  "binaryAlpha": true,
+  "oldWordmarkArchived": true,
+  "redrawSatisfied": true,
+  "capHeight": 40,
+  "strokeWidth": 9,
+  "gap": 5,
+  "outline": 2,
+  "lineRows": [
+    27,
+    31
+  ],
+  "breachOnly": "I",
+  "breachClimbPixels": 12,
+  "monoInk": "F2ECE0",
+  "monoLowerRotHollow": true,
+  "smallIconDrawnSeparately": true,
+  "verifiedPressExports": [
+    {
+      "id": "logo_x4",
+      "file": "promo/out/logo_x4.png",
+      "scale": 4
+    },
+    {
+      "id": "logo_x8",
+      "file": "promo/out/logo_x8.png",
+      "scale": 8
+    },
+    {
+      "id": "logo_x4_dark",
+      "file": "promo/out/logo_x4_dark.png",
+      "scale": 4
+    },
+    {
+      "id": "logo_mono_x4",
+      "file": "promo/out/logo_mono_x4.png",
+      "scale": 4
+    },
+    {
+      "id": "logo_mono_x8",
+      "file": "promo/out/logo_mono_x8.png",
+      "scale": 8
+    },
+    {
+      "id": "mark_x16",
+      "file": "promo/out/mark_x16.png",
+      "scale": 16
+    },
+    {
+      "id": "mark_avatar",
+      "file": "promo/out/mark_avatar.png",
+      "scale": 32
+    }
+  ],
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "tier1": [
+    151,
+    151
+  ],
+  "tier2": [
+    403,
+    450
+  ],
+  "tier3": [
+    30,
+    77
+  ],
+  "browserCapture": false
+}

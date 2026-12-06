@@ -1,0 +1,18 @@
+# Batch 122 — The Line logo family
+
+Implemented the new logo direction from e5cfbe448f18086110567ec77a2b8f5ea9a1136a and `docs/img/logo-direction.png`: heavy chamfered concrete capitals, the amber/Ash quarantine line, green lower halves with uneven drips, and a single breach under the I where rot climbs 12 pixels upward. The drawing uses fewer, connected hairline cracks and no random speckling.
+
+Four original hand-authored native assets are complete: `ui_logo` (256 × 64), `ui_logo_mark` (32 × 32), `ui_logo_mark_small` (16 × 16), and `ui_logo_mono` (256 × 64). No AI image generation, fonts or pre-existing typeface were used. Geometry is in `ui_logo/the-line-construction.json`; rebuild with `python art-source/batch-122-draw.py`. Native pixel grids for every asset are retained as `the-line-grid.txt` alongside each source. The grid symbol order is 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcd for palette indices 0–39, with a dot for transparency. The geometry script also regenerates those grids.
+
+The wordmark's cap face occupies y=5–44, with 9-pixel strokes and 5-pixel inter-letter gaps. The hazard line is y=27–31 with 3-pixel diagonal stripes, Night top/bottom and 6-pixel overhangs. The detailed art-bible construction's 2-pixel Night outline is used, rather than the generic manifest note's 1-pixel wording. The tiny icon is separately drawn at 16 pixels, with a plain 2-pixel amber line, no cracks or drips, and one bright bead at each foot. The one-colour version shares the wordmark's letter, breach, stripe and drip geometry, with solid concrete and hollow lower rot in F2ECE0. Its hollow interiors and cut stripes intentionally differ in alpha from the coloured version.
+
+The previous native wordmark is preserved, byte-for-byte, as `ui_logo/legacy-v1.png`, matching the manifest's redraw hash. Its earlier `lettering-source.json` is untouched. The new wordmark replaces the exact requested game path; no asset IDs, dimensions or manifest definitions were changed.
+
+Ran the current upstream `tools/promo-export.mjs` to refresh all seven logo exports: transparent ×4/×8 wordmarks, the dark-background ×4 wordmark, one-colour ×4/×8, the 512 × 512 mark and 1024 × 1024 avatar. Every export was compared pixel-for-pixel with its native source at the specified nearest-neighbour scale and background.
+
+Validation: all existing assets pass the updated checker; it no longer flags the wordmark for redraw. All 34 tests in the local art workspace pass after bringing its stale promo builder/source and capture definitions to the current upstream versions. These sync-only files are not part of the art commit. `batch-122-loading.mjs` confirms four real hand-art textures without placeholders and executes the upstream favicon and PNG URL functions in an in-memory document/canvas adapter. The decoded 16/32-pixel PNG URLs exactly match the native icons, and stale icon links are removed. This is an integration check, not a browser capture.
+
+The HD matcher and builder were run. All 509 prior HD PNGs, the map and index remain unchanged; native hand UI has no synthetic HD source. The diagnostic report is excluded from the change. The packaged animated-title preview reuses batch 121's unlettered engine frames with the new wordmark at (64,18); the title renderer and all five scene textures are unchanged upstream. It is an offline, repeated preview excerpt. Existing captured press videos, comic pages and flattened campaign art are not relettered in this batch.
+
+Tier 1: 151/151 including the requested redraw. Tier 2: 403/450. Tier 3: 30/77. The added icon and one-colour definitions expanded the current manifest totals. All unrelated upstream files are preserved.
+
