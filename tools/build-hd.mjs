@@ -61,11 +61,27 @@ export function normalQuantizer(indices) {
   };
 }
 
+/** Optional emissive ramp restriction, for effects whose glow has a fixed hue. */
+export function glowQuantizer(indices) {
+  if (indices === undefined) return (r, g, b) => nearest(r, g, b, 'glow');
+  if (!Array.isArray(indices) || !indices.length || indices.some(i => !Number.isInteger(i) || i < 0 || i >= PAL.length || !IS_GLOW[i])) throw new Error('glowPalette must contain emissive palette indices');
+  return (r, g, b) => {
+    let best = indices[0], error = Infinity;
+    for (const i of indices) {
+      const p = PAL[i], e = (p[0] - r) ** 2 + (p[1] - g) ** 2 + (p[2] - b) ** 2;
+      if (e < error) { error = e; best = i; }
+    }
+    return best;
+  };
+}
+
 /** Cut one frame at D times its size. Returns palette indices on the D x canvas. */
 export function buildFrame(entry, shipped) {
   const normal = normalQuantizer(entry.normalPalette);
+  const glow = glowQuantizer(entry.glowPalette);
   const cw = shipped.w, ch = shipped.h, W = cw * D, H = ch * D;
   const lo = indexed(shipped);
+  if (entry.glowPalette && lo.some(v => v !== 255 && IS_GLOW[v] && !entry.glowPalette.includes(v))) throw new Error('glowPalette omits a native emissive colour');
   const fb = opaqueBox(shipped);
   const out = new Uint8Array(W * H).fill(255);
   if (!fb) return { w: W, h: H, idx: out };
@@ -90,10 +106,10 @@ export function buildFrame(entry, shipped) {
     const px = fb.x + ((i / D) | 0), py = fb.y + ((j / D) | 0);
     const o = (fb.y * D + j) * W + fb.x * D + i;
     const v = lo[py * cw + px], r0 = s.rgb[k * 3], g0 = s.rgb[k * 3 + 1], b0 = s.rgb[k * 3 + 2];
-    if (glowOk[py * cw + px] && s.glow[k] >= GLOW_SHARE) out[o] = nearest(s.grgb[k * 3], s.grgb[k * 3 + 1], s.grgb[k * 3 + 2], 'glow');
+    if (glowOk[py * cw + px] && s.glow[k] >= GLOW_SHARE) out[o] = glow(s.grgb[k * 3], s.grgb[k * 3 + 1], s.grgb[k * 3 + 2]);
     // Inside a glowing 1× pixel, anything nearly as bright as that glow colour glows too
     // (raws draw fire and screens a little duller than the fullbright ramp).
-    else if (v !== 255 && IS_GLOW[v] && luma(r0, g0, b0) >= luma(...PAL[v]) * GLOW_LUMA) out[o] = nearest(r0, g0, b0, 'glow');
+    else if (v !== 255 && IS_GLOW[v] && luma(r0, g0, b0) >= luma(...PAL[v]) * GLOW_LUMA) out[o] = glow(r0, g0, b0);
     else out[o] = normal(r0, g0, b0);
   }
 

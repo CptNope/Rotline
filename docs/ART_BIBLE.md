@@ -175,6 +175,8 @@ An HD map entry can set `variantOf` to another shipped asset path for a sparse n
 
 An HD map entry can set `normalPalette` to a non-empty array of non-emissive palette indices when a specific ramp is required. For grey smoke, `[0,1,2,3,4,5,6,7]` keeps all non-glowing samples in the neutral ramp, including blended source tones. Entries without this field keep the normal full-palette quantization; glow handling is unchanged.
 
+An entry can also set `glowPalette` to a non-empty array of emissive indices to constrain the sampled glow hue. Acid can use `[38,39]` to exclude warm fire colours. The list must include every emissive colour in the native frame so the glow-preservation pass retains the same restriction. Entries without this field keep their existing glow quantization.
+
 On the review page, tick **Keep at 1×** for any frame whose high-res version looks wrong, download the map over `art-source/hd-map.json`, and run `npm run build:hd`. To fix a match by hand, edit its `raw` and `box` in the map and add `"locked": true`.
 
 Every art batch rewrites `art-source/hd-map.json` and `assets-hd/index.json`, so two branches that both add art conflict there. Don't resolve those by hand: during the merge, run `npm run merge:hd`. It keeps both sides' entries, rebuilds the set and stages it. (`assets-hd/report.json`, which only the review page reads, isn't committed; `npm run build:hd` writes it.)

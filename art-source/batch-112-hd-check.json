@@ -1,0 +1,292 @@
+{
+  "baselineCommit": "4e63f3c540c788438471ca73542c74e22fe4d07a",
+  "unchangedExistingHD": 499,
+  "preservedMapEntries": 480,
+  "fixedScaleAndOrigin": true,
+  "progression": [
+    {
+      "resolution": 32,
+      "occupiedWidths": [
+        10,
+        23,
+        28,
+        26
+      ],
+      "opaquePixels": [
+        54,
+        205,
+        194,
+        39
+      ],
+      "lateCentersClear": true
+    },
+    {
+      "resolution": 128,
+      "occupiedWidths": [
+        40,
+        90,
+        109,
+        103
+      ],
+      "opaquePixels": [
+        912,
+        3292,
+        3174,
+        650
+      ],
+      "lateCentersClear": true
+    }
+  ],
+  "newMatches": {
+    "assets/sprites/fx/fx_acid_splash_f1.png": {
+      "raw": "art-source/fx_acid_splash/raw.png",
+      "box": [
+        186.65625,
+        277.15625,
+        356.34375,
+        429.875
+      ],
+      "at": [
+        11,
+        11,
+        10,
+        9
+      ],
+      "score": 0.177,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed acid-impact crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        19,
+        20,
+        21
+      ],
+      "glowPalette": [
+        38,
+        39
+      ]
+    },
+    "assets/sprites/fx/fx_acid_splash_f2.png": {
+      "raw": "art-source/fx_acid_splash/raw.png",
+      "box": [
+        593.90625,
+        175.34375,
+        984.1875,
+        531.6875
+      ],
+      "at": [
+        3,
+        5,
+        23,
+        21
+      ],
+      "score": 0.17,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed acid-impact crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        19,
+        20,
+        21
+      ],
+      "glowPalette": [
+        38,
+        39
+      ]
+    },
+    "assets/sprites/fx/fx_acid_splash_f3.png": {
+      "raw": "art-source/fx_acid_splash/raw.png",
+      "box": [
+        1102.96875,
+        124.4375,
+        1578.09375,
+        582.59375
+      ],
+      "at": [
+        1,
+        2,
+        28,
+        27
+      ],
+      "score": 0.205,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed acid-impact crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        19,
+        20,
+        21
+      ],
+      "glowPalette": [
+        38,
+        39
+      ]
+    },
+    "assets/sprites/fx/fx_acid_splash_f4.png": {
+      "raw": "art-source/fx_acid_splash/raw.png",
+      "box": [
+        1679.90625,
+        141.40625,
+        2121.09375,
+        565.625
+      ],
+      "at": [
+        3,
+        3,
+        26,
+        25
+      ],
+      "score": 0.278,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed acid-impact crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        19,
+        20,
+        21
+      ],
+      "glowPalette": [
+        38,
+        39
+      ]
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/fx/fx_acid_splash_f1.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        11,
+        11,
+        21,
+        20
+      ],
+      "opaquePixels": 54,
+      "fullbrightPixels": 29,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_acid_splash_f2.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        3,
+        5,
+        26,
+        26
+      ],
+      "opaquePixels": 205,
+      "fullbrightPixels": 119,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_acid_splash_f3.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        1,
+        2,
+        29,
+        29
+      ],
+      "opaquePixels": 194,
+      "fullbrightPixels": 80,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets/sprites/fx/fx_acid_splash_f4.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        3,
+        3,
+        29,
+        28
+      ],
+      "opaquePixels": 39,
+      "fullbrightPixels": 12,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_acid_splash_f1.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        44,
+        44,
+        84,
+        80
+      ],
+      "opaquePixels": 912,
+      "fullbrightPixels": 544,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_acid_splash_f2.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        14,
+        20,
+        104,
+        103
+      ],
+      "opaquePixels": 3292,
+      "fullbrightPixels": 2022,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_acid_splash_f3.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        6,
+        8,
+        115,
+        116
+      ],
+      "opaquePixels": 3174,
+      "fullbrightPixels": 1370,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_acid_splash_f4.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        13,
+        12,
+        116,
+        112
+      ],
+      "opaquePixels": 650,
+      "fullbrightPixels": 230,
+      "clearMargins": true,
+      "palette": "rot green + emissive green/lime only"
+    }
+  ]
+}

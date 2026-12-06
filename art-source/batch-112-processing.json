@@ -1,0 +1,154 @@
+[
+  {
+    "id": "fx_acid_splash",
+    "file": "assets/sprites/fx/fx_acid_splash_f1.png",
+    "raw": "art-source/fx_acid_splash/raw.png",
+    "normalPalette": [
+      19,
+      20,
+      21
+    ],
+    "glowPalette": [
+      38,
+      39
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      0,
+      90.5,
+      543,
+      633.5
+    ],
+    "sourceBox": [
+      186.65625,
+      277.15625,
+      356.34375,
+      429.875
+    ],
+    "placed": [
+      11,
+      11,
+      10,
+      9
+    ],
+    "opaquePixels": 54,
+    "fullbrightPixels": 29
+  },
+  {
+    "id": "fx_acid_splash",
+    "file": "assets/sprites/fx/fx_acid_splash_f2.png",
+    "raw": "art-source/fx_acid_splash/raw.png",
+    "normalPalette": [
+      19,
+      20,
+      21
+    ],
+    "glowPalette": [
+      38,
+      39
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      543,
+      90.5,
+      1086,
+      633.5
+    ],
+    "sourceBox": [
+      593.90625,
+      175.34375,
+      984.1875,
+      531.6875
+    ],
+    "placed": [
+      3,
+      5,
+      23,
+      21
+    ],
+    "opaquePixels": 205,
+    "fullbrightPixels": 119
+  },
+  {
+    "id": "fx_acid_splash",
+    "file": "assets/sprites/fx/fx_acid_splash_f3.png",
+    "raw": "art-source/fx_acid_splash/raw.png",
+    "normalPalette": [
+      19,
+      20,
+      21
+    ],
+    "glowPalette": [
+      38,
+      39
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      1086,
+      90.5,
+      1629,
+      633.5
+    ],
+    "sourceBox": [
+      1102.96875,
+      124.4375,
+      1578.09375,
+      582.59375
+    ],
+    "placed": [
+      1,
+      2,
+      28,
+      27
+    ],
+    "opaquePixels": 194,
+    "fullbrightPixels": 80
+  },
+  {
+    "id": "fx_acid_splash",
+    "file": "assets/sprites/fx/fx_acid_splash_f4.png",
+    "raw": "art-source/fx_acid_splash/raw.png",
+    "normalPalette": [
+      19,
+      20,
+      21
+    ],
+    "glowPalette": [
+      38,
+      39
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      1629,
+      90.5,
+      2172,
+      633.5
+    ],
+    "sourceBox": [
+      1679.90625,
+      141.40625,
+      2121.09375,
+      565.625
+    ],
+    "placed": [
+      3,
+      3,
+      26,
+      25
+    ],
+    "opaquePixels": 39,
+    "fullbrightPixels": 12
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "kind": "engine effect playback with real native PNGs",
+  "engineReference": {
+    "commit": "4e63f3c540c788438471ca73542c74e22fe4d07a",
+    "file": "src/game/entities.js",
+    "blob": "89b394b1f021e5b229a91e6d4ae47cab0b2748f7",
+    "effectClassSHA256": "6ce0bf801cef4a65f13f78aca7442f54f10113ad4489a0bf75a194206238f698"
+  },
+  "effect": "fx_acid_splash",
+  "animationFps": 14,
+  "loop": false,
+  "frames": [
+    {
+      "frameIndex": 0,
+      "time": 0,
+      "canvas": [
+        32,
+        32
+      ],
+      "emissiveTexels": 29,
+      "placeholder": false,
+      "pixelsSHA256": "d5c3418ea13d8a46b5c93965bebb3a83f4611631a4b214d86feade1c1add67ff"
+    },
+    {
+      "frameIndex": 1,
+      "time": 0.07142864285714286,
+      "canvas": [
+        32,
+        32
+      ],
+      "emissiveTexels": 119,
+      "placeholder": false,
+      "pixelsSHA256": "d41411ad4f6167d69d5e9a10df2780eadc7b3c0e90d5770b43b1877825dd6890"
+    },
+    {
+      "frameIndex": 2,
+      "time": 0.14285728571428571,
+      "canvas": [
+        32,
+        32
+      ],
+      "emissiveTexels": 80,
+      "placeholder": false,
+      "pixelsSHA256": "7ad3e6dc43a3fd3e06b98424ddc1cea23114aae60ce6f88caa91d49297d1aaf2"
+    },
+    {
+      "frameIndex": 3,
+      "time": 0.21428592857142859,
+      "canvas": [
+        32,
+        32
+      ],
+      "emissiveTexels": 12,
+      "placeholder": false,
+      "pixelsSHA256": "6a355d9c5700c1d2bcca9a838a711c180c92b39d386ea32e0b8d3a1e7d2b32e8"
+    }
+  ],
+  "removedAfterFinalFrame": true,
+  "removedAt": 0.28571457142857143,
+  "hdValidatedSeparately": true
+}

@@ -4389,6 +4389,118 @@
    21
   ]
  },
+ "assets/sprites/fx/fx_acid_splash_f1.png": {
+  "raw": "art-source/fx_acid_splash/raw.png",
+  "box": [
+   186.65625,
+   277.15625,
+   356.34375,
+   429.875
+  ],
+  "at": [
+   11,
+   11,
+   10,
+   9
+  ],
+  "score": 0.177,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed acid-impact crop retaining fixed scale and center origin.",
+  "normalPalette": [
+   19,
+   20,
+   21
+  ],
+  "glowPalette": [
+   38,
+   39
+  ]
+ },
+ "assets/sprites/fx/fx_acid_splash_f2.png": {
+  "raw": "art-source/fx_acid_splash/raw.png",
+  "box": [
+   593.90625,
+   175.34375,
+   984.1875,
+   531.6875
+  ],
+  "at": [
+   3,
+   5,
+   23,
+   21
+  ],
+  "score": 0.17,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed acid-impact crop retaining fixed scale and center origin.",
+  "normalPalette": [
+   19,
+   20,
+   21
+  ],
+  "glowPalette": [
+   38,
+   39
+  ]
+ },
+ "assets/sprites/fx/fx_acid_splash_f3.png": {
+  "raw": "art-source/fx_acid_splash/raw.png",
+  "box": [
+   1102.96875,
+   124.4375,
+   1578.09375,
+   582.59375
+  ],
+  "at": [
+   1,
+   2,
+   28,
+   27
+  ],
+  "score": 0.205,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed acid-impact crop retaining fixed scale and center origin.",
+  "normalPalette": [
+   19,
+   20,
+   21
+  ],
+  "glowPalette": [
+   38,
+   39
+  ]
+ },
+ "assets/sprites/fx/fx_acid_splash_f4.png": {
+  "raw": "art-source/fx_acid_splash/raw.png",
+  "box": [
+   1679.90625,
+   141.40625,
+   2121.09375,
+   565.625
+  ],
+  "at": [
+   3,
+   3,
+   26,
+   25
+  ],
+  "score": 0.278,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed acid-impact crop retaining fixed scale and center origin.",
+  "normalPalette": [
+   19,
+   20,
+   21
+  ],
+  "glowPalette": [
+   38,
+   39
+  ]
+ },
  "assets/sprites/fx/fx_blood_f1.png": {
   "raw": "art-source/fx_blood/raw.png",
   "box": [
