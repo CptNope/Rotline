@@ -1,0 +1,56 @@
+{
+  "activeSource": "art-source/ui_menu_cursor/raw-v2.png",
+  "originalSourceRetained": "art-source/ui_menu_cursor/raw.png",
+  "originalSourceSha256": "740281c8be2ec0d75a25e002c2e971bbfc96a32efa6f5dc58801e52f55490cd7",
+  "sourceArmRoi": [
+    1510,
+    520,
+    1610,
+    690
+  ],
+  "originalSourceArmAmberPixels": 0,
+  "correctedSourceArmAmberPixels": 6700,
+  "bothRepairedSourceCellsExported": true,
+  "exactPalette": true,
+  "binaryAlpha": true,
+  "frames": [
+    {
+      "file": "assets/ui/ui_menu_cursor_f1.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "amberPixels": 36,
+      "opaquePixels": 112,
+      "repairedTipPixels": [
+        [
+          13,
+          9
+        ],
+        [
+          13,
+          10
+        ]
+      ],
+      "tipChecksPassed": true,
+      "clearMargins": true
+    },
+    {
+      "file": "assets/ui/ui_menu_cursor_f2.png",
+      "canvas": [
+        16,
+        16
+      ],
+      "amberPixels": 40,
+      "opaquePixels": 101,
+      "repairedTipPixels": [
+        [
+          12,
+          9
+        ]
+      ],
+      "tipChecksPassed": true,
+      "clearMargins": true
+    }
+  ]
+}

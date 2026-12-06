@@ -1,5 +1,7 @@
 # Batch 123 — spinning biohazard menu cursor
 
+Correction: batch 125 supplies raw-v2.png with the turned symbol's lower-right arm restored and fixes source sampling at the first frame's right edge. The current processor samples both corrected source cells directly at one shared scale. Measurements in batch-123-processing.json and batch-125-check.json supersede the original batch measurements recorded below. The original source and initial batch record below are retained for history.
+
 Completed Tier 2 `ui_menu_cursor`, two transparent 16 × 16 frames with hazard amber (palette 36) and a one-pixel Night outline (palette 0). The second frame is a 60-degree clockwise turn of the same source geometry. Both stay within a 13 × 13 bounding area and leave clear canvas margins.
 
 Generated with the built-in imagegen tool, with `assets/ui/ui_statusbar.png` attached as the required material reference. The unmodified 1774 × 887 strip is `ui_menu_cursor/raw.png`. The exact manifest job, negative, augmented prompt, reference and transparency setting are in `batch-123-prompts.json`.

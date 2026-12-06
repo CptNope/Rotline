@@ -1,0 +1,9 @@
+{
+  "tool": "built-in imagegen edit",
+  "target": "art-source/ui_menu_cursor/raw.png",
+  "selectedOutput": "art-source/ui_menu_cursor/raw-v2.png",
+  "transparentBackground": true,
+  "request": "Restore the biohazard's missing lower-right arm in the source artwork and final cursor.",
+  "prompt": "Repair this two-frame biohazard sprite SOURCE SHEET, including the missing lower-right arm. Both symbols must be a complete standard biohazard sign ☣: THREE identical crescent lobes arranged at 120-degree intervals about one small central ring, with ALL SIX hooked ends present. In particular, restore the full outer lower-right crescent and its hooked tip, matching the intact lower-left lobe in length and thickness. Do not truncate a lobe into a stub, omit a hooked end, or add a fourth lobe. Use the same complete symmetrical geometry for BOTH symbols. Left frame upright, right frame exactly the same shape turned 60 degrees clockwise. Keep equal size, equal centres within two square cells, and generous clear margins. Uniform flat hazard amber #FFD25A, thin near-black outline #0B0A0C, crisp chunky pixel-art edges, no gradients, shading or glowing halo. All amber shapes fully opaque; background and symbol cutouts transparent. No letters, words, frame dividers, additional signs or objects. Preserve the full 2:1 horizontal transparent source canvas. This is a correction of the source artwork itself, not just a final tiny export.",
+  "processing": "Both corrected source cells are sampled directly at a shared scale, with bounds measured between pixel centres."
+}

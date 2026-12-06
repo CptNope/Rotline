@@ -1,26 +1,38 @@
 {
   "id": "ui_menu_cursor",
-  "raw": "art-source/ui_menu_cursor/raw.png",
+  "raw": "art-source/ui_menu_cursor/raw-v2.png",
   "rawCanvas": [
     1774,
     887
   ],
-  "sourceCell": 1,
-  "amberBox": [
-    133,
-    139,
-    754,
-    743
+  "sourceCells": [
+    1,
+    2
+  ],
+  "amberBoxes": [
+    [
+      133,
+      139,
+      756,
+      743
+    ],
+    [
+      105,
+      168,
+      708,
+      780
+    ]
   ],
   "bodyFit": 11,
+  "sharedSourceScale": 56.54545454545455,
   "palette": {
     "#": 0,
     "A": 36,
     ".": "transparent"
   },
-  "method": "nearest-neighbour extraction of first symbol, uniform hazard amber, one-pixel Night outline; frame 2 uses an exact 60 degree clockwise source-space rotation about the same centre BEFORE native sampling, then the same outline",
-  "generatedSecondCell": "orientation reference only; derive the final second frame to preserve identity",
-  "changedAmberPixels": 38,
+  "method": "nearest-neighbour sampling of BOTH repaired source cells at one shared scale, measured between pixel centres; uniform hazard amber and a one-pixel Night outline",
+  "generatedSecondCell": "repaired turned pose, now used directly for frame 2",
+  "changedAmberPixels": 46,
   "frames": [
     {
       "file": "assets/ui/ui_menu_cursor_f1.png",
@@ -29,17 +41,17 @@
         16
       ],
       "rotationDegrees": 0,
-      "opaquePixels": 106,
-      "amberPixels": 34,
+      "opaquePixels": 112,
+      "amberPixels": 36,
       "bounds": [
         1,
         2,
-        14,
+        15,
         14
       ],
       "amberCentroid": [
-        7.176470588235294,
-        7.735294117647059
+        7.5,
+        7.833333333333333
       ]
     },
     {
@@ -49,17 +61,17 @@
         16
       ],
       "rotationDegrees": 60,
-      "opaquePixels": 117,
-      "amberPixels": 42,
+      "opaquePixels": 101,
+      "amberPixels": 40,
       "bounds": [
-        1,
+        2,
         2,
         14,
-        15
+        14
       ],
       "amberCentroid": [
-        7.142857142857143,
-        7.714285714285714
+        7.525,
+        7.525
       ]
     }
   ],
