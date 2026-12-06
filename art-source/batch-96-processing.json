@@ -1,0 +1,90 @@
+[
+  {
+    "file": "assets/sprites/enemies/enm_brute_walk_a1_f1.png",
+    "canvas": [
+      96,
+      96
+    ],
+    "sourceBox": [
+      77,
+      79,
+      474,
+      644
+    ],
+    "uniformScale": 0.15575221238938053,
+    "placed": [
+      17,
+      8,
+      62,
+      88
+    ],
+    "eyePixels": 5,
+    "bottomPixels": 9
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_walk_a1_f2.png",
+    "canvas": [
+      96,
+      96
+    ],
+    "sourceBox": [
+      622,
+      79,
+      1016,
+      640
+    ],
+    "uniformScale": 0.15575221238938053,
+    "placed": [
+      17,
+      9,
+      61,
+      87
+    ],
+    "eyePixels": 4,
+    "bottomPixels": 16
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_walk_a1_f3.png",
+    "canvas": [
+      96,
+      96
+    ],
+    "sourceBox": [
+      1165,
+      79,
+      1559,
+      644
+    ],
+    "uniformScale": 0.15575221238938053,
+    "placed": [
+      17,
+      8,
+      61,
+      88
+    ],
+    "eyePixels": 6,
+    "bottomPixels": 7
+  },
+  {
+    "file": "assets/sprites/enemies/enm_brute_walk_a1_f4.png",
+    "canvas": [
+      96,
+      96
+    ],
+    "sourceBox": [
+      1710,
+      79,
+      2102,
+      644
+    ],
+    "uniformScale": 0.15575221238938053,
+    "placed": [
+      17,
+      8,
+      61,
+      88
+    ],
+    "eyePixels": 4,
+    "bottomPixels": 14
+  }
+]

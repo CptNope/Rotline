@@ -1,0 +1,143 @@
+{
+  "baselineCommit": "0b975842e8ecb3bd52ebe574a23cf1c5cce382fd",
+  "unchangedExistingHD": 450,
+  "changedExistingHD": [],
+  "frames": [
+    {
+      "file": "assets/sprites/enemies/enm_brute_walk_a1_f1.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "bounds": [
+        17,
+        8,
+        79,
+        96
+      ],
+      "eyeGlowPixels": 5,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets-hd/sprites/enemies/enm_brute_walk_a1_f1.png",
+      "canvas": [
+        384,
+        384
+      ],
+      "bounds": [
+        68,
+        32,
+        316,
+        384
+      ],
+      "eyeGlowPixels": 57,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets/sprites/enemies/enm_brute_walk_a1_f2.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "bounds": [
+        17,
+        9,
+        78,
+        96
+      ],
+      "eyeGlowPixels": 4,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets-hd/sprites/enemies/enm_brute_walk_a1_f2.png",
+      "canvas": [
+        384,
+        384
+      ],
+      "bounds": [
+        68,
+        36,
+        312,
+        384
+      ],
+      "eyeGlowPixels": 56,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets/sprites/enemies/enm_brute_walk_a1_f3.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "bounds": [
+        17,
+        8,
+        78,
+        96
+      ],
+      "eyeGlowPixels": 6,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets-hd/sprites/enemies/enm_brute_walk_a1_f3.png",
+      "canvas": [
+        384,
+        384
+      ],
+      "bounds": [
+        68,
+        32,
+        312,
+        384
+      ],
+      "eyeGlowPixels": 53,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets/sprites/enemies/enm_brute_walk_a1_f4.png",
+      "canvas": [
+        96,
+        96
+      ],
+      "bounds": [
+        17,
+        8,
+        78,
+        96
+      ],
+      "eyeGlowPixels": 4,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    },
+    {
+      "file": "assets-hd/sprites/enemies/enm_brute_walk_a1_f4.png",
+      "canvas": [
+        384,
+        384
+      ],
+      "bounds": [
+        68,
+        32,
+        312,
+        384
+      ],
+      "eyeGlowPixels": 45,
+      "palette": "pass",
+      "binaryAlpha": "pass",
+      "bottomAnchor": "pass"
+    }
+  ]
+}

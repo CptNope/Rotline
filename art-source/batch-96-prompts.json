@@ -1,0 +1,24 @@
+{
+  "batch": 96,
+  "method": "built-in image_gen",
+  "job": "enm_brute:walk",
+  "referenceRoles": {
+    "art-source/references/enm_brute_ref.png": "locked character identity",
+    "assets/palette/rotline-swatch.png": "palette"
+  },
+  "generationPrompt": "huge zombie in cracked black riot armour carrying a dented riot shield with no markings, sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery, horizontal sprite sheet of 4 evenly spaced frames showing walking toward the camera, the exact same character at the same size and colours in every frame, frames do not overlap\n\nInput image 1 is the locked character reference; preserve its helmet, visor, proportions, armour panels and tall dented blank shield on VIEWER'S RIGHT throughout. Input image 2 is the game's colour palette. Production: exactly FOUR equal-width cells in ONE wide horizontal strip, full body in each cell with magenta spacing. Four distinct sequential walk phases: 1 viewer-left boot advances while viewer-right leg trails; 2 viewer-left boot bears weight and viewer-right boot passes underneath; 3 viewer-right boot advances while viewer-left leg trails; 4 viewer-right boot bears weight and viewer-left boot passes underneath. Keep the same shield arm, no mirroring the character. Heavy grounded steps, no jumping, no duplicate poses; modest head/torso bob only. Each character has two complete arms and two legs; the shield stays attached to the same hand. Entire helmet, shield, fingers and boots visible, no edge clipping. Green eyes glow; armour, skin and shield remain muted. No additional gear or injury detail.\n\nNegative prompt: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames",
+  "framingEditPrompt": "Use case: precise-object-edit. Edit target: this existing FOUR-frame horizontal walking sprite sheet. Correct framing only. Keep exactly the same four different walk poses in the same order, same original character, face, glowing eyes, helmet, armour, shield on viewer-right and colours. Make each entire figure slightly smaller inside its equal-width cell so there is an obvious uninterrupted pure #FF00FF magenta margin ABOVE the helmet, BELOW every boot and at each side, including between frames. The whole front boot sole in frame 1 must be fully visible with its complete dark outline; no boot, finger or shield may touch an image edge. Align all four figures on a common ground baseline with magenta below, while preserving their distinct advancing and passing foot poses. Exactly four equal cells, one wide horizontal strip, no extra frames, no labels, text, cell lines, border, scenery or shadows. Preserve pixel-art style and all character design details. This is solely a spacing/framing correction; do not change the walk sequence or mirror the character.",
+  "sources": [
+    {
+      "file": "art-source/enm_brute/walk-attempt1.png",
+      "generatedFilename": "exec-b87ba2dd-764f-4f9c-a83c-59cf1d3a7ebc.png",
+      "selected": false,
+      "reason": "first boot touches bottom source edge"
+    },
+    {
+      "file": "art-source/enm_brute/walk-raw.png",
+      "generatedFilename": "exec-d2238c47-3b62-4fba-87a5-607e4d612c66.png",
+      "selected": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Rotline art batch 96 — Riot Brute walk
+
+Four Tier 2 front-facing walk frames complete the existing 16-frame Riot Brute kit. Alternating viewer-left and viewer-right lead boots, with passing poses between; the same shield remains on viewer-right in every frame. Helmet, armour and proportions stay consistent. No game-code, level or manifest changes.
+
+Built-in image_gen used the existing job prompt, locked enm_brute_ref and palette. The first source touched the lower edge; a framing-only edit added magenta margins and completed the first boot outline. Both source images remain unmodified in art-source/enm_brute/walk-attempt1.png and walk-raw.png. Exact prompts and source filenames: batch-96-prompts.json.
+
+Reproduce native frames with node art-source/batch-96-process.mjs from the repo root. Four equal source cells are keyed before nearest-neighbour resampling and no-dither palette quantisation. A uniform scale sets maximum figure height to 88px, matching existing idle frames. Each 96x96 sprite is bottom-anchored with binary alpha. Only paired eyes use fullbright green; armour, skin, boots and shield remain non-emissive. Crop boxes and placed bounds: batch-96-processing.json.
+
+Validation: node tools/check-assets.mjs passes. Tier 1 151/151, Tier 2 338/433 (78%), Tier 3 29/76. HD matcher scores 0.108–0.115, all four accepted. Automatic HD builder generated four 384x384 sprites; no hand edits to assets-hd. All 450 existing HD PNGs rebuild byte-identically to baseline 0b975842e8ecb3bd52ebe574a23cf1c5cce382fd; all 432 prior map entries retained unchanged. Native and HD palette, binary alpha, bottom anchoring and eyes-only glow checks pass. Both resolutions reviewed together; all four gait poses are distinct. Detailed checks: batch-96-hd-check.json.
+
+Local delivery ZIP includes raw attempts, native/HD exports, exact prompts, processing script, crop metadata, checks, mappings and walk preview GIF. The generated HD report is local-only.

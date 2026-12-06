@@ -1750,6 +1750,74 @@
   "score": 0.112,
   "status": "ok"
  },
+ "assets/sprites/enemies/enm_brute_walk_a1_f1.png": {
+  "raw": "art-source/enm_brute/walk-raw.png",
+  "box": [
+   77,
+   79,
+   474,
+   645.6
+  ],
+  "at": [
+   17,
+   8,
+   62,
+   88
+  ],
+  "score": 0.111,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_walk_a1_f2.png": {
+  "raw": "art-source/enm_brute/walk-raw.png",
+  "box": [
+   622,
+   79,
+   1016,
+   640
+  ],
+  "at": [
+   17,
+   9,
+   61,
+   87
+  ],
+  "score": 0.108,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_walk_a1_f3.png": {
+  "raw": "art-source/enm_brute/walk-raw.png",
+  "box": [
+   1166.6,
+   79,
+   1559,
+   644
+  ],
+  "at": [
+   17,
+   8,
+   61,
+   88
+  ],
+  "score": 0.111,
+  "status": "ok"
+ },
+ "assets/sprites/enemies/enm_brute_walk_a1_f4.png": {
+  "raw": "art-source/enm_brute/walk-raw.png",
+  "box": [
+   1710,
+   79,
+   2102.6,
+   645.6
+  ],
+  "at": [
+   17,
+   8,
+   61,
+   88
+  ],
+  "score": 0.115,
+  "status": "ok"
+ },
  "assets/sprites/enemies/enm_crawler_atk_a1_f1.png": {
   "raw": "art-source/enm_crawler/atk-raw.png",
   "box": [
