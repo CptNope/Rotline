@@ -1,0 +1,134 @@
+# ROTLINE: music and sound effects for audio.py (sprite-tools/audio.py; how-to in README.txt here).
+# Music follows the game's own zone plan (src/audio/synth.js MUSIC: tempo, key, drums, texture)
+# and docs/DESIGN.md. Sound ids are the game's own SOUNDS names, so picked/<id>.mp3 and sounds.json
+# drop into assets/audio/ (music ids are music_<zone>, which the game already looks for).
+# Pickups, UI blips and stingers are left to the game's synth.
+
+project: rotline
+title: "ROTLINE: music and sound effects"
+takes: {music: 2, sfx: 2}       # takes made per sound; more = more to choose from
+sfx_negative: "music, melody, speech, words, singing, low quality, distorted, clipping, silence, very quiet, faint"
+clean: true                    # picked takes are trimmed, levelled and (music) looped; set false on a sound to skip
+loop_crossfade: 4              # seconds of each music track's end blended into its start
+sfx_loudness_db: -16           # target loudness for sound effects
+install_to: ../../rotline-full/Rotline/assets/audio   # on the generating PC: the game checkout to copy picked/ into
+
+music:
+  # All instrumental, about 90 s, looped in the game. Plain descriptions only: no artist names.
+  - id: music_title
+    bpm: 70
+    key: A minor
+    seconds: 90
+    tags: "dark ambient horror score, instrumental, slow detuned analog synth pads, deep sub drone, a slow heartbeat kick, cold wind, sparse distant piano notes, 1990s horror game soundtrack, bleak, lonely, ominous"
+  - id: music_Z1
+    bpm: 96
+    key: E minor
+    seconds: 90
+    tags: "gritty 1990s industrial rock, instrumental, chugging palm-muted distorted guitars, driving rock drum kit, dark analog synth pad, wind through empty streets, tense dusk atmosphere, horror shooter soundtrack"
+  - id: music_Z2
+    bpm: 104
+    key: D minor
+    seconds: 90
+    tags: "windswept industrial rock, instrumental, galloping distorted guitar riff, punchy rock drums, warm detuned synth pad, howling wind on an elevated highway, restless and driving, 1990s action horror soundtrack"
+  - id: music_Z3
+    bpm: 84
+    key: F# minor
+    seconds: 90
+    tags: "eerie hospital horror ambience, instrumental, flickering fluorescent hum, cold glassy synth pads, sparse dry percussion, detuned music box and piano pings, unsettling dissonance, abandoned ward, slow dread"
+  - id: music_Z4
+    bpm: 78
+    key: C minor
+    seconds: 90
+    tags: "dark underground ambient, instrumental, deep tribal toms, dripping water echoes in a flooded tunnel, low sub drones, muffled metallic scrapes, claustrophobic and menacing, horror game soundtrack"
+  - id: music_Z5
+    bpm: 112
+    key: G minor
+    seconds: 90
+    tags: "industrial metal, instrumental, heavy machine percussion, clanging metal hits, hissing steam, chugging distorted guitar riff, square-wave synth bass, rust and furnaces, aggressive and mechanical"
+  - id: music_Z6
+    bpm: 120
+    key: E minor
+    seconds: 90
+    tags: "military industrial metal, instrumental, marching snare rolls, galloping distorted guitars, harmonic minor synth lead, distant alarm sirens, floodlit war zone, urgent and relentless"
+  - id: music_Z7
+    bpm: 66
+    key: B minor
+    seconds: 90
+    tags: "organic body horror ambient, instrumental, wet pulsing heartbeat, breathing textures, dissonant low strings, slow choir-like pads, squelching organic sounds, alien and suffocating, final level horror soundtrack"
+
+sfx:
+  # Weapons
+  - {id: axe_swing, seconds: 1, prompt: "a heavy fire axe swung hard through the air, fast whoosh, close, dry"}
+  - {id: axe_hit, seconds: 1, prompt: "a heavy axe blade chopping into flesh and bone, wet meaty thud with a crack, close, dry"}
+  - {id: pistol, seconds: 2, prompt: "a single 9mm pistol gunshot, sharp loud crack, close, short reverb tail in an empty city street"}
+  - {id: shotgun, seconds: 2, prompt: "a single pump shotgun blast, deep powerful boom, close, echoing tail in an empty street"}
+  - {id: shotgun_pump, seconds: 1, prompt: "a pump-action shotgun being racked, two quick metallic clacks, close, dry"}
+  - {id: sawnoff, seconds: 2, prompt: "a double-barrel sawn-off shotgun firing both barrels, huge booming blast, close, long echo"}
+  - {id: rifle, seconds: 2, prompt: "a single assault rifle shot, loud sharp crack, close, outdoor echo"}
+  - {id: nailgun, seconds: 1, prompt: "a pneumatic nail gun firing one nail, sharp air hiss and metallic thwack, close"}
+  - {id: flamer, seconds: 3, prompt: "a flamethrower firing a burst, roaring whoosh of fire with gas hiss, close"}
+  - {id: explosion, seconds: 3, prompt: "a pipe bomb exploding, loud deep blast with flying debris and rubble falling, outdoor street"}
+  - {id: throw, seconds: 1, prompt: "an object thrown hard, quick cloth whoosh, close, dry"}
+  - {id: reload, seconds: 2, prompt: "a pistol magazine ejected and a new magazine slapped in, slide racked, close, dry"}
+  - {id: reload_shells, seconds: 2, prompt: "a loud close-up recording of shotgun shells being pushed one after another into a shotgun, sharp metallic clicks and clacks, foreground, clear"}
+  - {id: dryfire, seconds: 1, prompt: "a loud sharp metallic click of a gun hammer snapping on an empty chamber, close-up, foreground, crisp"}
+  - {id: weapon_up, seconds: 1, prompt: "a loud close-up recording of a heavy pump shotgun being lifted and gripped, firm metallic rattle and a solid click, foreground"}
+  # Player
+  - {id: player_pain, seconds: 1, prompt: "an adult survivor grunting in sudden pain, short breathy grunt, close, no words"}
+  - {id: player_death, seconds: 2, prompt: "an adult survivor's final dying gasp and body falling to the ground, close, no words"}
+  - {id: heartbeat, seconds: 2, prompt: "a slow heavy human heartbeat, two deep muffled thumps, close"}
+  # Hits and world
+  - {id: flesh_hit, seconds: 1, prompt: "a bullet hitting rotten flesh, short wet thwack, close"}
+  - {id: impact, seconds: 1, prompt: "a bullet ricocheting off concrete, sharp crack and chips falling, close"}
+  - {id: gib, seconds: 2, prompt: "a wet heavy splatter of a body bursting, squelch and dripping, close"}
+  - {id: acid, seconds: 2, prompt: "acid sizzling and bubbling on concrete, hissing and fizzing, close"}
+  - {id: fire, seconds: 3, prompt: "a loud roaring fire in an oil drum, crackling and popping right next to the microphone, close-up, full and clear"}
+  - {id: splash, seconds: 1, prompt: "a boot splashing into shallow dirty water in a tunnel, echoing"}
+  - {id: door_open, seconds: 2, prompt: "a heavy rusty metal door creaking slowly open, echoing corridor"}
+  - {id: door_close, seconds: 2, prompt: "a heavy metal door slamming shut, loud bang with echo in a concrete corridor"}
+  - {id: door_locked, seconds: 1, prompt: "a locked metal door handle rattled hard, door does not open, close"}
+  - {id: switch, seconds: 1, prompt: "a heavy industrial lever switch thrown, loud metallic clunk, close"}
+  - {id: collapse, seconds: 4, prompt: "a concrete ceiling collapsing, rumbling crash of falling rubble and dust, large reverberant space"}
+  - {id: alarm, seconds: 4, prompt: "a loud facility klaxon alarm siren wailing, echoing through concrete halls"}
+  - {id: radio, seconds: 3, prompt: "an old military field radio crackling with garbled unintelligible chatter, static bursts"}
+  - {id: static, seconds: 3, prompt: "a loud burst of harsh radio static, white noise hiss and crackle at full volume, close, no voices"}
+  - {id: rumble, seconds: 4, prompt: "a distant explosion rumbling across a dead city, low deep rolling thunder-like boom"}
+  - {id: scream_distant, seconds: 3, prompt: "a distant human scream echoing between city buildings at night, far away, no words"}
+  - {id: metal_bang, seconds: 2, prompt: "a loud bang on corrugated sheet metal, rattling resonance, industrial space"}
+  - {id: glass, seconds: 2, prompt: "a large window smashing loudly, a sharp crash and a shower of glass shards hitting the pavement, close, foreground"}
+  # The dead
+  - {id: zombie_wake, seconds: 2, prompt: "a rotting zombie waking with a low hungry guttural groan, wet throat, close, no words"}
+  - {id: zombie_pain, seconds: 1, prompt: "a zombie hit and grunting in a short wet gurgling growl, close, no words"}
+  - {id: zombie_die, seconds: 2, prompt: "a zombie collapsing with a final rattling gurgle and a body thud, close, no words"}
+  - {id: zombie_attack, seconds: 1, prompt: "a zombie lunging with a snarling hungry moan, close, no words"}
+  - {id: runner_wake, seconds: 2, prompt: "a fast infected runner shrieking, high raspy screech, close, no words"}
+  - {id: runner_pain, seconds: 1, prompt: "a fast infected runner yelping in a short raspy shriek, close, no words"}
+  - {id: runner_die, seconds: 2, prompt: "a fast infected runner dying with a choking screech fading out, close, no words"}
+  - {id: runner_attack, seconds: 1, prompt: "a fast infected runner snarling as it slashes, quick aggressive hiss, close, no words"}
+  - {id: crawler_wake, seconds: 2, prompt: "a legless zombie dragging itself across concrete, scraping and a wet hiss, close"}
+  - {id: crawler_pain, seconds: 1, prompt: "a crawling zombie hissing in pain, short wet gurgle, close, no words"}
+  - {id: crawler_die, seconds: 2, prompt: "a crawling zombie dying with a long wet rattle, close, no words"}
+  - {id: bloater_wake, seconds: 2, prompt: "a bloated swollen zombie groaning with deep bubbling gurgles, close, no words"}
+  - {id: bloater_pain, seconds: 1, prompt: "a bloated zombie grunting with a wet belch, close, no words"}
+  - {id: bloater_die, seconds: 2, prompt: "a bloated body bursting with a big wet pop and splatter, close"}
+  - {id: spitter_wake, seconds: 2, prompt: "an infected spitter zombie hissing and gargling liquid in its throat, close, no words"}
+  - {id: spitter_pain, seconds: 1, prompt: "an infected spitter zombie choking on liquid, short gurgle, close, no words"}
+  - {id: spitter_die, seconds: 2, prompt: "an infected spitter zombie dying with a drowning gurgle, close, no words"}
+  - {id: spit, seconds: 1, prompt: "a wet acidic glob spat through the air, quick slimy splat, close"}
+  - {id: scream, seconds: 2, prompt: "a horrifying infected shriek, piercing and inhuman, close, no words"}
+  - {id: brute_wake, seconds: 2, prompt: "a huge hulking infected brute roaring, deep chesty bellow, close, no words"}
+  - {id: brute_pain, seconds: 1, prompt: "a huge infected brute grunting in anger, deep short growl, close, no words"}
+  - {id: brute_die, seconds: 3, prompt: "a huge infected brute dying with a long deep groan and a heavy body crashing down, close"}
+  - {id: brute_attack, seconds: 1, prompt: "a huge infected brute swinging a heavy blow, deep grunt and whoosh, close, no words"}
+  - {id: dog_wake, seconds: 2, prompt: "an infected dog snarling and barking viciously, wet growl, close"}
+  - {id: dog_pain, seconds: 1, prompt: "an infected dog yelping in pain, short sharp yelp, close"}
+  - {id: dog_die, seconds: 2, prompt: "an infected dog whimpering and collapsing, close"}
+  - {id: dog_attack, seconds: 1, prompt: "an infected dog lunging and biting, snapping jaws and snarl, close"}
+  - {id: raider_wake, seconds: 2, prompt: "an angry armoured man shouting an alarm, gruff wordless yell, metal armour rattling, close"}
+  - {id: raider_pain, seconds: 1, prompt: "an armoured man grunting in pain, short wordless grunt, close"}
+  - {id: raider_die, seconds: 2, prompt: "an armoured man falling with a wordless groan and scrap metal armour clattering to the ground"}
+  - {id: raider_shot, seconds: 2, prompt: "a crude homemade rifle firing one shot, rough loud bang, close"}
+  - {id: boss_wake, seconds: 3, prompt: "a gigantic monster awakening with a thunderous layered roar, deep and wet, huge space"}
+  - {id: boss_pain, seconds: 2, prompt: "a gigantic monster bellowing in pain, deep layered roar, huge space"}
+  - {id: boss_die, seconds: 4, prompt: "a gigantic monster dying with a long collapsing roar and massive body crashing down, huge space"}
+  - {id: boss_attack, seconds: 2, prompt: "a gigantic monster slamming the ground with a heavy blow and a growl, huge space"}
