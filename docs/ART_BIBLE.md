@@ -204,7 +204,7 @@ The last card cuts to the title on the same view, so the intro hands straight ov
 
 The logo sits over the empty top third. Layers 2–4 are generated on magenta like sprites (the `layer` template) and keyed out. Until all of them exist, the title uses `ui_title_bg`.
 
-*The game doesn't play the intro or the layered title yet; the art comes first. Until then the title shows `ui_title_bg`.*
+**In the game.** `src/ui/intro.js` plays the intro and `src/ui/title-scene.js` draws the layered title. A card without art is left out of the intro, and with none it's skipped. The beams start from the lamps on `ui_title_wall`: the game takes the highest bright pixel in each half of that layer, so keep the lamps the brightest things at the top of their towers. Cloud scrolling, fire flicker and the bandana glint aren't done yet; the layers drift and the beams sweep. Until every layer exists, the title shows `ui_title_bg`.
 
 ## Promotional art
 

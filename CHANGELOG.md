@@ -8,6 +8,7 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- The game plays the story intro before the first New game: six cards with a slow push-in, crossfades and typed captions. Any key or click skips a card, Esc skips the rest, and Intro on the title screen replays it (`?intro=1` for a visit). The title screen becomes layered once its art exists: four layers drifting at their own speeds and two floodlight beams sweeping from the wall's lamps. Until then it's `ui_title_bg` as before.
 - Art direction for the game's first minute: a six-card story intro and a layered title screen (sky, burning city, wall, survivor, sweeping floodlights). Eleven new images in the asset list (`ui_intro_*`, `ui_title_*`, a new `layer` prompt template); the game will play them once the art exists.
 - Press kit and social media direction (`docs/PRESS_KIT.md`): fact sheet, descriptions, brand, a ×5 pixel rule that lands every format exactly on its platform size (Instagram 3:4, Reels and Stories 9:16, Facebook, X, YouTube, itch.io, Steam), carousel and Story copy, a screenshot list and six short-video storyboards.
 - A promotional comic (`docs/COMIC_BIBLE.md`): a six-issue prequel that ends where the game begins, with a cast and location canon that every panel prompt repeats word for word, a workflow for keeping an image AI consistent across issues, page and lettering specs, a one-panel-per-slide social cut, Issue #1 scripted in full (30 panels) and Issues #2–#6 outlined page by page.

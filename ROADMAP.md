@@ -128,8 +128,10 @@ Seeded runs of generated floors in the zones reached in the campaign ([ADR 0009]
 Art direction in [ART_BIBLE.md](docs/ART_BIBLE.md#intro-and-title-screen), [PRESS_KIT.md](docs/PRESS_KIT.md) and [COMIC_BIBLE.md](docs/COMIC_BIBLE.md); jobs in [PROMO_PROMPTS.md](docs/PROMO_PROMPTS.md).
 
 - [x] Intro (six story cards) and layered title screen: art direction and asset jobs
-- [ ] Intro and title art (`ui_intro_*`, `ui_title_*`)
-- [ ] Game: play the intro before the first New game, and the layered title with sweeping floodlights
+- [x] Intro art (`ui_intro_*`)
+- [ ] Layered title art (`ui_title_*`)
+- [x] Game: play the intro before the first New game, and the layered title with sweeping floodlights
+- [ ] Title polish: scrolling clouds, flickering fires, the bandana catching the light
 - [x] Press kit: fact sheet, descriptions, brand, formats, social posts and video storyboards
 - [x] Logo and avatar exports (`npm run promo:export`)
 - [ ] Key art (five compositions) and zone backdrops; platform images
