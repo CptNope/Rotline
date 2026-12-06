@@ -11,6 +11,7 @@
 //
 // Exits 1 if any existing file breaks a rule.
 
+import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -54,6 +55,8 @@ const expected = new Set();
 const present = [];
 const errors = [];
 const byTier = { 1: [0, 0], 2: [0, 0], 3: [0, 0] };
+const toRedraw = []; // files that are still the version an asset's `redraw` replaces
+const sha256 = (path) => createHash('sha256').update(readFileSync(path)).digest('hex');
 
 for (const asset of manifest.assets) {
   for (const job of asset.jobs) {
@@ -63,7 +66,11 @@ for (const asset of manifest.assets) {
       byTier[asset.tier][1]++;
       const path = join(ROOT, file);
       if (!existsSync(path)) continue;
-      present.push(file);
+      present.push(file); // the game still shows the old version until the new one lands
+      if (asset.redraw && sha256(path) === asset.redraw.replaces) {
+        toRedraw.push(`${file}: ${asset.redraw.why}`);
+        continue;
+      }
       byTier[asset.tier][0]++;
       const problems = checkPng(path, asset.canvas);
       if (problems.length) errors.push(`${file}: ${problems.join('; ')}`);
@@ -89,6 +96,10 @@ for (const [tier, [done, total]] of Object.entries(byTier)) {
   const pct = Math.round((done / total) * 100);
   const bar = '#'.repeat(Math.round(pct / 5)).padEnd(20, '.');
   console.log(`Tier ${tier}  [${bar}] ${String(done).padStart(3)} / ${total}  (${pct}%)`);
+}
+if (toRedraw.length) {
+  console.log(`\n${toRedraw.length} file(s) to redraw (still the old version; counted as not done):`);
+  toRedraw.forEach((t) => console.log(`  ${t}`));
 }
 if (unknown.length) {
   console.log(`\n${unknown.length} PNG(s) not in the manifest (check the file name):`);

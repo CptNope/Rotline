@@ -12,7 +12,7 @@ Instructions for AI agents working in this repository. The current job is **maki
 
 Work through `manifest.references` first, then `manifest.assets` in the order listed (tier 1, then 2, then 3). For each job:
 
-1. **Skip it if done.** `npm run check:assets` lists what already exists.
+1. **Skip it if done.** `npm run check:assets` lists what already exists. It also lists files **to redraw**: an asset with a `redraw` field whose file is still the old version it names. Those aren't done; make the new one and overwrite the file.
 2. **Generate.** Use `job.prompt`, plus `job.negative` if your tool takes a negative prompt. If `job.reference` is set, attach `art-source/references/<reference>.png` as the character or image reference. Attach `assets/palette/rotline-swatch.png` as a colour reference if your tool accepts more than one image.
 3. **Save the raw output** to `art-source/<asset id>/`, unmodified.
 4. **Process** it through the pipeline in the art bible: key out `#FF00FF`, downscale with nearest-neighbour, slice strips into frames, quantise to `assets/palette/rotline.gpl` with no dithering, and clean up.

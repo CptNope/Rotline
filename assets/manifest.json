@@ -2,11 +2,11 @@
   "name": "Rotline",
   "generatedBy": "tools/build-assets.mjs - do not edit by hand; edit tools/asset-source.mjs",
   "totals": {
-    "total": 675,
+    "total": 678,
     "tiers": {
       "1": 151,
-      "2": 448,
-      "3": 76
+      "2": 450,
+      "3": 77
     },
     "categories": {
       "walls": 53,
@@ -18,13 +18,13 @@
       "props": 52,
       "doors": 21,
       "fx": 63,
-      "ui": 60,
+      "ui": 63,
       "levels": 31
     },
     "sources": {
       "ai": 614,
       "recolour": 34,
-      "hand": 27
+      "hand": 30
     },
     "jobs": 326
   },
@@ -2612,9 +2612,13 @@
         64
       ],
       "source": "hand",
-      "subject": "ROTLINE wordmark, chunky pixel capitals with dripping rot-green edges",
+      "subject": "ROTLINE wordmark: heavy chamfered concrete capitals cut by a hazard-striped quarantine line across their lower third; clean concrete above the line, rotting green below it with drips, and one breach under the I where the rot climbs through",
       "glow": false,
-      "note": "Hand-lettered: AI cannot spell reliably.",
+      "note": "Logo: follow the construction in the art bible (Logo section) and the sketch in docs/img/logo-direction.png. Palette only, 1 px Night (n0) outline, hard pixels, no text other than the word. Cap height 40 px, strokes 9 px, the line 5 px tall at y 27 to 31.",
+      "redraw": {
+        "replaces": "f69f3d08c41c1f54e312b82d29a5c599cbb58788b050d93419abf896330746c4",
+        "why": "the first wordmark (thin capitals, olive drips) is replaced by \"The Line\""
+      },
       "images": 1,
       "tags": {
         "role": "ui",
@@ -2629,7 +2633,7 @@
           "files": [
             "assets/ui/ui_logo.png"
           ],
-          "instructions": "Draw by hand at 256 x 64: ROTLINE wordmark, chunky pixel capitals with dripping rot-green edges."
+          "instructions": "Draw by hand at 256 x 64: ROTLINE wordmark: heavy chamfered concrete capitals cut by a hazard-striped quarantine line across their lower third; clean concrete above the line, rotting green below it with drips, and one breach under the I where the rot climbs through."
         }
       ]
     },
@@ -7660,6 +7664,66 @@
       ]
     },
     {
+      "id": "ui_logo_mark",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        32,
+        32
+      ],
+      "source": "hand",
+      "subject": "the logo's R alone as a concrete slab, the hazard line just under its bowl, the leg rotting green below with two short drips",
+      "glow": false,
+      "note": "Logo: follow the construction in the art bible (Logo section) and the sketch in docs/img/logo-direction.png. Palette only, 1 px Night (n0) outline, hard pixels, no text other than the word. The game's browser icon and app icon; exported ×16 and ×32 for avatars.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_logo_mark",
+          "state": null,
+          "frames": 1,
+          "type": "hand",
+          "files": [
+            "assets/ui/ui_logo_mark.png"
+          ],
+          "instructions": "Draw by hand at 32 x 32: the logo's R alone as a concrete slab, the hazard line just under its bowl, the leg rotting green below with two short drips."
+        }
+      ]
+    },
+    {
+      "id": "ui_logo_mark_small",
+      "category": "ui",
+      "tier": 2,
+      "canvas": [
+        16,
+        16
+      ],
+      "source": "hand",
+      "subject": "the logo mark redrawn for 16 pixels: the R silhouette in light grey, a 2-pixel amber line under the bowl, the leg green",
+      "glow": false,
+      "note": "Logo: follow the construction in the art bible (Logo section) and the sketch in docs/img/logo-direction.png. Palette only, 1 px Night (n0) outline, hard pixels, no text other than the word. Drawn at this size, not shrunk from ui_logo_mark: a browser tab is too small for cracks or drips.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_logo_mark_small",
+          "state": null,
+          "frames": 1,
+          "type": "hand",
+          "files": [
+            "assets/ui/ui_logo_mark_small.png"
+          ],
+          "instructions": "Draw by hand at 16 x 16: the logo mark redrawn for 16 pixels: the R silhouette in light grey, a 2-pixel amber line under the bowl, the leg green."
+        }
+      ]
+    },
+    {
       "id": "ui_title_bg",
       "category": "ui",
       "tier": 2,
@@ -10069,6 +10133,36 @@
             "assets/sprites/fx/fx_spark_f3.png"
           ],
           "instructions": "Draw by hand at 16 x 16: electrical spark crackle."
+        }
+      ]
+    },
+    {
+      "id": "ui_logo_mono",
+      "category": "ui",
+      "tier": 3,
+      "canvas": [
+        256,
+        64
+      ],
+      "source": "hand",
+      "subject": "the wordmark in one colour (f2ece0): the concrete solid, the line as cut stripes, the rot hollow (outline and drips only)",
+      "glow": false,
+      "note": "Logo: follow the construction in the art bible (Logo section) and the sketch in docs/img/logo-direction.png. Palette only, 1 px Night (n0) outline, hard pixels, no text other than the word. For watermarks, merch and anywhere one ink is all there is. Same shapes as ui_logo, pixel for pixel.",
+      "images": 1,
+      "tags": {
+        "role": "ui",
+        "zone": null
+      },
+      "jobs": [
+        {
+          "job": "ui_logo_mono",
+          "state": null,
+          "frames": 1,
+          "type": "hand",
+          "files": [
+            "assets/ui/ui_logo_mono.png"
+          ],
+          "instructions": "Draw by hand at 256 x 64: the wordmark in one colour (f2ece0): the concrete solid, the line as cut stripes, the rot hollow (outline and drips only)."
         }
       ]
     }

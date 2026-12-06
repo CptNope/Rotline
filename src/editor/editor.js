@@ -2,6 +2,7 @@
 // level format as the game. See docs/LEVEL_SYSTEMS.md#the-editor.
 
 import { AssetStore, browserImageLoader } from '../engine/assets.js';
+import { FAVICON_IDS, setFavicon } from '../ui/favicon.js';
 import { MARKERS } from '../engine/level.js';
 import { SOUND_ALIASES, SOUNDS } from '../audio/synth.js';
 import { customLevels, store } from '../engine/storage.js';
@@ -766,7 +767,8 @@ async function boot() {
   const load = browserImageLoader(ROOT);
   S.assets = new AssetStore({ manifest: S.manifest, loadImage: present ? (f) => (present.has(f) ? load(f) : Promise.resolve(null)) : load });
   const wanted = S.manifest.assets.map((a) => a.id).filter((id) => /^(tex|flr|cel|sky|int|enm|bos|pkp|wpk|prp)_/.test(id) || id === 'ed_icons');
-  await S.assets.load(wanted);
+  await S.assets.load([...wanted, ...FAVICON_IDS]);
+  setFavicon(S.assets);
   S.levels = await fetchJson('levels/index.json');
 
   // Header

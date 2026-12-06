@@ -175,6 +175,10 @@ export const EXPORTS = [
   { id: 'logo_x4', from: 'assets/ui/ui_logo.png', scale: 4, background: null, note: 'Transparent PNG.' },
   { id: 'logo_x8', from: 'assets/ui/ui_logo.png', scale: 8, background: null, note: 'Transparent PNG, for big headers.' },
   { id: 'logo_x4_dark', from: 'assets/ui/ui_logo.png', scale: 4, background: '#0B0A0C' },
+  { id: 'logo_mono_x4', from: 'assets/ui/ui_logo_mono.png', scale: 4, background: null, note: 'One colour, transparent: watermarks, the corner of videos, merch.' },
+  { id: 'logo_mono_x8', from: 'assets/ui/ui_logo_mono.png', scale: 8, background: null },
+  { id: 'mark_x16', from: 'assets/ui/ui_logo_mark.png', scale: 16, background: null, note: '512 × 512 app icon, transparent.' },
+  { id: 'mark_avatar', from: 'assets/ui/ui_logo_mark.png', scale: 32, background: '#1A1820', note: '1024 × 1024 brand avatar on Ash; the mark is centred, so a circle crop keeps it.' },
   { id: 'avatar', from: 'assets/ui/ui_face_hp_c_f1.png', scale: 32, background: '#1A1820', note: '1024 × 1024 profile picture from the status-bar portrait; platforms crop it to a circle, so the face is centred.' },
 ];
 

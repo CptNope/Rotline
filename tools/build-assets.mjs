@@ -228,6 +228,8 @@ const assets = ASSETS.map((a) => {
     // 'flicker': frame 0 most of the time, the other frames in brief, irregular blips.
     ...(a.anim ? { anim: a.anim } : {}),
     ...(a.note ? { note: a.note } : {}),
+    // The file already there is an older version: the checker counts it as to do until it changes.
+    ...(a.redraw ? { redraw: a.redraw } : {}),
     images,
     tags: tagsFor(a),
     jobs,
@@ -351,7 +353,7 @@ for (const [key, name] of Object.entries(CATEGORIES)) {
     const frames = a.jobs.length > 1 || a.jobs[0].state
       ? a.jobs.map((j) => `${j.state} ${j.frames}`).join(' · ')
       : String(a.images);
-    const extra = [a.glow ? 'glow' : '', a.effect || '', a.note || ''].filter(Boolean).join('. ');
+    const extra = [a.glow ? 'glow' : '', a.effect || '', a.note || '', a.redraw ? `**To redraw:** ${a.redraw.why}` : ''].filter(Boolean).join('. ');
     md.push(`| \`${a.id}\` | ${a.canvas[0]}×${a.canvas[1]} | ${frames} | ${a.source} | ${a.tier} | ${esc(a.subject)}${extra ? ` <br><sub>${esc(extra)}</sub>` : ''} |`);
   }
   md.push('');
