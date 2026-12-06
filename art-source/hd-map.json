@@ -1356,6 +1356,45 @@
   "note": "Sparse crack edit on the existing brick HD tile.",
   "variantOf": "assets/textures/walls/tex_z1_brick_a.png"
  },
+ "assets/sprites/doors/int_switch_button_f1.png": {
+  "raw": "art-source/int_switch_button/raw.png",
+  "box": [
+   110.75327999999999,
+   64.565952,
+   1126.473216,
+   1149.3060480000001
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.105,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed full-tile source crop."
+ },
+ "assets/sprites/doors/int_switch_button_f2.png": {
+  "raw": "art-source/int_switch_button/raw.png",
+  "box": [
+   110.75327999999999,
+   64.565952,
+   1126.473216,
+   1149.3060480000001
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.164,
+  "status": "ok",
+  "locked": true,
+  "note": "Red activation edit on the exact dark button HD base.",
+  "variantOf": "assets/sprites/doors/int_switch_button_f1.png"
+ },
  "assets/sprites/doors/int_switch_lever_f1.png": {
   "raw": "art-source/int_switch_lever/raw.png",
   "box": [
