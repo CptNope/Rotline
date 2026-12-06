@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fx_spore",
+    "file": "assets/sprites/fx/fx_spore_f1.png",
+    "raw": "art-source/fx_spore/raw.png",
+    "normalPalette": [
+      8,
+      10,
+      19,
+      20,
+      24,
+      25,
+      27,
+      29,
+      30
+    ],
+    "glowPalette": [
+      38,
+      39
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      0,
+      0,
+      887,
+      887
+    ],
+    "sourceBox": [
+      138.59375,
+      166.3125,
+      748.40625,
+      720.6875
+    ],
+    "placed": [
+      5,
+      6,
+      22,
+      20
+    ],
+    "opaquePixels": 346,
+    "fullbrightPixels": 19
+  },
+  {
+    "id": "fx_spore",
+    "file": "assets/sprites/fx/fx_spore_f2.png",
+    "raw": "art-source/fx_spore/raw.png",
+    "normalPalette": [
+      8,
+      10,
+      19,
+      20,
+      24,
+      25,
+      27,
+      29,
+      30
+    ],
+    "glowPalette": [
+      38,
+      39
+    ],
+    "canvas": [
+      32,
+      32
+    ],
+    "cellBox": [
+      887,
+      0,
+      1774,
+      887
+    ],
+    "sourceBox": [
+      1025.59375,
+      138.59375,
+      1635.40625,
+      748.40625
+    ],
+    "placed": [
+      5,
+      5,
+      22,
+      22
+    ],
+    "opaquePixels": 365,
+    "fullbrightPixels": 81
+  }
+]

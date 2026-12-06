@@ -1,0 +1,162 @@
+{
+  "baselineCommit": "c5de4f562d6cf953308e9d4f1a0a15299b6bf4a0",
+  "unchangedExistingHD": 507,
+  "preservedMapEntries": 488,
+  "fixedScaleAndOrigin": true,
+  "transitions": [
+    {
+      "resolution": 32,
+      "changedPixels": 201,
+      "silhouetteChangedPixels": 31,
+      "silhouetteIoU": 0.916,
+      "porePulseRatio": 4.263
+    },
+    {
+      "resolution": 128,
+      "changedPixels": 3190,
+      "silhouetteChangedPixels": 517,
+      "silhouetteIoU": 0.912,
+      "porePulseRatio": 4.031
+    }
+  ],
+  "newMatches": {
+    "assets/sprites/fx/fx_spore_f1.png": {
+      "raw": "art-source/fx_spore/raw.png",
+      "box": [
+        138.59375,
+        166.3125,
+        748.40625,
+        720.6875
+      ],
+      "at": [
+        5,
+        6,
+        22,
+        20
+      ],
+      "score": 0.112,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed fungal-spore crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        8,
+        10,
+        19,
+        20,
+        24,
+        25,
+        27,
+        29,
+        30
+      ],
+      "glowPalette": [
+        38,
+        39
+      ]
+    },
+    "assets/sprites/fx/fx_spore_f2.png": {
+      "raw": "art-source/fx_spore/raw.png",
+      "box": [
+        1025.59375,
+        138.59375,
+        1635.40625,
+        748.40625
+      ],
+      "at": [
+        5,
+        5,
+        22,
+        22
+      ],
+      "score": 0.119,
+      "status": "ok",
+      "locked": true,
+      "note": "Reviewed fungal-spore crop retaining fixed scale and center origin.",
+      "normalPalette": [
+        8,
+        10,
+        19,
+        20,
+        24,
+        25,
+        27,
+        29,
+        30
+      ],
+      "glowPalette": [
+        38,
+        39
+      ]
+    }
+  },
+  "frames": [
+    {
+      "file": "assets/sprites/fx/fx_spore_f1.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        5,
+        6,
+        27,
+        26
+      ],
+      "opaquePixels": 346,
+      "fullbrightPixels": 19,
+      "clearMargins": true,
+      "palette": "organic shell + green/lime pores"
+    },
+    {
+      "file": "assets/sprites/fx/fx_spore_f2.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "box": [
+        5,
+        5,
+        27,
+        27
+      ],
+      "opaquePixels": 365,
+      "fullbrightPixels": 81,
+      "clearMargins": true,
+      "palette": "organic shell + green/lime pores"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_spore_f1.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        20,
+        24,
+        106,
+        104
+      ],
+      "opaquePixels": 5474,
+      "fullbrightPixels": 354,
+      "clearMargins": true,
+      "palette": "organic shell + green/lime pores"
+    },
+    {
+      "file": "assets-hd/sprites/fx/fx_spore_f2.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "box": [
+        20,
+        22,
+        107,
+        107
+      ],
+      "opaquePixels": 5795,
+      "fullbrightPixels": 1427,
+      "clearMargins": true,
+      "palette": "organic shell + green/lime pores"
+    }
+  ]
+}

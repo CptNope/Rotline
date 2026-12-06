@@ -1,0 +1,29 @@
+{
+  "captureBase": "66dca61ad508675751e070ce130669aa65ede3d6",
+  "artBase": "c5de4f562d6cf953308e9d4f1a0a15299b6bf4a0",
+  "overlay": "recent FX assets plus this batch spore frames and availability indices",
+  "command": "npm run capture -- s10_hive_heart",
+  "kind": "real-game press screenshot",
+  "sourceJob": "tools/capture/shots.js:s10_hive_heart",
+  "files": [
+    {
+      "path": "promo/screenshots/s10_hive_heart.png",
+      "bytes": 1745186,
+      "sha": "3c43c8859a1a9a34da8209efdd3e126973c00122",
+      "canvas": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "promo/screenshots/thumbs/s10_hive_heart.jpg",
+      "bytes": 63182,
+      "sha": "ba18f29b8852915e003611c64b470c26dee83beb",
+      "canvas": [
+        640,
+        360
+      ]
+    }
+  ],
+  "affectedVideoReels": []
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "workspace engine projectile playback with real native PNGs",
+  "engineReference": {
+    "commit": "c5de4f562d6cf953308e9d4f1a0a15299b6bf4a0",
+    "file": "src/game/entities.js",
+    "blob": "89b394b1f021e5b229a91e6d4ae47cab0b2748f7",
+    "animationClassSHA256": "04b53555a56c6bb5b6c200adda28a9aac9328158d0091dc658ed17e92820ac04"
+  },
+  "effect": "fx_spore",
+  "sourceBoss": "bos_hiveheart",
+  "animationFps": 12,
+  "loop": true,
+  "frames": [
+    {
+      "frameIndex": 0,
+      "time": 0,
+      "x": 5,
+      "y": 7,
+      "emissiveTexels": 19,
+      "pixelsSHA256": "04255e14e309f5bb5a71d2ebb5a1ef6fb2c39779e32c9c20238c342d289a9f98"
+    },
+    {
+      "frameIndex": 1,
+      "time": 0.08333341666666666,
+      "x": 5.333333666666666,
+      "y": 7,
+      "emissiveTexels": 81,
+      "pixelsSHA256": "e9ff87f2da2d813398315be77eedde9a28f3926f7fde1ce9a46bef36338d681a"
+    },
+    {
+      "frameIndex": 0,
+      "time": 0.16666683333333332,
+      "x": 5.666667333333333,
+      "y": 7,
+      "emissiveTexels": 19,
+      "pixelsSHA256": "04255e14e309f5bb5a71d2ebb5a1ef6fb2c39779e32c9c20238c342d289a9f98"
+    },
+    {
+      "frameIndex": 1,
+      "time": 0.25000025,
+      "x": 6.000000999999999,
+      "y": 7,
+      "emissiveTexels": 81,
+      "pixelsSHA256": "e9ff87f2da2d813398315be77eedde9a28f3926f7fde1ce9a46bef36338d681a"
+    }
+  ],
+  "placeholders": 0,
+  "hdValidatedSeparately": true
+}
