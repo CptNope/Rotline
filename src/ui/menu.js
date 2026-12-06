@@ -26,6 +26,28 @@ const CONTROLS = [
   ['Enter', 'Continue after dying or finishing a level'],
 ];
 
+const PAD_CONTROLS = [
+  ['Left stick', 'Move and strafe (click it: walk)'],
+  ['Right stick', 'Turn and look up and down (click it: look straight ahead)'],
+  ['Right trigger', 'Fire'],
+  ['A', 'Use; continue after a level'],
+  ['X', 'Reload'],
+  ['Y, LB / RB', 'Next weapon / previous and next'],
+  ['Back / View', 'Automap'],
+  ['Start / Menu', 'Pause menu'],
+  ['D-pad, A, B', 'Move through the menus, choose, go back'],
+];
+
+const TOUCH_CONTROLS = [
+  ['Left side', 'Put a thumb down anywhere: a stick appears. Push to move'],
+  ['Right side', 'Drag to look'],
+  ['FIRE', 'Hold to shoot; slide your thumb on it to aim while firing'],
+  ['USE, RLD, GUN', 'Doors and switches, reload, next weapon'],
+  ['MAP, II', 'Automap, pause'],
+];
+
+const PAD_NAV = { 12: 'up', 13: 'down', 14: 'left', 15: 'right', 0: 'a', 1: 'b', 9: 'start' };
+
 function el(tag, attrs = {}, ...kids) {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
@@ -110,13 +132,38 @@ export class Menu {
       return;
     }
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-      const items = [...this.root.querySelectorAll('button:not([disabled]), input, select')];
-      if (!items.length) return;
       e.preventDefault();
-      const i = items.indexOf(document.activeElement);
-      const next = items[(i + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length];
-      next.focus();
+      this.moveFocus(e.key === 'ArrowDown' ? 1 : -1);
     }
+  }
+
+  /** Move focus to the next or previous control. */
+  moveFocus(step) {
+    const items = [...this.root.querySelectorAll('button:not([disabled]), input, select')];
+    if (!items.length) return;
+    const i = items.indexOf(document.activeElement);
+    items[(i + step + items.length) % items.length].focus();
+  }
+
+  /** A gamepad button (PAD index) while a menu is open: the d-pad moves, A chooses, B goes back. */
+  pad(button) {
+    if (!this.isOpen) return;
+    const what = PAD_NAV[button];
+    const f = document.activeElement;
+    if (what === 'up' || what === 'down') this.moveFocus(what === 'down' ? 1 : -1);
+    else if (what === 'left' || what === 'right') {
+      const step = what === 'right' ? 1 : -1;
+      if (f?.type === 'range') {
+        f.value = Number(f.value) + step * Number(f.step || 1);
+        f.dispatchEvent(new Event('input'));
+        f.dispatchEvent(new Event('change'));
+      } else if (f?.parentElement?.classList.contains('segmented')) {
+        const sib = step > 0 ? f.nextElementSibling : f.previousElementSibling;
+        if (sib) { sib.focus(); sib.click(); }
+      } else this.moveFocus(step);
+    } else if (what === 'a') {
+      if (f && this.root.contains(f) && f.type !== 'range' && f.type !== 'text') f.click();
+    } else if (what === 'b' || (what === 'start' && this.screen === 'pause')) this.back();
   }
 
   render() {
@@ -261,7 +308,10 @@ export class Menu {
   controls() {
     return el('div', { class: 'panel wide' },
       el('h2', {}, 'Controls'),
-      el('table', {}, el('tbody', {}, CONTROLS.map(([k, v]) => el('tr', {}, el('th', {}, k), el('td', {}, v))))),
+      ...[['Keyboard and mouse', CONTROLS], ['Gamepad', PAD_CONTROLS], ['Touchscreen', TOUCH_CONTROLS]].flatMap(([head, rows]) => [
+        el('h3', {}, head),
+        el('table', {}, el('tbody', {}, rows.map(([k, v]) => el('tr', {}, el('th', {}, k), el('td', {}, v))))),
+      ]),
       el('nav', {}, this.button('Back', () => this.back(), { autofocus: true, quiet: true })));
   }
 

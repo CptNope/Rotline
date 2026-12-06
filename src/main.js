@@ -27,6 +27,8 @@ import { generatorContext } from './procgen/generate.js';
 import { Hud } from './game/hud.js';
 import { World } from './game/world.js';
 import { Menu } from './ui/menu.js';
+import { TouchControls } from './ui/touch.js';
+import { PAD } from './engine/input.js';
 import { INTRO_CARDS, Intro } from './ui/intro.js';
 import { TITLE_IDS, TitleScene } from './ui/title-scene.js';
 
@@ -102,13 +104,19 @@ class Game {
     });
     canvas.addEventListener('pointerdown', () => { if (this.mode === 'intro') this.intro.next(); });
     canvas.addEventListener('click', () => {
-      if (this.mode === 'ready' || (this.mode === 'paused' && !this.menu.isOpen)) this.input.lock();
+      if (this.mode === 'ready' || (this.mode === 'paused' && !this.menu.isOpen)) {
+        this.input.lock();
+        if (this.input.direct) this.play(); // a tap: no mouse to capture
+      }
     });
     document.addEventListener('pointerlockchange', () => {
       if (this.input.locked) {
         if (this.world && (this.mode === 'ready' || this.mode === 'paused')) this.play();
-      } else if (this.mode === 'playing') this.pause();
+      } else if (this.mode === 'playing' && !this.input.direct) this.pause();
     });
+    // Switching apps or tabs pauses (on a phone there's no Esc).
+    document.addEventListener('visibilitychange', () => { if (document.hidden && this.mode === 'playing') this.pause(); });
+    this.touch = new TouchControls(this.input, () => { if (this.mode === 'playing') this.pause(); });
     window.rotline = this; // handy from the dev console
   }
 
@@ -206,7 +214,7 @@ class Game {
       alert(`Couldn't load the level: ${err.message}`);
       return;
     }
-    if (this.input.locked) this.play(); else this.mode = 'ready';
+    if (this.input.locked || this.input.direct) this.play(); else this.mode = 'ready';
   }
 
   newGame() {
@@ -319,8 +327,20 @@ class Game {
   resume() {
     this.menu.close();
     this.input.lock();
+    if (this.input.direct) { this.play(); return; } // a pad or a touchscreen needs nothing grabbed
     // If the browser refuses the mouse (it does for a moment after Esc), wait for a click.
     this.mode = 'ready';
+  }
+
+  /** Gamepad buttons outside the game's own controls: the menus, pausing, starting, skipping. */
+  handlePad() {
+    for (const b of this.input.takePadEvents()) {
+      if (this.menu.isOpen) { this.menu.pad(b); continue; }
+      if (this.mode === 'intro') {
+        if (b === PAD.start || b === PAD.b) this.intro?.finish(); else if (b === PAD.a) this.intro?.next();
+      } else if (this.mode === 'ready' && (b === PAD.a || b === PAD.start)) this.play();
+      else if (this.mode === 'playing' && b === PAD.start) this.pause();
+    }
   }
 
   quitToTitle() {
@@ -364,13 +384,20 @@ class Game {
     // Schedule the next frame first, so an error in this one can't stop the game loop.
     const dt = Math.min(0.1, (now - this.last) / 1000);
     this.last = now;
+    this.input.poll();
+    this.handlePad();
+    this.touch.show(this.mode === 'playing' && this.input.device === 'touch');
+    this.hud.confirm = { touch: 'TAP', pad: 'PRESS A' }[this.input.device] || 'PRESS ENTER';
     if (this.input.was('video') && !this.menu.isOpen) {
       this.settings.video = this.presenter.cycle();
       this.applySettings();
       this.world?.message(`Video: ${this.presenter.label}`, 1.5);
       this.input.pressed.delete('KeyV');
     }
-    if (this.mode === 'playing') {
+    // Held upright, a phone shows "turn your device sideways" and the game waits underneath.
+    const upright = this.input.device === 'touch' && innerHeight > innerWidth;
+    if (this.mode === 'playing' && upright) { this.acc = 0; this.input.snapshot(); }
+    else if (this.mode === 'playing') {
       this.acc += dt;
       let steps = 0;
       while (this.acc >= TICK && steps < 6) {
@@ -395,7 +422,7 @@ class Game {
       this.input.snapshot();
       this.drawWorld(0);
       this.renderer.tint({ r: 11, g: 10, b: 12, a: this.mode === 'paused' ? 0.6 : 0.45 });
-      if (this.mode === 'ready') this.hud.center(this.renderer.buf, 'CLICK TO PLAY', 84, P('x1'), 2);
+      if (this.mode === 'ready') this.hud.center(this.renderer.buf, { touch: 'TAP TO PLAY', pad: 'PRESS A TO PLAY' }[this.input.device] || 'CLICK TO PLAY', 84, P('x1'), 2);
       if (this.mode === 'loading') this.hud.center(this.renderer.buf, 'LOADING', 84, P('n6'), 2);
     } else {
       this.input.snapshot();
