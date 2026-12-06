@@ -140,7 +140,8 @@ Art direction in [ART_BIBLE.md](docs/ART_BIBLE.md#intro-and-title-screen), [PRES
 - [ ] Carousels and Stories
 - [x] Comic: series plan, look, cast, Issue #1 script (30 panels)
 - [ ] Comic reference sheets; Issue #1 cover, panels, pages and social cut
-- [ ] Script Issues #2–#6 from their outlines
+- [x] Script Issues #2–#6 (144 panels, plus covers)
+- [ ] Comic issues #2–#6: new reference sheets, covers, panels, pages
 - [ ] Press kit page on the site (`/press/`)
 
 ## Phase 8: Optional
