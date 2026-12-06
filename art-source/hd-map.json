@@ -4625,6 +4625,122 @@
   "locked": true,
   "note": "Reviewed isolated debris source crop."
  },
+ "assets/sprites/fx/fx_smoke_f1.png": {
+  "raw": "art-source/fx_smoke/raw.png",
+  "box": [
+   186.65625,
+   277.15625,
+   373.3125,
+   463.8125
+  ],
+  "at": [
+   11,
+   11,
+   11,
+   11
+  ],
+  "score": 0.13,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "assets/sprites/fx/fx_smoke_f2.png": {
+  "raw": "art-source/fx_smoke/raw.png",
+  "box": [
+   644.8125,
+   209.28125,
+   1001.15625,
+   531.6875
+  ],
+  "at": [
+   6,
+   7,
+   21,
+   19
+  ],
+  "score": 0.15,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "assets/sprites/fx/fx_smoke_f3.png": {
+  "raw": "art-source/fx_smoke/raw.png",
+  "box": [
+   1119.9375,
+   141.40625,
+   1578.09375,
+   582.59375
+  ],
+  "at": [
+   2,
+   3,
+   27,
+   26
+  ],
+  "score": 0.118,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "assets/sprites/fx/fx_smoke_f4.png": {
+  "raw": "art-source/fx_smoke/raw.png",
+  "box": [
+   1679.90625,
+   141.40625,
+   2121.09375,
+   582.59375
+  ],
+  "at": [
+   3,
+   3,
+   26,
+   26
+  ],
+  "score": 0.14,
+  "status": "ok",
+  "locked": true,
+  "note": "Reviewed smoke crop retaining fixed cell scale and origin.",
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
  "assets/sprites/pickups/pkp_adrenaline.png": {
   "raw": "art-source/pkp_adrenaline/raw.png",
   "box": [
