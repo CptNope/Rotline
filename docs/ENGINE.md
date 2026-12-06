@@ -15,7 +15,7 @@ flowchart TD
         render[renderer.js<br/>walls, flats, sky, sprites]
         present[present.js<br/>WebGL filters, 2D fallback]
         valid[validate.js<br/>level checks]
-        input[input.js]
+        input[input.js<br/>keyboard, mouse, gamepad, touch]
         tex[texture.js · color.js · font.js]
     end
     subgraph game [src/game]
@@ -120,9 +120,17 @@ Every sound is synthesized in code (`src/audio/synth.js`): about 80 effects and 
 - **A heartbeat** plays under 25% health.
 - **Replacing a sound with a recording:** put the file in `assets/audio/` and list it in `assets/audio/sounds.json`, for example `{ "pistol": "audio/pistol.ogg", "music_Z1": "audio/main_street.ogg" }`. The game loads listed files and uses them in place of the synthesized ones; a recording that replaces music replaces both of that zone's layers. Sound names are the keys of `SOUNDS` in `synth.js`.
 
+## Input
+
+`src/engine/input.js` turns every device into one snapshot per tick: move and strafe from -1 to 1, turn and look rates, mouse-style look deltas, and buttons held or pressed this tick. Sources add up and are clamped, so a stick and a key never move you faster than either.
+
+- **Device.** `input.device` is whichever was used last: `keyboard` (keyboard and mouse), `pad` or `touch`. Only the mouse needs pointer lock; with a pad or a touchscreen, starting a level or resuming plays straight away, and the prompts say PRESS A or TAP instead of CLICK and PRESS ENTER.
+- **Gamepad.** The first connected pad in the standard layout, read once a frame (`poll()`). Sticks have a dead zone and are rescaled past it; the right stick is curved for fine aim. Button presses also go to the menus and screens (`takePadEvents()`): the d-pad or left stick moves focus, left and right change sliders and segmented choices, A chooses, B goes back, Start pauses and resumes.
+- **Touch.** `src/ui/touch.js` lays HTML controls over the canvas while playing on a touchscreen: a floating stick that appears under the left thumb, look by dragging on the right half, and buttons that sit above the status bar. FIRE is also a look pad. The first tap on New game asks for full screen in landscape. Held upright, a phone shows *turn your device sideways* and the game waits. Leaving the tab or app pauses.
+
 ## Menus, settings and storage
 
-The menus (`src/ui/menu.js`) are HTML laid over the canvas, so they work with the keyboard (arrows, Enter, Esc), the mouse and screen readers, and can open files. The title menu offers Continue, New game, Scavenge, Levels, Level editor, Settings, Controls and Intro; Esc during play opens the pause menu.
+The menus (`src/ui/menu.js`) are HTML laid over the canvas, so they work with the keyboard (arrows, Enter, Esc), the mouse, touch, a gamepad and screen readers, and can open files. The title menu offers Continue, New game, Scavenge, Levels, Level editor, Settings, Controls and Intro; Esc during play opens the pause menu.
 
 The first New game in a browser plays the story intro (`src/ui/intro.js`) first: six cards drawn into the 384 × 216 layer with a slow push-in, crossfades and a typed caption. Any key or click skips a card, Esc skips the rest, and Intro on the title replays it. The title screen is the single picture `ui_title_bg` until all the layered title art exists; then `src/ui/title-scene.js` drifts the four layers and sweeps two floodlight beams from the wall's lamps.
 

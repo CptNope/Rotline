@@ -27,6 +27,10 @@ npm start          # http://localhost:8080
 | V | Video preset: Arcade, Clean, Off |
 | Esc | Pause menu: settings, levels, restart, editor |
 
+**Gamepad:** left stick moves, right stick looks, right trigger fires, A uses, X reloads, Y or the bumpers change weapon, Back opens the automap, Start pauses. The d-pad, A and B work the menus. Pick it up and press a button: no mouse to capture.
+
+**Phones and tablets:** hold the device sideways. Put a thumb down anywhere on the left half for a move stick, drag on the right half to look, and hold FIRE to shoot (slide on it to aim while firing). USE, RLD and GUN use, reload and change weapon; MAP and II open the automap and pause. The game goes full screen where the browser allows.
+
 **Settings** (title or pause menu): video preset, render resolution (Auto, or 1× to 4× for sharper distant walls and sprites), master, effects and music volume, mouse sensitivity, invert mouse, view bob, invincible, FPS counter. They're saved in your browser. **Levels** lists the campaign and your own levels, and imports and exports level files.
 
 URL options for testing: `?level=<id>`, `?god=1`, `?placeholders=1`, `?video=arcade|clean|off`, `?scale=1..4|auto`, `?art=auto|classic|high`, `?unlock=all` (every Scavenge zone). See [docs/ENGINE.md](docs/ENGINE.md#url-options).
