@@ -1,0 +1,26 @@
+{
+  "canvas": [
+    384,
+    216
+  ],
+  "opaquePixels": 20276,
+  "offPalettePixels": 0,
+  "softAlphaPixels": 0,
+  "fullbrightPixels": 120,
+  "lampComponents": [
+    60,
+    60
+  ],
+  "top60PercentEmpty": true,
+  "firstOpaqueRow": 143,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_title_wall.png"
+  ],
+  "tier2": [
+    399,
+    448
+  ],
+  "preview": "Sky, city and wall only, with logo at engine position; layered title is not yet activated"
+}

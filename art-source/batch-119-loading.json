@@ -1,0 +1,38 @@
+{
+  "kind": "workspace AssetStore with upstream title rendering and lamp detection",
+  "upstreamCommit": "535134ffc37b54367fb8b699128830b2893a6468",
+  "real": 4,
+  "placeholders": 0,
+  "canvas": [
+    384,
+    216
+  ],
+  "fullbrightPixels": 120,
+  "top60PercentEmpty": true,
+  "lamps": [
+    {
+      "x": 118,
+      "y": 146
+    },
+    {
+      "x": 285,
+      "y": 146
+    }
+  ],
+  "beamPivotsOnEmissivePixels": true,
+  "checkedCameraPositions": [
+    -1,
+    0,
+    1
+  ],
+  "driftPixels": [
+    2,
+    4,
+    7
+  ],
+  "edgeGaps": 0,
+  "transparentAreasPreserveBackground": true,
+  "layeredTitleReady": false,
+  "fallbackBackdropPreserved": true,
+  "browserCapture": false
+}

@@ -1,0 +1,49 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "art-source/ui_title_wall/reference-sky-city.png",
+  "transparentBackground": true,
+  "asset": {
+    "id": "ui_title_wall",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      384,
+      216
+    ],
+    "source": "ai",
+    "subject": "a long concrete quarantine wall across the lower third with two floodlight towers and coils of razor wire, lamps glowing",
+    "glow": true,
+    "note": "Title layer 3 of 4. Leave the top 60% transparent.",
+    "images": 1,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_title_wall",
+        "state": null,
+        "frames": 1,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_title_wall.png"
+        ],
+        "prompt": "a long concrete quarantine wall across the lower third with two floodlight towers and coils of razor wire, lamps glowing, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "raw": "art-source/ui_title_wall/raw-v1.png",
+      "prompt": "a long concrete quarantine wall across the lower third with two floodlight towers and coils of razor wire, lamps glowing, one layer of a retro pixel art title-screen scene for a 1990s boomer-shooter, wide 16:9 composition, only the elements described and nothing else, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, everything else solid flat magenta #FF00FF background, no text, no letters\n\nProduction layout: ONLY the quarantine wall and its two lamp towers on transparent background, for a 384x216 layered title screen. Full 16:9 canvas. The entire top 60 percent (native rows 0-129) MUST be empty transparent. Wall is a continuous wide concrete barrier across the bottom third, from approximately native row 155 to the bottom edge, reaching both side edges. Worn grey concrete, rust stains, vertical buttresses, a closed central checkpoint gate, thin coils of razor wire along the top. Exactly TWO short metal lattice floodlight towers rise above the wall: one lamp centred near native x=128, the other near x=288. Lamp tops near native y=132, with short supports down to the wall. Lamps are compact, pale yellow bright rectangles, the brightest and highest light-coloured pixels in each half. Do not paint any beams or light cones: the engine adds those. Every other wall and wire pixel is darker, matte concrete or dark metal. No city, smoke, sky, fire, ground, road, people, perspective floor, extra lamps, text, labels or logos. Reference image shows the already finished sky and city ONLY to align this foreground barrier with its palette and scene scale. Do not copy reference sky or buildings into this layer. Crisp stepped 1990s pixel clusters, no soft outlines or translucent edges. The magenta in the base prompt is the pipeline transparency key; deliver actual transparent negative space and opaque wall pixels, no visible magenta.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+      "status": "rejected: lamps intrude into top 60% clear area"
+    },
+    {
+      "raw": "art-source/ui_title_wall/raw-v2.png",
+      "editTarget": "art-source/ui_title_wall/raw-v1.png",
+      "prompt": "Edit this transparent pixel-art title wall layer. Preserve its exact 16:9 canvas, concrete wall, gate, rust, wire, palette, art style, transparency, and exactly two lamps. Change ONLY tower placement and height: lower the tops of both lamp heads so they are below 61% of the full canvas height, shorten their lattice supports to keep them attached to the wall, and place the left tower at 33% canvas width and right tower at 75%. The first 60% of the image from the top must contain absolutely no opaque pixels. At native 384x216 scale the lamp tops should be y=132, left lamp centre x=128 and right lamp centre x=288. Keep the wall reaching both side edges and bottom. The lamp glass must remain pale warm yellow and brighter than every other part. No beams or glow halos. Do not add sky, buildings, ground, people, text, labels or logos. Keep all empty space genuinely transparent. Output the full original-size canvas, not a crop around the wall.",
+      "status": "selected"
+    }
+  ]
+}
