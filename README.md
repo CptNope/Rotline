@@ -1,5 +1,7 @@
 # Rotline
 
+**[Press kit](https://cptnope.github.io/Rotline/press/)**: trailer, short videos, screenshots and logos.
+
 A retro first-person zombie-survival shooter for the browser, in the style of 1990s boomer shooters. A 2.5D raycaster, palette-locked pixel art, a hand-built scripted campaign and a procedural Scavenge mode.
 
 > **Status: the whole campaign is playable: seven levels, three bosses and an ending, with sound, menus and a level editor. Art in progress.** The engine, all 8 weapons, every enemy type, scripting, all seven campaign levels, from Main Street to the Hive Heart, synthesized sound effects and music, and in-game settings work today. Anything not drawn yet shows as placeholder art, and real sprites replace it with no code changes. See the [roadmap](ROADMAP.md).

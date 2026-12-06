@@ -8,6 +8,11 @@ Everything so far, newest first within each section. Nothing has been tagged yet
 
 ### Added
 
+- The media kit, captured from the game itself:
+  - **Capture:** `npm run capture` steps the real game frame by frame in Chrome and records 14 screenshots and gameplay clips with their sound. A script plays each shot, seeded so it can be redone.
+  - **Videos:** `npm run promo:video` cuts the clips into six vertical short videos for Reels, TikTok and Shorts, plus a 16:9 trailer. Captions are in the game's own font and the sound is at -14 LUFS.
+  - **Press page:** a press page at `/press/` with the fact sheet, trailer, videos, screenshots, logos, brand colours and the comic.
+  - **Game:** the game gained a `?capture=1` mode, and its audio can render offline.
 - Gamepad and touchscreen controls. With a pad: twin sticks, triggers, menus on the d-pad, A and B, Start to pause, and no mouse to capture. On a phone or tablet held sideways: a floating move stick, drag to look, FIRE that also aims, and buttons for use, reload, weapon, map and pause, kept clear of the status bar. The game goes full screen where it can, waits while the phone is upright, and pauses when you switch apps. Controls lists all three ways to play.
 - Comic issues #2–#6 scripted panel by panel (144 panels), each with its cover, so the whole six-issue prequel is ready for the image AI. Morrow's look between Issue #1 and the Scavenger is three new stages with their own reference sheets, each made from the one before. There are new sheets for soldiers, raiders, crawlers, dogs and the Hive Heart, and three new places: the survivor camp, the command post and the Scavenger's hideout. Panels can carry a `continuity` line in their prompt (sides, extras, "exactly one"), and Issue #1's production fixes are recorded that way.
 - The game plays the story intro before the first New game: six cards with a slow push-in, crossfades and typed captions. Any key or click skips a card, Esc skips the rest, and Intro on the title screen replays it (`?intro=1` for a visit). The title screen becomes layered once its art exists: four layers drifting at their own speeds and two floodlight beams sweeping from the wall's lamps. Until then it's `ui_title_bg` as before.

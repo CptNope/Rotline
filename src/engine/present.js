@@ -97,10 +97,11 @@ void main() {
 }`;
 
 export class Presenter {
-  constructor(canvas, preset = 'arcade') {
+  /** `readable`: keep each frame readable after it's shown, so a capture can copy it. */
+  constructor(canvas, preset = 'arcade', { readable = false } = {}) {
     this.canvas = canvas;
     this.preset = PRESETS[preset] ? preset : 'arcade';
-    this.gl = canvas.getContext('webgl', { antialias: false, alpha: false, preserveDrawingBuffer: false });
+    this.gl = canvas.getContext('webgl', { antialias: false, alpha: false, preserveDrawingBuffer: readable });
     this.viewSize = { w: 0, h: 0 };
     if (this.gl) this.initGl();
     else this.initFallback();

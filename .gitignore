@@ -7,3 +7,7 @@ Thumbs.db
 .bench-checksums.json
 # Written by npm run build:hd for the review page; regenerate rather than commit
 assets-hd/report.json
+
+# Raw gameplay clips from npm run capture (large; rebuilt on demand)
+promo/video/clips/
+promo/video/.work/

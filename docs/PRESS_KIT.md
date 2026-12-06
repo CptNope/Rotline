@@ -21,9 +21,10 @@ How Rotline presents itself outside the game: the facts, the words, the brand, a
 | Key art, five compositions | Image AI, pixel art | `promo/master/` (small), `promo/out/` (platform size) |
 | Platform images (X, Facebook, YouTube, itch.io, Steam later) | Reframed from the key art | `promo/out/` |
 | Zone backdrops, one per zone | Image AI, pixel art | `promo/out/` |
-| 14 screenshots | Captured from the game | `promo/screenshots/` |
+| 14 screenshots | Captured from the game by `npm run capture` | `promo/screenshots/` |
 | Carousels: Launch, Meet the dead, Seven zones, Arsenal; three Stories | Layout from the above | `promo/social/` |
-| Six short videos for Reels, TikTok and Shorts | Captured and edited | `promo/video/` |
+| Six short videos for Reels, TikTok and Shorts, and a 16:9 trailer | Captured and cut by `npm run capture` and `npm run promo:video` | `promo/video/` |
+| The press page | Fact sheet, trailer, videos, screenshots, logos, the comic | `press/index.html` |
 | The comic | Image AI, comic style | `promo/comic/` |
 
 `npm run build:promo` rebuilds the job list after editing `tools/promo-source.mjs`. `npm run promo:export` scales every finished master up to its platform size, after checking it's the right size and uses only game colours.
@@ -137,9 +138,30 @@ Derived images (platform banners, Steam) start from the finished key-art master:
 
 ## Screenshots and video
 
-**Screenshots** are real captures, listed with their URLs in [PROMO_PROMPTS.md](PROMO_PROMPTS.md#screenshots). Chrome at a 1920 × 1080 window, `?video=clean&art=high&scale=4` (no scanlines, sharpest art), mouse hidden, PNG. Use `?god=1` to set up a shot without dying, but never show the god-mode HUD. Fourteen are planned: one per zone, the bosses, the shotgun, Scavenge, Classic against High, and the editor.
+Every screenshot and every frame of video is the game itself, recorded by a script. Nothing is painted over or generated. Everything is published on the press page, [`press/index.html`](../press/index.html), at `/Rotline/press/` on the site.
 
-**Short videos** are 9:16, 1080 × 1920, H.264 at 30 fps, 15–30 seconds, with captions burned in inside the safe zone and the game's own music. Record at 1920 × 1080 and crop the middle, or play in a tall window. Hook in the first two seconds with no sound needed. The same file goes to Instagram Reels, Facebook Reels, TikTok and YouTube Shorts. Six are storyboarded shot by shot in PROMO_PROMPTS.md: a 30-second trailer, *Extract or go deeper?*, *Classic vs High*, *One shotgun, one hallway*, *Meet the Warden*, and a motion-comic teaser.
+```sh
+npm run capture          # all 14 screenshots and the gameplay clips (about 15 minutes)
+npm run capture -- s08_warden c_warden      # just these
+npm run promo:video      # cut the clips into the six short videos and the 16:9 trailer
+```
+
+**How it works.** `npm run capture` opens the game in Chrome at 1920 × 1080 with `?capture=1&video=clean&art=high&scale=4`. In that mode the game doesn't run on its own: a director (`tools/capture/director.js`) steps it one video frame at a time. It loads a level, places the player and steers, aims and fires through the same input the controls use. The game's sound renders offline on the same clock, so it's in sync. Each shot is a script in `tools/capture/shots.js`. Randomness is seeded per shot, so a re-capture gives the same moment. Captures are invincible (god mode leaves no mark on screen), except where a run is meant to end.
+
+**Screenshots** (`promo/screenshots/`, with small JPEGs in `thumbs/` for the press page):
+- one per zone, plus the shotgun, the three bosses, Scavenge, the extract screen and the editor;
+- Classic against High, as two frames and a split.
+
+Action shots take a burst and keep the frame the script names. To choose again, delete the pick and look at the burst.
+
+**Short videos** (`promo/video/`):
+- **Format:** 9:16, 1080 × 1920, H.264 at 30 fps, 12–28 seconds. The same file goes to Instagram and Facebook Reels, Stories, TikTok and YouTube Shorts.
+- **Layout:** captions in the band under the top safe zone, lettered in the game's own 8 × 8 font at ×6. The middle 1080 × 1080 of the game's frame sits pixel for pixel, never rescaled. The logo goes below it.
+- **Sound:** the game's own music and sound, normalised to -14 LUFS.
+- **The cut:** `tools/capture/reels.js`, and PROMO_PROMPTS.md shows it as a table.
+- **The six:** a 28-second trailer (also cut at 16:9 as `trailer_16x9.mp4` for YouTube and the press page), *Extract or go deeper?*, *Classic vs High*, *One shotgun, one street*, *Meet the Warden*, and a motion-comic teaser built from Issue #1's slides over the title music.
+
+**When the art changes, capture again.** St. Agnes and the Bloom still have placeholder walls and props, so the shots frame around them. Once they're finished, `npm run capture && npm run promo:video` refreshes the whole kit, and a shot can then move somewhere better. The raw clips (`promo/video/clips/`) are big and not committed. The finished files are.
 
 ## Social posts
 
