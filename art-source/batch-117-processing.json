@@ -1,0 +1,31 @@
+{
+  "id": "ui_title_sky",
+  "file": "assets/ui/ui_title_sky.png",
+  "raw": "art-source/ui_title_sky/raw.png",
+  "rawCanvas": [
+    1672,
+    941
+  ],
+  "canvas": [
+    384,
+    216
+  ],
+  "method": "whole-image nearest-neighbour sampling, palette quantization without dithering",
+  "paletteIndices": [
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    12,
+    14,
+    24,
+    25,
+    26,
+    27
+  ],
+  "opaquePixels": 82944,
+  "fullbrightPixels": 0,
+  "hd": "UI stays native by the art bible and HD category policy"
+}

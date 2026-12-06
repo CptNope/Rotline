@@ -1,0 +1,21 @@
+{
+  "kind": "workspace AssetStore with current upstream title drawLayer and readiness logic",
+  "upstreamCommit": "3025be9b5f7d591c547299de217143a1c1654efc",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    384,
+    216
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "checkedDriftPixels": [
+    -2,
+    0,
+    2
+  ],
+  "edgeGaps": 0,
+  "layeredTitleReady": false,
+  "fallbackBackdropPreserved": true,
+  "browserCapture": false
+}

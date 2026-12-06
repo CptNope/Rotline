@@ -1,0 +1,20 @@
+{
+  "canvas": [
+    384,
+    216
+  ],
+  "opaquePixels": 82944,
+  "offPalettePixels": 0,
+  "softAlphaPixels": 0,
+  "fullbrightPixels": 0,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_title_sky.png"
+  ],
+  "tier2": [
+    397,
+    448
+  ],
+  "preview": "Sky layer alone, including three upstream renderer drift positions; not a complete title scene"
+}

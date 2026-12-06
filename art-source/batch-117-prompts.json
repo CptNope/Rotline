@@ -1,0 +1,36 @@
+{
+  "tool": "built-in imagegen",
+  "reference": "assets/ui/ui_title_bg.png",
+  "asset": {
+    "id": "ui_title_sky",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      384,
+      216
+    ],
+    "source": "ai",
+    "subject": "dusk sky only, heavy smoke clouds lit orange and blood-red from below, darker toward the top, no buildings, no ground",
+    "glow": false,
+    "note": "Title layer 1 of 4 (back). Fully opaque.",
+    "images": 1,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_title_sky",
+        "state": null,
+        "frames": 1,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_title_sky.png"
+        ],
+        "prompt": "dusk sky only, heavy smoke clouds lit orange and blood-red from below, darker toward the top, no buildings, no ground, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+      }
+    ]
+  },
+  "prompt": "dusk sky only, heavy smoke clouds lit orange and blood-red from below, darker toward the top, no buildings, no ground, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters\n\nProduction constraints: fully opaque 16:9 sky plate for a 384x216 layered title screen. Use the attached completed title backdrop ONLY as colour, lighting, pixel-cluster and cloud-shape reference. Create sky only across the entire canvas. No survivor, structures, ground, skyline, towers, sun, beams, flames, symbols or lettering. Keep the top third nearly dark and very calm to leave room for the separately drawn logo. Build broad dark charcoal and muted violet-grey smoke banks through the middle; burnt orange and dried-blood red light from below through the lower half. Lower edge is warm smoky haze with no hard horizon. Broad crisp pixel clusters and stepped edges, no smooth gradients or dithering; readable at 384x216. Even light across left/right edge columns to support a very small sideways drift. Do not draw a border.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+}
