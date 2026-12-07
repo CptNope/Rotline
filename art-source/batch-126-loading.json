@@ -1,0 +1,24 @@
+{
+  "kind": "workspace AssetStore and upstream skin.url with in-memory canvas; CSS state mapping and slice contract inspected",
+  "upstreamCommit": "b93019e1ea58096512ac50a0185d2a2e3dc06402",
+  "real": 3,
+  "placeholders": 0,
+  "canvas": [
+    48,
+    16
+  ],
+  "states": [
+    "idle",
+    "chosen",
+    "on"
+  ],
+  "cssFrameIndices": [
+    0,
+    1,
+    2
+  ],
+  "cssBorderSlice": 4,
+  "cssUsesFillAndStretch": true,
+  "cssPngPixelsMatchNative": true,
+  "browserCapture": false
+}

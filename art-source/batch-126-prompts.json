@@ -1,0 +1,42 @@
+{
+  "tool": "built-in imagegen",
+  "references": [
+    "assets/ui/ui_statusbar.png",
+    "assets/ui/ui_panel.png"
+  ],
+  "transparentBackground": false,
+  "asset": {
+    "id": "ui_button",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      48,
+      16
+    ],
+    "source": "ai",
+    "subject": "long flat gunmetal button plate with a bevelled border 4 pixels wide and a dark flat face",
+    "glow": false,
+    "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Nine-slice with a 4 px border. Frames: idle (dark face, dull border), chosen (the face hazard amber x1, border lit), switched on (dark amber face, amber border) for the selected option in a row. The game writes the label over the face, so keep it flat.",
+    "images": 3,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_button",
+        "state": null,
+        "frames": 3,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_button_f1.png",
+          "assets/ui/ui_button_f2.png",
+          "assets/ui/ui_button_f3.png"
+        ],
+        "prompt": "retro pixel art game interface element, long flat gunmetal button plate with a bevelled border 4 pixels wide and a dark flat face, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 3 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+      }
+    ]
+  },
+  "prompt": "retro pixel art game interface element, long flat gunmetal button plate with a bevelled border 4 pixels wide and a dark flat face, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 3 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap\n\nThe three cells are INTERFACE STATES rather than motion: left IDLE, middle CHOSEN, right SWITCHED ON. Each is the same 48x16 long rectangular button, flat front view with an EXACTLY 4-pixel bevel and a perfectly flat 40x8 label face. Arrange all three in one horizontal row, equal size and aligned; each cell has a 3:1 button, making the whole button strip about 9:1. No labels or captions. IDLE: flat dark Ash #1A1820 face and dull gunmetal border. CHOSEN: flat hazard amber #FFD25A face and a lit warm bevel. SWITCHED ON: flat dark amber-brown #6E3A1F face and a hazard amber border. The specific state colours override the base prompt's generic same-colours phrase. Reference 1 is the existing status bar for material; reference 2 is the completed menu panel. Keep its matte worn metal and restrained corner rust. Tiny rivets may sit only inside the 4x4 corner pieces. Edge middle bands are straight and uniform to stretch; no texture, gradients, marks or rivets on the flat faces. Fully opaque square-ended button plates with no cast shadow, perspective, background scene, icons, words or numbers. Outside the three plates may be magenta #FF00FF for pipeline keying. Crisp chunky pixel art, no antialiasing or glow halos. Keep the three button shapes identical, with clear space between them."
+}

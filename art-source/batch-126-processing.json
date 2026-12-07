@@ -1,0 +1,173 @@
+{
+  "id": "ui_button",
+  "rawCanvas": [
+    2172,
+    724
+  ],
+  "method": "crop each source state; nine-slice nearest-neighbour sampling; palette quantization without dithering; uniform edge bands and flat prescribed state faces",
+  "hd": "native UI by the art bible",
+  "frames": [
+    {
+      "file": "assets/ui/ui_button_f1.png",
+      "state": "idle",
+      "canvas": [
+        48,
+        16
+      ],
+      "raw": "art-source/ui_button/raw.png",
+      "sourceBox": [
+        38,
+        275,
+        686,
+        450
+      ],
+      "sourceCutsX": [
+        38,
+        78,
+        646,
+        686
+      ],
+      "sourceCutsY": [
+        275,
+        315,
+        410,
+        450
+      ],
+      "nativeCutsX": [
+        0,
+        4,
+        44,
+        48
+      ],
+      "nativeCutsY": [
+        0,
+        4,
+        12,
+        16
+      ],
+      "border": 4,
+      "facePaletteIndex": 1,
+      "flatFacePixels": 320,
+      "edgePixelsCleaned": 31,
+      "opaquePixels": 768,
+      "paletteIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "file": "assets/ui/ui_button_f2.png",
+      "state": "chosen",
+      "canvas": [
+        48,
+        16
+      ],
+      "raw": "art-source/ui_button/raw.png",
+      "sourceBox": [
+        762,
+        275,
+        1410,
+        450
+      ],
+      "sourceCutsX": [
+        762,
+        802,
+        1370,
+        1410
+      ],
+      "sourceCutsY": [
+        275,
+        315,
+        410,
+        450
+      ],
+      "nativeCutsX": [
+        0,
+        4,
+        44,
+        48
+      ],
+      "nativeCutsY": [
+        0,
+        4,
+        12,
+        16
+      ],
+      "border": 4,
+      "facePaletteIndex": 36,
+      "flatFacePixels": 320,
+      "edgePixelsCleaned": 51,
+      "opaquePixels": 768,
+      "paletteIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        10,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "file": "assets/ui/ui_button_f3.png",
+      "state": "on",
+      "canvas": [
+        48,
+        16
+      ],
+      "raw": "art-source/ui_button/raw.png",
+      "sourceBox": [
+        1486,
+        275,
+        2134,
+        450
+      ],
+      "sourceCutsX": [
+        1486,
+        1526,
+        2094,
+        2134
+      ],
+      "sourceCutsY": [
+        275,
+        315,
+        410,
+        450
+      ],
+      "nativeCutsX": [
+        0,
+        4,
+        44,
+        48
+      ],
+      "nativeCutsY": [
+        0,
+        4,
+        12,
+        16
+      ],
+      "border": 4,
+      "facePaletteIndex": 10,
+      "flatFacePixels": 320,
+      "edgePixelsCleaned": 22,
+      "opaquePixels": 768,
+      "paletteIndices": [
+        0,
+        1,
+        9,
+        10,
+        11,
+        35,
+        36,
+        37
+      ]
+    }
+  ]
+}

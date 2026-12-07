@@ -1,0 +1,77 @@
+{
+  "canvases": [
+    [
+      48,
+      16
+    ],
+    [
+      48,
+      16
+    ],
+    [
+      48,
+      16
+    ]
+  ],
+  "states": [
+    "idle",
+    "chosen",
+    "on"
+  ],
+  "border": 4,
+  "faceCanvas": [
+    40,
+    8
+  ],
+  "facePaletteIndices": [
+    1,
+    36,
+    10
+  ],
+  "labelContrastRatios": [
+    10.96,
+    13.75,
+    6.39
+  ],
+  "exactPalette": true,
+  "fullyOpaque": true,
+  "flatFaces": true,
+  "uniformStretchEdges": true,
+  "checkedSizes": [
+    [
+      48,
+      16
+    ],
+    [
+      120,
+      20
+    ],
+    [
+      160,
+      24
+    ],
+    [
+      240,
+      32
+    ]
+  ],
+  "checkedUiScales": [
+    2,
+    3
+  ],
+  "cornersPreserved": true,
+  "distinctStates": true,
+  "previewLabelsOnly": true,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_button_f1.png",
+    "assets/ui/ui_button_f2.png",
+    "assets/ui/ui_button_f3.png"
+  ],
+  "tier2": [
+    409,
+    450
+  ],
+  "browserCapture": false
+}
