@@ -1,0 +1,17 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "prp_radio",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/prp_radio.png"
+    ],
+    "prompt": "military field radio on a crate, its dial glowing, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: one centred sprite for Wallrot, native64x64, military field radio on wooden crate.\nRepository prompt: military field radio on a crate, its dial glowing, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nSprite specification: straight-on FRONT view of a compact battered olive-drab military field radio resting on a squat brown wooden supply crate. Radio has a visible carry handle, speaker grille, two simple tuning knobs and one small glowing GREEN blank tuning dial. Entire radio, handle and short aerial inside the canvas with safe clearance; not a huge tall antenna. Crate's flat bottom touches bottom edge, full silhouette centred horizontally. Crate unmarked. All radio labels and dial completely blank, no numbers, tick-mark text, insignia, lettering or logos. Hardware and wood have deliberate chunky readable pixel clusters, few scuffs, one-pixel dark silhouette outline at native size. Flat upper-left lighting; no ground shadow, no ground plane or scenery. Only the tiny green dial glows, never orange/amber lamps; no halo on the casing. Exact palette reference attached. Dark olive/khaki radio, dark neutral grille, warm worn wood crate, green #3BFF6A dial. Opaque sprite on flat magenta #FF00FF for keying; no magenta anywhere inside the object.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "reference": "assets/palette/wallrot-swatch.png",
+  "raw": "art-source/prp_radio/raw-v1.png"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "prp_radio",
+  "canvas": [
+    64,
+    64
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "opaquePixels": 2510,
+  "fullbrightGreenPixels": 33,
+  "glowConfinedToDial": true,
+  "opaqueBoundsInclusive": [
+    6,
+    2,
+    57,
+    63
+  ],
+  "bottomAnchored": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "category levels omitted by current HD tools; native fallback",
+  "tier2": [
+    431,
+    450
+  ]
+}

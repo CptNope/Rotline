@@ -1,0 +1,31 @@
+{
+  "upstreamCommit": "c27a19bc88b7eaa2b87d4061acfa8607d6c4705e",
+  "kind": "AssetStore loading, sprite anchor/alpha/glow and current upstream Scavenge kit references; no browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "fullbrightPixels": 33,
+  "bottomRowOpaque": 50,
+  "blockingProp": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z5",
+      "room": "yard",
+      "weight": 1
+    },
+    {
+      "zone": "Z6",
+      "room": "barracks",
+      "weight": 1
+    },
+    {
+      "zone": "Z6",
+      "room": "command centre",
+      "weight": 2
+    }
+  ],
+  "kitChangesRequired": false
+}
