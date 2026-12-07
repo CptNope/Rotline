@@ -1,0 +1,24 @@
+{
+  "upstreamCommit": "879d2c8338e89dace4024e7cc322eda869e23cb3",
+  "kind": "workspace AssetStore and native animation selection, no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "fullbrightPixels": [
+    155,
+    155
+  ],
+  "onlyMovingScanlineChanges": true,
+  "changedPixels": 68,
+  "animationFps": 2,
+  "blankCentre": [
+    16,
+    24,
+    48,
+    32
+  ],
+  "runtimeCodeChanged": false
+}

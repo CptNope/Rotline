@@ -1,0 +1,50 @@
+{
+  "id": "int_terminal",
+  "raw": "art-source/int_terminal/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "nearest-neighbour; palette with green-only emission; blank flat field cleanup; native paired seam cleanup; hand-authored scanline rows20/35",
+  "blankScreenField": [
+    14,
+    18,
+    50,
+    41
+  ],
+  "permanentlyBlankCentre": [
+    16,
+    24,
+    48,
+    32
+  ],
+  "changedPixels": 68,
+  "frames": [
+    {
+      "frame": 1,
+      "file": "assets/sprites/doors/int_terminal_f1.png",
+      "scanline": [
+        15,
+        20,
+        48,
+        20
+      ],
+      "fullbrightPixels": 155
+    },
+    {
+      "frame": 2,
+      "file": "assets/sprites/doors/int_terminal_f2.png",
+      "scanline": [
+        15,
+        35,
+        48,
+        35
+      ],
+      "fullbrightPixels": 155
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "int_terminal",
+    "state": null,
+    "frames": 2,
+    "type": "generate",
+    "files": [
+      "assets/sprites/doors/int_terminal_f1.png",
+      "assets/sprites/doors/int_terminal_f2.png"
+    ],
+    "prompt": "seamless tileable wall computer terminal with a glowing green blank screen texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: Wallrot wall terminal, one opaque square texture for a64x64 native canvas.\nRepository prompt: seamless tileable wall computer terminal with a glowing green blank screen texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nComposition: straight-on orthographic wall-mounted old industrial CRT computer terminal on grimy grey concrete. Worn dark gunmetal rectangular housing, four corner screws, a large rectangular EMPTY dark green screen occupying most of upper centre, a short row of plain unmarked rectangular keys below. At native64x64 the screen should span approximately x12–51,y11–39, with broad blank flat dark green interior. Screen is perfectly blank: no lettering, fake code, digits, logos, symbols, cursor, icons, gibberish or reflections. One small green luminous rim highlight is fine, no scan line in this generated base: animation will be drawn by hand later. No glow cast onto the wall or housing. Flat even lighting and hard chunky pixel clusters, minimal noise. All surfaces front-facing, no angled keyboard or perspective. Opaque concrete reaches all4 square edges and tiles seamlessly. Palette reference supplied; neutral concrete greys, rust only in a few worn corners, dark green #34452A or #52663B screen face, small #3BFF6A rim pixels; never amber/orange light.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "reference": "assets/palette/wallrot-swatch.png",
+  "raw": "art-source/int_terminal/raw-v1.png"
+}
