@@ -1,0 +1,41 @@
+{
+  "id": "tex_z5_vent",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "legibleDarkSlotBands": 6,
+  "nativeOppositeEdgesMatch": true,
+  "hdCrop": [
+    35.1,
+    39.9,
+    1213.9,
+    1219
+  ],
+  "hdSeamWarnings": [],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingMachineRoomKitReferenceVerified": true,
+  "oldHdPNGsUnchanged": 514,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Attempted Foundry still and clip; blocked by missing playwright-core",
+  "tier3": [
+    36,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

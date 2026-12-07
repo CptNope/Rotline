@@ -1,0 +1,25 @@
+{
+  "upstreamCommit": "0733eb3b75b279fa51095a475ab24a48f09398f1",
+  "kind": "Actual AssetStore native loading, HD index/crop and existing kit reference; no browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaqueSlots": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z5",
+      "room": "machine room",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false
+}

@@ -1,0 +1,15 @@
+{
+  "requestedBy": "AGENTS.md promotional-art capture refresh instruction",
+  "jobs": [
+    "s07_foundry",
+    "c_foundry"
+  ],
+  "command": "node tools/capture.mjs s07_foundry c_foundry",
+  "scriptRef": "0733eb3b75b279fa51095a475ab24a48f09398f1",
+  "status": "blocked",
+  "errorCode": "ERR_MODULE_NOT_FOUND",
+  "error": "Cannot find package 'playwright-core' imported from tools/capture.mjs",
+  "screenshotsOrClipsGenerated": false,
+  "promoVideoRebuild": "Not run: capture did not produce refreshed source clips",
+  "note": "Existing capture prerequisite blocker from batch 150 persists. No engine code or promotional media was changed."
+}

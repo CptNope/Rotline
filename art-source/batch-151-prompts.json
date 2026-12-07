@@ -1,0 +1,19 @@
+{
+  "id": "tex_z5_vent",
+  "batch": 151,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "tex_z5_vent",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z5_vent.png"
+    ],
+    "prompt": "seamless tileable large industrial vent grille, dark behind texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: a single square seamless game wall texture; 64×64 native and 4× source-derived HD.\nPrimary request: seamless tileable wall panel of dead patient monitors, one flickering green texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nComposition: four old inset patient CRT monitors in a 2×2 grid, filling a flush grey steel wall panel. Each monitor has the same thick, chipped grey bezel and a blank black-green glass display. Cabinet seams at 0,32,64 of the 64px grid. No room, stands, floor, cables protruding or perspective. Each screen is readable as a simple dark rectangular inset at native64.\nAnimation base frame1: ONLY the upper-right screen is powered. On that screen, a single bright green irregular heartbeat trace travels horizontally across the middle; no grid, ticks, digits, letters or icons. Keep this trace small, simple, crisp and clearly separated from bezel. The other three screens are completely dead dark grey-black glass with faint non-glowing scratch reflections. No green illumination on metal, no bloom or light spill. The trace will be flickered by hand in frame2; this image is ONE frame, not a strip or contact sheet.\nStyle: authentic chunky 1990s wall pixel art; limited broad hard-edged pixels, moderate denting and rust, quiet dark screen interiors. Flat even lighting, shallow upper-left bevel highlight, no spotlight, no smooth gradients.\nPalette: neutral #1A1820 #2B2A33 #45434D #6B6873 #9A97A0, restrained rust #4A2617 #6E3A1F and khaki grime #5C5843; trace only uses green #3BFF6A #B6FF3A. Avoid rot-green wall paint.\nSeamless edges: matching narrow gunmetal joints at left/right and top/bottom, outer joints all inside canvas, texture fills square edge to edge and repeats as a continuous bank of monitors.\nNo text, labels, numerals, symbols, logos, watermark, captions, buttons with symbols or branding.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "activeRaw": "art-source/tex_z5_vent/raw-v1.png",
+  "references": []
+}
