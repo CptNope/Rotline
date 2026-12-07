@@ -1,0 +1,77 @@
+{
+  "id": "ui_checkbox",
+  "raw": "art-source/ui_checkbox/raw.png",
+  "rawCanvas": [
+    1774,
+    887
+  ],
+  "sourceBoxes": [
+    [
+      223,
+      224,
+      664,
+      664
+    ],
+    [
+      1111,
+      224,
+      1551,
+      664
+    ]
+  ],
+  "method": "nearest-neighbour crop; palette quantization without dithering; first-cell housing reused unchanged, second-cell amber lamp mask applied in the recessed centre",
+  "emptyRecess": [
+    3,
+    3,
+    9,
+    9
+  ],
+  "lampBox": [
+    4,
+    4,
+    8,
+    8
+  ],
+  "changedPixels": 16,
+  "identicalHousing": true,
+  "frames": [
+    {
+      "file": "assets/ui/ui_checkbox_f1.png",
+      "state": "off",
+      "canvas": [
+        12,
+        12
+      ],
+      "opaquePixels": 144,
+      "paletteIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10
+      ],
+      "amberPixels": 0
+    },
+    {
+      "file": "assets/ui/ui_checkbox_f2.png",
+      "state": "on",
+      "canvas": [
+        12,
+        12
+      ],
+      "opaquePixels": 144,
+      "paletteIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        10,
+        36
+      ],
+      "amberPixels": 16
+    }
+  ],
+  "hd": "native UI under the art bible"
+}

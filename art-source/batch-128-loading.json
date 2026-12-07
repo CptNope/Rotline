@@ -1,0 +1,25 @@
+{
+  "kind": "workspace AssetStore and upstream skin.url with in-memory canvas; checkbox CSS state contract inspected",
+  "upstreamCommit": "e95f3b2f09b34230b81611fffc8c63034ea1fc41",
+  "real": 2,
+  "placeholders": 0,
+  "canvases": [
+    [
+      12,
+      12
+    ],
+    [
+      12,
+      12
+    ]
+  ],
+  "stripCanvas": [
+    24,
+    12
+  ],
+  "offFrame": 0,
+  "onFrame": 1,
+  "checkedBackgroundPosition": "100% 0",
+  "cssPngPixelsMatchNative": true,
+  "browserCapture": false
+}

@@ -1,0 +1,44 @@
+{
+  "canvases": [
+    [
+      12,
+      12
+    ],
+    [
+      12,
+      12
+    ]
+  ],
+  "states": [
+    "off",
+    "on"
+  ],
+  "exactPalette": true,
+  "fullyOpaque": true,
+  "changedPixels": 16,
+  "unchangedHousingPixels": 128,
+  "lampBox": [
+    4,
+    4,
+    8,
+    8
+  ],
+  "offAmberPixels": 0,
+  "onAmberPixels": 16,
+  "checkedUiScales": [
+    2,
+    3
+  ],
+  "housingPreserved": true,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_checkbox_f1.png",
+    "assets/ui/ui_checkbox_f2.png"
+  ],
+  "tier2": [
+    413,
+    450
+  ],
+  "browserCapture": false
+}

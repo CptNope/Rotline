@@ -1,0 +1,41 @@
+{
+  "tool": "built-in imagegen",
+  "references": [
+    "assets/ui/ui_statusbar.png",
+    "assets/ui/ui_panel.png"
+  ],
+  "transparentBackground": false,
+  "asset": {
+    "id": "ui_checkbox",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      12,
+      12
+    ],
+    "source": "ai",
+    "subject": "small square riveted metal switch box",
+    "glow": false,
+    "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Frames: off (dark, empty), on (a lit hazard-amber lamp in the middle).",
+    "images": 2,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_checkbox",
+        "state": null,
+        "frames": 2,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_checkbox_f1.png",
+          "assets/ui/ui_checkbox_f2.png"
+        ],
+        "prompt": "retro pixel art game interface element, small square riveted metal switch box, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+      }
+    ]
+  },
+  "prompt": "retro pixel art game interface element, small square riveted metal switch box, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 2 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap\n\nProduction target: two equal 12x12 square checkbox states in one horizontal 2:1 strip. These are OFF and ON interaction states, not motion. Both are the exact same square gunmetal switch housing, matte and lit from upper left, with a small rivet in each corner and a dark recessed middle. LEFT/OFF: centre empty and dark Ash #1A1820. RIGHT/ON: a small solid hazard-amber #FFD25A square lamp in the centre; no checkmark, tick, X, letters or pictogram. Lamp occupies the middle 4x4 pixels of the final 12x12, surrounded by a dark rim. Keep a 3-pixel metal frame and a 6x6 flat recessed middle. No changes to the shape, rivets or pose between states; only the middle lamp lights up. Source references are the game's status bar and menu panel for material and bevel. Crisp simple pixel clusters with no smooth shading, antialiasing, perspective, cast shadow or glowing halo. Fully opaque housings, generous solid magenta key space around and between the two squares. Do not crop corners or add other objects. Specific state colours override the base prompt's generic same-colours phrase.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+}
