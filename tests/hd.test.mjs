@@ -10,7 +10,7 @@ import { matchFrame } from '../tools/hd-match.mjs';
 import { ROOT, manifest } from './helpers.mjs';
 
 const D = DENSITY;
-const tmp = mkdtempSync(join(tmpdir(), 'rotline-hd-'));
+const tmp = mkdtempSync(join(tmpdir(), 'wallrot-hd-'));
 test.after(() => rmSync(tmp, { recursive: true, force: true }));
 
 function png(w, h, fill) {

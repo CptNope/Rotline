@@ -56,7 +56,7 @@ export class ScavengeRun {
 }
 
 // ---------------------------------------------------------------- best runs
-const BEST = 'rotline.scavenge.best';
+const BEST = 'wallrot.scavenge.best';
 
 export const scavengeRecords = {
   /** Extracted runs, best first (at most 10). */
@@ -72,7 +72,7 @@ export const scavengeRecords = {
 };
 
 // ---------------------------------------------------------------- unlocked zones
-const REACHED = 'rotline.reached';
+const REACHED = 'wallrot.reached';
 const zoneOfLevel = (id) => { const m = /^z(\d)/i.exec(id || ''); return m ? `Z${m[1]}` : null; };
 
 export const unlocks = {

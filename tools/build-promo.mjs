@@ -123,7 +123,7 @@ for (const issue of S.ISSUES) {
     references: [...c.cast.map((id) => `promo/comic/references/${id}.png`), `promo/comic/references/place_${c.place}.png`],
     title: `Issue #${issue.n} cover: ${issue.title}`,
     prompt: `comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, ${c.action}. ${c.cast.map(castLine).join('. ')}. Setting: ${S.PLACES[c.place]}. ${S.COMIC_STYLE}`,
-    negative: S.COMIC_NEGATIVE, copy: { masthead: 'ROTLINE', issue: `#${issue.n}`, title: issue.title.toUpperCase() },
+    negative: S.COMIC_NEGATIVE, copy: { masthead: 'WALLROT', issue: `#${issue.n}`, title: issue.title.toUpperCase() },
     note: 'Masthead (the logo), issue number and title are added in layout, never generated.' });
   if (!issue.pages) continue;
   issue.pages.forEach((page) => {
@@ -152,7 +152,7 @@ for (const issue of S.ISSUES) {
 }
 
 function manifestOf() {
-  return { name: 'Rotline promotional art', generatedBy: 'npm run build:promo', brand: S.BRAND, formats: S.FORMATS, generateAt: S.GENERATE_AT,
+  return { name: 'Wallrot promotional art', generatedBy: 'npm run build:promo', brand: S.BRAND, formats: S.FORMATS, generateAt: S.GENERATE_AT,
     styles: { pixel: S.PIXEL_STYLE, pixelNegative: S.PIXEL_NEGATIVE, comic: S.COMIC_STYLE, comicNegative: S.COMIC_NEGATIVE },
     cast: S.CAST, places: S.PLACES,
     issues: S.ISSUES.map(({ n, title, logline, beats, pages }) => ({ n, title, logline, scripted: Boolean(pages), beats: beats || null })),

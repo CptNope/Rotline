@@ -140,11 +140,11 @@ Browser storage (`src/engine/storage.js`) keeps:
 
 | Key | What |
 | --- | --- |
-| `rotline.settings` | Video preset, volumes, mouse sensitivity, invert, view bob, invincible, FPS counter |
-| `rotline.progress` | The campaign level you're on and the gear you arrived with, for Continue |
-| `rotline.introSeen` | The intro has played once, so New game goes straight to the level |
-| `rotline.customLevels` | Your levels: imported files and levels sent from the editor with Add to game |
-| `rotline.editor.autosave`, `rotline.editor.playtest` | The editor's work in progress and its playtest level |
+| `wallrot.settings` | Video preset, volumes, mouse sensitivity, invert, view bob, invincible, FPS counter |
+| `wallrot.progress` | The campaign level you're on and the gear you arrived with, for Continue |
+| `wallrot.introSeen` | The intro has played once, so New game goes straight to the level |
+| `wallrot.customLevels` | Your levels: imported files and levels sent from the editor with Add to game |
+| `wallrot.editor.autosave`, `wallrot.editor.playtest` | The editor's work in progress and its playtest level |
 
 Without storage (some private windows) everything still works; nothing is kept.
 
@@ -210,4 +210,4 @@ For testing. Everything a player needs is in the menus.
 
 The editor page takes `?level=<id>` to open a campaign level and `?custom=<id>` to open one of your levels.
 
-`window.rotline` is the running game, for poking at from the console: `rotline.world.player`, `rotline.world.things`.
+`window.wallrot` is the running game, for poking at from the console: `wallrot.world.player`, `wallrot.world.things`.

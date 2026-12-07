@@ -1,10 +1,10 @@
-# Rotline game design
+# Wallrot game design
 
 A retro first-person zombie-survival shooter for the browser, in the spirit of 1993–1996 boomer shooters: fast movement, keycards, secrets and a status-bar face, set in a dead New England city.
 
 ## Setting
 
-Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city with a quarantine perimeter, **the Rotline**, and then lost it. You play a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
+Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city with a quarantine perimeter, **the Wall**, and then lost it. You play a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
 
 The protagonist is a weathered scavenger in their 40s: shaved head, scarred cheek, stubble and a red bandana. You only see them as the status-bar portrait and the gloved hands on the weapons.
 
@@ -19,7 +19,7 @@ Each zone is a campaign chapter with its own texture kit (asset IDs carry the zo
 | St. Agnes Hospital | Z3 | Abandoned quarantine ward, flickering lights | White tile, plastic sheeting, linoleum | — |
 | The Underline | Z4 | Flooded subway and sewers, near-dark | Subway tile, slimy brick, standing water | The Abomination |
 | The Foundry | Z5 | Dead power plant, rust and steam | Corrugated metal, riveted plate, pipes, hazard stripes | — |
-| The Rotline | Z6 | Overrun military perimeter, floodlights | Sandbags, shipping containers, chain-link, blast doors | The Warden |
+| The Wall | Z6 | Overrun military perimeter, floodlights | Sandbags, shipping containers, chain-link, blast doors | The Warden |
 | The Bloom | Z7 | The city being eaten by living fungus | Flesh walls, fungal veins, glowing pustules | The Hive Heart |
 
 Z0 textures are shared by every zone.

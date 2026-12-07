@@ -274,11 +274,11 @@ const ordered = [...assets].sort((a, b) =>
   a.tier - b.tier || catOrder.indexOf(a.category) - catOrder.indexOf(b.category));
 
 const manifest = {
-  name: 'Rotline',
+  name: 'Wallrot',
   generatedBy: 'tools/build-assets.mjs - do not edit by hand; edit tools/asset-source.mjs',
   totals,
   palette: {
-    file: 'assets/palette/rotline.gpl',
+    file: 'assets/palette/wallrot.gpl',
     colors: COLORS.map(({ name, hex, fullbright }) => ({ name, hex, fullbright })),
   },
   rules: {
@@ -294,10 +294,10 @@ const manifest = {
 write('assets/manifest.json', `${JSON.stringify(manifest, null, 2)}\n`);
 
 // ------------------------------------------------------------------ palette files
-const gpl = ['GIMP Palette', 'Name: Rotline', 'Columns: 8', '#',
+const gpl = ['GIMP Palette', 'Name: Wallrot', 'Columns: 8', '#',
   ...COLORS.map(({ rgb, name }) => `${rgb.map((v) => String(v).padStart(3)).join(' ')} ${name}`)].join('\n');
-write('assets/palette/rotline.gpl', `${gpl}\n`);
-write('assets/palette/rotline.hex', `${COLORS.map((c) => c.hex.slice(1).toLowerCase()).join('\n')}\n`);
+write('assets/palette/wallrot.gpl', `${gpl}\n`);
+write('assets/palette/wallrot.hex', `${COLORS.map((c) => c.hex.slice(1).toLowerCase()).join('\n')}\n`);
 
 // Swatch image: one 32 x 32 block per colour, 8 per row. Give it to the image AI as a colour reference.
 const CELL = 32;
@@ -312,7 +312,7 @@ COLORS.forEach(({ rgb }, i) => {
     }
   }
 });
-write('assets/palette/rotline-swatch.png', PNG.sync.write(swatch));
+write('assets/palette/wallrot-swatch.png', PNG.sync.write(swatch));
 
 // ------------------------------------------------------------------ docs/ASSETS.md
 const md = [];

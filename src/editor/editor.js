@@ -1,4 +1,4 @@
-// Rotline level editor. Runs from editor/index.html with the same assets and
+// Wallrot level editor. Runs from editor/index.html with the same assets and
 // level format as the game. See docs/LEVEL_SYSTEMS.md#the-editor.
 
 import { AssetStore, browserImageLoader } from '../engine/assets.js';
@@ -166,14 +166,14 @@ function changed() {
     const json = S.level.toJSON();
     S.problems = validateLevel(json, S.ids);
     renderProblems();
-    store.set('rotline.editor.autosave', JSON.stringify({ fileName: S.fileName, json }));
+    store.set('wallrot.editor.autosave', JSON.stringify({ fileName: S.fileName, json }));
   }, 250);
   renderInspector();
 }
 
 function updateTitle() {
   $('#file-name').textContent = `${S.fileName || 'unsaved'}${S.dirty ? ' *' : ''}`;
-  document.title = `${S.dirty ? '* ' : ''}${S.level.meta.name || 'Level'} — Rotline editor`;
+  document.title = `${S.dirty ? '* ' : ''}${S.level.meta.name || 'Level'} — Wallrot editor`;
 }
 
 function setLayer(id) {
@@ -725,7 +725,7 @@ async function save() {
   try {
     if (window.showSaveFilePicker) {
       if (!S.fileHandle) {
-        S.fileHandle = await window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Rotline level', accept: { 'application/json': ['.json'] } }] });
+        S.fileHandle = await window.showSaveFilePicker({ suggestedName: name, types: [{ description: 'Wallrot level', accept: { 'application/json': ['.json'] } }] });
       }
       const w = await S.fileHandle.createWritable();
       await w.write(text);
@@ -753,8 +753,8 @@ function playtest(from) {
     const copy = { ...start, x: from.cx + 0.5, y: from.cy + 0.5 };
     json.things = json.things.map((t) => (t === start ? copy : t));
   }
-  if (!store.set('rotline.editor.playtest', JSON.stringify(json))) { alert('Playtest needs browser storage, which is turned off here.'); return; }
-  window.open(`${ROOT}index.html?level=@editor${$('#god').checked ? '&god=1' : ''}`, 'rotline-playtest');
+  if (!store.set('wallrot.editor.playtest', JSON.stringify(json))) { alert('Playtest needs browser storage, which is turned off here.'); return; }
+  window.open(`${ROOT}index.html?level=@editor${$('#god').checked ? '&god=1' : ''}`, 'wallrot-playtest');
 }
 
 // ---------------------------------------------------------------- boot
@@ -830,7 +830,7 @@ async function boot() {
 
   // Start where we left off, or on the first level.
   const params = new URLSearchParams(location.search);
-  const auto = store.get('rotline.editor.autosave');
+  const auto = store.get('wallrot.editor.autosave');
   const want = params.get('level') && S.levels.find((l) => l.id === params.get('level'));
   const mine = params.get('custom') && customLevels.get(params.get('custom'));
   if (mine) loadLevel(mine, `${mine.id}.json`);

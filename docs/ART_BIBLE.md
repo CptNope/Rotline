@@ -1,4 +1,4 @@
-# Rotline art bible
+# Wallrot art bible
 
 The rules every sprite and texture follows. The full asset list is in [ASSETS.md](ASSETS.md), every ready-to-paste prompt is in [PROMPTS.md](PROMPTS.md), and both are generated from [`tools/asset-source.mjs`](../tools/asset-source.mjs).
 
@@ -28,9 +28,9 @@ A grimy, desaturated 1990s boomer shooter. Warm rust and concrete for the world,
 
 | File | Use |
 | --- | --- |
-| `rotline.gpl` | Load in Aseprite (Palette → Load), GIMP, Krita or LibreSprite |
-| `rotline.hex` | Lospec and most web tools |
-| `rotline-swatch.png` | Attach to the image AI as a colour reference |
+| `wallrot.gpl` | Load in Aseprite (Palette → Load), GIMP, Krita or LibreSprite |
+| `wallrot.hex` | Lospec and most web tools |
+| `wallrot-swatch.png` | Attach to the image AI as a colour reference |
 
 | Ramp | Hex, dark → light | Used for |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ enm_shambler_walk_a1_f3.png            enemy state, angle 1 (front), frame 3
 ```text
 assets/
   manifest.json      every asset, job, prompt and output path (generated)
-  palette/           rotline.gpl, rotline.hex, rotline-swatch.png
+  palette/           wallrot.gpl, wallrot.hex, wallrot-swatch.png
   textures/walls/    tex_*
   textures/flats/    flr_*  cel_*
   textures/sky/      sky_*
@@ -141,7 +141,7 @@ flowchart LR
     R[Reference sheet] --> G[Generate large<br/>1024 px, magenta bg]
     G --> K[Key out magenta]
     K --> D[Downscale<br/>nearest-neighbour]
-    D --> Q[Quantise to<br/>rotline.gpl]
+    D --> Q[Quantise to<br/>wallrot.gpl]
     Q --> C[Hand cleanup]
     C --> S{Texture?}
     S -- yes --> T[Seam test 3×3]
@@ -157,7 +157,7 @@ flowchart LR
 3. **Generate strips, not single frames.** Every multi-frame job in [PROMPTS.md](PROMPTS.md) already asks for one horizontal strip. Frames made in one image share colours and proportions far better than separate generations do. Slice the strip afterwards.
 4. **Key out the background.** Remove the flat magenta (`#FF00FF`) at about 30 tolerance before any other step, so magenta can't bleed into the palette.
 5. **Downscale with nearest-neighbour.** Find the AI's fake pixel size (often 8 or 16 px), divide by it, then fit to the canvas in the specs. Never use bilinear resizing.
-6. **Quantise to the palette.** Convert to indexed colour using `rotline.gpl` with dithering off. In Aseprite: Sprite → Color Mode → Indexed with the palette loaded.
+6. **Quantise to the palette.** Convert to indexed colour using `wallrot.gpl` with dithering off. In Aseprite: Sprite → Color Mode → Indexed with the palette loaded.
 7. **Clean up by hand** in Aseprite, Pixelorama or LibreSprite. Remove stray pixels, fix the outline, put the feet on the bottom row, and check frame alignment with onion skin.
 8. **Seam-test textures.** Preview the tile 3 × 3 (Aseprite's tiled mode). Offset it by 32 px with wrap-around, repaint the visible cross, then offset back.
 9. **Check and export.** Run `npm run check:assets`, then commit the PNG to `assets/` and the raw generation to `art-source/`.
@@ -193,8 +193,8 @@ The first minute of the game: a short story intro, then a title screen that move
 | --- | --- | --- |
 | `ui_intro_bloom` | A pale green spore cloud billowing from a hospital at night, ambulances below | Eleven years ago, something bloomed under St. Agnes Hospital. |
 | `ui_intro_rise` | The dead walking toward you past a burning car | We called it the Rot. The dead got up and kept walking. |
-| `ui_intro_wall` | The quarantine wall, floodlights sweeping a crowd | The army ringed the city with a wall and floodlights. The Rotline. |
-| `ui_intro_fall` | The checkpoint breached, trucks burning, fungus on the sandbags | Then the Rotline fell, and nobody came back for the rest of us. |
+| `ui_intro_wall` | The quarantine wall, floodlights sweeping a crowd | The army ringed the city with concrete and floodlights. The Wall. |
+| `ui_intro_fall` | The checkpoint breached, trucks burning, fungus on the sandbags | Then the Wall fell, and nobody came back for the rest of us. |
 | `ui_intro_years` | The scavenger's hideout: a field radio glowing beside a candle | Eleven winters of scavenging. Then the radio spoke. |
 | `ui_intro_road` | The scavenger from behind at the start of Main Street, the wall on the horizon | Evac flies from beyond the wall. Seven zones away. |
 
@@ -251,9 +251,9 @@ The menus should feel like part of the same machine as the status bar: a riveted
 
 ## Logo
 
-**The idea: The Line.** The name is the wall. The logo is heavy concrete capitals cut across by a hazard-striped quarantine line: above the line the letters are clean, below it they rot. In one place, under the I, the line has failed and the rot is climbing through. It says the whole game in one picture: a line, what it's holding back, and that it won't hold.
+**The idea: the Wall, and what got through it.** Heavy concrete capitals are cut across by a hazard-striped quarantine line, the Wall. **WALL** holds: clean concrete above the line, rot only below it. At the seam between WALL and ROT the line is torn out, and the rot has come through and taken **ROT** almost to the top. The word acts out its own name: a wall, and the rot that beat it.
 
-The first wordmark (thin capitals, olive drips) is replaced; `npm run check:assets` lists it as to redraw until the new file lands, and the game shows the old one until then.
+The game was called Rotline until December 2026 ([CHANGELOG](../CHANGELOG.md)). The first wordmark, which still says ROTLINE, is replaced; `npm run check:assets` lists it as to redraw until the new file lands, and the game shows the old one until then.
 
 ![Direction sketch: the wordmark, the one-colour version, the 32 px mark, and the 16 px mark at 4× and at true size](img/logo-direction.png)
 
@@ -263,15 +263,16 @@ The first wordmark (thin capitals, olive drips) is replaced; `npm run check:asse
 
 | Part | Rule |
 | --- | --- |
-| Letters | ROTLINE in capitals 40 px tall (y 5 to 44), strokes 9 px, gaps 5 px, centred. Square slabs with the outer corners chamfered 3 px, like cast concrete; no serifs, no italics. |
-| The line | 5 px tall at y 27 to 31, running 6 px past both ends of the word. Night (`n0`) top and bottom rows; between them diagonal hazard stripes 3 px wide, amber (`x1`) and Ash (`n1`). It passes just under the E's middle bar and the R's bowl, so every letter still reads from its top. |
+| Letters | WALLROT in capitals 40 px tall (y 5 to 44), strokes 9 px, gaps 5 px, centred (about 240 px wide). Square slabs with the outer corners chamfered 3 px, like cast concrete; no serifs, no italics. The **W** is the widest letter (about 37 px): two outer strokes and a middle stroke that rises to about two-thirds of the height, so it can't be read as Ш. The **A** has its top corners chamfered 6 px and its crossbar **above** the line (y 19 to 25), or it reads as Π. |
+| The line | 5 px tall at y 27 to 31, running 6 px past both ends of the word. Night (`n0`) top and bottom rows; between them diagonal hazard stripes 3 px wide, amber (`x1`) and Ash (`n1`). It passes under the A's crossbar and the R's bowl, so every letter still reads from its top. |
 | Above the line | Concrete: face `n6`, top and left edges `n7`, bottom and right edges `n4`. A few hairline cracks (`n4`), not a pattern. |
-| Below the line | Rot: face `g3`, light edges `g4`, dark edges `g1`; the outer edges eaten in places (never more than a third of a stroke). Where rot meets concrete, a one-pixel rim of rot green (`x3`), the only glowing colour in the logo. |
-| The breach | Under the I the line is torn out (ends frayed in `x0`) and the rot climbs 9 to 12 px up the I. Only there. |
+| Below the line (WALL) | Rot: face `g3`, light edges `g4`, dark edges `g1`; the outer edges eaten in places (never more than a third of a stroke). Where rot meets concrete, a one-pixel rim of rot green (`x3`), the only glowing colour in the logo. |
+| The breach | In the gap between the second L and the R, the line is torn out for about 12 px, ends frayed in `x0`. Only there. |
+| ROT | Past the breach the rot has climbed above the line: R, O and T are rot from 8 to 11 px below their tops down, with a ragged edge where it meets the last of the concrete, and the `x3` rim along it. The line still runs across ROT, rot on both sides of it. The top of each letter stays concrete, so ROT still reads as letters. |
 | Drips | From the rotten feet only: uneven, 1 to 3 px wide, 2 to 14 px long, each ending in an `x3` bead. Never evenly spaced, never all the same length. |
 | Outline | 2 px Night (`n0`) round everything, so it holds on bright key art and busy skies. |
 
-**Small mark (`ui_logo_mark`, 32 × 32; `ui_logo_mark_small`, 16 × 16).** The R alone, built the same way: a concrete slab, the line just under its bowl, the leg rotting with two short drips. It's the browser tab icon, the app icon and the brand avatar. The 16 px version is redrawn at that size, not shrunk: the R silhouette in `n6`/`n7`, a 2 px amber line, the leg `g3`, one `x3` pixel at each foot. At 16 px nothing else survives.
+**Small mark (`ui_logo_mark`, 32 × 32; `ui_logo_mark_small`, 16 × 16).** The W alone, built the same way: a concrete slab W, the line across its middle, the lower half rotting with two short drips. It's the browser tab icon, the app icon and the brand avatar. The 16 px version is redrawn at that size, not shrunk: the W's three strokes in `n6`/`n7` above a 2 px amber line, `g3` below it, one `x3` pixel under each outer stroke. At 16 px nothing else survives. Both marks take a 1 px Night outline.
 
 **One colour (`ui_logo_mono`, 256 × 64).** Same shapes as the wordmark, pixel for pixel, in one ink (`n7` on dark, `n0` on light): the concrete solid, the line as cut stripes, and the rot hollow, only its outline and drips inked, so the half that's rotted away still reads as different. For watermarks, the corner of videos and merch.
 
@@ -280,7 +281,7 @@ The first wordmark (thin capitals, olive drips) is replaced; `npm run check:asse
 - **Clear space:** one stroke (9 px at 1×) on every side; nothing else inside it.
 - **Smallest size:** the wordmark at 1× (256 px wide). Smaller than that, use the mark.
 - **Scale by whole numbers** with nearest-neighbour, like all the art.
-- **Don't** redraw it in a font, recolour the line, straighten the drips, add a glow, bevel or drop shadow in a layout tool, or move the breach.
+- **Don't** redraw it in a font, recolour the line, straighten the drips, add a glow, bevel or drop shadow in a layout tool, or move the breach off the WALL/ROT seam.
 - **Hand-lettered.** AI can't spell; draw it directly, by hand or by an agent that writes pixels, from the construction above.
 
 ## Promotional art
@@ -364,7 +365,7 @@ The level editor and the procedural generator both pick art from the manifest ([
 ```text
 Act as art director and technical artist for a browser-based retro first-person shooter.
 
-GAME: ROTLINE (working title). A post-apocalyptic zombie survival FPS in the style of
+GAME: WALLROT (working title). A post-apocalyptic zombie survival FPS in the style of
 1993-1996 "boomer shooters" (Wolfenstein 3D / Doom / Duke Nukem 3D era). 2.5D raycast
 engine on HTML5 canvas: textured walls, floors and ceilings; every enemy, item and prop
 is a 2D billboard sprite; hand-drawn first-person weapon sprites; a bottom status bar.

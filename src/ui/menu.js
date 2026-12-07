@@ -193,7 +193,7 @@ export class Menu {
     const saved = progress.get();
     const savedLevel = saved && g.levels.find((l) => l.id === saved.levelId);
     return el('div', { class: 'panel title' },
-      g.hasLogo ? null : el('h1', {}, 'ROTLINE'),
+      g.hasLogo ? null : el('h1', {}, 'WALLROT'),
       el('p', { class: 'tag' }, 'Cross the dead city. Reach the wall.'),
       el('nav', {},
         savedLevel ? this.button(`Continue: ${savedLevel.name}`, () => g.continueGame(), { autofocus: true, quiet: true }) : null,
@@ -213,7 +213,7 @@ export class Menu {
       el('h2', {}, 'Beyond the wall'),
       el('p', { class: 'story' }, 'The Hive Heart is dead, and the Bloom goes still around it. On the old helipad the evac rotors flatten the dead grass.'),
       el('p', { class: 'story' }, 'Eleven years after the Rot, you are the last one out of the city.'),
-      el('p', { class: 'tag' }, 'Thanks for playing Rotline.'),
+      el('p', { class: 'tag' }, 'Thanks for playing Wallrot.'),
       el('nav', {},
         this.button('Back to title', () => this.open('title'), { autofocus: true }),
         this.button('Play again', () => g.newGame(), { quiet: true }),
@@ -367,7 +367,7 @@ export class Menu {
     const seedInput = el('input', { type: 'text', value: this.seed, maxlength: 12, spellcheck: 'false', autocomplete: 'off', 'aria-label': 'Seed' });
     seedInput.oninput = () => { this.seed = cleanSeed(seedInput.value); };
     seedInput.onchange = () => { seedInput.value = this.seed; };
-    const last = store.get('rotline.scavenge.last');
+    const last = store.get('wallrot.scavenge.last');
     const firstOpen = ZONES.find((z) => z === last && open.has(z)) || ZONES.find((z) => open.has(z));
     const fmt = (n) => n.toLocaleString('en-US');
     const best = scavengeRecords.list();
@@ -438,7 +438,7 @@ export class Menu {
     for (const f of files) {
       try {
         const json = JSON.parse(await f.text());
-        if (!json || typeof json !== 'object' || !Array.isArray(json.size) || !json.id) throw new Error("it isn't a Rotline level (no id or size)");
+        if (!json || typeof json !== 'object' || !Array.isArray(json.size) || !json.id) throw new Error("it isn't a Wallrot level (no id or size)");
         const problems = validateLevel(json, g.assetIds);
         const errors = problems.filter((p) => p.severity === 'error');
         const kinds = [...new Set(errors.map((p) => p.message))];

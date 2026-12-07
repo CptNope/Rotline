@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rotline: press kit</title>
-  <meta name="description" content="Press kit for Rotline, a 1990s-style zombie shooter you play free in your browser: fact sheet, trailer, short videos, screenshots, logos and the comic.">
+  <title>Wallrot: press kit</title>
+  <meta name="description" content="Press kit for Wallrot, a 1990s-style zombie shooter you play free in your browser: fact sheet, trailer, short videos, screenshots, logos and the comic.">
   <meta name="theme-color" content="#0B0A0C">
-  <meta property="og:title" content="Rotline: press kit">
+  <meta property="og:title" content="Wallrot: press kit">
   <meta property="og:description" content="A 1990s-style zombie shooter you play in your browser. Cross the dead city. Reach the wall.">
   <meta property="og:image" content="../promo/screenshots/s01_main_street.png">
   <link rel="icon" href="data:,">
@@ -63,11 +63,15 @@
     .comic { display: grid; grid-template-columns: minmax(200px, 300px) 1fr; gap: 26px; align-items: start; }
     @media (max-width: 640px) { .comic { grid-template-columns: 1fr; } }
     footer { text-align: center; color: var(--dim); font-size: 13px; padding: 30px 20px 50px; }
+      [hidden] { display: none !important; }
+    h1.wordmark { font: 700 clamp(48px, 10vw, 112px)/1 ui-monospace, monospace; letter-spacing: .06em; color: #CFCBD0; margin: 0; text-shadow: 0 6px 0 #0B0A0C; }
+    .note { color: #9A97A0; }
   </style>
 </head>
 <body>
   <header>
-    <img class="logo pixel" src="../assets/ui/ui_logo.png" alt="ROTLINE" width="768" height="192">
+    <img class="logo pixel" src="../assets/ui/ui_logo.png" alt="WALLROT" width="768" height="192" data-art="assets/ui/ui_logo.png">
+    <h1 class="wordmark" hidden>WALLROT</h1>
     <p class="tagline">Cross the dead city. Reach the wall.</p>
     <p class="sub">A 1990s-style zombie shooter. Free in your browser, nothing to install.</p>
     <a class="cta" href="../">Play free</a>
@@ -90,11 +94,11 @@
     <section id="facts">
       <h2>Fact sheet</h2>
       <table>
-        <tr><th>Title</th><td>Rotline</td></tr>
+        <tr><th>Title</th><td>Wallrot</td></tr>
         <tr><th>Genre</th><td>Retro first-person shooter, zombie survival</td></tr>
         <tr><th>Platform</th><td>Web browser: desktop Chrome, Edge, Firefox and Safari; phones and tablets with touch controls; gamepads. No install</td></tr>
         <tr><th>Price</th><td>Free</td></tr>
-        <tr><th>Play</th><td><a href="https://cptnope.github.io/Rotline/">cptnope.github.io/Rotline</a></td></tr>
+        <tr><th>Play</th><td><a href="https://cptnope.github.io/Wallrot/">cptnope.github.io/Wallrot</a></td></tr>
         <tr><th>Developer</th><td>Jeremy Anderson</td></tr>
         <tr><th>Status</th><td>In development. The full campaign (seven levels, three bosses) and Scavenge mode are playable; the art is being finished</td></tr>
         <tr><th>Release date</th><td>To be announced</td></tr>
@@ -107,10 +111,10 @@
       <h3>In one line</h3>
       <p>A 1990s-style zombie shooter you play in your browser. Cross seven zones of the dead city. Reach the wall.</p>
       <h3>Short</h3>
-      <p>Eleven years after the Rot raised the dead, the last evac flight leaves tonight from beyond the quarantine wall. Rotline is a retro first-person shooter with chunky pixel art, eight weapons and three bosses, across seven hand-built zones. When the campaign is done, Scavenge mode throws generated floors at you: extract with your score, or go deeper and risk it all.</p>
+      <p>Eleven years after the Rot raised the dead, the last evac flight leaves tonight from beyond the quarantine wall. Wallrot is a retro first-person shooter with chunky pixel art, eight weapons and three bosses, across seven hand-built zones. When the campaign is done, Scavenge mode throws generated floors at you: extract with your score, or go deeper and risk it all.</p>
       <h3>Long</h3>
-      <p>Eleven years ago a fungal plague called the Rot started raising the dead. The army walled the city in with floodlights and razor wire, the Rotline, and then lost it. You are a scavenger who has survived eleven winters inside. Tonight the radio says one last evac flight leaves from beyond the wall, and you have seven zones of dead city between you and it.</p>
-      <p>Rotline is a 1990s-style first-person shooter that runs in any modern browser. Fight through sooty storefronts, a wrecked overpass, a quarantined hospital, flooded subway tunnels, a raider-held power plant, the fallen wall itself and the Bloom, where the city is being eaten alive. Eight weapons, from a fire axe to a flamethrower. Three bosses. Scavenge mode for endless generated runs where every exit asks the same question: extract, or go deeper? Play it in classic pixel art, or with every sprite at four times the detail.</p>
+      <p>Eleven years ago a fungal plague called the Rot started raising the dead. The army walled the city in with floodlights and razor wire, the Wall, and then lost it. You are a scavenger who has survived eleven winters inside. Tonight the radio says one last evac flight leaves from beyond the wall, and you have seven zones of dead city between you and it.</p>
+      <p>Wallrot is a 1990s-style first-person shooter that runs in any modern browser. Fight through sooty storefronts, a wrecked overpass, a quarantined hospital, flooded subway tunnels, a raider-held power plant, the fallen wall itself and the Bloom, where the city is being eaten alive. Eight weapons, from a fire axe to a flamethrower. Three bosses. Scavenge mode for endless generated runs where every exit asks the same question: extract, or go deeper? Play it in classic pixel art, or with every sprite at four times the detail.</p>
       <h3>Features</h3>
       <ul class="features">
         <li>Seven hand-built zones and three bosses</li>
@@ -136,7 +140,7 @@
         <div class="card"><video controls preload="none" poster="../promo/video/reel_hires.jpg" width="540" height="960"><source src="../promo/video/reel_hires.mp4" type="video/mp4"></video>
           <div class="meta"><b>Classic vs High</b><span>12 s · the same shambler in both art modes</span><br><a class="dl" href="../promo/video/reel_hires.mp4" download>Download</a></div></div>
         <div class="card"><video controls preload="none" poster="../promo/video/reel_warden.jpg" width="540" height="960"><source src="../promo/video/reel_warden.mp4" type="video/mp4"></video>
-          <div class="meta"><b>Meet the Warden</b><span>12 s · the Rotline's commander, still on duty</span><br><a class="dl" href="../promo/video/reel_warden.mp4" download>Download</a></div></div>
+          <div class="meta"><b>Meet the Warden</b><span>12 s · the Wall's commander, still on duty</span><br><a class="dl" href="../promo/video/reel_warden.mp4" download>Download</a></div></div>
         <div class="card"><video controls preload="none" poster="../promo/video/reel_comic.jpg" width="540" height="960"><source src="../promo/video/reel_comic.mp4" type="video/mp4"></video>
           <div class="meta"><b>Motion comic: Day Zero</b><span>23 s · Issue #1, panel by panel</span><br><a class="dl" href="../promo/video/reel_comic.mp4" download>Download</a></div></div>
       </div>
@@ -150,11 +154,12 @@
 
     <section id="brand">
       <h2>Logos and brand</h2>
-      <p>The wordmark is hand-lettered pixel art: scale it only by whole numbers, nearest-neighbour, with clear space of one letter height on every side.</p>
+      <p>The wordmark is hand-lettered pixel art: scale it only by whole numbers, nearest-neighbour, with clear space of one stroke (9 px at 1×) on every side.</p>
+      <p class="note" id="logo-note" hidden>The game was called Rotline until December 2026. The new WALLROT logo is being drawn; the downloads appear here when it's done.</p>
       <div class="grid logos">
-        <div class="card"><img class="pixel" src="../promo/out/logo_x4.png" alt="Rotline logo, 4×" loading="lazy"><div class="meta"><b>Logo ×4</b><span>1024 × 256, transparent</span><br><a class="dl" href="../promo/out/logo_x4.png" download>Download</a></div></div>
-        <div class="card"><img class="pixel" src="../promo/out/logo_x8.png" alt="Rotline logo, 8×" loading="lazy"><div class="meta"><b>Logo ×8</b><span>2048 × 512, transparent</span><br><a class="dl" href="../promo/out/logo_x8.png" download>Download</a></div></div>
-        <div class="card"><img class="pixel" src="../promo/out/logo_x4_dark.png" alt="Rotline logo on Night" loading="lazy"><div class="meta"><b>Logo ×4 on Night</b><span>1024 × 256</span><br><a class="dl" href="../promo/out/logo_x4_dark.png" download>Download</a></div></div>
+        <div class="card" data-art="assets/ui/ui_logo.png"><img class="pixel" src="../promo/out/logo_x4.png" alt="Wallrot logo, 4×" loading="lazy"><div class="meta"><b>Logo ×4</b><span>1024 × 256, transparent</span><br><a class="dl" href="../promo/out/logo_x4.png" download>Download</a></div></div>
+        <div class="card" data-art="assets/ui/ui_logo.png"><img class="pixel" src="../promo/out/logo_x8.png" alt="Wallrot logo, 8×" loading="lazy"><div class="meta"><b>Logo ×8</b><span>2048 × 512, transparent</span><br><a class="dl" href="../promo/out/logo_x8.png" download>Download</a></div></div>
+        <div class="card" data-art="assets/ui/ui_logo.png"><img class="pixel" src="../promo/out/logo_x4_dark.png" alt="Wallrot logo on Night" loading="lazy"><div class="meta"><b>Logo ×4 on Night</b><span>1024 × 256</span><br><a class="dl" href="../promo/out/logo_x4_dark.png" download>Download</a></div></div>
         <div class="card"><img class="pixel" src="../promo/out/avatar.png" alt="The scavenger, the game's status-bar portrait" loading="lazy"><div class="meta"><b>Avatar</b><span>1024 × 1024, the status-bar portrait</span><br><a class="dl" href="../promo/out/avatar.png" download>Download</a></div></div>
       </div>
       <h3>Colours</h3>
@@ -173,10 +178,11 @@
     <section id="comic">
       <h2>The comic</h2>
       <div class="comic">
-        <a href="../promo/comic/issue-01/rotline-issue-01-day-zero-reader.pdf"><img src="../promo/comic/issue-01/social/part-01/slide-01.png" alt="Rotline #1: Day Zero, the cover" loading="lazy" width="1080" height="1440"></a>
+        <a href="../promo/comic/issue-01/rotline-issue-01-day-zero-reader.pdf" data-pdf><img src="../promo/comic/issue-01/social/part-01/slide-01.png" alt="Wallrot #1: Day Zero, the cover" loading="lazy" width="1080" height="1440"></a>
         <div>
-          <p><b style="color:var(--bone)">ROTLINE #1: DAY ZERO.</b> Eleven years before the game, paramedics Morrow and Dana Reyes answer a call to St. Agnes Hospital on the night the Rot wakes up. The first issue of a six-issue prequel that ends where the game begins.</p>
-          <p><a href="../promo/comic/issue-01/rotline-issue-01-day-zero-reader.pdf">Read Issue #1 (PDF)</a> · <a href="https://github.com/CptNope/Rotline/tree/main/promo/comic/issue-01/pages">Print-size pages</a> · <a href="https://github.com/CptNope/Rotline/tree/main/promo/comic/issue-01/social">Phone slides</a></p>
+          <p><b style="color:var(--bone)">WALLROT #1: DAY ZERO.</b> Eleven years before the game, paramedics Morrow and Dana Reyes answer a call to St. Agnes Hospital on the night the Rot wakes up. The first issue of a six-issue prequel that ends where the game begins.</p>
+          <p class="note" data-art-missing="assets/ui/ui_logo.png">This issue came out under the game's old name, Rotline. A re-lettered Wallrot edition follows the new logo.</p>
+          <p><a href="../promo/comic/issue-01/rotline-issue-01-day-zero-reader.pdf" data-pdf>Read Issue #1 (PDF)</a> · <a href="https://github.com/CptNope/Wallrot/tree/main/promo/comic/issue-01/pages">Print-size pages</a> · <a href="https://github.com/CptNope/Wallrot/tree/main/promo/comic/issue-01/social">Phone slides</a></p>
           <p class="note">The comic's art is AI-generated illustration, reviewed and corrected by hand, and lettered separately. It isn't gameplay.</p>
         </div>
       </div>
@@ -184,15 +190,27 @@
 
     <section id="contact">
       <h2>Contact and use</h2>
-      <p>Press, streamers and creators may use everything on this page to write about, stream or review Rotline. Please don't edit the screenshots or footage.</p>
-      <p>Press contact: Jeremy Anderson, via <a href="https://github.com/CptNope/Rotline/issues">GitHub</a>.</p>
+      <p>Press, streamers and creators may use everything on this page to write about, stream or review Wallrot. Please don't edit the screenshots or footage.</p>
+      <p>Press contact: Jeremy Anderson, via <a href="https://github.com/CptNope/Wallrot/issues">GitHub</a>.</p>
       <p class="note">Screenshots and video are real captures from the game, recorded by <code>npm run capture</code>; nothing in them is painted over or generated. AI-generated art (the game's pixel art, finished by hand, and the comic) is labelled as such.</p>
     </section>
   </main>
 
-  <footer>Rotline · <a href="../">Play free</a> · <a href="https://github.com/CptNope/Rotline">Source on GitHub</a></footer>
+  <footer>Wallrot · <a href="../">Play free</a> · <a href="https://github.com/CptNope/Wallrot">Source on GitHub</a></footer>
 
   <script>
+    // Art that's waiting to be redrawn (the logo, after the rename) is left out of
+    // assets/present.json; until it's back, show the name in type and hide the old downloads.
+    fetch('../assets/present.json').then((r) => r.json()).then((present) => {
+      const have = new Set(present);
+      for (const el of document.querySelectorAll('[data-art]')) {
+        if (have.has(el.dataset.art)) continue;
+        el.hidden = true;
+        if (el.classList.contains('logo')) document.querySelector('h1.wordmark').hidden = false;
+        else document.getElementById('logo-note').hidden = false;
+      }
+      for (const el of document.querySelectorAll('[data-art-missing]')) el.hidden = have.has(el.dataset.artMissing);
+    }).catch(() => {});
     // The screenshot list, in the order of the press kit.
     const SHOTS = [
       ['s01_main_street', 'Main Street at dusk, the first shamblers coming'],

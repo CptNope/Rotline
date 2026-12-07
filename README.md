@@ -1,12 +1,12 @@
-# Rotline
+# Wallrot
 
-**[Press kit](https://cptnope.github.io/Rotline/press/)**: trailer, short videos, screenshots and logos.
+**[Press kit](https://cptnope.github.io/Wallrot/press/)**: trailer, short videos, screenshots and logos.
 
 A retro first-person zombie-survival shooter for the browser, in the style of 1990s boomer shooters. A 2.5D raycaster, palette-locked pixel art, a hand-built scripted campaign and a procedural Scavenge mode.
 
 > **Status: the whole campaign is playable: seven levels, three bosses and an ending, with sound, menus and a level editor. Art in progress.** The engine, all 8 weapons, every enemy type, scripting, all seven campaign levels, from Main Street to the Hive Heart, synthesized sound effects and music, and in-game settings work today. Anything not drawn yet shows as placeholder art, and real sprites replace it with no code changes. See the [roadmap](ROADMAP.md).
 
-Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Rotline**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
+Eleven years ago a fungal plague, **the Rot**, started raising the dead. The military walled off the city behind a quarantine perimeter, **the Wall**, and then lost it. You're a scavenger crossing seven zones of the dead city to reach the last evacuation point beyond the wall.
 
 ## Play
 
@@ -59,7 +59,7 @@ The game is plain ES modules with no build step, so edit and reload.
 | Assets | 678 images in 263 assets; 151 for the vertical slice |
 | Levels | Hand-built scripted campaign plus procedural Scavenge runs, one level format ([ADR 0007](docs/adr/0007-shared-level-file-format.md), [ADR 0009](docs/adr/0009-campaign-handbuilt-scavenge-procedural.md)) |
 | Content | 7 zones, 8 weapons, 11 enemy types, 3 bosses |
-| Levels built | Z1 Main Street, Z2 The Overpass, Z3 St. Agnes Hospital, Z4 The Underline with the first boss, Z5 The Foundry, Z6 The Rotline with the second boss, Z7 The Bloom with the final boss: the whole campaign, start to ending (gear carries over between levels) |
+| Levels built | Z1 Main Street, Z2 The Overpass, Z3 St. Agnes Hospital, Z4 The Underline with the first boss, Z5 The Foundry, Z6 The Wall with the second boss, Z7 The Bloom with the final boss: the whole campaign, start to ending (gear carries over between levels) |
 | Sound | Every effect and each zone's music synthesized in code; recordings can replace any of them ([ADR 0014](docs/adr/0014-synthesized-audio-with-overrides.md)) |
 | Tools | Browser level editor with live problem checks and one-key playtest ([ADR 0013](docs/adr/0013-browser-level-editor.md)); level import and export in the game |
 | License | [MIT](LICENSE) |
@@ -139,7 +139,7 @@ An AI agent generating sprites should start with [AGENTS.md](AGENTS.md). A perso
 | St. Agnes Hospital | Z3 | Abandoned quarantine ward |
 | The Underline | Z4 | Flooded subway and sewers |
 | The Foundry | Z5 | Dead power plant |
-| The Rotline | Z6 | Overrun military perimeter |
+| The Wall | Z6 | Overrun military perimeter |
 | The Bloom | Z7 | The city eaten by living fungus |
 
 ## Documentation

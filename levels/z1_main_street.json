@@ -183,7 +183,7 @@
   ],
   "triggers": [
     { "id": "t_intro", "rect": [1, 10, 4, 6], "actions": [
-      { "do": "message", "text": "The Rotline is east. Find a way through.", "seconds": 4 }
+      { "do": "message", "text": "The Wall is east. Find a way through.", "seconds": 4 }
     ]},
     { "id": "t_shotgun", "rect": [3, 6, 3, 3], "actions": [
       { "do": "message", "text": "Something is moving in the store." },

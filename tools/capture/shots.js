@@ -12,9 +12,9 @@ let startT = 0; // when recording started, for clips that time events from there
 
 const AMMO = { '9mm': 200, shells: 60, rifle: 300, nails: 300, fuel: 300, bombs: 10 };
 
-/** Walk to the Rotline courtyard's entrance, which switches on the floodlights and wakes the Warden. */
+/** Walk to the Wall courtyard's entrance, which switches on the floodlights and wakes the Warden. */
 async function wakeWarden(d) {
-  await d.level('z6_rotline', { at: [41.5, 18.5, 180] });
+  await d.level('z6_wall', { at: [41.5, 18.5, 180] });
   await d.settle(1); // the trigger: the gate slams, the floodlights come on, he rises
 }
 
@@ -219,7 +219,7 @@ export const SHOTS = {
   } },
 
   c_warden: { kind: 'clip', seconds: 9, title: 'The Warden: floodlights on, then the fight', async run(d) {
-    await d.level('z6_rotline', { at: [43.5, 18.5, 180] });
+    await d.level('z6_wall', { at: [43.5, 18.5, 180] });
     d.arm('wpn_rifle', AMMO);
     d.recording = true;
     d.place(41.5, 18.5, 180); // over the courtyard's threshold: the trigger fires on camera

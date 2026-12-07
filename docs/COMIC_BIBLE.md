@@ -1,6 +1,6 @@
 # Comic bible
 
-*ROTLINE*, the comic: a six-issue prequel that ends where the game begins. It promotes the game on social media one panel per slide, and it holds together as a printable comic. This is the direction. The cast, places and every panel of the scripted issues are data in [`tools/promo-source.mjs`](../tools/promo-source.mjs). Every prompt, ready to paste with its references and lettering, is in [PROMO_PROMPTS.md](PROMO_PROMPTS.md).
+*WALLROT*, the comic: a six-issue prequel that ends where the game begins. It promotes the game on social media one panel per slide, and it holds together as a printable comic. This is the direction. The cast, places and every panel of the scripted issues are data in [`tools/promo-source.mjs`](../tools/promo-source.mjs). Every prompt, ready to paste with its references and lettering, is in [PROMO_PROMPTS.md](PROMO_PROMPTS.md).
 
 - [The series](#the-series)
 - [Story and tone](#story-and-tone)
@@ -19,19 +19,19 @@
 | # | Title | Story | Status |
 | --- | --- | --- | --- |
 | 1 | **Day Zero** | Eleven years ago: paramedics Morrow and Dana Reyes answer a call to St. Agnes on the night the Rot wakes up. Morrow finds the fire axe; Dana gives Morrow the red bandana. | Drawn and lettered (`promo/comic/issue-01/`) |
-| 2 | **The Wall** | The first weeks behind the Rotline. Colonel Marsh holds the gate; Morrow gets the scar on the left cheek pulling a girl off the wire; the wall falls. | Scripted: 31 panels |
+| 2 | **Forty-One Days** | The first weeks behind the Wall. Colonel Marsh holds the gate; Morrow gets the scar on the left cheek pulling a girl off the wire; the wall falls. | Scripted: 31 panels |
 | 3 | **Eleven Winters** | Morrow becomes the Scavenger (the shaved head), crosses Brann's raiders at the Foundry and takes their shotgun. | Scripted: 31 panels |
-| 4 | **The Warden** | The Rotline's command post: Colonel Marsh is still on duty, swollen with fungus, his arm a rotary gun. The Scavenger takes his radio. | Scripted: 30 panels |
+| 4 | **The Warden** | The Wall's command post: Colonel Marsh is still on duty, swollen with fungus, his arm a rotary gun. The Scavenger takes his radio. | Scripted: 30 panels |
 | 5 | **The Underline** | Under the city for an antenna; Brann's ambush, and the Abomination in the flooded subway, which takes Brann. | Scripted: 30 panels |
 | 6 | **Last Call** | The radio speaks: one evac flight beyond the Bloom, at dawn. The last page is the game's first shot. | Scripted: 22 panels |
 
-Each issue is a cover, 8 story pages and a back-cover ad (*Play ROTLINE free*). Every panel is scripted in `tools/promo-source.mjs`, and every prompt is in PROMO_PROMPTS.md. The story, page by page, is [below](#the-story-page-by-page).
+Each issue is a cover, 8 story pages and a back-cover ad (*Play WALLROT free*). Every panel is scripted in `tools/promo-source.mjs`, and every prompt is in PROMO_PROMPTS.md. The story, page by page, is [below](#the-story-page-by-page).
 
 **Why a prequel:** every issue sets up something you'll meet in the game: the axe, the bandana, the scar, St. Agnes, the Warden, the Abomination, the Hive Heart growing under the hospital. Issue #6 hands straight over to Main Street, and every issue ends on the game.
 
 ## Story and tone
 
-**Timeline.** Day Zero (#1) → the wall goes up the next morning → the first weeks and the fall of the Rotline (#2) → eleven winters (#3–#5) → the last night (#6) → the game.
+**Timeline.** Day Zero (#1) → the wall goes up the next morning → the first weeks and the fall of the Wall (#2) → eleven winters (#3–#5) → the last night (#6) → the game.
 
 **Tone.** Horror with a heart. The dead are frightening and the city is grim, but the story is about one promise: Dana's *find the way out*. The red bandana stands for it and is always red, even in a panel with no other colour.
 
@@ -58,7 +58,7 @@ Morrow changes across the series, so each stage is its own entry with its own sh
 | **Colonel Marsh** | 2, 4 | 50s, grey moustache, peaked cap, olive greatcoat, gloves | Holds the gate in #2; becomes the Warden. |
 | **The Warden** | 4, 6 | Marsh infected: towering, grey rotting skin, glowing green eyes under the cap, red-capped fungus at the shoulders, right arm fused into a rotary gun | The Z6 boss. |
 | **Brann** | 3, 5 | Raider boss: scrap-plate armour over a leather apron, welding mask pushed up, burn scars, red sash on the left arm, a firebomb | Leads the Foundry raiders; the Abomination takes him in #5. |
-| **Rotline soldier, Foundry raider** | 2; 3, 5 | Fatigues, helmet and round-lensed gas mask; scrap armour and a battered gas mask | Faces always masked, so they never drift toward the lead. |
+| **Quarantine soldier, Foundry raider** | 2; 3, 5 | Fatigues, helmet and round-lensed gas mask; scrap armour and a battered gas mask | Faces always masked, so they never drift toward the lead. |
 | **Shambler, Runner, Crawler, infected dog** | as listed in the source | As in the game: glowing green eyes, grey-green skin; office shirts, hi-vis vests, scrubs; tracksuits | Same designs as the game's enemies. |
 | **The Abomination** | 5 | A fused mass of a dozen bodies, many arms and heads, dragging itself on its hands | The Z4 boss. |
 | **The Hive Heart** | 6 | A giant fungal heart grown into a collapsed building, bony plates, tendrils, a cluster of green eyes | The Z7 boss: what grew under St. Agnes in #1. |
@@ -68,7 +68,7 @@ The game's own enemy reference sheets (`art-source/references/enm_*_ref.png`) ar
 
 ## Places
 
-Canon descriptions live in `PLACES` in the source, and each has a location reference sheet. The places are St. Agnes outside, its corridors and its boiler room, the ambulance cab and the back of the ambulance, Main Street, a rooftop, the Rotline, the survivor camp under it and its command post, the Scavenger's hideout (the same room as the intro's radio card), the Foundry, the Underline and the Bloom. They match the game's zones, so a reader who plays recognises them.
+Canon descriptions live in `PLACES` in the source, and each has a location reference sheet. The places are St. Agnes outside, its corridors and its boiler room, the ambulance cab and the back of the ambulance, Main Street, a rooftop, the Wall, the survivor camp under it and its command post, the Scavenger's hideout (the same room as the intro's radio card), the Foundry, the Underline and the Bloom. They match the game's zones, so a reader who plays recognises them.
 
 ## Look
 
@@ -114,7 +114,7 @@ What Issue #1 taught, and the scripts now do:
 All six issues are scripted. To change a panel, or to write a new issue (a seventh, a one-shot), work in `tools/promo-source.mjs` in the same form:
 
 ```js
-P('wide', 'medium', ['morrow_then', 'marsh'], 'rotline',
+P('wide', 'medium', ['morrow_then', 'marsh'], 'wall',
   'Morrow at the gate holding up a medical bag; Marsh looks down from the parapet, unmoved',
   'cold white floodlight, rain',
   { dialogue: [['MORROW', 'We have sick people. We need medicine.'], ['MARSH', 'The wall doesn\'t open.']] }),
@@ -133,15 +133,15 @@ Then run `npm run build:promo`. It refuses unknown characters or places, a chara
 
 *Issue #1 is in the source and drawn. Issues 2–6:*
 
-**#2 The Wall.** 1: week three, nine thousand people camped under the wall; Morrow treats the sick out of the old ambulance, with three days of antibiotics left. 2: the loudspeaker (*no one leaves*); Colonel Marsh on the parapet, counting fewer each night. 3: Morrow asks at the gate; Marsh: *The wall doesn't open.* 4: night, the camp rushes the wall; Morrow pulls a girl in a yellow raincoat off the wire, and the wire opens Morrow's left cheek. 5: twelve stitches by firelight, the scar in a cracked mirror, a mug of something hot from the girl. 6: week six, the Bloom splits the concrete under the checkpoint and the soldiers turn. 7: the wall falls after forty-one days; Marsh holds the parapet alone until a spore cloud swallows him. 8: Morrow leaves the ambulance and walks into the dead city: *Nobody came back for the rest of us.*
+**#2 Forty-One Days.** 1: week three, nine thousand people camped under the wall; Morrow treats the sick out of the old ambulance, with three days of antibiotics left. 2: the loudspeaker (*no one leaves*); Colonel Marsh on the parapet, counting fewer each night. 3: Morrow asks at the gate; Marsh: *The wall doesn't open.* 4: night, the camp rushes the wall; Morrow pulls a girl in a yellow raincoat off the wire, and the wire opens Morrow's left cheek. 5: twelve stitches by firelight, the scar in a cracked mirror, a mug of something hot from the girl. 6: week six, the Bloom splits the concrete under the checkpoint and the soldiers turn. 7: the wall falls after forty-one days; Marsh holds the parapet alone until a spore cloud swallows him. 8: Morrow leaves the ambulance and walks into the dead city: *Nobody came back for the rest of us.*
 
-**#3 Eleven Winters.** 1: the same rooftop through winter after winter; counting tins. 2: Morrow shaves their head with a mirror shard (*hair is something to grab*): the Scavenger. 3: the rules: never sleep below ground, never trust a fire you didn't light, never go back to St. Agnes, be quieter than them. 4: the Foundry in snow; medicine for shells; Brann calls the Scavenger *friend*. 5: Brann wants the rucksack too and throws his firebomb. 6: a fight up the catwalks; the Scavenger takes a raider's pump shotgun. 7: out over the wall into the snow with a scorched sleeve; Brann swears to find them. 8: a dead patrol car's radio: *…Rotline…*
+**#3 Eleven Winters.** 1: the same rooftop through winter after winter; counting tins. 2: Morrow shaves their head with a mirror shard (*hair is something to grab*): the Scavenger. 3: the rules: never sleep below ground, never trust a fire you didn't light, never go back to St. Agnes, be quieter than them. 4: the Foundry in snow; medicine for shells; Brann calls the Scavenger *friend*. 5: Brann wants the rucksack too and throws his firebomb. 6: a fight up the catwalks; the Scavenger takes a raider's pump shotgun. 7: out over the wall into the snow with a scorched sleeve; Brann swears to find them. 8: a dead patrol car's radio: *…the Wall…*
 
-**#4 The Warden.** 1: the Rotline by night, and a fresh tripwire. 2: the command post; Marsh's order on a loop; his photograph. 3: new shell casings, the dead laid out in rows, boot prints too big for a man. 4: the floodlights snap on: the Warden. *…Colonel.* 5: pinned behind sandbags (*a shotgun is a conversation; that gun was a speech*). 6: the axe through the generator cables; darkness, the siren, the dogs. 7: through the containers; the Warden goes back to his gate. 8: at dawn the Scavenger takes the radio. *He never left his post.* It needs an antenna, across the river.
+**#4 The Warden.** 1: the Wall by night, and a fresh tripwire. 2: the command post; Marsh's order on a loop; his photograph. 3: new shell casings, the dead laid out in rows, boot prints too big for a man. 4: the floodlights snap on: the Warden. *…Colonel.* 5: pinned behind sandbags (*a shotgun is a conversation; that gun was a speech*). 6: the axe through the generator cables; darkness, the siren, the dogs. 7: through the containers; the Warden goes back to his gate. 8: at dawn the Scavenger takes the radio. *He never left his post.* It needs an antenna, across the river.
 
 **#5 The Underline.** 1: down the flooded steps with a flare. 2: waist-deep, crawlers under the water. 3: Brann's ambush on the platform; the Scavenger takes a flamethrower from a dead raider. 4: the pump room; the tunnel drains; Brann has them cornered. 5: under the water was the Abomination, and it takes Brann. 6: a running fight along the platforms as acid eats the floor. 7: a diesel tank and the last of the fuel: it burns. 8: daylight; the antenna cut from its mast.
 
-**#6 Last Call.** 1: the antenna on the rooftop where it all started; the radio warms up in the hideout. 2: Evac Control: one flight, beyond the Bloom, at dawn. 3: the axe, the pistol, the empty shotgun left behind; the bandana knotted. 4: memory: Dana, *find the way out*. *Took me eleven years, Dana.* 5: the route on the map, seven zones. 6: the ground is breathing: what grew under St. Agnes is the Hive Heart now. 7: dusk on Main Street; the dead turn toward the sound. 8: the game's first shot, as a splash: *Seven zones. One night.* Back cover: play ROTLINE.
+**#6 Last Call.** 1: the antenna on the rooftop where it all started; the radio warms up in the hideout. 2: Evac Control: one flight, beyond the Bloom, at dawn. 3: the axe, the pistol, the empty shotgun left behind; the bandana knotted. 4: memory: Dana, *find the way out*. *Took me eleven years, Dana.* 5: the route on the map, seven zones. 6: the ground is breathing: what grew under St. Agnes is the Hive Heart now. 7: dusk on Main Street; the dead turn toward the sound. 8: the game's first shot, as a splash: *Seven zones. One night.* Back cover: play WALLROT.
 
 ## Pages and lettering
 
@@ -162,7 +162,7 @@ On social media the comic is posted **one panel per slide**: 1080 × 1440 (3:4),
 
 - Fit the panel to the slide's width on Night (`#0B0A0C`), centred. A tall panel fills the slide.
 - Re-letter it for a phone: balloons inside the slide's safe zone (150 px clear at the top and bottom), text about 44 px.
-- Slide 1 is the cover. The last slide is *To be continued* with the next issue's title and *Play ROTLINE free: link in bio*.
+- Slide 1 is the cover. The last slide is *To be continued* with the next issue's title and *Play WALLROT free: link in bio*.
 - A carousel takes up to 20 slides, so an issue posts as two parts (pages 1–4 and 5–8), a few days apart.
 - The motion-comic Reel (`reel_comic`) pans across the same panels with balloons popping in and the game's music underneath.
 

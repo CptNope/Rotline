@@ -1,10 +1,14 @@
 # Changelog
 
-All notable changes to Rotline are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
+All notable changes to Wallrot (called Rotline until December 2026) are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
 Everything so far, newest first within each section. Nothing has been tagged yet.
+
+### Changed
+
+- **The game is now Wallrot.** Another zombie shooter called Rotline is on itch.io, so the game, the repository and the site take a new name. In the story the quarantine perimeter is now simply **the Wall** (zone 6 is The Wall, `levels/z6_wall.json`); the plague is still the Rot. Comic issue #2 is now *Forty-One Days*. Saves, settings and Scavenge records carry over: anything saved under `rotline.*` is copied to `wallrot.*` once, and old `?level=z6_rotline` links still open the level. The palette files are `assets/palette/wallrot.*`. The logo family is marked to redraw as WALLROT (WALL holds above the line, ROT has rotted through) and is hidden from the game until then, which shows the name in type meanwhile. What's left is in the [roadmap](ROADMAP.md#after-the-rename). Entries below this one use the old name.
 
 ### Added
 

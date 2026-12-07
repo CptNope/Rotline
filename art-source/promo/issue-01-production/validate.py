@@ -38,7 +38,7 @@ for p in social:assert Image.open(p).size==(1080,1440)
 assert len(list((OUT/'social').glob('slide-*.png')))==30
 assert len(list((OUT/'social/part-01').glob('*.png')))==16
 assert len(list((OUT/'social/part-02').glob('*.png')))==18
-pdf=OUT/'rotline-issue-01-day-zero.pdf';reader=PdfReader(pdf);assert len(reader.pages)==10
+pdf=OUT/'wallrot-issue-01-day-zero.pdf';reader=PdfReader(pdf);assert len(reader.pages)==10
 writer=PdfWriter()
 for page in reader.pages:
  w=float(page.mediabox.width);h=float(page.mediabox.height);page.trimbox=RectangleObject([9,9,w-9,h-9]);page.bleedbox=RectangleObject([0,0,w,h]);writer.add_page(page)

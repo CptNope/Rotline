@@ -114,11 +114,11 @@ async function captureOne(id) {
     return;
   }
   await page.goto(`http://localhost:${PORT}/?${BASE}${job.query ? `&${job.query}` : ''}`);
-  await page.waitForFunction(() => window.rotline && window.rotline.capture, null, { timeout: 60000 });
+  await page.waitForFunction(() => window.wallrot && window.wallrot.capture, null, { timeout: 60000 });
   const wav = await page.evaluate(async (id) => {
     const [{ Director }, { SHOTS }] = await Promise.all([import('/tools/capture/director.js'), import('/tools/capture/shots.js')]);
     const job = SHOTS[id];
-    const d = new Director(window.rotline, { frame: (u) => window.__frame(u), still: (n, u) => window.__still(n, u), page: (n) => window.__page(n) });
+    const d = new Director(window.wallrot, { frame: (u) => window.__frame(u), still: (n, u) => window.__still(n, u), page: (n) => window.__page(n) });
     const audible = job.kind === 'clip' || job.kind === 'audio';
     if (audible) d.sound(job.seconds + 4);
     await job.run(d);

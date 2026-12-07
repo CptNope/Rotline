@@ -66,9 +66,12 @@ for (const asset of manifest.assets) {
       byTier[asset.tier][1]++;
       const path = join(ROOT, file);
       if (!existsSync(path)) continue;
-      present.push(file); // the game still shows the old version until the new one lands
-      if (asset.redraw && sha256(path) === asset.redraw.replaces) {
-        toRedraw.push(`${file}: ${asset.redraw.why}`);
+      const stale = asset.redraw && sha256(path) === asset.redraw.replaces;
+      // The game shows the old version until the new one lands, unless the redraw says to
+      // hide it (the old one is wrong, not just older: it has the game's old name on it).
+      if (!(stale && asset.redraw.hide)) present.push(file);
+      if (stale) {
+        toRedraw.push(`${file}: ${asset.redraw.why}${asset.redraw.hide ? ' (hidden from the game until then)' : ''}`);
         continue;
       }
       byTier[asset.tier][0]++;

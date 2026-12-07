@@ -11,7 +11,7 @@
 // `captions`: [text] for the whole segment, or [[text, from, to]] in seconds within it.
 // Captions are lettered in the game's own 8 × 8 font at ×5, as the press kit asks; | breaks a line.
 
-const URL = 'CPTNOPE.GITHUB.IO/ROTLINE';
+const URL = 'CPTNOPE.GITHUB.IO/WALLROT';
 const END = (line, seconds = 3) => ({ card: true, seconds, captions: [line], sub: URL });
 
 export const REELS = {
@@ -47,7 +47,7 @@ export const REELS = {
   ] },
 
   reel_warden: { title: 'Meet the Warden', segments: [
-    { clip: 'c_warden', from: 0, seconds: 2.4, captions: ['THE ROTLINE'] },
+    { clip: 'c_warden', from: 0, seconds: 2.4, captions: ['THE WALL'] },
     { clip: 'c_warden', from: 2.4, seconds: 6.4, captions: [['HE NEVER|LEFT HIS POST', 0, 3.4], ['THE WARDEN', 3.4, 6.4]] },
     END('PLAY FREE IN|YOUR BROWSER'),
   ] },

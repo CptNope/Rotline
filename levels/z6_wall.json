@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "id": "z6_rotline",
-  "name": "The Rotline",
+  "id": "z6_wall",
+  "name": "The Wall",
   "zone": "Z6",
   "size": [72, 48],
   "sky": "sky_night",
@@ -291,7 +291,7 @@
   ],
   "triggers": [
     { "id": "t_intro", "rect": [3, 42, 7, 5], "actions": [
-      { "do": "message", "text": "The Rotline. The wall they built to keep the Rot in. The evac point is past the inner gate.", "seconds": 4 }
+      { "do": "message", "text": "The Wall. They built it to keep the Rot in. The evac point is past the inner gate.", "seconds": 4 }
     ]},
     { "id": "t_tripwire", "rect": [3, 30, 28, 1], "actions": [
       { "do": "alarm", "on": true },

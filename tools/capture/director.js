@@ -11,7 +11,7 @@ const FPS = 30;
 
 export class Director {
   /**
-   * @param game  window.rotline in a page opened with ?capture=1
+   * @param game  window.wallrot in a page opened with ?capture=1
    * @param out   { frame(dataUrl), still(name, dataUrl) } from the runner
    */
   constructor(game, out) {

@@ -27,4 +27,4 @@ createServer((req, res) => {
   }
   res.writeHead(200, { 'Content-Type': TYPES[extname(path)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
   createReadStream(path).pipe(res);
-}).listen(PORT, () => console.log(`Rotline at http://localhost:${PORT}`));
+}).listen(PORT, () => console.log(`Wallrot at http://localhost:${PORT}`));

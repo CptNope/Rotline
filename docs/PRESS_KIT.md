@@ -1,6 +1,6 @@
 # Press kit and social media
 
-How Rotline presents itself outside the game: the facts, the words, the brand, and the art for press, storefronts and social media. Every image job, with its prompt, size and copy, is in [PROMO_PROMPTS.md](PROMO_PROMPTS.md), generated from [`tools/promo-source.mjs`](../tools/promo-source.mjs). The comic has its own bible: [COMIC_BIBLE.md](COMIC_BIBLE.md).
+How Wallrot presents itself outside the game: the facts, the words, the brand, and the art for press, storefronts and social media. Every image job, with its prompt, size and copy, is in [PROMO_PROMPTS.md](PROMO_PROMPTS.md), generated from [`tools/promo-source.mjs`](../tools/promo-source.mjs). The comic has its own bible: [COMIC_BIBLE.md](COMIC_BIBLE.md).
 
 - [What's in the kit](#whats-in-the-kit)
 - [Fact sheet](#fact-sheet)
@@ -33,11 +33,11 @@ How Rotline presents itself outside the game: the facts, the words, the brand, a
 
 | | |
 | --- | --- |
-| Title | Rotline |
+| Title | Wallrot |
 | Genre | Retro first-person shooter, zombie survival |
 | Platform | Web browser (desktop Chrome, Edge, Firefox, Safari). No install |
 | Price | Free |
-| Play | https://cptnope.github.io/Rotline/ |
+| Play | https://cptnope.github.io/Wallrot/ |
 | Developer | Jeremy Anderson |
 | Status | In development: the full campaign (seven levels, three bosses) and Scavenge mode are playable; art is being finished |
 | Release date | To be announced |
@@ -48,11 +48,11 @@ How Rotline presents itself outside the game: the facts, the words, the brand, a
 
 **One line (under 140 characters).** A 1990s-style zombie shooter you play in your browser. Cross seven zones of the dead city. Reach the wall.
 
-**Short (about 60 words).** Eleven years after the Rot raised the dead, the last evac flight leaves tonight from beyond the quarantine wall. Rotline is a retro first-person shooter with chunky pixel art, eight weapons and three bosses, across seven hand-built zones. When the campaign is done, Scavenge mode throws generated floors at you: extract with your score, or go deeper and risk it all.
+**Short (about 60 words).** Eleven years after the Rot raised the dead, the last evac flight leaves tonight from beyond the quarantine wall. Wallrot is a retro first-person shooter with chunky pixel art, eight weapons and three bosses, across seven hand-built zones. When the campaign is done, Scavenge mode throws generated floors at you: extract with your score, or go deeper and risk it all.
 
-**Long (about 150 words).** Eleven years ago a fungal plague called the Rot started raising the dead. The army walled the city in with floodlights and razor wire, the Rotline, and then lost it. You are a scavenger who has survived eleven winters inside. Tonight the radio says one last evac flight leaves from beyond the wall, and you have seven zones of dead city between you and it.
+**Long (about 150 words).** Eleven years ago a fungal plague called the Rot started raising the dead. The army walled the city in with floodlights and razor wire, the Wall, and then lost it. You are a scavenger who has survived eleven winters inside. Tonight the radio says one last evac flight leaves from beyond the wall, and you have seven zones of dead city between you and it.
 
-Rotline is a 1990s-style first-person shooter that runs in any modern browser. Fight through sooty storefronts, a wrecked overpass, a quarantined hospital, flooded subway tunnels, a raider-held power plant, the fallen wall itself and the Bloom, where the city is being eaten alive. Eight weapons, from a fire axe to a flamethrower. Three bosses. Scavenge mode for endless generated runs where every exit asks the same question: extract, or go deeper? Play it in classic pixel art, or with every sprite at four times the detail.
+Wallrot is a 1990s-style first-person shooter that runs in any modern browser. Fight through sooty storefronts, a wrecked overpass, a quarantined hospital, flooded subway tunnels, a raider-held power plant, the fallen wall itself and the Bloom, where the city is being eaten alive. Eight weapons, from a fire axe to a flamethrower. Three bosses. Scavenge mode for endless generated runs where every exit asks the same question: extract, or go deeper? Play it in classic pixel art, or with every sprite at four times the detail.
 
 **Features.**
 - Seven hand-built zones and three bosses
@@ -66,7 +66,7 @@ Rotline is a 1990s-style first-person shooter that runs in any modern browser. F
 
 ## Brand
 
-**Logo.** "The Line": concrete capitals cut by a hazard-striped quarantine line, rotting below it, breached under the I ([construction in the art bible](ART_BIBLE.md#logo)). Always the hand-lettered pixel wordmark (`assets/ui/ui_logo.png`), never redrawn or typed. Use the exports in `promo/out/`: the wordmark ×4 (1024 × 256) and ×8 (2048 × 512), the one-colour version (`logo_mono_*`) for watermarks and merch, and the mark (`mark_x16`, `mark_avatar`) for app icons and profile pictures. Scale only by whole numbers with nearest-neighbour. Keep clear space of one stroke (9 px at 1×, so 36 px at ×4) on every side. Smallest use: ×2 (512 px wide) for the wordmark; below that, the mark. The 2 px outline lets it sit on busy art; don't add bands, glows or shadows.
+**Logo.** WALLROT in concrete capitals cut by a hazard-striped quarantine line: WALL holds above it, and past a breach at the seam ROT has rotted through ([construction in the art bible](ART_BIBLE.md#logo)). The game was called Rotline until December 2026; older material uses that name. Always the hand-lettered pixel wordmark (`assets/ui/ui_logo.png`), never redrawn or typed. Use the exports in `promo/out/`: the wordmark ×4 (1024 × 256) and ×8 (2048 × 512), the one-colour version (`logo_mono_*`) for watermarks and merch, and the mark (`mark_x16`, `mark_avatar`) for app icons and profile pictures. Scale only by whole numbers with nearest-neighbour. Keep clear space of one stroke (9 px at 1×, so 36 px at ×4) on every side. Smallest use: ×2 (512 px wide) for the wordmark; below that, the mark. The 2 px outline lets it sit on busy art; don't add bands, glows or shadows.
 
 **Colours.** All from the game palette:
 
@@ -121,7 +121,7 @@ The same pipeline as the game art ([ART_BIBLE.md](ART_BIBLE.md#pipeline)), endin
 ```mermaid
 flowchart LR
     G[Generate large<br/>with the prompt<br/>from PROMO_PROMPTS] --> D[Downscale to<br/>the canvas]
-    D --> Q[Quantise to<br/>rotline.gpl]
+    D --> Q[Quantise to<br/>wallrot.gpl]
     Q --> C[Clean up by hand<br/>faces, eyes, silhouettes]
     C --> M[Save the master<br/>promo/master/id.png]
     M --> E[npm run promo:export<br/>×5 nearest-neighbour]
@@ -129,7 +129,7 @@ flowchart LR
 ```
 
 1. **Generate** at the aspect the job lists, with its prompt and negative prompt. Attach `art-source/references/ui_face_ref.png` for anything with the scavenger in it, so they match the status-bar portrait. Save the raw to `art-source/promo/<id>/`.
-2. **Downscale** to the job's canvas: fit, crop to the composition the prompt describes, and keep the face and the eyes readable. Then quantise to `assets/palette/rotline.gpl` with dithering off.
+2. **Downscale** to the job's canvas: fit, crop to the composition the prompt describes, and keep the face and the eyes readable. Then quantise to `assets/palette/wallrot.gpl` with dithering off.
 3. **Clean up** like a sprite: hard outlines, glowing eyes in fullbright green, no stray pixels. A key art master is small (384 × 216 at most), so an hour of hand-cleaning goes a long way.
 4. **Save the master** at exactly the canvas size and run `npm run promo:export`. It refuses a master of the wrong size or with off-palette pixels.
 5. **Add the logo and copy** on top, at whole-number scale, inside the safe zone. Text is never in the master.
@@ -138,7 +138,7 @@ Derived images (platform banners, Steam) start from the finished key-art master:
 
 ## Screenshots and video
 
-Every screenshot and every frame of video is the game itself, recorded by a script. Nothing is painted over or generated. Everything is published on the press page, [`press/index.html`](../press/index.html), at `/Rotline/press/` on the site.
+Every screenshot and every frame of video is the game itself, recorded by a script. Nothing is painted over or generated. Everything is published on the press page, [`press/index.html`](../press/index.html), at `/Wallrot/press/` on the site.
 
 ```sh
 npm run capture          # all 14 screenshots and the gameplay clips (about 15 minutes)

@@ -1,4 +1,4 @@
-# ROTLINE #1: Day Zero — production sources
+# WALLROT #1: Day Zero — production sources (originally published as ROTLINE #1)
 
 The issue follows the existing30-panel script in promo/manifest.json and tools/promo-source.mjs. plan.json snapshots all exact issue and reference jobs. No game-code changes are required.
 
