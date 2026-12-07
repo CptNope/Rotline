@@ -1,0 +1,28 @@
+{
+  "upstreamCommit": "8c496c899bdeea47a17044c9987a0e6a2f8c76a5",
+  "kind": "AssetStore, exact fungal perimeter compatibility and existing Bloom kit references; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "perimeterMatchesOriginal": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z7",
+      "room": "overgrown street",
+      "field": "accent",
+      "weight": 1
+    },
+    {
+      "zone": "Z7",
+      "room": "nest",
+      "field": "walls",
+      "weight": 2
+    }
+  ],
+  "kitChangesRequired": false
+}

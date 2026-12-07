@@ -1,0 +1,20 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "tex_z7_fungus_b",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z7_fungus_b.png"
+    ],
+    "prompt": "seamless tileable dense fungal shelf growths with few mycelium threads texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: seamless64x64 native fungal wall filler for Wallrot's Bloom zone.\nRepository prompt: seamless tileable dense fungal shelf growths with few mycelium threads texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nReference1 fixes scale and material: overlapping horizontal shelf/bracket FUNGUS caps, muted olive/khaki tops, pale cream chipped lips, dark rusty brown undersides against charcoal/green mould. Match overall brightness, palette and chunky pixel density. Reference2 is exact palette.\nVariant B is DENSER: more tightly overlapping shelf clusters covering most of the wall, with only one or two short thin pale mycelium threads visible between them. Reduce the many long branching white threads of reference1. Irregular layered shelves8–24 native pixels wide and3–7 high, mixed sizes, no rigid rows or regular repeated disks. Fungi face the viewer as flat layered wall growth, no upright mushrooms/stems, no animals or faces. Caps can continue across boundaries to tile. Match original scale at all boundaries; no large central feature.\nSquare straight-on orthographic material texture, flat even upper-left highlights, no spotlight/vignette, no perspective, no glossy lighting or shadows cast into scenery. Opaque full bleed square; all edges tile seamlessly. Hard deliberate large pixel clusters for64x64, no fine grain/dithering/smooth gradients. No text, symbols, insignia or signage, no gore. NO glowing colours, no luminous mushrooms; cream lip highlights are normal matte palette colours.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "references": [
+    "assets/textures/walls/tex_z7_fungus.png",
+    "assets/palette/wallrot-swatch.png"
+  ],
+  "raw": "art-source/tex_z7_fungus_b/raw-v1.png"
+}

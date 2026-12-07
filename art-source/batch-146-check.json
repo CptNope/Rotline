@@ -1,0 +1,56 @@
+{
+  "id": "tex_z7_fungus_b",
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "perimeterMatchesOriginal": true,
+  "meanIntensityOriginalAndB": [
+    86.877,
+    84.764
+  ],
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "existingBloomKitReferencesVerified": true,
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "category levels omitted by current HD tools; native fallback",
+  "tier2": [
+    443,
+    450
+  ],
+  "remainingTier2Frames": [
+    {
+      "id": "pkp_ammo_pipebomb",
+      "file": "assets/sprites/pickups/pkp_ammo_pipebomb.png"
+    },
+    {
+      "id": "pkp_ammo_pipebomb_x3",
+      "file": "assets/sprites/pickups/pkp_ammo_pipebomb_x3.png"
+    },
+    {
+      "id": "wpk_nailgun",
+      "file": "assets/sprites/pickups/wpk_nailgun.png"
+    },
+    {
+      "id": "wpk_flamer",
+      "file": "assets/sprites/pickups/wpk_flamer.png"
+    },
+    {
+      "id": "wpk_pipebomb",
+      "file": "assets/sprites/pickups/wpk_pipebomb.png"
+    },
+    {
+      "id": "fx_pipebomb_fly",
+      "file": "assets/sprites/fx/fx_pipebomb_fly_f1.png"
+    },
+    {
+      "id": "fx_pipebomb_fly",
+      "file": "assets/sprites/fx/fx_pipebomb_fly_f2.png"
+    }
+  ]
+}
