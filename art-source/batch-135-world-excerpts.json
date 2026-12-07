@@ -1,0 +1,5 @@
+{
+  "upstream": "6e1ccd57da311f65c62b72419fd9e9f1650390b7",
+  "initial": "    this.level.walls.forEach((id, i) => { if (id === 'int_alarm') this.level.wallFrame[i] = 1; });",
+  "method": "setAlarm(on) {\n    if (on && !this.alarm) this.alarmT = 0; // sounds on the next tick, then every 9 s\n    this.alarm = on;\n    this.level.walls.forEach((id, i) => { if (id === 'int_alarm') this.level.wallFrame[i] = on ? -1 : 1; });\n    if (on) for (const t of this.things) if (t instanceof Enemy) t.wake(this);\n  }"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "int_alarm",
+  "canvas": [
+    64,
+    64
+  ],
+  "frames": 2,
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": [
+    20,
+    0
+  ],
+  "changedPixels": 463,
+  "outsideLensIdentical": true,
+  "oppositeEdgesMatch": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "category levels omitted by current HD tools; native fallback",
+  "tier2": [
+    428,
+    450
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "int_alarm",
+  "raw": "art-source/int_alarm/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "nearest-neighbour, normal palette with warm emission confined to red lens, no dithering; paired concrete edge cleanup; hand-authored lens remap for frame2",
+  "editedPixels": 463,
+  "frames": [
+    {
+      "frame": 1,
+      "file": "assets/sprites/doors/int_alarm_f1.png",
+      "fullbrightPixels": 20
+    },
+    {
+      "frame": 2,
+      "file": "assets/sprites/doors/int_alarm_f2.png",
+      "fullbrightPixels": 0
+    }
+  ]
+}

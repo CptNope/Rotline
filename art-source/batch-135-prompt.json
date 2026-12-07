@@ -1,0 +1,18 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "int_alarm",
+    "state": null,
+    "frames": 2,
+    "type": "generate",
+    "files": [
+      "assets/sprites/doors/int_alarm_f1.png",
+      "assets/sprites/doors/int_alarm_f2.png"
+    ],
+    "prompt": "seamless tileable wall-mounted red rotating alarm light on concrete texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: native64x64 wall-mounted alarm beacon texture for Wallrot, frame1 of a two-frame rotating signal.\nRepository prompt: seamless tileable wall-mounted red rotating alarm light on concrete texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nSpecific composition: square straight-on orthographic front view. A single compact RED rotating beacon lens on a worn gunmetal mounting plate, fixed to plain aged concrete. Red lens centered horizontally and slightly above the middle of the tile; broad red dome or round red lens with a few deliberate pixel highlight clusters on its left half to suggest the rotating reflector. Clearly readable silhouette at64 pixels; simple large pixel clusters, very little noise. No wires across tile boundaries. Entire background opaque concrete, filling square edge to edge and repeating seamlessly. Palette reference attached. Deep red #5A1014, #8C1C1E, #C03028 for the lens, one small hot orange #FF9A2E highlight and tiny pale yellow #FFF3B0 core, dark grey metal, neutral grey concrete. No green light. Flat even light on the wall, no halo or baked pool of light outside the red lens. No text, no signage, no icons, no numbers. Upper-left material highlights consistent with game art.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "reference": "assets/palette/wallrot-swatch.png",
+  "raw": "art-source/int_alarm/raw-v1.png"
+}

@@ -1,0 +1,20 @@
+{
+  "upstreamCommit": "6e1ccd57da311f65c62b72419fd9e9f1650390b7",
+  "kind": "AssetStore plus extracted World initial-alarm and setAlarm code; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "fullbrightPixels": [
+    20,
+    0
+  ],
+  "changedPixels": 463,
+  "onlyLensChanges": true,
+  "initialUsesDarkFrame": true,
+  "activeEnablesAnimation": true,
+  "offSelectsFrame2": true,
+  "enemiesWakeOnAlarm": true
+}
