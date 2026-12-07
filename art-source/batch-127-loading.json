@@ -1,0 +1,19 @@
+{
+  "kind": "workspace AssetStore and upstream skin.url with in-memory canvas; slider CSS contract inspected",
+  "upstreamCommit": "918010079315af165487ec4748c0fd3fec8e9b0e",
+  "real": 2,
+  "placeholders": 0,
+  "trackCanvas": [
+    32,
+    8
+  ],
+  "knobCanvas": [
+    8,
+    12
+  ],
+  "cssBorderSlice": 3,
+  "cssPngPixelsMatchNative": true,
+  "webkitAndMozSelectorsPresent": true,
+  "amberGripPixels": 12,
+  "browserCapture": false
+}

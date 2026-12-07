@@ -1,0 +1,80 @@
+{
+  "tool": "built-in imagegen",
+  "references": [
+    "assets/ui/ui_statusbar.png",
+    "assets/ui/ui_panel.png"
+  ],
+  "jobs": [
+    {
+      "id": "ui_slider",
+      "asset": {
+        "id": "ui_slider",
+        "category": "ui",
+        "tier": 2,
+        "canvas": [
+          32,
+          8
+        ],
+        "source": "ai",
+        "subject": "thin recessed metal slot, a dark groove with a bevelled rim 3 pixels wide",
+        "glow": false,
+        "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. Nine-slice with a 3 px border; it stretches to the width of the slider.",
+        "images": 1,
+        "tags": {
+          "role": "ui",
+          "zone": null
+        },
+        "jobs": [
+          {
+            "job": "ui_slider",
+            "state": null,
+            "frames": 1,
+            "type": "generate",
+            "files": [
+              "assets/ui/ui_slider.png"
+            ],
+            "prompt": "retro pixel art game interface element, thin recessed metal slot, a dark groove with a bevelled rim 3 pixels wide, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background",
+            "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+          }
+        ]
+      },
+      "prompt": "retro pixel art game interface element, thin recessed metal slot, a dark groove with a bevelled rim 3 pixels wide, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background\n\nProduction target: one 32x8 pixel horizontal slider track, a narrow 4:1 rectangle. Its bevelled dark gunmetal rim is exactly 3 native pixels wide, surrounding a flat Night #0B0A0C groove only 2 pixels high. Flat front view; top-left edge subtly lit, bottom-right subdued. Middle edge bands straight and uniform for nine-slice stretching. Same matte metal as the attached status bar and menu panel. No amber or other accent colour on the track; no ticks, numbers, rivets, text, knob, extra track or cast shadow. Bold clean pixel shapes with no antialiasing or gradient. One complete opaque rectangle on flat magenta outside it; no clipping or cropped end caps.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+    },
+    {
+      "id": "ui_slider_knob",
+      "asset": {
+        "id": "ui_slider_knob",
+        "category": "ui",
+        "tier": 2,
+        "canvas": [
+          8,
+          12
+        ],
+        "source": "ai",
+        "subject": "small upright metal slider knob with hazard-amber grip lines",
+        "glow": false,
+        "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. ",
+        "images": 1,
+        "tags": {
+          "role": "ui",
+          "zone": null
+        },
+        "jobs": [
+          {
+            "job": "ui_slider_knob",
+            "state": null,
+            "frames": 1,
+            "type": "generate",
+            "files": [
+              "assets/ui/ui_slider_knob.png"
+            ],
+            "prompt": "retro pixel art game interface element, small upright metal slider knob with hazard-amber grip lines, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background",
+            "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+          }
+        ]
+      },
+      "prompt": "retro pixel art game interface element, small upright metal slider knob with hazard-amber grip lines, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background\n\nProduction target: ONE small upright 8x12 pixel slider thumb, shown alone at front view, matching the attached gunmetal status bar and menu panel. Simple vertical rectangular metal block with a thin near-black outline, subtle upper-left grey highlight and dark lower-right bevel. Three short horizontal hazard-amber #FFD25A grip stripes on the centre face, clean separated bands, with dark metal between them. No amber outer glow. Keep the complete shape and all its edges visible with generous magenta space around it. No slider track, paired knobs, circles, bolts, lettering, digits, symbols, perspective, cast shadow or background scene. Opaque metal face on flat magenta #FF00FF key background. Hard crisp pixel shapes that remain readable after nearest-neighbour reduction to 8x12, no smooth gradients or antialiasing.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+    }
+  ],
+  "transparentBackground": false
+}

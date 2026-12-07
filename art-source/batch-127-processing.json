@@ -1,0 +1,107 @@
+{
+  "method": "nearest-neighbour crop and palette quantization without dithering; nine-slice modal edge cleanup and flat Night groove; amber grip classification",
+  "frames": [
+    {
+      "id": "ui_slider",
+      "file": "assets/ui/ui_slider.png",
+      "raw": "art-source/ui_slider/raw.png",
+      "rawCanvas": [
+        2172,
+        724
+      ],
+      "canvas": [
+        32,
+        8
+      ],
+      "sourceBox": [
+        138,
+        230,
+        2033,
+        495
+      ],
+      "sourceCutsX": [
+        138,
+        237,
+        1934,
+        2033
+      ],
+      "sourceCutsY": [
+        230,
+        329,
+        396,
+        495
+      ],
+      "border": 3,
+      "grooveCanvas": [
+        26,
+        2
+      ],
+      "groovePalette": 0,
+      "paletteIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ui_slider_knob",
+      "file": "assets/ui/ui_slider_knob.png",
+      "raw": "art-source/ui_slider_knob/raw.png",
+      "rawCanvas": [
+        1024,
+        1536
+      ],
+      "canvas": [
+        8,
+        12
+      ],
+      "sourceBox": [
+        385,
+        566,
+        639,
+        970
+      ],
+      "gripRows": [
+        {
+          "y": 4,
+          "xs": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "y": 6,
+          "xs": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "y": 8,
+          "xs": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "paletteIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        36
+      ]
+    }
+  ],
+  "hd": "native UI by the art bible"
+}

@@ -1,0 +1,53 @@
+{
+  "trackCanvas": [
+    32,
+    8
+  ],
+  "knobCanvas": [
+    8,
+    12
+  ],
+  "border": 3,
+  "grooveCanvas": [
+    26,
+    2
+  ],
+  "gripRows": [
+    4,
+    6,
+    8
+  ],
+  "amberGripPixels": 12,
+  "exactPalette": true,
+  "fullyOpaque": true,
+  "trackWidths": [
+    32,
+    96,
+    160
+  ],
+  "uiScales": [
+    2,
+    3
+  ],
+  "checkedKnobValues": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "knobClipped": false,
+  "cornersPreserved": true,
+  "grooveStaysFlat": true,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_slider.png",
+    "assets/ui/ui_slider_knob.png"
+  ],
+  "tier2": [
+    411,
+    450
+  ],
+  "browserCapture": false
+}
