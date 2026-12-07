@@ -1,0 +1,20 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "tex_z3_tile_c",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z3_tile_c.png"
+    ],
+    "prompt": "seamless tileable grimy white hospital wall tile with a green stripe band and a few cracked tiles texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: seamless64x64 native hospital wall tile variant for Wallrot.\nRepository prompt: seamless tileable grimy white hospital wall tile with a green stripe band and a few cracked tiles texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nReference layout is mandatory: FOUR columns and FOUR rows of square ceramic tiles (each16 native pixels); thin dark grey grout at x0,16,32,48 and y0,16,32,48. The SECOND tile row from top, native y16–31, is one continuous muted olive/khaki GREEN STRIPE BAND. All other tile faces are dirty off-white/light grey. Match reference1's exact grid, band position and muted colours; reference2 is the game's palette.\nFiller variant: a FEW cracked tiles (two or three), thin angular dark grey hairline cracks within individual white tile faces, a few chipped corners, restrained grey/khaki grime. No huge holes or missing tiles, no blood, no words, no symbols. Keep cracks mostly away from outside tile boundaries. Do not make every tile cracked.\nMatch the existing upper-left tiny material highlights, flat even overall lighting, no vignette or spotlight. Straight-on orthographic square texture, no perspective, no bevel, no cast shadow. Deliberate hard pixel clusters that read at64x64, no smooth texture or dithering. Full bleed opaque square, seamlessly repeatable on all sides. Green stripe is matte paint, NO glowing pixels. No text or signage.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "references": [
+    "assets/textures/walls/tex_z3_tile.png",
+    "assets/palette/wallrot-swatch.png"
+  ],
+  "raw": "art-source/tex_z3_tile_c/raw-v1.png"
+}

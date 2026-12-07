@@ -1,0 +1,20 @@
+{
+  "id": "tex_z3_tile_c",
+  "raw": "art-source/tex_z3_tile_c/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "whole-image nearest-neighbour; existing tile normal palette, matte stripe15-17 on rows17-31; no dithering; native perimeter and16px grout lattice matched to existing tile",
+  "copiedGroutAndEdgePixels": 615,
+  "base": "assets/textures/walls/tex_z3_tile.png",
+  "fullbrightPixels": 0,
+  "stripeRowsInclusive": [
+    16,
+    31
+  ]
+}

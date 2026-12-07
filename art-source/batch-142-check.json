@@ -1,0 +1,30 @@
+{
+  "id": "tex_z3_tile_c",
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "perimeterAndGroutMatchOriginal": true,
+  "stripeFaceRows": [
+    17,
+    31
+  ],
+  "meanIntensityOriginalAndC": [
+    151.468,
+    149.999
+  ],
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "existingZ3KitReferencesVerified": true,
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "category levels omitted by current HD tools; native fallback",
+  "tier2": [
+    439,
+    450
+  ]
+}
