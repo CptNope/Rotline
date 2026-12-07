@@ -1,0 +1,20 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "tex_z4_subway_c",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z4_subway_c.png"
+    ],
+    "prompt": "seamless tileable cream subway tile with a maroon band, cleaner, with a missing-tile patch texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: seamless64x64 native subway wall texture variant for Wallrot.\nRepository prompt: seamless tileable cream subway tile with a maroon band, cleaner, with a missing-tile patch texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nMatch reference1's tile geometry exactly: rectangular ceramic tiles32 pixels wide by16 high, FOUR horizontal courses in a square tile, running-bond offsets16px on alternate courses. Horizontal dark grout at native y0,16,32,48; vertical joints at x0,32 on even courses and x16,48 on odd courses. SECOND course (native y16–31) forms the continuous dark MAROON band. Other courses are matte CREAM tile (#E6CFAE), grey grout and restrained khaki edge grime. Reference2 is game palette.\nNew variant is CLEANER than reference1, with less heavy mould at corners, still aged. One shallow MISSING-TILE PATCH within the lower-left cream tile (third course): a broken patch of ceramic absent, showing flat grey cement backing, jagged chipped cream edges. Keep this patch away from outer texture boundaries and maroon band; not a deep black hole, no added object. Rest of tiles intact. No blood spatters, graffiti, letters, symbols or signage.\nStraight-on flat orthographic view, even upper-left material light, no cast shadow, no perspective or bevel. Hard chunky pixel clusters at64x64 density, no smooth gradients or fine noise/dithering. Opaque square texture fills the whole image, seamless opposite edges, no vignette. Band is matte maroon, no emissive colours.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "references": [
+    "assets/textures/walls/tex_z4_subway_a.png",
+    "assets/palette/wallrot-swatch.png"
+  ],
+  "raw": "art-source/tex_z4_subway_c/raw-v1.png"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "tex_z4_subway_c",
+  "raw": "art-source/tex_z4_subway_c/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "whole-image nearest-neighbour; existing subway tile normal palette, no dithering; native perimeter and running-bond grout matched to original",
+  "copiedGroutAndEdgePixels": 614,
+  "base": "assets/textures/walls/tex_z4_subway_a.png",
+  "fullbrightPixels": 0,
+  "maroonBandRowsInclusive": [
+    16,
+    31
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "tex_z4_subway_c",
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "perimeterAndGroutMatchOriginal": true,
+  "maroonBandRows": [
+    16,
+    31
+  ],
+  "greyBackingPixelsInPatchROI": 12,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "existingPlatformKitReferenceVerified": true,
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "category levels omitted by current HD tools; native fallback",
+  "tier2": [
+    440,
+    450
+  ]
+}

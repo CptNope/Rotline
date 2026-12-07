@@ -1,0 +1,25 @@
+{
+  "upstreamCommit": "da0e03e648843718e704ea356b98de64e28c07f6",
+  "kind": "AssetStore, original subway grout/perimeter compatibility and existing platform kit reference; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "perimeterAndGroutMatchOriginal": true,
+  "maroonBandRows": [
+    16,
+    31
+  ],
+  "existingKitReferences": [
+    {
+      "zone": "Z4",
+      "room": "platform",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false
+}
