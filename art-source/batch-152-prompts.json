@@ -1,0 +1,20 @@
+{
+  "id": "tex_z5_furnace",
+  "batch": 152,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "tex_z5_furnace",
+    "state": null,
+    "frames": 2,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z5_furnace_f1.png",
+      "assets/textures/walls/tex_z5_furnace_f2.png"
+    ],
+    "prompt": "seamless tileable iron furnace door with orange glow leaking from the seams texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: square seamless 64×64 game wall texture, generated large for native and 4× HD.\nPrimary request: seamless tileable large industrial vent grille, dark behind texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nSubject: one large flush-mounted industrial ventilation grille in a worn steel wall panel. A complete square metal mounting rim with four small corner bolts encloses seven evenly spaced horizontal metal louvers. The horizontal slots behind the louvers are deep dark charcoal, opaque painted darkness, with no objects or fan visible. Recessed louvers have restrained upper-left bevel highlights, small edge chips and rust; nothing projects into a perspective view.\nComposition: strictly orthographic front elevation, grille fills most of the square, mounting rim entirely visible inside the image, outside edges are a narrow flat gunmetal wall-panel seam. Intended native grid: outside seam at 0 and64, rim at4 and60, seven horizontal slot rows on an8px interval from8 to56. Match material and values on both opposite outside edges for seamless repeat. Square flush wall surface edge to edge; no outer margin.\nStyle: chunky 1990s pixel art, readable mechanical shapes at 64×64, moderate wear, broad limited-palette blocks, no fine mesh or thin screen-door pattern. Flat even light; only shallow bevel shading, no baked spotlight or vignette.\nPalette: charcoal #1A1820 #2B2A33, gunmetal #45434D #6B6873 #9A97A0, restrained rust #4A2617 #6E3A1F #9A5A2C, tiny khaki grime #5C5843. No green wall paint, glow, colored lights, transparent openings or magenta.\nConstraints: no text, labels, numbers, logos, signage, room, floor, ceiling, pipes, characters, perspective or cast shadows.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "activeRaw": "art-source/tex_z5_furnace/raw-v1.png",
+  "frame2": "Hand edit of existing seam-glow pixels only, per asset note"
+}

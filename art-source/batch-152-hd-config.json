@@ -1,0 +1,138 @@
+{
+  "automaticMatches": {
+    "assets/textures/walls/tex_z5_furnace_f1.png": {
+      "raw": "art-source/tex_z5_furnace/raw-v1.png",
+      "box": [
+        80.3,
+        99.5,
+        1178.8,
+        1254
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.082,
+      "status": "ok",
+      "seam": 1.24
+    },
+    "assets/textures/walls/tex_z5_furnace_f2.png": {
+      "raw": "art-source/tex_z5_furnace/raw-v1.png",
+      "box": [
+        80.3,
+        99.5,
+        1178.8,
+        1254
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.082,
+      "status": "ok",
+      "seam": 1.24
+    }
+  },
+  "candidates": [
+    {
+      "box": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "seamRatio": 2.0016026452326154
+    },
+    {
+      "box": [
+        5,
+        5,
+        1249,
+        1249
+      ],
+      "seamRatio": 2.303970802910692
+    },
+    {
+      "box": [
+        10,
+        10,
+        1244,
+        1244
+      ],
+      "seamRatio": 2.048217924564833
+    },
+    {
+      "box": [
+        15,
+        15,
+        1239,
+        1239
+      ],
+      "seamRatio": 2.3576036495269648
+    },
+    {
+      "box": [
+        80.3,
+        99.5,
+        1178.8,
+        1254
+      ],
+      "seamRatio": 1.3821848590953132,
+      "automatic": true
+    }
+  ],
+  "chosen": {
+    "box": [
+      80.3,
+      99.5,
+      1178.8,
+      1254
+    ],
+    "seamRatio": 1.3821848590953132,
+    "automatic": true
+  },
+  "reason": "Use the first framing candidate that passes the seam diagnostic; visually review the complete iron mount and all four bolts. Frame2 explicitly derives from frame1 and inherits its geometric match score to keep twin selection stable.",
+  "normalPalette": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "glowPalette": [
+    35,
+    36
+  ],
+  "variantOf": {
+    "assets/textures/walls/tex_z5_furnace_f2.png": "assets/textures/walls/tex_z5_furnace_f1.png"
+  }
+}

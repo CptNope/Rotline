@@ -1,0 +1,27 @@
+{
+  "upstreamCommit": "505b9bc2f804e1e9b4fd4407079ce25e17a57b00",
+  "kind": "Actual AssetStore loading and animation loop, native/HD static-region checks and existing kit reference; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "changedNativeTexels": 18,
+  "onlyExistingGlowChanges": true,
+  "glowFootprintFixed": true,
+  "hdStaticRegionsIdentical": true,
+  "nativeOppositeEdgesMatch": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z5",
+      "room": "furnace hall",
+      "weight": 3
+    }
+  ],
+  "kitChangesRequired": false
+}

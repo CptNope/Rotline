@@ -7641,6 +7641,117 @@
   "status": "ok",
   "seam": 0.67
  },
+ "assets/textures/walls/tex_z5_furnace_f1.png": {
+  "raw": "art-source/tex_z5_furnace/raw-v1.png",
+  "box": [
+   80.3,
+   99.5,
+   1178.8,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.082,
+  "status": "ok",
+  "seam": 1.24,
+  "locked": true,
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ],
+  "glowPalette": [
+   35,
+   36
+  ]
+ },
+ "assets/textures/walls/tex_z5_furnace_f2.png": {
+  "raw": "art-source/tex_z5_furnace/raw-v1.png",
+  "box": [
+   80.3,
+   99.5,
+   1178.8,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.082,
+  "status": "ok",
+  "seam": 1.24,
+  "locked": true,
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ],
+  "glowPalette": [
+   35,
+   36
+  ],
+  "variantOf": "assets/textures/walls/tex_z5_furnace_f1.png"
+ },
  "assets/textures/walls/tex_z5_machinery.png": {
   "raw": "art-source/tex_z5_machinery/raw.png",
   "box": [

@@ -1,0 +1,49 @@
+{
+  "id": "tex_z5_furnace",
+  "frames": 2,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "nativeGlowPixels": [
+    28,
+    28
+  ],
+  "nativeChangedPixels": 18,
+  "onlyExistingGlowChanges": true,
+  "glowFootprintFixed": true,
+  "nativeOppositeEdgesMatch": true,
+  "hdStaticRegionsIdentical": true,
+  "hdCrop": [
+    80.3,
+    99.5,
+    1178.8,
+    1254
+  ],
+  "hdSeamWarnings": [],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "completeMountAndFourBoltsRetained": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingFurnaceHallKitReferenceVerified": true,
+  "oldHdPNGsUnchanged": 515,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Attempted Foundry still and clip; blocked by missing playwright-core",
+  "tier3": [
+    38,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}
