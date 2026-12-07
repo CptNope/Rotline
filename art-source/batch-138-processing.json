@@ -1,0 +1,24 @@
+{
+  "id": "prp_rubble",
+  "raw": "art-source/prp_rubble/raw-v2.png",
+  "rawCanvas": [
+    1774,
+    887
+  ],
+  "canvas": [
+    128,
+    64
+  ],
+  "file": "assets/sprites/props/prp_rubble.png",
+  "pipeline": "whole-canvas nearest-neighbour; magenta key before quantisation; normal palette0-34; no dithering; binary alpha",
+  "opaquePixels": 4667,
+  "fullbrightPixels": 0,
+  "opaqueBoundsInclusive": [
+    2,
+    2,
+    125,
+    63
+  ],
+  "sourceRevision": "v2 repairs the cropped lower-left/right ends; v1 preserved",
+  "hd": "current category levels excluded by HD tools; native fallback"
+}

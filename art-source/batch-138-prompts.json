@@ -1,0 +1,22 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "prp_rubble",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/prp_rubble.png"
+    ],
+    "prompt": "pile of broken concrete and rebar blocking a passage, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: wide128x64 native sprite for Wallrot.\nRepository prompt: pile of broken concrete and rebar blocking a passage, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery\nComposition requirements: wide2:1 horizontal canvas. A single low irregular heap of BROKEN CONCRETE SLABS AND RUSTY BENT REBAR, front elevation facing camera. Broad heavy base and angular overlapping grey chunks, larger slabs at the back and smaller chips in front. A few clearly readable bent reinforcing rods project upward from the broken slabs, all rod ends fully inside canvas with safe clearance. Keep the entire heap inside the left and right edges, centred; base touches bottom edge. Sprite only, no floor plane, no perspective background, no horizon or walls. Flat magenta #FF00FF background, also inside any gaps around projecting rebar. Chunky restrained pixel art intended to survive128x64, clear large clusters, 1-pixel dark outline at native size, subtle upper-left highlights, no shadows cast on the background. Muted concrete grey, charcoal fracture faces, sparse ochre grime, rusty brown reinforcing rods; exact game palette reference attached. No glowing pixels, no metal sparkle, no text, no letters, no signs, no insignia.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "editPrompt": "Repair only the cropped lower-left and lower-right ends of this rubble sprite. Keep the same pixel-art concrete and rebar design, lighting, colours and2:1 aspect. Taper the base so all concrete stones terminate visibly inside the canvas, leaving a narrow strip of pure #FF00FF on both left and right edges all the way down to bottom. Centre of pile's base still touches bottom edge. No horizontal ground strip or platform below pile. Keep all rods complete and inside canvas. Full opaque object on flat magenta. No text, no extra objects, no glow. Preserve the overall composition and existing artwork except the edge repairs.",
+  "reference": "assets/palette/wallrot-swatch.png",
+  "raws": [
+    "art-source/prp_rubble/raw-v1.png",
+    "art-source/prp_rubble/raw-v2.png"
+  ],
+  "selected": "art-source/prp_rubble/raw-v2.png"
+}

@@ -1,0 +1,32 @@
+{
+  "upstreamCommit": "91d8018b60108fc0a80e5720f995412a33908b60",
+  "kind": "AssetStore loading, sprite bounds/alpha/glow and current upstream Scavenge kit references; no browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "canvas": [
+    128,
+    64
+  ],
+  "fullbrightPixels": 0,
+  "sideEdgesClear": true,
+  "bottomRowOpaque": 124,
+  "blockingProp": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z2",
+      "room": "wreck field",
+      "weight": 1
+    },
+    {
+      "zone": "Z4",
+      "room": "tunnel",
+      "weight": 2
+    },
+    {
+      "zone": "Z7",
+      "room": "overgrown street",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false
+}
