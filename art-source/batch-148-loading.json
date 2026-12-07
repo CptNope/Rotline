@@ -1,0 +1,27 @@
+{
+  "upstreamCommit": "e8c036835ecc6b2dca7fd27525a74a62eba0e041",
+  "kind": "AssetStore native loading, HD index/crop and existing ward kit reference; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaqueGlass": true,
+  "fullbrightPixels": 0,
+  "hospitalPerimeterMatches": true,
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "correctedRawSelected": true,
+  "wholeWindowInsideHdCrop": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z3",
+      "room": "ward",
+      "weight": 2
+    }
+  ],
+  "kitChangesRequired": false
+}

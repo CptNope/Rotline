@@ -1,0 +1,39 @@
+{
+  "id": "tex_z3_window",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "hospitalPerimeterMatches": true,
+  "correctedRawSelected": true,
+  "hdCrop": [
+    5,
+    0,
+    1254,
+    1254
+  ],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingWardKitReferenceVerified": true,
+  "oldHdPNGsUnchanged": 510,
+  "oldHdMetadataEntriesUnchanged": true,
+  "tier3": [
+    32,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

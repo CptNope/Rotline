@@ -1,0 +1,25 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "tex_z3_window",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z3_window.png"
+    ],
+    "prompt": "seamless tileable interior observation window looking into a dark ward texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: seamless64x64 native hospital observation-window wall texture for Wallrot.\nRepository prompt: seamless tileable interior observation window looking into a dark ward texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nComposition/material: straight-on rectangular interior observation window, set flush into the St. Agnes Hospital wall. Surrounding grimy off-white ceramic tiles and muted olive-green stripe match reference1. Window is centered, occupies approximately native x7–57,y7–50, with worn grey metal rim and simple horizontal sill; whole window frame inside square. Green wall stripe continues along both side margins at y16–31. Reference2 is exact game palette.\nThrough the glass: a very DARK ward, only faint flat silhouettes of two empty hospital-bed rails and an IV stand, no people or enemies. No perspective floor or vanishing point, no scene depth rendering; layered dark shapes behind flat glass are enough. Subtle few dull grey glass scuffs, no bright reflection covering the view, no spotlight or vignette, no green/orange lamps. The centre is opaque near-black charcoal, NOT transparent and not a hole/portal. No blood, no text, no signs, no numbers or logos.\nTile fills the entire square, same flat even top-left material light as reference, opaque all the way to edges. Opposite wall tile edges repeat; no decorative border outside the wall. Chunky hard pixel clusters for64x64, no fine noise/dither, no smooth gradients/antialiasing, no3D bevel or cast shadow.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "editPrompt": "Edit ONLY the tiled wall surrounding the observation window in image1. Preserve the complete metal window frame, glass scuffs, dark ward, two empty beds and IV stand exactly.\nThe tile grid in image1 is too fine. Replace it with the EXACT scale/position of image2: FOUR tile columns and FOUR tile rows across the entire square. Ceramic squares are25% of canvas width/height. Grout coordinates at0%,25%,50%,75% across/down (native0,16,32,48 for64x64). Do NOT keep the six-column/six-row grid.\nThe olive-green stripe is the whole SECOND course: y25% through50% of canvas (native16–31), visible in both side margins. Raise its top from the current30% to25%. Other tiles off-white grey, matching image2 colour/texture. Top exposed wall strip has only quarter-width vertical joints. Bottom wall likewise four columns, no extra horizontal grout inside the last quarter.\nFlat front orthographic pixel art, opaque square, no text or glow. All window art unchanged. Only fix the background wall grid and stripe alignment.",
+  "references": [
+    "assets/textures/walls/tex_z3_tile.png",
+    "assets/palette/wallrot-swatch.png"
+  ],
+  "raws": [
+    "art-source/tex_z3_window/raw-v1.png",
+    "art-source/tex_z3_window/raw-v2.png"
+  ],
+  "selected": "art-source/tex_z3_window/raw-v2.png"
+}
