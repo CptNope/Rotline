@@ -1,0 +1,26 @@
+{
+  "id": "tex_z1_brick_c",
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "allPerimeterAndMortarPixelsMatchBrickA": true,
+  "meanIntensityAandC": [
+    56.078,
+    53.205
+  ],
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "kitWallRolesAndWeightsValid": true,
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "category levels omitted by current HD tools; native fallback",
+  "tier2": [
+    437,
+    450
+  ]
+}

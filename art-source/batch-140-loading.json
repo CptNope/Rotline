@@ -1,0 +1,28 @@
+{
+  "upstreamCommit": "8f1037b328d67e5c182d7ba5ead7ebea4cacca9a",
+  "kind": "AssetStore, exact brick-A edge compatibility and all kit wall ID/weight checks; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "allFourPerimeterEdgesMatchA": true,
+  "scavengeKitReferences": [
+    {
+      "room": "corridor",
+      "weight": 1
+    },
+    {
+      "room": "street",
+      "weight": 1
+    },
+    {
+      "room": "alley",
+      "weight": 1
+    }
+  ],
+  "allKitWallRolesAndWeightsValid": true
+}

@@ -1,0 +1,16 @@
+{
+  "id": "tex_z1_brick_c",
+  "raw": "art-source/tex_z1_brick_c/raw-v2.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "whole-image nearest-neighbour; brick-A colour-moment matching and its existing normal palette, no dithering; established brick-A mortar lattice and perimeter copied for adjacency compatibility",
+  "copiedMortarAndEdgePixels": 878,
+  "base": "assets/textures/walls/tex_z1_brick_a.png",
+  "fullbrightPixels": 0
+}

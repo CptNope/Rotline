@@ -1,0 +1,25 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "tex_z1_brick_c",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z1_brick_c.png"
+    ],
+    "prompt": "seamless tileable plain sooty red brick with light chipping texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: seamless64x64 native Main Street brick filler tile for Wallrot.\nRepository prompt: seamless tileable plain sooty red brick with light chipping texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nCrucial reference constraint: match the attached existing brick A tile's brick SIZE, mortar GRID and overall muted sooty brown/red palette. Eight horizontal courses per tile, each course8 native pixels high. Each brick16 native pixels wide; running-bond rows alternate vertical joint offsets by8 pixels. Horizontal mortar on native rows0,8,16,24,32,40,48,56; narrow one-pixel dark charcoal joints. Keep every course level and the same thickness as reference1. Fill the square edge to edge. Flat straight-on orthographic view, no perspective, no border or light falloff. Reference2 is exact game palette.\nVariant C should be a quiet filler: ordinary soot-darkened brick faces with only a few small light chips at brick edges, no big cracks, holes, symbols, text or graffiti. Dark rust red/brown brick, dull charcoal mortar, restrained muted grime. Less mottled than reference; deliberate chunky pixel clusters, no fine noise/dither, hard edges. Top-left tiny material highlights, flat even overall brightness. All opposite boundaries tile seamlessly. No glow.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "editPrompt": "Edit reference image1 (new brick filler texture). Preserve its exact eight-course running-bond brick geometry, mortar locations and square framing. Match the overall LIGHTNESS and small-scale worn surface detail of reference image2 (the existing game brick A), using reference3 for palette. Current image1 is too dark and flat. Add restrained midtone rust-brown/ochre faces with small concrete/khaki weathering and a few chipped edge pixels, similar distribution and contrast to image2, while keeping this a plain filler rather than a cracked/broken feature. Do not add cracks, holes, graffiti, text or new objects. Keep mortar dark charcoal, unchanged grid, flat even lighting, no vignette, no glow, tileable edges. No dithering or fine noise: deliberate pixel clusters, but match image2's texture density and average brightness. Same64x64 native pixel density. Opaque texture filling square edge to edge.",
+  "references": [
+    "assets/textures/walls/tex_z1_brick_a.png",
+    "assets/palette/wallrot-swatch.png"
+  ],
+  "raws": [
+    "art-source/tex_z1_brick_c/raw-v1.png",
+    "art-source/tex_z1_brick_c/raw-v2.png"
+  ],
+  "selected": "art-source/tex_z1_brick_c/raw-v2.png"
+}

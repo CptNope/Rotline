@@ -23,10 +23,10 @@ export const ENEMY_COST = {
 export const KITS = {
   Z1: {
     name: 'Main Street', sky: 'sky_dusk', ambient: 150,
-    corridor: { walls: { tex_z1_brick_a: 3, tex_z0_conc_a: 2, tex_z1_brick_b: 1 }, floor: 'flr_sidewalk', ceiling: 'cel_conc', light: [110, 140] },
+    corridor: { walls: { tex_z1_brick_a: 3, tex_z0_conc_a: 2, tex_z1_brick_b: 1, tex_z1_brick_c: 1 }, floor: 'flr_sidewalk', ceiling: 'cel_conc', light: [110, 140] },
     doors: { int_door_wood: 3, int_door_metal: 1 },
     rooms: [
-      { type: 'street', outdoor: true, minArea: 50, weight: 3, walls: { tex_z1_brick_a: 4, tex_z1_brick_b: 3, tex_z1_siding: 1 }, accent: { tex_z1_storefront: 3, tex_z1_shutter: 3, tex_z1_graffiti: 2, tex_z1_brick_hole: 1 },
+      { type: 'street', outdoor: true, minArea: 50, weight: 3, walls: { tex_z1_brick_a: 4, tex_z1_brick_b: 3, tex_z1_siding: 1, tex_z1_brick_c: 1 }, accent: { tex_z1_storefront: 3, tex_z1_shutter: 3, tex_z1_graffiti: 2, tex_z1_brick_hole: 1 },
         floor: { flr_asphalt: 3, flr_asphalt_line: 1, flr_asphalt_weeds: 1 }, ceiling: null, light: [150, 190],
         props: { prp_car_burnt: 3, prp_lamp: 3, prp_trash: 2, prp_dumpster: 1, prp_firebarrel: 1, prp_barrel_red: 1, prp_hydrant: 1, prp_cone: 1, prp_mailbox: 1, prp_corpse_a: 1 } },
       { type: 'storefront', weight: 2, walls: { tex_z1_wallpaper: 2, tex_z0_conc_b: 1 }, accent: { tex_z1_storefront: 2, tex_z1_shutter: 1 },
@@ -35,7 +35,7 @@ export const KITS = {
       { type: 'apartment', weight: 2, maxArea: 70, walls: { tex_z1_wallpaper: 3, tex_z1_woodpanel: 2 }, accent: { tex_z1_graffiti: 1 },
         floor: { flr_carpet: 2, flr_wood: 2 }, ceiling: { cel_wood: 2, cel_drop: 1 }, light: [90, 130],
         props: { prp_corpse_a: 2, prp_trash: 2, prp_crate: 1, prp_bench: 1 } },
-      { type: 'alley', outdoor: true, maxArea: 60, weight: 2, walls: { tex_z1_brick_a: 2, tex_z1_brick_b: 2 }, accent: { tex_z1_graffiti: 2, tex_z1_brick_hole: 1, tex_z0_metal_corr: 1 },
+      { type: 'alley', outdoor: true, maxArea: 60, weight: 2, walls: { tex_z1_brick_a: 2, tex_z1_brick_b: 2, tex_z1_brick_c: 1 }, accent: { tex_z1_graffiti: 2, tex_z1_brick_hole: 1, tex_z0_metal_corr: 1 },
         floor: { flr_asphalt: 2, flr_dirt: 1 }, ceiling: null, light: [100, 140],
         props: { prp_dumpster: 3, prp_trash: 3, prp_barrel: 1, prp_corpse_a: 1, prp_firebarrel: 1 } },
       { type: 'back room', weight: 2, maxArea: 50, walls: { tex_z0_conc_a: 2, tex_z0_plywood: 2, tex_z0_metal_corr: 1 },
@@ -219,3 +219,4 @@ export const AMMO_FROM_DEPTH = {
 
 /** Gear for the first floor of a run. */
 export const START_KIT = { weapons: ['wpn_axe', 'wpn_pistol'], ammo: { '9mm': 36 }, health: 100, armor: 0 };
+
