@@ -1,0 +1,27 @@
+{
+  "id": "tex_z5_brick_ind_b",
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "perimeterAndMortarMatchOriginal": true,
+  "meanIntensityOriginalAndB": [
+    26.518,
+    25.754
+  ],
+  "rustPalettePixels": 30,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "existingZ5KitReferencesVerified": true,
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "category levels omitted by current HD tools; native fallback",
+  "tier2": [
+    441,
+    450
+  ]
+}

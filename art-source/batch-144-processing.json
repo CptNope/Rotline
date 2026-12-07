@@ -1,0 +1,16 @@
+{
+  "id": "tex_z5_brick_ind_b",
+  "raw": "art-source/tex_z5_brick_ind_b/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "whole-image nearest-neighbour; dark industrial palette0-4/8-10, no dithering; native perimeter and existing course/joint lattice matched to original",
+  "copiedMortarAndEdgePixels": 936,
+  "base": "assets/textures/walls/tex_z5_brick_ind.png",
+  "fullbrightPixels": 0
+}

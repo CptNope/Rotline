@@ -1,0 +1,20 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "tex_z5_brick_ind_b",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z5_brick_ind_b.png"
+    ],
+    "prompt": "seamless tileable soot-black industrial brick with rust drips texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: seamless64x64 native industrial brick filler tile for Wallrot.\nRepository prompt: seamless tileable soot-black industrial brick with rust drips texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nReference1 fixes the exact material, DARKNESS and running-bond brick scale. Match its eight8px-high courses and16px-wide bricks with8px stagger on alternate rows. Muted near-black Ash #1A1820 and charcoal #2B2A33 brick faces, tiny gunmetal upper edge flecks, dark joints. Overall as dark as reference1, no bright grey or white wall. Use its same mortar line positions; do not change masonry geometry.\nVariant B adds only a few narrow uneven vertical rust-brown DRIPS down the soot-black bricks, each crossing one or two courses and ending raggedly. Dark rust #4A2617 and #6E3A1F, sparingly, not bright orange. Small scuffs/chips like reference, no giant cracks, holes, pipes, rivets, graffiti, letters or signs. Reference2 is exact game palette.\nStraight-on square orthographic wall texture, flat even upper-left material lighting, no bevel/perspective, no vignette or hot spot. Hard chunky pixel clusters that remain clear at64x64. No fine noise or dithering, no glow, no painted light pools. Opaque texture fills entire square edge to edge; opposing edges tile, must sit beside reference1 without a mortar jump.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "references": [
+    "assets/textures/walls/tex_z5_brick_ind.png",
+    "assets/palette/wallrot-swatch.png"
+  ],
+  "raw": "art-source/tex_z5_brick_ind_b/raw-v1.png"
+}

@@ -1,0 +1,26 @@
+{
+  "upstreamCommit": "8c0b3c0a600002938a09310fe07090c093bdb6fc",
+  "kind": "AssetStore, exact industrial-brick perimeter/mortar compatibility and current kit references; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "perimeterAndMortarMatchOriginal": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z5",
+      "room": "catwalk",
+      "weight": 1
+    },
+    {
+      "zone": "Z5",
+      "room": "furnace hall",
+      "weight": 2
+    }
+  ],
+  "kitChangesRequired": false
+}
