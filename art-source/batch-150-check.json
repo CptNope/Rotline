@@ -1,0 +1,47 @@
+{
+  "id": "tex_z3_monitor",
+  "frames": 2,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "nativeTraceGlowPixels": [
+    41,
+    23
+  ],
+  "nativeChangedPixels": 18,
+  "onlyExistingTraceChanges": true,
+  "nativeOppositeEdgesMatch": true,
+  "hdStaticRegionsIdentical": true,
+  "hdCrop": [
+    14.9,
+    25.1,
+    1239,
+    1244
+  ],
+  "hdSeamWarnings": [],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingOfficeAndSurgeryKitReferencesVerified": true,
+  "oldHdPNGsUnchanged": 512,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Attempted hospital still and clip; blocked by missing playwright-core",
+  "tier3": [
+    35,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

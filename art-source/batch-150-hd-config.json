@@ -1,0 +1,95 @@
+{
+  "automaticMatches": {
+    "assets/textures/walls/tex_z3_monitor_f1.png": {
+      "raw": "art-source/tex_z3_monitor/raw-v1.png",
+      "box": [
+        14.9,
+        25.1,
+        1239,
+        1244
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.116,
+      "status": "ok",
+      "seam": 0.43
+    },
+    "assets/textures/walls/tex_z3_monitor_f2.png": {
+      "raw": "art-source/tex_z3_monitor/raw-v1.png",
+      "box": [
+        14.9,
+        25.1,
+        1239,
+        1244
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.112,
+      "status": "ok",
+      "seam": 0.43
+    }
+  },
+  "finalCrop": [
+    14.9,
+    25.1,
+    1239,
+    1244
+  ],
+  "reason": "Use the seam-aware automatic crop for both frames; frame2 explicitly derives from frame1. Variant inherits its base match score so automatic twin patching also selects frame1; original independent scores are preserved here.",
+  "rejectedCrop": {
+    "box": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "seamRatio": 1.81,
+    "reason": "The full-source outer joints introduced a stronger wrap seam."
+  },
+  "normalPalette": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "glowPalette": [
+    38
+  ],
+  "variantOf": {
+    "assets/textures/walls/tex_z3_monitor_f2.png": "assets/textures/walls/tex_z3_monitor_f1.png"
+  }
+}

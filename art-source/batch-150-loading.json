@@ -1,0 +1,32 @@
+{
+  "upstreamCommit": "1476b2beff675fc16b77f711f46513ed46afff1f",
+  "kind": "Actual AssetStore loading and animation loop, native/HD static-region checks and existing kit references; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "changedNativeTexels": 18,
+  "onlyExistingTraceChanges": true,
+  "hdStaticRegionsIdentical": true,
+  "nativeOppositeEdgesMatch": true,
+  "glowConfinedToLiveScreen": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z3",
+      "room": "office",
+      "weight": 1
+    },
+    {
+      "zone": "Z3",
+      "room": "surgery",
+      "weight": 2
+    }
+  ],
+  "kitChangesRequired": false
+}

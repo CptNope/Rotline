@@ -1,0 +1,20 @@
+{
+  "requestedBy": "AGENTS.md promotional-art capture refresh instruction",
+  "jobs": [
+    "s04_ward",
+    "c_ward"
+  ],
+  "command": "node tools/capture.mjs s04_ward c_ward",
+  "scriptRef": "1476b2beff675fc16b77f711f46513ed46afff1f",
+  "status": "blocked",
+  "errorCode": "ERR_MODULE_NOT_FOUND",
+  "error": "Cannot find package 'playwright-core' imported from tools/capture.mjs",
+  "otherPrerequisites": {
+    "chromeExists": true,
+    "ffmpegOnPath": false,
+    "localGameCaptureHookPresent": false
+  },
+  "screenshotsOrClipsGenerated": false,
+  "promoVideoRebuild": "Not run: capture did not produce refreshed source clips",
+  "note": "The local art workspace has a partial older engine checkout. No source code or press media was replaced as part of this art batch."
+}
