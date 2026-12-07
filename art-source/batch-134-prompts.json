@@ -1,0 +1,24 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "tex_z0_collapse",
+    "state": null,
+    "frames": 4,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z0_collapse_f1.png",
+      "assets/textures/walls/tex_z0_collapse_f2.png",
+      "assets/textures/walls/tex_z0_collapse_f3.png",
+      "assets/textures/walls/tex_z0_collapse_f4.png"
+    ],
+    "prompt": "seamless tileable concrete wall cracking apart and crumbling into rubble texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt1": "Use case: stylized-concept\nAsset type: a seamless concrete wall texture, frame ONE of a four-frame scripted wall collapse in Wallrot.\nRepository prompt: seamless tileable concrete wall cracking apart and crumbling into rubble texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nFrame 1 specification: a still-standing concrete wall with several clear connected structural cracks splitting it into a handful of large irregular slabs, before those slabs fall. No holes or rubble pile yet. Material and scale match reference image 1 (existing game concrete wall); image 2 is the exact palette. Square 1:1 straight-on flat texture, no scene, no floor, no perspective. Relatively plain concrete grey with restrained grime and small chips. Dark angular cracks easy to read after shrinking to64x64. Flat even light, chunky pixel clusters. Full bleed opaque square, repeated horizontal/vertical tile edges match; cracks stay mostly inside the tile rather than cutting off at its edge. No frame border, no vignette, no text. Use neutral and concrete greys, no glow.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "prompt4": "Use case: stylized-concept\nAsset type: seamless concrete rubble texture, final frame FOUR of the same scripted concrete-wall collapse as the attached cracked-wall reference.\nRepository prompt: seamless tileable concrete wall cracking apart and crumbling into rubble texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nFinal frame specification: the concrete slabs from the reference have completely crumbled into many broken angular concrete chunks and small chips, filling the entire square edge to edge as a rubble surface. Same grey concrete, subtle ochre grime and rust specks as reference1; exact game palette reference2. A few medium-size slab pieces surrounded by smaller fractured rubble; dark charcoal gaps between pieces, not black empty background. Readable large clusters at64x64. No still-standing wall. Not a rubble pile photographed in space; this is a flat frontal tile texture of packed rubble, no horizon, no ground plane, no perspective, no dramatic lighting. Opaque square 1:1, no vignette, no frame, no glowing colors, no text. Match opposite edges for seamless repeats.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "references": [
+    "assets/textures/walls/tex_z0_conc_a.png",
+    "assets/palette/wallrot-swatch.png",
+    "art-source/tex_z0_collapse/cracked-raw-v1.png"
+  ]
+}

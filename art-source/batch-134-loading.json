@@ -1,0 +1,23 @@
+{
+  "upstreamCommit": "960051b15499aba5080ab4ae50e05d8e9468a3ac",
+  "kind": "AssetStore plus extracted upstream World collapse/updateCollapses methods; no browser capture",
+  "real": 4,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fps": 6,
+  "wallClearsAfterSeconds": 0.6666666666666666,
+  "dustSpawned": true,
+  "collapseSound": true,
+  "flowInvalidated": true
+}

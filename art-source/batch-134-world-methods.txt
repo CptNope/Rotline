@@ -1,0 +1,28 @@
+collapse(x, y) {
+    const l = this.level;
+    if (!l.inside(x, y)) return;
+    const i = l.idx(x, y);
+    if (l.walls[i] === null) return;
+    l.walls[i] = 'tex_z0_collapse';
+    l.wallFrame[i] = 0;
+    this.collapsing.push({ i, t: 0 });
+    this.sfx('collapse', x + 0.5, y + 0.5);
+    this.spawnEffect('fx_ceiling_dust', x + 0.5, y + 0.5, { z: 0.6 });
+  }
+updateCollapses(dt) {
+    const l = this.level;
+    const frames = this.assets.frameCount('tex_z0_collapse');
+    for (const c of this.collapsing) {
+      c.t += dt;
+      const f = Math.floor(c.t * 6);
+      if (f >= frames) {
+        l.walls[c.i] = null;
+        l.wallFrame[c.i] = -1;
+        c.done = true;
+        this.flowFrom = -1;
+      } else {
+        l.wallFrame[c.i] = f;
+      }
+    }
+    this.collapsing = this.collapsing.filter((c) => !c.done);
+  }

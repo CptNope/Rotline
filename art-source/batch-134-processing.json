@@ -1,0 +1,35 @@
+{
+  "id": "tex_z0_collapse",
+  "canvas": [
+    64,
+    64
+  ],
+  "raws": [
+    "art-source/tex_z0_collapse/cracked-raw-v1.png",
+    "art-source/tex_z0_collapse/rubble-raw-v1.png"
+  ],
+  "construction": "art-source/tex_z0_collapse/paint-construction.json",
+  "pipeline": "nearest-neighbour, palette0-34 no dithering; opaque; authored masks for frames2/3; paired-edge seam cleanup",
+  "frames": [
+    {
+      "frame": 1,
+      "file": "assets/textures/walls/tex_z0_collapse_f1.png",
+      "method": "generated endpoint with native seam cleanup"
+    },
+    {
+      "frame": 2,
+      "file": "assets/textures/walls/tex_z0_collapse_f2.png",
+      "method": "hand-authored slab masks; original cracked surface translated down over rubble; native seam cleanup"
+    },
+    {
+      "frame": 3,
+      "file": "assets/textures/walls/tex_z0_collapse_f3.png",
+      "method": "hand-authored slab masks; original cracked surface translated down over rubble; native seam cleanup"
+    },
+    {
+      "frame": 4,
+      "file": "assets/textures/walls/tex_z0_collapse_f4.png",
+      "method": "generated endpoint with native seam cleanup"
+    }
+  ]
+}

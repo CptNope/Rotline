@@ -1,0 +1,23 @@
+{
+  "id": "tex_z0_collapse",
+  "frames": 4,
+  "canvas": [
+    64,
+    64
+  ],
+  "allOpaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "oppositeEdgesMatch": true,
+  "distinctFrames": 4,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "current category levels excluded by HD tools; native fallback",
+  "tier2": [
+    426,
+    450
+  ]
+}
