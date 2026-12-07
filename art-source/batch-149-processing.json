@@ -1,0 +1,16 @@
+{
+  "id": "tex_z3_cabinet",
+  "raw": "art-source/tex_z3_cabinet/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "whole-image nearest-neighbour; exact normal palette0-34, no dithering; opposite perimeter texels matched",
+  "edgeAssignments": 128,
+  "fullbrightPixels": 0,
+  "opaque": true
+}

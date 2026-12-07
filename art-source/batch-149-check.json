@@ -1,0 +1,39 @@
+{
+  "id": "tex_z3_cabinet",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "hdCrop": [
+    0,
+    0,
+    1249,
+    1249
+  ],
+  "hdSeamWarnings": [],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingOfficeAndSurgeryKitReferencesVerified": true,
+  "oldHdPNGsUnchanged": 511,
+  "oldHdMetadataEntriesUnchanged": true,
+  "tier3": [
+    33,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

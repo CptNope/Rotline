@@ -7334,6 +7334,24 @@
   "status": "ok",
   "seam": 2.11
  },
+ "assets/textures/walls/tex_z3_cabinet.png": {
+  "raw": "art-source/tex_z3_cabinet/raw-v1.png",
+  "box": [
+   0,
+   0,
+   1249,
+   1249
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.072,
+  "status": "ok",
+  "seam": 0.25
+ },
  "assets/textures/walls/tex_z3_tarp.png": {
   "raw": "art-source/tex_z3_tarp/raw.png",
   "box": [

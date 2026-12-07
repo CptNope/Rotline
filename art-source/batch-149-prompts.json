@@ -1,0 +1,19 @@
+{
+  "id": "tex_z3_cabinet",
+  "batch": 149,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "tex_z3_cabinet",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z3_cabinet.png"
+    ],
+    "prompt": "seamless tileable wall of dented steel medical cabinets texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: seamless 64×64 game wall texture, generated large for native reduction and 4× HD.\nPrimary request: seamless tileable wall of dented steel medical cabinets texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nSubject and construction: An entire wall of old closed steel medical storage cabinets, two cabinet columns and two cabinet rows filling the square. Orthographic flat elevations only. The doors are flush, dented and chipped cool grey painted steel, with restrained rust spots around recessed seams, small recessed dark horizontal pull handles and tiny hinge blocks. Each cabinet is a flat rectangular panel. Vertical and horizontal cabinet joints align to the 0,32,64 positions of the intended 64×64 tile, with secondary details on the 16px grid. The tile's outside edges are matching narrow dark steel joints so repeats form continuous cabinetry. Keep both outer sides identical in material/value, keep top and bottom joints identical in material/value. Closed doors only, no contents or glass.\nStyle: 1990s chunky pixel art, broad readable shapes at 64×64, limited texture speckle, square hard edges, moderate wear, no smooth shading. Flat even light with only shallow upper-left bevel highlights.\nPalette: grey #2B2A33 #45434D #6B6873 #9A97A0 #CFCBD0, tiny rust #4A2617 #6E3A1F #9A5A2C and khaki grime #5C5843. No green and no glowing pixels.\nConstraints: square, fully opaque, edge-to-edge wall material; no surrounding margins, no room scene, no floor or ceiling, no perspective, no open doors. No text, labels, symbols, logos or numbers.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "activeRaw": "art-source/tex_z3_cabinet/raw-v1.png",
+  "references": []
+}

@@ -1,0 +1,31 @@
+{
+  "upstreamCommit": "970d651c3c2796232db64eaed91c0a8c0bcfa055",
+  "kind": "AssetStore native loading, HD index/crop and existing kit references; no browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "outerJointsRetained": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z3",
+      "room": "office",
+      "weight": 3
+    },
+    {
+      "zone": "Z3",
+      "room": "surgery",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false
+}
