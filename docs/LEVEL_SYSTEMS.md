@@ -1,6 +1,6 @@
 # Level systems
 
-Rotline gets its levels from two places: a **level editor** for the hand-built, scripted campaign, and a **procedural generator** for the Scavenge mode. Both write the same level file, so the engine plays any level the same way and never needs to know which one made it ([ADR 0007](adr/0007-shared-level-file-format.md)).
+Wallrot gets its levels from two places: a **level editor** for the hand-built, scripted campaign, and a **procedural generator** for the Scavenge mode. Both write the same level file, so the engine plays any level the same way and never needs to know which one made it ([ADR 0007](adr/0007-shared-level-file-format.md)).
 
 ```mermaid
 flowchart LR
@@ -173,7 +173,7 @@ flowchart TD
 | Z3 St. Agnes Hospital | ward, corridor, office, surgery, quarantine tent |
 | Z4 The Underline | platform, tunnel, sewer, maintenance room |
 | Z5 The Foundry | machine room, catwalk, storage, furnace hall, yard |
-| Z6 The Rotline | checkpoint, barracks, command centre, container yard |
+| Z6 The Wall | checkpoint, barracks, command centre, container yard |
 | Z7 The Bloom | hive chamber, overgrown street, nest |
 
 A room type has `walls` (one per room) and `accent` walls (about 1 in 6 wall cells), `floor`, `ceiling` (`null` for open sky), `light` as a range, `props`, and optionally `outdoor` (prefers big rooms), `hazard` (a patch of water or acid) and `minArea` / `maxArea`. Each kit also has a corridor look, door types and an enemy mix (`weight`, `minDepth`; costs against the budget are in `ENEMY_COST`). `tests/procgen.test.mjs` checks every ID exists with the right role, and generates hundreds of floors across every zone and depth to check they pass.

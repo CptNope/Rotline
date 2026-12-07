@@ -1,4 +1,4 @@
-# ROTLINE #1: Day Zero
+# WALLROT #1: Day Zero
 
 A ten-page prequel issue: cover, eight story pages and back-cover ad. Script and canon follow the repository's comic bible.
 

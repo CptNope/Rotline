@@ -1,4 +1,4 @@
-// Rotline asset source of truth.
+// Wallrot asset source of truth.
 //
 // Every sprite and texture in the game is listed here once. Run
 // `npm run build:assets` to expand it into:
@@ -383,7 +383,7 @@ const FX = [
 
 // ---------------------------------------------------------------- ui
 // The logo family shares one construction; see docs/ART_BIBLE.md#logo.
-const LOGO_NOTE = 'Logo: follow the construction in the art bible (Logo section) and the sketch in docs/img/logo-direction.png. Palette only, 1 px Night (n0) outline, hard pixels, no text other than the word. ';
+const LOGO_NOTE = 'Logo: follow the construction in the art bible (Logo section) and the sketch in docs/img/logo-direction.png. Palette only, 2 px Night (n0) outline (1 px on the marks), hard pixels, no text other than the word. ';
 // Menu pieces are worn by the HTML menus at 2× or 3×, so every pixel shows.
 const MENU_NOTE = 'Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. ';
 const INTRO_NOTE = 'Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: ';
@@ -411,18 +411,21 @@ const UI = [
   // The logo: "The Line". Hand-lettered (AI can't spell); construction in docs/ART_BIBLE.md#logo,
   // with a direction sketch in docs/img/logo-direction.png.
   { id: 'ui_logo', cat: 'ui', tier: 1, canvas: [256, 64], source: 'hand',
-    subject: 'ROTLINE wordmark: heavy chamfered concrete capitals cut by a hazard-striped quarantine line across their lower third; clean concrete above the line, rotting green below it with drips, and one breach under the I where the rot climbs through',
-    note: `${LOGO_NOTE}Cap height 40 px, strokes 9 px, the line 5 px tall at y 27 to 31.`,
-    redraw: { replaces: 'f69f3d08c41c1f54e312b82d29a5c599cbb58788b050d93419abf896330746c4', why: 'the first wordmark (thin capitals, olive drips) is replaced by "The Line"' } },
+    subject: 'WALLROT wordmark: heavy chamfered concrete capitals cut by a hazard-striped quarantine line across their lower third; WALL is clean concrete above the line and rotting green below it with drips; the line is torn out at the seam between WALL and ROT, and ROT has rotted through almost to the top',
+    note: `${LOGO_NOTE}Cap height 40 px, strokes 9 px, the line 5 px tall at y 27 to 31. The A's crossbar sits above the line; the W's middle stroke rises to two-thirds height.`,
+    redraw: { replaces: 'f503256b6e39d8e74fade3510ab7e2aad9762f9dca545aa34b039453717845b4', why: 'the game is now Wallrot: this wordmark still says ROTLINE', hide: true } },
   { id: 'ui_logo_mark', cat: 'ui', tier: 2, canvas: [32, 32], source: 'hand',
-    subject: 'the logo\'s R alone as a concrete slab, the hazard line just under its bowl, the leg rotting green below with two short drips',
-    note: `${LOGO_NOTE}The game's browser icon and app icon; exported ×16 and ×32 for avatars.` },
+    subject: 'the logo\'s W alone as a concrete slab, the hazard line across its middle, the lower half rotting green with two short drips',
+    note: `${LOGO_NOTE}The game's browser icon and app icon; exported ×16 and ×32 for avatars.`,
+    redraw: { replaces: '108b61ae84d67381d07ce3a15c8e9f029604d22ddd9202a417a4dfeac078a43e', why: 'the game is now Wallrot: the mark is a W now, not the R', hide: true } },
   { id: 'ui_logo_mark_small', cat: 'ui', tier: 2, canvas: [16, 16], source: 'hand',
-    subject: 'the logo mark redrawn for 16 pixels: the R silhouette in light grey, a 2-pixel amber line under the bowl, the leg green',
-    note: `${LOGO_NOTE}Drawn at this size, not shrunk from ui_logo_mark: a browser tab is too small for cracks or drips.` },
+    subject: 'the logo mark redrawn for 16 pixels: the W\'s three strokes in light grey above a 2-pixel amber line, green below it',
+    note: `${LOGO_NOTE}Drawn at this size, not shrunk from ui_logo_mark: a browser tab is too small for cracks or drips.`,
+    redraw: { replaces: '9fc82c40a39266f497450e269266bb7288fe06a5282238dd8bfefd0c667a90f1', why: 'the game is now Wallrot: the mark is a W now, not the R', hide: true } },
   { id: 'ui_logo_mono', cat: 'ui', tier: 3, canvas: [256, 64], source: 'hand',
     subject: 'the wordmark in one colour (f2ece0): the concrete solid, the line as cut stripes, the rot hollow (outline and drips only)',
-    note: `${LOGO_NOTE}For watermarks, merch and anywhere one ink is all there is. Same shapes as ui_logo, pixel for pixel.` },
+    note: `${LOGO_NOTE}For watermarks, merch and anywhere one ink is all there is. Same shapes as ui_logo, pixel for pixel.`,
+    redraw: { replaces: 'c8de70d36091b2fad56d8fcffc847ed77bf997372b456a5561508b795ea75946', why: 'the game is now Wallrot: this one-colour wordmark still says ROTLINE', hide: true } },
   { id: 'ui_title_bg', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene',
     subject: 'lone survivor silhouette facing the floodlit quarantine wall at dusk, burning city behind' },
   // Intro: six story cards before the first New game (skippable, replayable from the title).
@@ -435,10 +438,10 @@ const UI = [
     note: `${INTRO_NOTE}"We called it the Rot. The dead got up and kept walking."` },
   { id: 'ui_intro_wall', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene', glow: true,
     subject: 'a towering concrete quarantine wall with floodlight towers and razor wire across the frame, small soldier silhouettes on top, searchlight beams sweeping over a crowd at its base',
-    note: `${INTRO_NOTE}"The army ringed the city with a wall and floodlights. The Rotline."` },
+    note: `${INTRO_NOTE}"The army ringed the city with concrete and floodlights. The Wall."` },
   { id: 'ui_intro_fall', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene', glow: true,
     subject: 'a breached quarantine checkpoint: the gate torn open, abandoned military trucks burning, sandbags overgrown with pale fungus, the dead pouring through the gap',
-    note: `${INTRO_NOTE}"Then the Rotline fell, and nobody came back for the rest of us."` },
+    note: `${INTRO_NOTE}"Then the Wall fell, and nobody came back for the rest of us."` },
   { id: 'ui_intro_years', cat: 'ui', tier: 2, canvas: [384, 216], template: 'scene', glow: true,
     subject: 'a scavenger hideout in a ruined apartment at night: a military field radio with a glowing dial on a crate beside a candle, a fire axe leaning on the wall, a blank map pinned above',
     note: `${INTRO_NOTE}"Eleven winters of scavenging. Then the radio spoke."` },

@@ -275,7 +275,7 @@
   "triggers": [
     { "id": "t_intro", "rect": [30, 39, 4, 4], "actions": [
       { "do": "sound", "id": "rumble" },
-      { "do": "message", "text": "The Foundry. Dead since the outbreak. The gate to the Rotline needs power.", "seconds": 4 }
+      { "do": "message", "text": "The Foundry. Dead since the outbreak. The gate to the Wall needs power.", "seconds": 4 }
     ]},
     { "id": "t_terminal", "use": [31, 10], "once": false, "actions": [
       { "do": "sound", "id": "radio" },
@@ -331,7 +331,7 @@
       { "do": "spawn", "what": "enm_raider_fire", "at": "sp_gate", "count": 1 }
     ]},
     { "id": "t_exit", "use": [24, 8], "actions": [
-      { "do": "message", "text": "Through the gate. The Rotline perimeter is ahead." },
+      { "do": "message", "text": "Through the gate. The Wall is ahead." },
       { "do": "end" }
     ]}
   ]

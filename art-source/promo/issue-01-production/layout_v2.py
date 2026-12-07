@@ -121,7 +121,7 @@ def issue_box(im,box):
  portrait=ref.crop((int(ref.width*.797),0,ref.width,int(ref.height*.323)))
  portrait=ImageOps.fit(portrait,(w-20,int(h*.48)),Image.Resampling.LANCZOS)
  im.paste(portrait,(x+10,y+int(h*.10)));d=ImageDraw.Draw(im)
- f=font(int(w*.15),True);s='ROTLINE COMICS';d.text((x+(w-f.getlength(s))/2,y+8),s,font=f,fill='black')
+ f=font(int(w*.15),True);s='WALLROT COMICS';d.text((x+(w-f.getlength(s))/2,y+8),s,font=f,fill='black')
  f=font(int(h*.31),True);s='#1';d.text((x+(w-f.getlength(s))/2,y+h*.57),s,font=f,fill='black')
  f=font(int(w*.17));s='DAY ZERO';d.text((x+(w-f.getlength(s))/2,y+h*.91),s,font=f,fill='black')
 def burst(im,center,r,text):
@@ -139,7 +139,7 @@ def cover():
  ink(d,(400,930),'STOPPED BREATHING.',76,width=1250,stroke=5)
  burst(im,(1755,820),185,['FIRST','ISSUE!']);d=ImageDraw.Draw(im)
  ink(d,(120,H-320),'FIND THE WAY OUT.',136,width=W-240,stroke=10)
- ink(d,(128,H-155),'A ROTLINE PREQUEL',43,width=W-240,stroke=3)
+ ink(d,(128,H-155),'A WALLROT PREQUEL',43,width=W-240,stroke=3)
  d.rectangle((0,0,W-1,H-1),outline='black',width=10);return im
 def page(n):
  ids=[j for j in PLAN['jobs'] if j['id'].startswith(f'i01_p{n:02d}_')];im=Image.new('RGB',(W,H),'black');g=22;half=(W-g)//2
@@ -162,8 +162,8 @@ def back():
  ink(d,(120,1100),'SEVEN ZONES. ONE NIGHT.',85,width=W-240,stroke=7)
  # A printed house-ad offer card sits over the illustration, with no empty black poster field.
  d.polygon([(105,2385),(1950,2325),(1930,2840),(125,2900)],fill=BONE,outline='black',width=9)
- ink(d,(190,2435),'PLAY ROTLINE FREE',145,'black',width=1670,stroke=0)
- ft=font(64);s='cptnope.github.io/Rotline/';d.text(((W-ft.getlength(s))/2,2660),s,font=ft,fill='black')
+ ink(d,(190,2435),'PLAY WALLROT FREE',145,'black',width=1670,stroke=0)
+ ft=font(64);s='cptnope.github.io/Wallrot/';d.text(((W-ft.getlength(s))/2,2660),s,font=ft,fill='black')
  ft=font(44);s='FREE IN YOUR BROWSER. NO INSTALL.';d.text(((W-ft.getlength(s))/2,2770),s,font=ft,fill='black')
  ink(d,(120,H-155),'CONTINUED IN #2: THE WALL',58,width=W-240,stroke=4);d.rectangle((0,0,W-1,H-1),outline='black',width=10);return im
 def cover_slide():
@@ -178,7 +178,7 @@ def end_slide(part):
   while ft.getlength(s)>920:ft=font(ft.size-2,True)
   d.text(((1080-ft.getlength(s))/2,y),s,font=ft,fill=col,stroke_width=5,stroke_fill='black')
  d.rectangle((75,1020,1005,1235),fill=BONE,outline='black',width=6)
- for s,y,fs in [('PLAY ROTLINE FREE',1045,82),('LINK IN BIO',1160,46)]:
+ for s,y,fs in [('PLAY WALLROT FREE',1045,82),('LINK IN BIO',1160,46)]:
   ft=font(fs,True);d.text(((1080-ft.getlength(s))/2,y),s,font=ft,fill='black')
  return im
 

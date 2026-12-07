@@ -21,7 +21,7 @@ import { textWidth } from './engine/font.js';
 import { Input } from './engine/input.js';
 import { PRESETS, Presenter } from './engine/present.js';
 import { Renderer } from './engine/renderer.js';
-import { customLevels, loadSettings, progress, saveSettings, store } from './engine/storage.js';
+import { customLevels, loadSettings, progress, saveSettings, store, renamedLevel } from './engine/storage.js';
 import { Enemy } from './game/entities.js';
 import { ScavengeRun, scavengeRecords, unlocks } from './game/scavenge.js';
 import { generatorContext } from './procgen/generate.js';
@@ -122,7 +122,7 @@ class Game {
     document.addEventListener('visibilitychange', () => { if (document.hidden && this.mode === 'playing') this.pause(); });
     this.touch = new TouchControls(this.input, () => { if (this.mode === 'playing') this.pause(); });
     this.touch.icons((i) => textureURL(assets.frame('ui_icons_touch', null, i)));
-    window.rotline = this; // handy from the dev console
+    window.wallrot = this; // handy from the dev console
   }
 
   // ---------------------------------------------------------------- settings
@@ -176,7 +176,7 @@ class Game {
   async loadLevel(id, kit = null) {
     let entry, json;
     if (id === '@editor') {
-      json = store.json('rotline.editor.playtest');
+      json = store.json('wallrot.editor.playtest');
       if (!json) throw new Error('No playtest level from the editor');
       entry = { id, name: `Playtest: ${json.name || json.id}` };
     } else if (id === '@scavenge') {
@@ -188,7 +188,7 @@ class Game {
       if (!json) throw new Error(`No level "${id.slice(8)}" in this browser`);
       entry = { id, name: json.name || json.id };
     } else {
-      entry = this.levels.find((l) => l.id === id) || this.levels[0];
+      entry = this.levels.find((l) => l.id === renamedLevel(id)) || this.levels[0];
       json = await fetchJson(entry.file);
       unlocks.reach(this.levels.indexOf(entry));
     }
@@ -225,7 +225,7 @@ class Game {
   newGame() {
     progress.clear();
     // The first New game in this browser opens with the story.
-    if (!store.get('rotline.introSeen')) {
+    if (!store.get('wallrot.introSeen')) {
       this.playIntro(() => this.startLevel(this.levels[0].id));
       return;
     }
@@ -243,7 +243,7 @@ class Game {
     await this.assets.load(INTRO_CARDS.map((c) => c.id));
     const cards = INTRO_CARDS.filter((c) => this.assets.has(c.id) && !this.assets.frame(c.id).placeholder)
       .map((c) => ({ ...c, frame: this.assets.frame(c.id) }));
-    store.set('rotline.introSeen', '1');
+    store.set('wallrot.introSeen', '1');
     if (!cards.length) { done(); return; }
     this.intro = new Intro(cards, () => {
       this.intro = null;
@@ -272,7 +272,7 @@ class Game {
   startScavenge(zone, seed) {
     this.run = new ScavengeRun({ zone, seed });
     this.runResult = this.floorResult = null;
-    store.set('rotline.scavenge.last', zone);
+    store.set('wallrot.scavenge.last', zone);
     this.startLevel('@scavenge', null);
   }
 
@@ -360,7 +360,7 @@ class Game {
 
   openEditor(query = '') {
     if (this.mode === 'playing') document.exitPointerLock?.();
-    window.open(`editor/${query}`, 'rotline-editor');
+    window.open(`editor/${query}`, 'wallrot-editor');
   }
 
   async advance() {

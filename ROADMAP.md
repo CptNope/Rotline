@@ -1,5 +1,18 @@
 # Roadmap
 
+## After the rename
+
+The game was renamed from Rotline to Wallrot in December 2026 ([CHANGELOG](CHANGELOG.md)). Code, levels, docs, the press page and the promo scripts are done. Left, in this order, because each step uses the one before:
+
+1. [ ] **Rename the repository** on GitHub (Settings → General → Repository name: `Wallrot`). Git remotes and github.com links redirect; the GitHub Pages address does **not**, so `cptnope.github.io/Rotline/` stops working and the game moves to `cptnope.github.io/Wallrot/`. To keep old links alive, create a new, empty repository called `Rotline` with Pages on and one `index.html` that redirects to the new address.
+2. [ ] **Redraw the logo family** (`ui_logo`, `ui_logo_mark`, `ui_logo_mark_small`, `ui_logo_mono`) to the WALLROT construction in [ART_BIBLE.md](docs/ART_BIBLE.md#logo). They're hand jobs; `npm run check:assets` lists them as to redraw, and they're hidden from the game until the new files land.
+3. [ ] **Re-export the brand art:** `npm run promo:export` (logo ×4/×8, the one-colour logo, the mark and avatar).
+4. [ ] **Re-letter comic #1:** `python art-source/promo/issue-01-production/build.py`, then `validate.py`. The scripts already say WALLROT and end on *THE WALL. / NEXT: FORTY-ONE DAYS.*; the cover and the back-cover ad take the new logo from the exports. Then point the press page and `promo/comic/issue-01/README.md` at `wallrot-issue-01-day-zero-reader.pdf` and delete the two `rotline-issue-01-*.pdf` files.
+5. [ ] **Recapture and recut the video:** `npm run capture`, then `npm run promo:video`. The title shot shows the logo, and the end cards and captions now say WALLROT, THE WALL and the new address.
+6. [ ] **Rename anywhere outside the repo:** an itch.io page, social handles, the domain (wallrot.com looked unregistered in December 2026; confirm at a registrar).
+
+---
+
 Phases in order, with the art each one needs. No dates yet: each phase ends at a gate, not a deadline. Art progress is tracked by `npm run check:assets`.
 
 ```mermaid
@@ -83,7 +96,7 @@ All seven levels are built and playable start to finish, with an ending. What's 
 - [x] Z3 St. Agnes Hospital, layout and scripting (`levels/z3_st_agnes.json`). Uses 104 assets, 24 fully drawn so far
 - [x] Z4 The Underline, plus the Abomination (`levels/z4_underline.json`): floors that slow and burn, a `floor` action, enemy death and half-health hooks, boss health bar and enrage
 - [x] Z5 The Foundry (`levels/z5_foundry.json`): a hub with three breakers in any order (`requires.fired`)
-- [x] Z6 The Rotline, plus the Warden (`levels/z6_rotline.json`): a cover fight against a ranged boss; `wake` action
+- [x] Z6 The Wall, plus the Warden (`levels/z6_wall.json`): a cover fight against a ranged boss; `wake` action
 - [x] Z7 The Bloom, plus the Hive Heart (`levels/z7_bloom.json`): an armoured boss whose tendrils must be cut first (`shielded` flag, `shield` action), boss summons, an ending screen
 - [x] Remaining weapons: sawn-off, rifle, nail gun, flamethrower, pipe bombs (all in the game; art finished for all five)
 - [ ] All tier 2 art (`npm run check:assets -- --tier 2` at 100%). **303 / 422 (72%)**

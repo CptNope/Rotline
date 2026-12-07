@@ -129,13 +129,13 @@
       "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
     },
     {
-      "id": "ref_place_rotline",
+      "id": "ref_place_wall",
       "group": "Comic references",
       "kind": "generate",
       "at": "3:2 or wider (for example 1536 × 1024)",
-      "file": "promo/comic/references/place_rotline.png",
-      "raw": "art-source/promo/ref_place_rotline/",
-      "title": "Location: rotline",
+      "file": "promo/comic/references/place_wall.png",
+      "raw": "art-source/promo/ref_place_wall/",
+      "title": "Location: wall",
       "prompt": "location reference, wide establishing view with no people: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences, comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
       "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side"
     }
@@ -161,7 +161,7 @@
       "prompt": "comic book cover illustration, tall vertical composition, the top fifth left as empty dark sky for the masthead, Morrow and Dana back to back in the ambulance bay, Morrow gripping a fire axe, Dana holding a trauma bag, the dead with glowing green eyes closing in from every side, a pale green spore cloud rising from the hospital behind them. Morrow (eleven years ago): a paramedic in their early thirties, short messy dark hair, clean-shaven, no scars, navy paramedic uniform with reflective silver stripes, a radio clipped to the chest, blue latex gloves. Dana Reyes: a paramedic woman in her late twenties, warm brown skin, curly black hair tied back under a red bandana worn as a headband, navy paramedic uniform with reflective silver stripes, a quick crooked grin. Setting: the front of St. Agnes Hospital at night: a grey concrete tower block with a glowing red emergency sign shape (no readable letters), an ambulance bay crowded with ambulances and coughing people. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
       "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
       "copy": {
-        "masthead": "ROTLINE",
+        "masthead": "WALLROT",
         "issue": "#1",
         "title": "DAY ZERO"
       },
@@ -813,7 +813,7 @@
       "file": "promo/comic/issue-01/panels/i01_p08_2.png",
       "raw": "art-source/promo/i01_p08_2/",
       "references": [
-        "promo/comic/references/place_rotline.png"
+        "promo/comic/references/place_wall.png"
       ],
       "title": "Issue #1, page 8, panel 2",
       "prompt": "wide landscape panel, wide establishing shot: far below, military trucks and cranes lower the first concrete slabs of a wall across the city streets; soldiers in gas masks. Setting: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences. Mood and light: grey morning, machinery, scale. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
@@ -835,7 +835,7 @@
       "file": "promo/comic/issue-01/panels/i01_p08_3.png",
       "raw": "art-source/promo/i01_p08_3/",
       "references": [
-        "promo/comic/references/place_rotline.png"
+        "promo/comic/references/place_wall.png"
       ],
       "title": "Issue #1, page 8, panel 3",
       "prompt": "very wide letterbox panel, low-angle shot looking up: the first floodlight tower switches on against the dawn sky, its beam stabbing over the city. Setting: the Rotline: a towering grey concrete quarantine wall topped with razor wire, floodlight towers, sandbag checkpoints, shipping containers and chain-link fences. Mood and light: cold white light, ominous. Leave a calm, uncluttered area along the top of the panel for lettering. comic book panel art, bold black ink outlines with brush-like line weight, heavy spot blacks, flat colours with a coarse halftone dot texture in the shadows, gritty 1990s independent horror comic look, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with accents of orange fire light and glowing toxic green, dramatic lighting, no text, no letters, no speech balloons, no captions, no sound effects, no panel borders",
@@ -864,8 +864,8 @@
       "negative": "text, letters, words, speech bubble, caption box, sound effect lettering, logo, watermark, signature, panel borders, multiple panels, comic page layout, photorealistic, 3D render, anime style, manga, chibi, glossy digital painting, extra fingers, deformed hands, different face, inconsistent costume, missing scar, wrong scar side",
       "copy": {
         "caption": [
-          "THE ROTLINE.",
-          "NEXT: THE WALL."
+          "THE WALL.",
+          "NEXT: FORTY-ONE DAYS."
         ],
         "dialogue": [],
         "sfx": null

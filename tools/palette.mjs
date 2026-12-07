@@ -1,4 +1,4 @@
-// The Rotline master palette: 40 colours in 8 ramps, dark to light.
+// The Wallrot master palette: 40 colours in 8 ramps, dark to light.
 // Every shipped pixel must be one of these colours (or fully transparent).
 // The fullbright ramp (x0-x4) is never darkened by the engine's distance shading.
 

@@ -1,5 +1,5 @@
 {
-  "name": "rotline",
+  "name": "wallrot",
   "version": "0.1.0",
   "private": true,
   "description": "Retro raycast zombie-survival FPS for the browser, with palette-locked pixel art.",
@@ -8,7 +8,7 @@
   "author": "Jeremy Anderson",
   "repository": {
     "type": "git",
-    "url": "https://github.com/CptNope/Rotline.git"
+    "url": "https://github.com/CptNope/Wallrot.git"
   },
   "engines": {
     "node": ">=20"

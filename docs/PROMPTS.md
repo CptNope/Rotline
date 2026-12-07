@@ -2300,7 +2300,7 @@ city street at night, a crowd of silhouetted shambling dead with glowing green e
 
 384×216 · `assets/ui/ui_intro_wall.png`
 
-Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "The army ringed the city with a wall and floodlights. The Rotline."
+Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "The army ringed the city with concrete and floodlights. The Wall."
 
 ```text
 a towering concrete quarantine wall with floodlight towers and razor wire across the frame, small soldier silhouettes on top, searchlight beams sweeping over a crowd at its base, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters
@@ -2310,7 +2310,7 @@ a towering concrete quarantine wall with floodlight towers and razor wire across
 
 384×216 · `assets/ui/ui_intro_fall.png`
 
-Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "Then the Rotline fell, and nobody came back for the rest of us."
+Note: Intro story card. The game types the caption over the bottom fifth: keep that strip dark and calm. Caption: "Then the Wall fell, and nobody came back for the rest of us."
 
 ```text
 a breached quarantine checkpoint: the gate torn open, abandoned military trucks burning, sandbags overgrown with pale fungus, the dead pouring through the gap, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters

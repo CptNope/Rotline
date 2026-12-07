@@ -788,21 +788,20 @@ function ui(t, a, state, frame, n) {
     if (frame === 1) { t.rect(7, 3, 2, 4, c); t.rect(7, 9, 2, 4, c); t.rect(3, 7, 4, 2, c); t.rect(9, 7, 4, 2, c); }
     if (frame === 2) { t.rect(3, 3, 3, 1, c); t.rect(3, 3, 1, 10, c); t.rect(3, 12, 3, 1, c); t.rect(10, 3, 3, 1, c); t.rect(12, 3, 1, 10, c); t.rect(10, 12, 3, 1, c); }
   } else if (id === 'ui_logo') {
-    t.text('ROTLINE', 6, 10, P('g3'), 6);
+    t.text('WALLROT', 6, 10, P('g3'), 6);
     for (let i = 0; i < 20; i++) t.rect(10 + i * 12, 40, 2, 4 + (i % 4) * 3, P('g2'));
   } else if (id === 'ui_logo_mark' || id === 'ui_logo_mark_small' || id === 'ui_logo_mono') {
     if (id === 'ui_logo_mono') {
-      t.text('ROTLINE', 6, 10, P('n7'), 6);
+      t.text('WALLROT', 6, 10, P('n7'), 6);
       for (let x = 2; x < 254; x += 4) t.rect(x, 34, 2, 2, P('n7'));
     } else {
-      // The R as a slab, the hazard line under its bowl, the leg rotting: drawn on a 16-unit grid.
+      // The W as a slab: concrete above the hazard line, rotting below it. Drawn on a 16-unit grid.
       const u = t.w / 16, R = (x, y, w, h, c) => t.rect(x * u, y * u, w * u, h * u, P(c));
-      R(3, 1, 3, 14, 'n6'); R(3, 1, 9, 3, 'n6'); R(10, 2, 3, 5, 'n6'); R(3, 6, 9, 3, 'n6');
-      R(3, 1, 9, 1, 'n7'); R(3, 1, 1, 9, 'n7');
-      for (let k = 0; k < 5; k++) R(7 + k, 10 + k, 3, 1, 'g3');
-      R(3, 11, 3, 4, 'g3');
-      R(1, 9, 14, 2, 'x1');
-      for (let x = 1; x < 15; x += 2) R(x, 9, 1, 2, 'n1');
+      R(2, 1, 3, 6, 'n6'); R(11, 1, 3, 6, 'n6'); R(7, 3, 2, 4, 'n6');
+      R(2, 1, 3, 1, 'n7'); R(11, 1, 3, 1, 'n7'); R(7, 3, 2, 1, 'n7');
+      R(2, 9, 3, 4, 'g3'); R(11, 9, 3, 4, 'g3'); R(7, 9, 2, 4, 'g3'); R(2, 11, 12, 2, 'g3');
+      R(1, 7, 14, 2, 'x1');
+      for (let x = 2; x < 15; x += 3) R(x, 7, 1, 2, 'n1');
     }
   } else if (id === 'ui_font_big' || id === 'ui_font_small') {
     const big = id === 'ui_font_big';
@@ -886,7 +885,7 @@ function ui(t, a, state, frame, n) {
   } else if (id.endsWith('_bg')) {
     sky(t, { id, subject: 'burning dusk' });
     t.rect(0, t.h - 40, t.w, 40, P('n0'));
-    if (id.includes('title')) { t.text('ROTLINE', t.w / 2 - 82, 40, P('g3'), 6); t.rect(t.w / 2 - 2, t.h - 70, 4, 30, P('n0')); }
+    if (id.includes('title')) { t.text('WALLROT', t.w / 2 - 82, 40, P('g3'), 6); t.rect(t.w / 2 - 2, t.h - 70, 4, 30, P('n0')); }
   } else {
     t.fill(P('n2'));
   }

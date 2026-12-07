@@ -12,17 +12,17 @@ def main():
  for i,im in enumerate(images):
   name='cover-lettered.png' if i==0 else 'back-cover.png' if i==9 else f'pages/page-{i:02d}.png'
   p=OUT/name;im.save(p,dpi=(300,300));paths.append(p)
- pdf=canvas.Canvas(str(OUT/'rotline-issue-01-day-zero.pdf'),pagesize=(W*72/300,H*72/300));pdf.setTitle('ROTLINE #1: DAY ZERO');pdf.setAuthor('Jeremy Anderson');pdf.setSubject('A ROTLINE prequel comic')
+ pdf=canvas.Canvas(str(OUT/'wallrot-issue-01-day-zero.pdf'),pagesize=(W*72/300,H*72/300));pdf.setTitle('WALLROT #1: DAY ZERO');pdf.setAuthor('Jeremy Anderson');pdf.setSubject('A WALLROT prequel comic')
  for idx,p in enumerate(paths):
   jpg=io.BytesIO();Image.open(p).convert('RGB').save(jpg,format='JPEG',quality=95,subsampling=0);jpg.seek(0)
   pdf.drawImage(ImageReader(jpg),0,0,width=W*72/300,height=H*72/300)
-  if idx==9:pdf.linkURL('https://cptnope.github.io/Rotline/',(200*72/300,(H-2720)*72/300,(W-200)*72/300,(H-2540)*72/300),relative=0)
+  if idx==9:pdf.linkURL('https://cptnope.github.io/Wallrot/',(200*72/300,(H-2720)*72/300,(W-200)*72/300,(H-2540)*72/300),relative=0)
   pdf.showPage()
  pdf.save()
- reader=canvas.Canvas(str(OUT/'rotline-issue-01-day-zero-reader.pdf'),pagesize=(W*72/300,H*72/300));reader.setTitle('ROTLINE #1: DAY ZERO - reading edition');reader.setAuthor('Jeremy Anderson')
+ reader=canvas.Canvas(str(OUT/'wallrot-issue-01-day-zero-reader.pdf'),pagesize=(W*72/300,H*72/300));reader.setTitle('WALLROT #1: DAY ZERO - reading edition');reader.setAuthor('Jeremy Anderson')
  for idx,im in enumerate(images):
   jpg=io.BytesIO();im.resize((1032,1566),Image.Resampling.LANCZOS).save(jpg,format='JPEG',quality=82,subsampling=0);jpg.seek(0);reader.drawImage(ImageReader(jpg),0,0,width=W*72/300,height=H*72/300)
-  if idx==9:reader.linkURL('https://cptnope.github.io/Rotline/',(200*72/300,(H-2720)*72/300,(W-200)*72/300,(H-2540)*72/300),relative=0)
+  if idx==9:reader.linkURL('https://cptnope.github.io/Wallrot/',(200*72/300,(H-2720)*72/300,(W-200)*72/300,(H-2540)*72/300),relative=0)
   reader.showPage()
  reader.save()
  panels=[j for j in PLAN['jobs'] if j['id'].startswith('i01_') and j.get('kind')=='generate']

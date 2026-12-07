@@ -13,8 +13,8 @@ import { P } from '../engine/color.js';
 export const INTRO_CARDS = [
   { id: 'ui_intro_bloom', caption: 'Eleven years ago, something bloomed under St. Agnes Hospital.' },
   { id: 'ui_intro_rise', caption: 'We called it the Rot. The dead got up and kept walking.' },
-  { id: 'ui_intro_wall', caption: 'The army ringed the city with a wall and floodlights. The Rotline.' },
-  { id: 'ui_intro_fall', caption: 'Then the Rotline fell, and nobody came back for the rest of us.' },
+  { id: 'ui_intro_wall', caption: 'The army ringed the city with concrete and floodlights. The Wall.' },
+  { id: 'ui_intro_fall', caption: 'Then the Wall fell, and nobody came back for the rest of us.' },
   { id: 'ui_intro_years', caption: 'Eleven winters of scavenging. Then the radio spoke.' },
   { id: 'ui_intro_road', caption: 'Evac flies from beyond the wall. Seven zones away.' },
 ];

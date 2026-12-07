@@ -148,7 +148,7 @@ export const KITS = {
   },
 
   Z6: {
-    name: 'The Rotline', sky: 'sky_night', ambient: 60,
+    name: 'The Wall', sky: 'sky_night', ambient: 60,
     corridor: { walls: { tex_z6_sandbag: 3, tex_z6_gabion: 2 }, floor: 'flr_dirt', ceiling: null, light: [60, 90] },
     doors: { int_door_metal: 2, int_door_blast: 1 },
     rooms: [
