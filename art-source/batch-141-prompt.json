@@ -1,0 +1,20 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "tex_z2_retaining_b",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z2_retaining_b.png"
+    ],
+    "prompt": "seamless tileable concrete retaining wall with water stains and no pipe texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: seamless64x64 native concrete retaining-wall filler tile, Overpass zone of Wallrot.\nRepository prompt: seamless tileable concrete retaining wall with water stains and no pipe texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nReference constraint: match reference1's muted grey concrete, sparse khaki dirt and small dark surface chips, and exactly its slab scale. Two horizontal concrete panels per square tile; thin level horizontal joints at native y0 and y32. The existing reference has a round dark pipe outlet in lower panel: new filler must have NO pipe, NO pipe opening, NO hole, NO fixture. Replace that feature with ordinary concrete and restrained vertical WATER STAINS. A few narrow branching grey-brown/khaki streaks below joints, subtle dark damp patches and light weathering, no huge diagonal cracks or graffiti. Match concrete brightness and detail density to reference1. Reference2 is exact game palette. Flat even lighting, square straight-on orthographic front view, no perspective. Hard deliberate pixel clusters at64x64 density, no smooth noise, no dithering, no bevel. Texture fills square edge to edge and tiles in both directions. Keep edge joints aligned, no border, no vignette, no baked glow. No readable text or symbols.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "references": [
+    "assets/textures/walls/tex_z2_retaining.png",
+    "assets/palette/wallrot-swatch.png"
+  ],
+  "raw": "art-source/tex_z2_retaining_b/raw-v1.png"
+}

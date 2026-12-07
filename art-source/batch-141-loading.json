@@ -1,0 +1,21 @@
+{
+  "upstreamCommit": "97b69fad05388591700289e5724e1d83b5b32d5c",
+  "kind": "AssetStore, exact retaining-wall perimeter/joint compatibility and current kit reference; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "perimeterAndJointMatchOriginal": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z2",
+      "room": "roadway",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false
+}

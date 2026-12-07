@@ -1,0 +1,16 @@
+{
+  "id": "tex_z2_retaining_b",
+  "raw": "art-source/tex_z2_retaining_b/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "whole-image nearest-neighbour; normal palette0-34, no dithering; native perimeter and horizontal slab-joint pixels matched to existing retaining tile",
+  "copiedEdgeAndJointPixels": 314,
+  "base": "assets/textures/walls/tex_z2_retaining.png",
+  "fullbrightPixels": 0
+}
