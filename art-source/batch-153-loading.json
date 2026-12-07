@@ -1,0 +1,27 @@
+{
+  "upstreamCommit": "67f32da91419d38adaf393ebc190dc266955f2b7",
+  "kind": "Actual AssetStore loading and animation loop, native/HD static-region checks and existing kit reference; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "changedNativeTexels": 4,
+  "onlyExistingGlowChanges": true,
+  "glowFootprintFixed": true,
+  "hdStaticRegionsIdentical": true,
+  "nativeOppositeEdgesMatch": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z6",
+      "room": "command centre",
+      "weight": 3
+    }
+  ],
+  "kitChangesRequired": false
+}

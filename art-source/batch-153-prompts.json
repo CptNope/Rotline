@@ -1,0 +1,20 @@
+{
+  "id": "tex_z6_consoles",
+  "batch": 153,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "tex_z6_consoles",
+    "state": null,
+    "frames": 2,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z6_consoles_f1.png",
+      "assets/textures/walls/tex_z6_consoles_f2.png"
+    ],
+    "prompt": "seamless tileable command-centre wall of old CRT monitors, a few glowing green texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one square game wall texture, base frame for a two-frame furnace glow animation; native 64×64, source-derived HD 256×256.\nPrimary request: seamless tileable iron furnace door with orange glow leaking from the seams texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nSubject and construction: A closed heavy cast-iron furnace door mounted flush in a worn gunmetal panel. Two rectangular iron leaves meet in a central vertical joint. Thick square surrounding iron mounting rim, small corner bolts, solid chunky hinges on left and right, one short iron latch crossing the central seam. Simple broad dark iron door faces with restrained scratches, chipped grey paint, heat-darkened brown rust and soot.\nGlow: irregular narrow orange-hot leaks ONLY in portions of the central vertical door seam and the bottom door seam. Broken small ember-orange slits with a few yellow-orange hot pixels; most of the door stays dark unlit iron. No flames coming out, no broad halo, no orange light cast onto the metal, no glowing bolts, no glowing outside image edge.\nComposition: front orthographic flat elevation, whole mounting rim and hinges inside the square. Doors occupy roughly native x8..55 and y8..55, center seam on x32. Outer wall-panel edges match in material and value left/right and top/bottom so it repeats without jumps. One image only, not an animation strip. No room, floor or ceiling.\nStyle: chunky hard-edged 1990s pixel art, simple shapes readable at 64×64, flat even lighting except the tiny emissive seams. Shallow upper-left bevel highlights, no cast shadows, perspective, smooth gradients or vignette.\nPalette: dark neutral #1A1820 #2B2A33 #45434D #6B6873, restrained rust #4A2617 #6E3A1F #9A5A2C, khaki grime #5C5843. Only actual seam leaks use #FF9A2E orange and a few #FFD25A amber pixels. No green.\nNo text, letters, numbers, brands, logos, symbols, labels or watermark.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "activeRaw": "art-source/tex_z6_consoles/raw-v1.png",
+  "frame2": "Hand edit of existing phosphor glow pixels only, per asset note"
+}

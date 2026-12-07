@@ -1,0 +1,15 @@
+{
+  "requestedBy": "AGENTS.md promotional-art capture refresh instruction",
+  "jobs": [
+    "s08_warden",
+    "c_warden"
+  ],
+  "command": "node tools/capture.mjs s08_warden c_warden",
+  "scriptRef": "67f32da91419d38adaf393ebc190dc266955f2b7",
+  "status": "blocked",
+  "errorCode": "ERR_MODULE_NOT_FOUND",
+  "error": "Cannot find package 'playwright-core' imported from tools/capture.mjs",
+  "screenshotsOrClipsGenerated": false,
+  "promoVideoRebuild": "Not run: capture did not produce refreshed source clips",
+  "note": "Existing capture prerequisite blocker persists. No engine code or promotional media was changed."
+}

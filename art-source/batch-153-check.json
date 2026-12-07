@@ -1,0 +1,49 @@
+{
+  "id": "tex_z6_consoles",
+  "frames": 2,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "nativeGlowPixels": [
+    87,
+    87
+  ],
+  "nativeChangedPixels": 4,
+  "onlyExistingGlowChanges": true,
+  "glowFootprintFixed": true,
+  "nativeOppositeEdgesMatch": true,
+  "hdStaticRegionsIdentical": true,
+  "hdCrop": [
+    0,
+    0,
+    1254,
+    1254
+  ],
+  "hdSeamWarnings": [],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "completeSixMonitorRackRetained": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingCommandCentreKitReferenceVerified": true,
+  "oldHdPNGsUnchanged": 517,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Attempted Wall still and clip; blocked by missing playwright-core",
+  "tier3": [
+    40,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

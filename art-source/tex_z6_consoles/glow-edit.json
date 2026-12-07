@@ -1,0 +1,29 @@
+{
+  "method": "lime pulse only on four existing green blip-tip texels; scan bars remain steady",
+  "pixels": [
+    {
+      "x": 12,
+      "y": 8,
+      "from": 38,
+      "to": 39
+    },
+    {
+      "x": 21,
+      "y": 14,
+      "from": 38,
+      "to": 39
+    },
+    {
+      "x": 51,
+      "y": 29,
+      "from": 38,
+      "to": 39
+    },
+    {
+      "x": 41,
+      "y": 35,
+      "from": 38,
+      "to": 39
+    }
+  ]
+}

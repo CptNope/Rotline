@@ -1,0 +1,137 @@
+{
+  "automaticMatches": {
+    "assets/textures/walls/tex_z6_consoles_f1.png": {
+      "raw": "art-source/tex_z6_consoles/raw-v1.png",
+      "box": [
+        60,
+        40.1,
+        1194,
+        1249
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.104,
+      "status": "ok",
+      "seam": 0.37
+    },
+    "assets/textures/walls/tex_z6_consoles_f2.png": {
+      "raw": "art-source/tex_z6_consoles/raw-v1.png",
+      "box": [
+        60,
+        40.1,
+        1194,
+        1249
+      ],
+      "at": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "score": 0.106,
+      "status": "ok",
+      "seam": 0.37
+    }
+  },
+  "candidates": [
+    {
+      "box": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "seamRatio": 1.3396572599842032
+    },
+    {
+      "box": [
+        5,
+        5,
+        1249,
+        1249
+      ],
+      "seamRatio": 2.7333086876315753
+    },
+    {
+      "box": [
+        10,
+        10,
+        1244,
+        1244
+      ],
+      "seamRatio": 3.979945798116069
+    },
+    {
+      "box": [
+        15,
+        15,
+        1239,
+        1239
+      ],
+      "seamRatio": 2.544121864258672
+    },
+    {
+      "box": [
+        60,
+        40.1,
+        1194,
+        1249
+      ],
+      "seamRatio": 0.26320495603059013,
+      "automatic": true
+    }
+  ],
+  "chosen": {
+    "box": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "seamRatio": 1.3396572599842032
+  },
+  "reason": "Prefer full source framing if its HD seam diagnostic passes; both animation frames share one crop. Frame2 explicitly derives from frame1 and inherits its geometric match score to keep twin selection stable.",
+  "normalPalette": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "glowPalette": [
+    38,
+    39
+  ],
+  "variantOf": {
+    "assets/textures/walls/tex_z6_consoles_f2.png": "assets/textures/walls/tex_z6_consoles_f1.png"
+  }
+}

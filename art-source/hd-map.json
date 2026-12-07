@@ -7806,6 +7806,117 @@
   "status": "ok",
   "seam": 2.14
  },
+ "assets/textures/walls/tex_z6_consoles_f1.png": {
+  "raw": "art-source/tex_z6_consoles/raw-v1.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.104,
+  "status": "ok",
+  "seam": 0.37,
+  "locked": true,
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ],
+  "glowPalette": [
+   38,
+   39
+  ]
+ },
+ "assets/textures/walls/tex_z6_consoles_f2.png": {
+  "raw": "art-source/tex_z6_consoles/raw-v1.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.104,
+  "status": "ok",
+  "seam": 0.37,
+  "locked": true,
+  "normalPalette": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34
+  ],
+  "glowPalette": [
+   38,
+   39
+  ],
+  "variantOf": "assets/textures/walls/tex_z6_consoles_f1.png"
+ },
  "assets/textures/walls/tex_z6_container.png": {
   "raw": "art-source/tex_z6_container/raw.png",
   "box": [
