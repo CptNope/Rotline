@@ -1,0 +1,1 @@
+    if (p.power.gasmask > 0) r.blit(assets.frame('ui_overlay_gasmask'), 0, 0);

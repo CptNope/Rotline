@@ -1,0 +1,27 @@
+{
+  "id": "ui_overlay_gasmask",
+  "canvas": [
+    384,
+    216
+  ],
+  "binaryAlpha": true,
+  "opaquePixels": 13462,
+  "transparentPixels": 69482,
+  "clearCentralRegion": [
+    96,
+    60,
+    288,
+    132
+  ],
+  "offPalettePixels": 0,
+  "fullbrightPixels": 0,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "hdFilesUnchanged": 511,
+  "tier2": [
+    422,
+    450
+  ]
+}

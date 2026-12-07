@@ -1,0 +1,25 @@
+{
+  "id": "ui_overlay_gasmask",
+  "file": "assets/ui/ui_overlay_gasmask.png",
+  "raw": "art-source/ui_overlay_gasmask/raw-v1.png",
+  "rawCanvas": [
+    1672,
+    941
+  ],
+  "canvas": [
+    384,
+    216
+  ],
+  "method": "whole-image nearest-neighbour sampling; generated alpha threshold128; neutral rubber palette0-4; no dithering; no synthesized lens holes",
+  "paletteIndices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "opaquePixels": 13462,
+  "transparentPixels": 69482,
+  "fullbrightPixels": 0,
+  "hd": "native UI by art bible"
+}

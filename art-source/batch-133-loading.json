@@ -1,0 +1,21 @@
+{
+  "upstreamCommit": "4cd0c4df672ca415fc803275d1ba00f2958af3fc",
+  "kind": "AssetStore plus extracted upstream gasmask HUD condition and in-memory alpha blit; not browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "canvas": [
+    384,
+    216
+  ],
+  "aimingClearRegion": [
+    96,
+    60,
+    288,
+    132
+  ],
+  "bothLensCentresClear": true,
+  "fullbrightPixels": 0,
+  "activeBlits": 1,
+  "inactiveBlits": 0,
+  "transparentPixelsPreserveUnderlyingView": true
+}

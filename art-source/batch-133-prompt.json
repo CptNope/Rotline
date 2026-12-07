@@ -1,0 +1,18 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "ui_overlay_gasmask",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/ui/ui_overlay_gasmask.png"
+    ],
+    "prompt": "first-person view through a gas mask: two round lenses, dark rubber edges, clear transparent centre, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: transparent first-person gas-mask HUD overlay for a 384x216 widescreen game.\nRepository prompt: first-person view through a gas mask: two round lenses, dark rubber edges, clear transparent centre, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters\nRequired composition: this is the view FROM INSIDE a worn gas mask looking out through its lenses, not an external portrait or an object picture. Only the dark worn rubber edges at the screen perimeter are visible. Two large round lens openings fill almost the whole screen. Their inner edges merge into a wide completely clear central view. The central aiming region must have no rubber nose bridge, no seam, no lens reflection, no tint, no scratches, no fog and no opaque pixels. The two rounded lens outlines are suggested by thick rubber in the outer corners and curved upper/lower peripheral arcs. Keep all opaque rubber to the perimeter, approximately the outermost 15% of the screen, leaving most of the screen transparent. No filter canisters, straps, face, person, eye, glasses or background scene. Full bleed edge overlay with rubber touching all four canvas edges, rather than a floating mask.\nStyle: restrained chunky native pixel art, flat dark rubber in Night #0B0A0C, Ash #1A1820, Charcoal #2B2A33 and Gunmetal #45434D, small worn grey edge highlights. No gradient, no antialiasing, no noise.\nOutput: genuinely transparent PNG, fully transparent open lens interiors and central viewport, no checkerboard painted into the art. Opaque rubber only, no semitransparent glass.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "reference": "assets/palette/wallrot-swatch.png",
+  "transparentBackground": true,
+  "raw": "art-source/ui_overlay_gasmask/raw-v1.png"
+}
