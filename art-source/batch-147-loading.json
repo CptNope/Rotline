@@ -1,0 +1,25 @@
+{
+  "upstreamCommit": "dfedbdb33dc96ef6b62eacb281babe6b3329f5e6",
+  "kind": "AssetStore, HD index/crop and existing roadway kit reference; no browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "reviewedFullSourceCrop": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z2",
+      "room": "roadway",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false
+}

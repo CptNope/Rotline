@@ -1,0 +1,18 @@
+{
+  "raw": "art-source/tex_z2_billboard/raw-v1.png",
+  "box": [
+    0.1,
+    60.2,
+    1194,
+    1249
+  ],
+  "at": [
+    0,
+    0,
+    64,
+    64
+  ],
+  "score": 0.085,
+  "status": "ok",
+  "seam": 1.29
+}

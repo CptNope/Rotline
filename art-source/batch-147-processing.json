@@ -1,0 +1,15 @@
+{
+  "id": "tex_z2_billboard",
+  "raw": "art-source/tex_z2_billboard/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "whole-image nearest-neighbour; normal palette0-34, no dithering; native paired-edge rail cleanup",
+  "edgeAssignments": 252,
+  "fullbrightPixels": 0
+}

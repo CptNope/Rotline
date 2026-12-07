@@ -1,0 +1,19 @@
+{
+  "file": "assets/textures/walls/tex_z2_billboard.png",
+  "autoCrop": [
+    0.1,
+    60.2,
+    1194,
+    1249
+  ],
+  "reviewedCrop": [
+    0,
+    0,
+    1254,
+    1254
+  ],
+  "score": 0.084,
+  "seam": 2.51,
+  "locked": true,
+  "reason": "Reviewed full source preserves all four steel rails and edge bolts; automatic seam crop trimmed top/right rails."
+}

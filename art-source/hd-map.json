@@ -7242,6 +7242,26 @@
   "status": "ok",
   "seam": 2.16
  },
+ "assets/textures/walls/tex_z2_billboard.png": {
+  "raw": "art-source/tex_z2_billboard/raw-v1.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.084,
+  "status": "ok",
+  "seam": 2.51,
+  "locked": true,
+  "note": "Reviewed full source preserves all four steel rails and edge bolts; automatic seam crop trimmed top/right rails."
+ },
  "assets/textures/walls/tex_z2_fence.png": {
   "raw": "art-source/tex_z2_fence/raw.png",
   "box": [

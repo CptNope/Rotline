@@ -1,0 +1,42 @@
+{
+  "id": "tex_z2_billboard",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "hdFullRailsPreserved": true,
+  "hdRailDarkFractions": [
+    0.977,
+    0.978,
+    0.976,
+    0.98
+  ],
+  "hdSeamDiagnostic": {
+    "ratio": 1.92,
+    "native": 0,
+    "visualReview": "3x3 rail joins reviewed; no gap/alignment jump"
+  },
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "existingRoadwayKitReferenceVerified": true,
+  "oldHdPNGsUnchanged": 509,
+  "oldHdMetadataEntriesUnchanged": true,
+  "tier3": [
+    31,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}
