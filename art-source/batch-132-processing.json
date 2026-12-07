@@ -1,0 +1,45 @@
+{
+  "id": "ui_ending_bg",
+  "file": "assets/ui/ui_ending_bg.png",
+  "raw": "art-source/ui_ending_bg/raw-v1.png",
+  "rawCanvas": [
+    1672,
+    941
+  ],
+  "canvas": [
+    384,
+    216
+  ],
+  "method": "whole-image nearest-neighbour sampling; normal palette indices 0-34 without dithering; opaque alpha",
+  "paletteIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    27,
+    28,
+    29,
+    30
+  ],
+  "opaquePixels": 82944,
+  "fullbrightPixels": 0,
+  "textQuietRegion": [
+    0,
+    144,
+    384,
+    216
+  ],
+  "hd": "native UI by the art bible"
+}

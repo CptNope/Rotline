@@ -1,0 +1,18 @@
+{
+  "upstreamCommit": "bbb6e2e07884e7ed11bac1c510f6c3ffc1e6e450",
+  "kind": "AssetStore and extracted upstream ending draw branch with in-memory blit; not a browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "canvas": [
+    384,
+    216
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "presentIncludesEnding": true,
+  "bootAlreadyLoadsEnding": true,
+  "endingBlit": [
+    0,
+    0
+  ]
+}

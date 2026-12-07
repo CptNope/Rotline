@@ -1,0 +1,19 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "ui_ending_bg",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/ui/ui_ending_bg.png"
+    ],
+    "prompt": "dawn over the quarantine wall, a military evac helicopter lifting off from a rooftop helipad in the foreground, rotor wash flattening dead grass, the smoking dead city behind, first pale sunlight on the wall, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: Wallrot game ending background, opaque 16:9 art for a native 384x216 canvas.\nPrimary request (repository prompt): dawn over the quarantine wall, a military evac helicopter lifting off from a rooftop helipad in the foreground, rotor wash flattening dead grass, the smoking dead city behind, first pale sunlight on the wall, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters\nComposition requirement: Behind the ending screen, which sits on the bottom third: keep that strip dark and calm. The one hopeful image in the game: cold dawn colours, the fire glow fading.\nScene details: one fully visible military evacuation helicopter just lifting off from a rooftop helipad in the foreground; readable rotor and tail silhouette, enough clearance around rotor tips and tail. Rotor wash presses dry grass clumps flat across the roof. The concrete quarantine Wall spans the middle distance, beyond it the smoking dead city. First pale cold dawn sunlight touches the wall. Keep the lowest third (bottom 72 of 216 native pixels) dark, low contrast, and calm, with sparse rooftop texture so pale ending text will be readable. The hopeful scene remains grimy and restrained. No people required. Pixel art, deliberate large pixel clusters, no tiny speckle or dithering, no smooth gradients. No markings or readable symbols on aircraft or helipad.\nPalette reference image: exact game's 40-color swatch; favor cold greys and desaturated dawn tones. Emission disabled: no bright green, lime, amber or white glowing lamps. Opaque full bleed scene.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "references": [
+    "assets/palette/wallrot-swatch.png"
+  ],
+  "raw": "art-source/ui_ending_bg/raw-v1.png"
+}

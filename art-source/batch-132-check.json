@@ -1,0 +1,20 @@
+{
+  "id": "ui_ending_bg",
+  "canvas": [
+    384,
+    216
+  ],
+  "opaquePixels": 82944,
+  "offPalettePixels": 0,
+  "fullbrightPixels": 0,
+  "lowerThirdMeanRGB": 40.54,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "hdFilesUnchanged": 511,
+  "tier2": [
+    421,
+    450
+  ]
+}
