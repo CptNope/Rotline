@@ -1,0 +1,207 @@
+{
+  "id": "ui_icons_touch",
+  "raw": "art-source/ui_icons_touch/raw.png",
+  "rawCanvas": [
+    2172,
+    724
+  ],
+  "method": "source light-grey face masks; nearest-neighbour fit between extreme pixel centres; neutral palette quantization without dithering; consistent one-pixel Night outline",
+  "bodyFit": 18,
+  "canvasCentre": [
+    11.5,
+    11.5
+  ],
+  "maximumFootprint": [
+    20,
+    20
+  ],
+  "frames": [
+    {
+      "file": "assets/ui/ui_icons_touch_f1.png",
+      "control": "fire",
+      "sourceCell": 1,
+      "sourceFaceBox": [
+        45,
+        239,
+        321,
+        505
+      ],
+      "canvas": [
+        24,
+        24
+      ],
+      "bodyPixels": 114,
+      "opaquePixels": 199,
+      "bounds": [
+        4,
+        4,
+        20,
+        20
+      ],
+      "paletteIndices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "file": "assets/ui/ui_icons_touch_f2.png",
+      "control": "use",
+      "sourceCell": 2,
+      "sourceFaceBox": [
+        412,
+        223,
+        677,
+        505
+      ],
+      "canvas": [
+        24,
+        24
+      ],
+      "bodyPixels": 156,
+      "opaquePixels": 251,
+      "bounds": [
+        3,
+        2,
+        21,
+        22
+      ],
+      "paletteIndices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "file": "assets/ui/ui_icons_touch_f3.png",
+      "control": "reload",
+      "sourceCell": 3,
+      "sourceFaceBox": [
+        815,
+        234,
+        991,
+        505
+      ],
+      "canvas": [
+        24,
+        24
+      ],
+      "bodyPixels": 144,
+      "opaquePixels": 208,
+      "bounds": [
+        5,
+        2,
+        19,
+        22
+      ],
+      "paletteIndices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "file": "assets/ui/ui_icons_touch_f4.png",
+      "control": "next",
+      "sourceCell": 4,
+      "sourceFaceBox": [
+        1128,
+        212,
+        1396,
+        518
+      ],
+      "canvas": [
+        24,
+        24
+      ],
+      "bodyPixels": 100,
+      "opaquePixels": 206,
+      "bounds": [
+        4,
+        3,
+        20,
+        22
+      ],
+      "paletteIndices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "file": "assets/ui/ui_icons_touch_f5.png",
+      "control": "map",
+      "sourceCell": 5,
+      "sourceFaceBox": [
+        1492,
+        256,
+        1768,
+        494
+      ],
+      "canvas": [
+        24,
+        24
+      ],
+      "bodyPixels": 213,
+      "opaquePixels": 291,
+      "bounds": [
+        2,
+        4,
+        22,
+        20
+      ],
+      "paletteIndices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "file": "assets/ui/ui_icons_touch_f6.png",
+      "control": "pause",
+      "sourceCell": 6,
+      "sourceFaceBox": [
+        1893,
+        263,
+        2090,
+        489
+      ],
+      "canvas": [
+        24,
+        24
+      ],
+      "bodyPixels": 180,
+      "opaquePixels": 280,
+      "bounds": [
+        4,
+        2,
+        20,
+        22
+      ],
+      "paletteIndices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "hd": "native UI by the art bible"
+}

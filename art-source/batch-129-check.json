@@ -1,0 +1,66 @@
+{
+  "canvases": [
+    [
+      24,
+      24
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      24,
+      24
+    ]
+  ],
+  "controlOrder": [
+    "fire",
+    "use",
+    "reload",
+    "next",
+    "map",
+    "pause"
+  ],
+  "exactNeutralPalette": true,
+  "binaryAlpha": true,
+  "fullbrightPixels": 0,
+  "clearMargins": 2,
+  "maximumFootprint": [
+    20,
+    20
+  ],
+  "distinctFrames": 6,
+  "checkedDisplayScales": [
+    1,
+    2
+  ],
+  "pauseComponents": 2,
+  "pauseComponentsEqualArea": true,
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_icons_touch_f1.png",
+    "assets/ui/ui_icons_touch_f2.png",
+    "assets/ui/ui_icons_touch_f3.png",
+    "assets/ui/ui_icons_touch_f4.png",
+    "assets/ui/ui_icons_touch_f5.png",
+    "assets/ui/ui_icons_touch_f6.png"
+  ],
+  "tier2": [
+    419,
+    450
+  ],
+  "browserCapture": false
+}

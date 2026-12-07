@@ -1,0 +1,44 @@
+{
+  "tool": "built-in imagegen",
+  "references": [
+    "assets/ui/ui_statusbar.png"
+  ],
+  "transparentBackground": true,
+  "asset": {
+    "id": "ui_icons_touch",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      24,
+      24
+    ],
+    "source": "ai",
+    "subject": "simple bold touchscreen button icon, light grey with a dark outline",
+    "glow": false,
+    "note": "Menu art: same metal as ui_statusbar (attach it as a reference). Hard pixel edges, no anti-aliasing, lit from the top-left. One icon per frame, read at a glance under a thumb: fire (a muzzle burst), use (an open hand), reload (a magazine), next weapon (a pistol with a curved arrow), map (a folded map), pause (two upright bars). Transparent around the icon; the game draws the round button.",
+    "images": 6,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_icons_touch",
+        "state": null,
+        "frames": 6,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_icons_touch_f1.png",
+          "assets/ui/ui_icons_touch_f2.png",
+          "assets/ui/ui_icons_touch_f3.png",
+          "assets/ui/ui_icons_touch_f4.png",
+          "assets/ui/ui_icons_touch_f5.png",
+          "assets/ui/ui_icons_touch_f6.png"
+        ],
+        "prompt": "retro pixel art game interface element, simple bold touchscreen button icon, light grey with a dark outline, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 6 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+      }
+    ]
+  },
+  "prompt": "retro pixel art game interface element, simple bold touchscreen button icon, light grey with a dark outline, 1990s shooter status bar style, riveted gunmetal and worn paint, flat front view, no text, no letters, no numbers, solid flat magenta #FF00FF background, horizontal sprite sheet of 6 evenly spaced frames showing a looping animation, the exact same object at the same size and colours in every frame, frames do not overlap\n\nThis is a sheet of SIX DIFFERENT control symbols, not motion frames. EXACTLY six equal square cells in one horizontal row, in this left-to-right order: 1 FIRE = a compact bold muzzle-burst star, 2 USE = an open hand with palm and exactly five complete digits including a thumb, 3 RELOAD = one simple upright detachable magazine silhouette, 4 NEXT WEAPON = one side-view pistol with a thick curved arrow above it, 5 MAP = one three-panel folded map silhouette with clear fold lines, 6 PAUSE = two matching upright rectangular bars with a clean gap. The subject list overrides the base prompt's generic same-object animation phrase. No letters, numbers or captions. Only those six symbols; no round button discs or frames because the game draws them. Every symbol fully visible, centred at the same scale in its own square with generous clear margins, maximum final footprint 20x20 inside a 24x24 canvas. Light grey #CFCBD0 faces, restrained off-white #F2ECE0 upper-left highlights, grey #6B6873 lower-right shading and a dark #0B0A0C outline. No amber or glow. Reference status bar is material/edge-lighting only, not a shape reference. Large bold clean pixel clusters, simple silhouettes, no micro-detail or thin hairlines. Transparent background and transparent gaps inside shapes; symbols opaque with hard edges. Magenta mentioned in base prompt means the pipeline key; deliver genuine transparent negative space, no visible magenta. Keep all five hand digits and the entire curved arrow intact.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+}

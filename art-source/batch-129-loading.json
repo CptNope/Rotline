@@ -1,0 +1,30 @@
+{
+  "kind": "workspace AssetStore plus actual upstream TouchControls.icons and skin.url, with minimal in-memory style/canvas adapters",
+  "upstreamCommit": "c4dbb9b3fa7ab06991b06c6bce3b80640f8eb405",
+  "real": 6,
+  "placeholders": 0,
+  "canvas": [
+    24,
+    24
+  ],
+  "controlOrder": [
+    "fire",
+    "use",
+    "reload",
+    "next",
+    "map",
+    "pause"
+  ],
+  "requestedFrames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "iconClassEnabled": true,
+  "allButtonPngPixelsMatchNative": true,
+  "fullbrightPixels": 0,
+  "browserCapture": false
+}
