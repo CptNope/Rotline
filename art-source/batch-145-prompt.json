@@ -1,0 +1,20 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "tex_z6_sandbag_b",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z6_sandbag_b.png"
+    ],
+    "prompt": "seamless tileable sandbag wall with torn bags spilling sand texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: seamless64x64 native sandbag wall filler for Wallrot.\nRepository prompt: seamless tileable sandbag wall with torn bags spilling sand texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nMatch reference1's exact rounded sandbag SIZE, stagger, muted olive/khaki cloth and overall lightness. Four16px-high courses, bags roughly32px wide, alternate rows staggered16px; two full bags on first/third course, offset partial bags wrapping at edges on second/fourth. Same narrow dark packed gaps and chunky upper-left cloth highlights as reference1. Reference2 is exact game palette.\nVariant B: TWO torn sandbags with ragged cloth slits and a little dull tan SAND spilling down onto the bag below. Put damage in the interior of the tile, away from all4 outside boundaries. One tear within upper-left interior bag; another in lower-right interior bag. Keep most bags intact. Visible frayed olive cloth edges, small tan angular grain clusters, no huge holes or collapsed wall. Sand should read clearly but stay muted, not glowing yellow. No loose pile on a floor.\nStraight-on orthographic texture of a tightly packed wall, full square edge-to-edge, no scenery or ground plane, no perspective, no spotlight or vignette. Flat upper-left lighting, no cast shadow outside bag gaps, no bevel. Hard pixel clusters for64x64, no detailed fibre/noise/dither. Match all edge bags to reference1 so the variant can tile beside it. No blood, text, insignia, logos or objects.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "references": [
+    "assets/textures/walls/tex_z6_sandbag.png",
+    "assets/palette/wallrot-swatch.png"
+  ],
+  "raw": "art-source/tex_z6_sandbag_b/raw-v1.png"
+}

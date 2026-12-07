@@ -1,0 +1,21 @@
+{
+  "upstreamCommit": "425bad4bb03ad1c20f8c958f069235372fe7c8bb",
+  "kind": "AssetStore, exact2px sandbag perimeter compatibility and existing checkpoint kit reference; no browser capture",
+  "real": 2,
+  "placeholders": 0,
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "fullbrightPixels": 0,
+  "twoPixelPerimeterMatchesOriginal": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z6",
+      "room": "checkpoint",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false
+}

@@ -1,0 +1,16 @@
+{
+  "id": "tex_z6_sandbag_b",
+  "raw": "art-source/tex_z6_sandbag_b/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "whole-image nearest-neighbour; original sandbag palette, no dithering; native2px perimeter matched to existing bag contours",
+  "copiedEdgePixels": 496,
+  "base": "assets/textures/walls/tex_z6_sandbag.png",
+  "fullbrightPixels": 0
+}

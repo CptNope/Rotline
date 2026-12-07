@@ -1,0 +1,26 @@
+{
+  "id": "tex_z6_sandbag_b",
+  "canvas": [
+    64,
+    64
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "twoPixelPerimeterMatchesOriginal": true,
+  "meanIntensityOriginalAndB": [
+    66.963,
+    63.438
+  ],
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "existingCheckpointKitReferenceVerified": true,
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "category levels omitted by current HD tools; native fallback",
+  "tier2": [
+    442,
+    450
+  ]
+}
