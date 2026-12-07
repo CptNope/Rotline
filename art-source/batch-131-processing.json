@@ -1,0 +1,56 @@
+{
+  "method": "original hand-authored native pixel geometry",
+  "construction": "art-source/ui_logo/wallrot-construction.json",
+  "wordWidth": 240,
+  "letterPositions": [
+    8,
+    50,
+    86,
+    118,
+    150,
+    185,
+    220
+  ],
+  "soleBreach": [
+    142,
+    153
+  ],
+  "assets": [
+    {
+      "id": "ui_logo",
+      "canvas": [
+        256,
+        64
+      ],
+      "file": "assets/ui/ui_logo.png",
+      "source": "art-source/ui_logo/wallrot-grid.txt"
+    },
+    {
+      "id": "ui_logo_mono",
+      "canvas": [
+        256,
+        64
+      ],
+      "file": "assets/ui/ui_logo_mono.png",
+      "source": "art-source/ui_logo_mono/wallrot-grid.txt"
+    },
+    {
+      "id": "ui_logo_mark",
+      "canvas": [
+        32,
+        32
+      ],
+      "file": "assets/ui/ui_logo_mark.png",
+      "source": "art-source/ui_logo_mark/wallrot-grid.txt"
+    },
+    {
+      "id": "ui_logo_mark_small",
+      "canvas": [
+        16,
+        16
+      ],
+      "file": "assets/ui/ui_logo_mark_small.png",
+      "source": "art-source/ui_logo_mark_small/wallrot-grid.txt"
+    }
+  ]
+}

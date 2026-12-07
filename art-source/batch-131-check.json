@@ -1,0 +1,26 @@
+{
+  "nativeAssets": 4,
+  "redrawsSatisfied": 4,
+  "archivesMatchPriorShippedHashes": true,
+  "paletteAndBinaryAlpha": true,
+  "officialExportsPixelExact": 7,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "hdFilesUnchanged": 511,
+  "tierProgress": {
+    "1": [
+      151,
+      151
+    ],
+    "2": [
+      420,
+      450
+    ],
+    "3": [
+      30,
+      77
+    ]
+  }
+}
