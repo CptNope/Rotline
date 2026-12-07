@@ -1,0 +1,23 @@
+{
+  "kind": "workspace AssetStore and current upstream Hud intermission branch, panel, text and bitmap font; opaque in-memory blitter; sample tally fixtures",
+  "upstreamCommit": "a9db4c3ca09824006d46885f24a2d568936a15b7",
+  "real": 2,
+  "placeholders": 0,
+  "backgroundCanvas": [
+    384,
+    216
+  ],
+  "tallyPanel": [
+    72,
+    40,
+    240,
+    96
+  ],
+  "fullbrightPixels": 0,
+  "backgroundPreservedOutsidePanel": true,
+  "checkedCases": [
+    "campaign",
+    "scavenge-touch"
+  ],
+  "browserCapture": false
+}

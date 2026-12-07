@@ -1,0 +1,47 @@
+{
+  "id": "ui_intermission_bg",
+  "file": "assets/ui/ui_intermission_bg.png",
+  "raw": "art-source/ui_intermission_bg/raw-v3.png",
+  "rawCanvas": [
+    1672,
+    941
+  ],
+  "canvas": [
+    384,
+    216
+  ],
+  "method": "whole-image nearest-neighbour sampling; normal palette indices 0-34 without dithering; opaque alpha",
+  "paletteIndices": [
+    0,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "opaquePixels": 82944,
+  "fullbrightPixels": 0,
+  "tallyPanel": {
+    "x": 72,
+    "y": 40,
+    "width": 240,
+    "height": 96
+  },
+  "hd": "native UI by the art bible"
+}

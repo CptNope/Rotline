@@ -1,0 +1,54 @@
+{
+  "tool": "built-in imagegen",
+  "asset": {
+    "id": "ui_intermission_bg",
+    "category": "ui",
+    "tier": 2,
+    "canvas": [
+      384,
+      216
+    ],
+    "source": "ai",
+    "subject": "hand-drawn top-down city map on stained paper, a red route marked through the districts, no text",
+    "glow": false,
+    "note": "Behind the level-complete tally. The game prints the tally in the middle third, so keep the middle calm (open paper, few lines).",
+    "images": 1,
+    "tags": {
+      "role": "ui",
+      "zone": null
+    },
+    "jobs": [
+      {
+        "job": "ui_intermission_bg",
+        "state": null,
+        "frames": 1,
+        "type": "generate",
+        "files": [
+          "assets/ui/ui_intermission_bg.png"
+        ],
+        "prompt": "hand-drawn top-down city map on stained paper, a red route marked through the districts, no text, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters",
+        "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "raw": "art-source/ui_intermission_bg/raw-v1.png",
+      "prompt": "hand-drawn top-down city map on stained paper, a red route marked through the districts, no text, retro pixel art scene for a 1990s boomer-shooter, wide 16:9 composition, chunky hard-edged pixels, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red with orange fire glow, no text, no letters\n\nProduction target: fully opaque 384x216 background, wide 16:9, straight top-down flat map graphic filling the entire canvas. Original fictional ruined-city street plan hand-marked on aged, stained paper; this is a pixel-art map illustration, not a photograph or an isometric city. Dense but readable blocks of streets and simple building footprints around the perimeter, with a few muted park/industrial blocks and one river or canal crossing. One clearly visible dried-blood-red route follows streets through the outer districts, looping from lower left across the bottom and up the right side toward the upper edge. Keep it continuous and thick enough to survive reduction, about 2-3 native pixels. The central area must stay calm and mostly open paper, with only a few faint street lines: a 240x96 tally panel will cover native x72-312,y40-136, so put the most interesting landmarks and visible route sections outside that area. No hard rectangle drawn around this quiet space. Stains and folds are sparse, deliberate pixel clusters at the edges. Warm muted bone/khaki paper, dark brown/grey ink, restrained dead green, one red route; no neon or glowing pixels. No text at all: no street names, labels, legend, compass letters, numbers, symbols resembling lettering, logos or signatures. No people, pins, loose tools, desktop, paper stack, perspective, drop shadow, frame or vignette. Crisp chunky pixel edges and broad colour clusters, no smooth gradients, antialiasing or dithering.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+      "status": "not selected: raised building illustrations"
+    },
+    {
+      "raw": "art-source/ui_intermission_bg/raw-v2.png",
+      "editTarget": "art-source/ui_intermission_bg/raw-v1.png",
+      "prompt": "Edit this pixel-art city map background while preserving its full 16:9 canvas, paper, river and bridges, red route, parks, street layout, and calm open central area. Change the BUILDINGS into genuinely flat TOP-DOWN CARTOGRAPHIC FOOTPRINTS: single flat brown shapes, small rectangles and L/U-shaped outline blocks seen directly from above. Remove every visible building front, facade window, upright wall, tower, chimney, shaded side face and raised landmark illustration. Remove the orange flame drawings. There must be no elevation or perspective anywhere, just a planar street map on paper. Keep the urban detail around the perimeter, and retain the existing broad open paper centre for the tally panel. Preserve the red path across the bottom and up the right side, with its crossing through the river bridge. Keep all ink hard-edged and pixelated in muted brown/grey, parks in subdued dead green, paper in warm bone/khaki. No writing, street labels, compass, numbers, lettering, icons, pins, extra objects, frame or shadow. Fully opaque, no smooth gradients or dithering.",
+      "status": "flat map, route crossing refined next"
+    },
+    {
+      "raw": "art-source/ui_intermission_bg/raw-v3.png",
+      "editTarget": "art-source/ui_intermission_bg/raw-v2.png",
+      "prompt": "Make ONE small correction to this map. The red route has a gap where it crosses the LOWEST river bridge near the bottom-left third of the canvas (around x=530,y=842 on this 1672x941 image). Connect the two existing red endpoints with a straight horizontal red segment across that bridge, same colour and thickness as the existing route, drawn ON TOP of the bridge. The path must be visibly continuous from lower left across this crossing, along the bottom and up the right side. Keep the bridge outline visible above and below the red line. Preserve all other map geometry, flat building footprints, parks, river, paper, calm blank centre, hard pixel edges and the entire full-size canvas. Do not add buildings, labels, writing, numbers, icons, flames, shadow or perspective. No other changes.",
+      "status": "selected"
+    }
+  ],
+  "transparentBackground": false
+}

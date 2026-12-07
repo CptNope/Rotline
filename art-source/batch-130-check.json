@@ -1,0 +1,41 @@
+{
+  "canvas": [
+    384,
+    216
+  ],
+  "opaquePixels": 82944,
+  "fullbrightPixels": 0,
+  "offPalettePixels": 0,
+  "softAlphaPixels": 0,
+  "quietCentreRegion": [
+    128,
+    64,
+    256,
+    128
+  ],
+  "dominantPaperFraction": 1.0,
+  "bridgeRouteRedPixels": 62,
+  "selectedSource": "art-source/ui_intermission_bg/raw-v3.png",
+  "sourceVersionsRetained": 3,
+  "tallyPanel": [
+    72,
+    40,
+    240,
+    96
+  ],
+  "checkedTallyCases": [
+    "campaign",
+    "scavenge-touch"
+  ],
+  "priorHdPngsUnchanged": 509,
+  "hdMapAndIndexUnchanged": true,
+  "presentAdded": [
+    "assets/ui/ui_intermission_bg.png"
+  ],
+  "tier2": [
+    420,
+    450
+  ],
+  "previewUsesFixtureStatistics": true,
+  "browserCapture": false
+}
