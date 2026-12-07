@@ -1,0 +1,35 @@
+{
+  "id": "fx_ceiling_dust",
+  "frames": 4,
+  "canvas": [
+    32,
+    32
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "opaquePixels": [
+    87,
+    94,
+    62,
+    22
+  ],
+  "centroidY": [
+    9.609,
+    16.691,
+    23.048,
+    25.864
+  ],
+  "downwardMotion": true,
+  "thinsAfterSpread": true,
+  "fullbrightPixels": 0,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "hdFilesUnchanged": 511,
+  "hdLimitation": "category levels omitted by current HD tools; native fallback",
+  "tier2": [
+    436,
+    450
+  ]
+}

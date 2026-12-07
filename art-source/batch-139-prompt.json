@@ -1,0 +1,20 @@
+{
+  "tool": "built-in imagegen",
+  "job": {
+    "job": "fx_ceiling_dust",
+    "state": null,
+    "frames": 4,
+    "type": "generate",
+    "files": [
+      "assets/sprites/fx/fx_ceiling_dust_f1.png",
+      "assets/sprites/fx/fx_ceiling_dust_f2.png",
+      "assets/sprites/fx/fx_ceiling_dust_f3.png",
+      "assets/sprites/fx/fx_ceiling_dust_f4.png"
+    ],
+    "prompt": "dust and small debris falling from the ceiling, visual effect sprite for a 1990s boomer-shooter first-person game, retro pixel art, centred in the frame, bold simple shapes, chunky hard-edged pixels, limited palette, solid flat magenta #FF00FF background, horizontal sprite sheet of 4 evenly spaced frames showing the effect from start to finish, the exact same effect at the same size and colours in every frame, frames do not overlap",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames"
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: four-frame horizontal pixel-art VFX strip for Wallrot, each final frame32x32.\nRepository prompt: dust and small debris falling from the ceiling, visual effect sprite for a 1990s boomer-shooter first-person game, retro pixel art, centred in the frame, bold simple shapes, chunky hard-edged pixels, limited palette, solid flat magenta #FF00FF background, horizontal sprite sheet of 4 evenly spaced frames showing the effect from start to finish, the exact same effect at the same size and colours in every frame, frames do not overlap\nLayout: exactly FOUR square cells in ONE horizontal row, evenly spaced and equal size, total sheet4:1. Entire background solid pure magenta #FF00FF, including gaps; no dividing lines, no frames, no labels. Each cell contains one stage of the SAME falling ceiling dust/debris effect on a shared stationary32x32 grid. Do not independently enlarge or recenter later stages. Keep particles within each cell.\nAnimation: frame1 a small dusty grey cluster with a handful of angular concrete crumbs near upper middle; frame2 same crumbs fall lower with a spreading sparse dust puff; frame3 debris continues downward, puff fragments and thins; frame4 only a few scattered faint but hard-edged dust clumps and crumbs near bottom, visibly less dense than previous frames. Keep coherent motion downward, no upward explosion, no smoke ring, no flames. Dust muted grey/khaki concrete shades, no glow or bright colours.\nStyle: bold chunky angular clusters, few large readable pixels at32x32, no fine grain, no stippling or dithering, no antialiasing, no translucent shading or gradients. Flat lighting from upper left. Hard outlined debris in dark neutral grey and dust in desaturated grey/taupe. No ceiling or wall object, no ground, no scenery, no cast shadows, no text or symbols. Exact game palette swatch is attached as colour reference.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, extra limbs, different characters, inconsistent frames, overlapping frames",
+  "reference": "assets/palette/wallrot-swatch.png",
+  "raw": "art-source/fx_ceiling_dust/raw-v1.png"
+}

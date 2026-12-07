@@ -1,0 +1,94 @@
+{
+  "id": "fx_ceiling_dust",
+  "raw": "art-source/fx_ceiling_dust/raw-v1.png",
+  "rawCanvas": [
+    2172,
+    724
+  ],
+  "canvas": [
+    32,
+    32
+  ],
+  "pipeline": "equal horizontal cells with one shared square vertical crop; whole-cell nearest-neighbour; magenta key before palette quantisation; normal palette0-34; no dithering; binary alpha",
+  "sharedCellSize": 543,
+  "sharedVerticalCrop": [
+    90,
+    633
+  ],
+  "independentFrameRecentring": false,
+  "fullbrightPixels": 0,
+  "frames": [
+    {
+      "frame": 1,
+      "file": "assets/sprites/fx/fx_ceiling_dust_f1.png",
+      "rawBox": [
+        0,
+        90,
+        543,
+        633
+      ],
+      "opaquePixels": 87,
+      "bounds": [
+        9,
+        4,
+        24,
+        18
+      ],
+      "centroidY": 9.609
+    },
+    {
+      "frame": 2,
+      "file": "assets/sprites/fx/fx_ceiling_dust_f2.png",
+      "rawBox": [
+        543,
+        90,
+        1086,
+        633
+      ],
+      "opaquePixels": 94,
+      "bounds": [
+        7,
+        8,
+        24,
+        27
+      ],
+      "centroidY": 16.691
+    },
+    {
+      "frame": 3,
+      "file": "assets/sprites/fx/fx_ceiling_dust_f3.png",
+      "rawBox": [
+        1086,
+        90,
+        1629,
+        633
+      ],
+      "opaquePixels": 62,
+      "bounds": [
+        8,
+        15,
+        24,
+        30
+      ],
+      "centroidY": 23.048
+    },
+    {
+      "frame": 4,
+      "file": "assets/sprites/fx/fx_ceiling_dust_f4.png",
+      "rawBox": [
+        1629,
+        90,
+        2172,
+        633
+      ],
+      "opaquePixels": 22,
+      "bounds": [
+        8,
+        21,
+        23,
+        30
+      ],
+      "centroidY": 25.864
+    }
+  ]
+}

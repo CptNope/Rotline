@@ -1,0 +1,85 @@
+class Anim {
+  constructor(id, state, fps = 8, loop = true) {
+    this.set(id, state, fps, loop);
+  }
+
+  set(id, state, fps = 8, loop = true) {
+    this.id = id;
+    this.state = state;
+    this.fps = fps;
+    this.loop = loop;
+    this.t = 0;
+    return this;
+  }
+
+  frameIndex(assets) {
+    const n = assets.frameCount(this.id, this.state);
+    const f = Math.floor(this.t * this.fps);
+    return this.loop ? f % n : Math.min(n - 1, f);
+  }
+
+  done(assets) {
+    return !this.loop && this.t * this.fps >= assets.frameCount(this.id, this.state);
+  }
+
+  tex(assets) {
+    return assets.frame(this.id, this.state, this.frameIndex(assets));
+  }
+}
+class Thing {
+  constructor(spec) {
+    this.uid = nextUid++;
+    this.id = spec.id || null;
+    this.type = spec.type;
+    this.x = spec.x;
+    this.y = spec.y;
+    this.flags = spec.flags || [];
+    this.radius = 0.25;
+    this.blocks = false;
+    this.removed = false;
+    this.visible = true;
+  }
+
+  update() {}
+
+  sprite() {
+    return null;
+  }
+}
+class Effect extends Thing {
+  /**
+   * @param {object} opts  fps, z (height), loopFor (seconds to loop before ending),
+   *                       hurt ({damage, radius, toxic, every}), fullbright
+   */
+  constructor(type, x, y, assets, opts = {}) {
+    super({ type, x, y });
+    this.opts = opts;
+    this.z = opts.z ?? 0.35;
+    this.anim = new Anim(type, null, opts.fps || 14, Boolean(opts.loopFor));
+    this.life = opts.loopFor || 0;
+    this.hurtTimer = 0;
+    this.assets = assets;
+  }
+
+  update(dt, world) {
+    this.anim.t += dt;
+    if (this.opts.hurt) {
+      this.hurtTimer -= dt;
+      if (this.hurtTimer <= 0) {
+        this.hurtTimer = this.opts.hurt.every || 0.5;
+        world.areaHurt(this.x, this.y, this.opts.hurt);
+      }
+    }
+    if (this.opts.loopFor) {
+      this.life -= dt;
+      if (this.life <= 0) this.removed = true;
+    } else if (this.anim.done(world.assets)) {
+      this.removed = true;
+    }
+  }
+
+  sprite(world) {
+    const t = this.anim.tex(world.assets);
+    return { x: this.x, y: this.y, z: Math.max(0, this.z - (t.h / 64) / 2), tex: t, fullbright: this.opts.fullbright };
+  }
+}

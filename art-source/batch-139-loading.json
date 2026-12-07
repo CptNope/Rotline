@@ -1,0 +1,22 @@
+{
+  "upstreamCommit": "62dd5bcc2944c43a182efb074049a96aa2d9a4c3",
+  "kind": "AssetStore plus extracted upstream Anim/Thing/Effect classes with UID fixture; no browser capture",
+  "real": 4,
+  "placeholders": 0,
+  "canvas": [
+    32,
+    32
+  ],
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fps": 14,
+  "loop": false,
+  "removedAfterSeconds": 0.2857142857142857,
+  "centreAnchor": true,
+  "spawnHeight": 0.6,
+  "fullbrightPixels": 0
+}
