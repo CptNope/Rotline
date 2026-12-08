@@ -1,0 +1,40 @@
+{
+  "id": "tex_z6_camonet",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "hdCrop": [
+    0,
+    0,
+    1254,
+    1254
+  ],
+  "hdSeamWarnings": [],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingCheckpointKitReferenceVerified": true,
+  "oldHdPNGsUnchanged": 519,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Attempted Wall still and clip; blocked by missing playwright-core",
+  "tier3": [
+    41,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

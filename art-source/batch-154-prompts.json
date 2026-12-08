@@ -1,0 +1,19 @@
+{
+  "id": "tex_z6_camonet",
+  "batch": 154,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "tex_z6_camonet",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z6_camonet.png"
+    ],
+    "prompt": "seamless tileable camouflage netting draped over a wall texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: single square seamless wall texture, base frame for a two-frame CRT glow animation; native64×64 and source-derived256×256 HD.\nPrimary request: seamless tileable command-centre wall of old CRT monitors, a few glowing green texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nConstruction: a flush military command-centre equipment wall with SIX old rectangular CRT monitors in a two-column, three-row rack. Equal-size CRT bezels, dark rounded rectangular glass interiors, small blank knob dots beneath each screen. Thick worn charcoal and muted khaki-grey steel rack rails with a few bolts and modest rust chips; flat rectangular cabinet sides, completely front-on.\nTwo monitors are live: top-left and middle-right. Their screens show only very simple bright green phosphor scan patterns: one thin horizontal sweep bar with two short vertical blips. The other FOUR CRTs are dead black glass with subtle non-glowing grey scratch reflections. No writing or UI labels of any kind, no numbers, charts, grids, letters, maps, symbols or icons. Keep the sparse scan lines bold enough to survive64×64 reduction. Glow ONLY within those two glass screens, no green wall paint or glow spill on cabinet metal.\nComposition: cabinet rack fills entire square edge to edge. Repeating rail joints at native x0,32,64 and row divisions near y0,21,43,64. Opposite outer edges match as narrow flat dark gunmetal joints, no perspective. Keep all six screens and bezels inside the tile. One frame, no contact sheet or sprite strip.\nStyle: chunky 1990s boomer-shooter pixel art, broad readable shapes and crisp square pixels, moderate wear, flat even light with shallow upper-left bevels. No smooth gradients, vignette, baked spotlight or cast shadow.\nPalette: charcoal #1A1820 #2B2A33 #45434D, muted steel #6B6873 #9A97A0, small khaki-grey #5C5843 #827C5E, restrained rust #4A2617 #6E3A1F. Phosphor lines alone use green #3BFF6A. No orange lamps.\nConstraints: opaque wall texture, no transparent holes, scenery, floor, ceiling, people, freestanding objects, logos, lettering or watermark.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "activeRaw": "art-source/tex_z6_camonet/raw-v1.png",
+  "references": []
+}
