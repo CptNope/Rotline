@@ -11,3 +11,7 @@ assets-hd/report.json
 # Raw gameplay clips from npm run capture (large; rebuilt on demand)
 promo/video/clips/
 promo/video/.work/
+
+# Comic build leftovers: Python cache and the validator's page renders
+__pycache__/
+promo/comic/*/qa/
