@@ -1,0 +1,19 @@
+{
+  "id": "tex_z7_trans_conc",
+  "batch": 156,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "tex_z7_trans_conc",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z7_trans_conc.png"
+    ],
+    "prompt": "seamless tileable concrete half overgrown by flesh and fungus texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: seamless square wall texture for a retro game; native64×64 with source-derived4×HD.\nPrimary request: seamless tileable flesh wall with embedded teeth and ribs texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nDesign: an original fantasy organic wall made of broad lumpy pink-grey and dusty brown flesh-like growths, branching dark dried-red veins and scattered embedded ivory bone. Several short curved rib-like ridges grow partly buried across the wall; small uneven enamel tooth shapes are embedded between the surface lobes. These are fragments in an inhuman wall, no whole skeleton, person, face, eye, mouth or recognizable body. No central emblem, focal creature or framing.\nMatch the existing Bloom wall's low-contrast pink-grey/brown lobes and thin maroon vein network. Bone ridges and teeth should be sparse, broad, chunky and readable after reduction to64×64, not a dense field of tiny spikes. Dry matte surface, comic-game monster architecture. Organic material covers the whole image edge to edge with natural variation.\nComposition: strictly straight-on orthographic flat wall view; seamless wrap on all four edges; continue lobes and veins across opposite boundaries. No perspective, objects in front, floor, ceiling, border or empty margins.\nStyle:1990s boomer-shooter pixel art, simple hard-edged pixel clusters, limited colour ramps, flat even lighting with a restrained upper-left highlight and dark vein creases. No cast shadow, spotlight, bloom, vignette, smooth gradients, photographic detail or shiny wet surface.\nPalette: muted pink-grey from #6B6873 #9A97A0, dusty tissue #5E3D33 #8F6450 #C4987A, ivory bone #E6CFAE with muted grey/tan shadows, dark veins #2E0A0C #5A1014 and charcoal #2B2A33. Minimal saturated red; no emissive colours.\nNo text, letters, numbers, symbols, brands, logos, watermark, people or realistic injury.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "activeRaw": "art-source/tex_z7_trans_conc/raw-v1.png",
+  "styleContext": "Visually inspected tex_z7_trans_brick and tex_z7_fungus for Bloom transition consistency."
+}

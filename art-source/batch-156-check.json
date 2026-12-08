@@ -1,0 +1,40 @@
+{
+  "id": "tex_z7_trans_conc",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "hdCrop": [
+    5,
+    5,
+    1254,
+    1254
+  ],
+  "hdSeamWarnings": [],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingOvergrownStreetKitReferenceVerified": true,
+  "oldHdPNGsUnchanged": 521,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Attempted Bloom and Hive Heart stills; blocked by missing playwright-core",
+  "tier3": [
+    43,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

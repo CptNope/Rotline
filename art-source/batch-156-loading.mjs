@@ -1,0 +1,20 @@
+// Run from repository root: node art-source/batch-156-loading.mjs
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {PNG} from 'pngjs';
+import {AssetStore} from '../src/engine/assets.js';
+import {Texture} from '../src/engine/texture.js';
+import {KITS} from '../src/procgen/kits.js';
+const file='assets/textures/walls/tex_z7_trans_conc.png';
+const assets=new AssetStore({manifest:JSON.parse(readFileSync('assets/manifest.json','utf8')),loadImage:async file=>{const p=PNG.sync.read(readFileSync(file));return new Texture(p.width,p.height,new Uint32Array(new Uint8Array(p.data).buffer)).finalize();}});
+await assets.load(['tex_z7_trans_conc']);assert.equal(assets.stats.real,1);assert.equal(assets.stats.placeholder,0);
+const t=assets.frame('tex_z7_trans_conc');assert.deepEqual([t.w,t.h],[64,64]);assert.equal(t.hasAlpha,false);assert.equal(t.placeholder,false);assert.ok(t.bright.every(v=>v===0));
+for(let y=0;y<64;y++)assert.equal(t.data[y*64],t.data[y*64+63]);
+for(let x=0;x<64;x++)assert.equal(t.data[x],t.data[63*64+x]);
+const hi=PNG.sync.read(readFileSync('assets-hd/textures/walls/tex_z7_trans_conc.png'));assert.deepEqual([hi.width,hi.height],[256,256]);
+assert.deepEqual(JSON.parse(readFileSync('assets-hd/index.json','utf8')).files[file],[256,256]);
+const entry=JSON.parse(readFileSync('art-source/hd-map.json','utf8'))[file];assert.equal(entry.status,'ok');assert.equal(entry.raw,'art-source/tex_z7_trans_conc/raw-v1.png');
+const refs=[];for(const [zone,kit]of Object.entries(KITS))for(const room of kit.rooms)for(const role of ['walls','accent'])if(room[role]?.tex_z7_trans_conc)refs.push({zone,room:room.type,role,weight:room[role].tex_z7_trans_conc});
+assert.deepEqual(refs,[{zone:'Z7',room:'overgrown street',role:'walls',weight:2}]);
+const report={upstreamCommit:'929de2c0ab25f5d9c3caef5b415f177c419afb18',kind:'Actual AssetStore native loading, HD index/crop and existing kit reference; no browser capture',real:1,placeholders:0,nativeCanvas:[64,64],hdCanvas:[256,256],opaqueWallBacking:true,fullbrightPixels:0,nativeOppositeEdgesMatch:true,existingKitReferences:refs,kitChangesRequired:false};
+writeFileSync('art-source/batch-156-loading.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

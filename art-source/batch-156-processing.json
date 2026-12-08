@@ -1,0 +1,17 @@
+{
+  "id": "tex_z7_trans_conc",
+  "raw": "art-source/tex_z7_trans_conc/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "canvas": [
+    64,
+    64
+  ],
+  "pipeline": "whole-image nearest-neighbour; exact non-emissive palette indices0-34; no dithering; opposing perimeter texels matched",
+  "edgeAssignments": 128,
+  "uniqueEditedCoordinates": 127,
+  "fullbrightPixels": 0,
+  "opaque": true
+}

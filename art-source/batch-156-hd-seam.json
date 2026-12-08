@@ -1,0 +1,42 @@
+{
+  "automaticMatch": {
+    "raw": "art-source/tex_z7_trans_conc/raw-v1.png",
+    "box": [
+      5,
+      5,
+      1254,
+      1254
+    ],
+    "at": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "score": 0.122,
+    "status": "ok",
+    "seam": 1.03
+  },
+  "candidates": [
+    {
+      "box": [
+        5,
+        5,
+        1254,
+        1254
+      ],
+      "seamRatio": 0.8708438608639271
+    }
+  ],
+  "chosen": {
+    "box": [
+      5,
+      5,
+      1254,
+      1254
+    ],
+    "seamRatio": 0.8708438608639271
+  },
+  "cropChanged": false,
+  "reason": "Check the palette-quantized HD wrap before rebuilding; retain the automatic match when it passes."
+}

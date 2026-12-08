@@ -1,0 +1,26 @@
+{
+  "upstreamCommit": "929de2c0ab25f5d9c3caef5b415f177c419afb18",
+  "kind": "Actual AssetStore native loading, HD index/crop and existing kit reference; no browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaqueWallBacking": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z7",
+      "room": "overgrown street",
+      "role": "walls",
+      "weight": 2
+    }
+  ],
+  "kitChangesRequired": false
+}

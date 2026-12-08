@@ -1,0 +1,15 @@
+{
+  "requestedBy": "AGENTS.md promotional-art capture refresh instruction",
+  "jobs": [
+    "s09_bloom",
+    "s10_hive_heart"
+  ],
+  "command": "node tools/capture.mjs s09_bloom s10_hive_heart",
+  "scriptRef": "929de2c0ab25f5d9c3caef5b415f177c419afb18",
+  "status": "blocked",
+  "errorCode": "ERR_MODULE_NOT_FOUND",
+  "error": "Cannot find package 'playwright-core' imported from tools/capture.mjs",
+  "screenshotsOrClipsGenerated": false,
+  "promoVideoRebuild": "Not run: capture did not produce refreshed source media",
+  "note": "Existing capture prerequisite blocker persists. No engine code or promotional media was changed."
+}
