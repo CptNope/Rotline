@@ -2,7 +2,7 @@
 
 A ten-page prequel issue: cover, eight story pages and back-cover ad. Script and canon follow the repository's comic bible.
 
-- [Read the issue](rotline-issue-01-day-zero-reader.pdf)
+- [Read the issue](wallrot-issue-01-day-zero-reader.pdf)
 - [Print-sized page images](pages/)
 - [Phone reading: part one, pages1–4](social/part-01/)
 - [Phone reading: part two, pages5–8](social/part-02/)

@@ -26,7 +26,8 @@
     "build:promo": "node tools/build-promo.mjs",
     "promo:export": "node tools/promo-export.mjs",
     "capture": "node tools/capture.mjs",
-    "promo:video": "node tools/promo-video.mjs"
+    "promo:video": "node tools/promo-video.mjs",
+    "build:readme-art": "node tools/build-readme-art.mjs"
   },
   "devDependencies": {
     "playwright-core": "1.57",
