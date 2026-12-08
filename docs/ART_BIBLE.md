@@ -22,6 +22,16 @@ The rules every sprite and texture follows. The full asset list is in [ASSETS.md
 
 A grimy, desaturated 1990s boomer shooter. Warm rust and concrete for the world, sick green and dried blood for the dead, and a handful of fullbright colours for anything that glows. The look comes from three locks: one palette, flat lighting and a fixed pixel density. Without them, 600 separate AI generations would never look like one game.
 
+### What finished art looks like
+
+The finished art is the best guide to the look: match it. These sheets are the game's own sprites at whole-number scales (rebuilt with `npm run build:readme-art`).
+
+![The cast: Shamblers in three outfits, Runner, Crawler, Spitter, Screamer, Hazmat, Rot Hound, Bloater, Riot Brute and two raiders](img/cast.png)
+
+![Each zone's walls, from the shared set to the Bloom](img/zones.png)
+
+Notice what they share: a dark outline, light from the top-left, colour from the palette only, no smoothing, and grime everywhere. The dead have glowing green eyes; the living don't.
+
 ## Palette
 
 40 colours in 8 ramps, dark to light. The files are in [`assets/palette/`](../assets/palette/):
@@ -31,6 +41,8 @@ A grimy, desaturated 1990s boomer shooter. Warm rust and concrete for the world,
 | `wallrot.gpl` | Load in Aseprite (Palette → Load), GIMP, Krita or LibreSprite |
 | `wallrot.hex` | Lospec and most web tools |
 | `wallrot-swatch.png` | Attach to the image AI as a colour reference |
+
+![The 40-colour palette, eight ramps](../assets/palette/wallrot-swatch.png)
 
 | Ramp | Hex, dark → light | Used for |
 | --- | --- | --- |
@@ -253,11 +265,17 @@ The menus should feel like part of the same machine as the status bar: a riveted
 
 **The idea: the Wall, and what got through it.** Heavy concrete capitals are cut across by a hazard-striped quarantine line, the Wall. **WALL** holds: clean concrete above the line, rot only below it. At the seam between WALL and ROT the line is torn out, and the rot has come through and taken **ROT** almost to the top. The word acts out its own name: a wall, and the rot that beat it.
 
-The game was called Rotline until December 2026 ([CHANGELOG](../CHANGELOG.md)). The first wordmark, which still says ROTLINE, is replaced; `npm run check:assets` lists it as to redraw until the new file lands, and the game shows the old one until then.
+![The finished WALLROT wordmark](../promo/out/logo_x4.png)
+
+The finished wordmark, above, follows this construction. The game was called Rotline until December 2026 ([CHANGELOG](../CHANGELOG.md)); the logo was redrawn for the new name.
+
+<details><summary>The direction sketch it was drawn from</summary>
 
 ![Direction sketch: the wordmark, the one-colour version, the 32 px mark, and the 16 px mark at 4× and at true size](img/logo-direction.png)
 
-*A direction sketch, not the finished art: it fixes the construction, sizes and colours. The finished logo should be cleaner (fewer specks, more deliberate cracks and drips).*
+The sketch fixed the construction, sizes and colours; the finished art is cleaner.
+
+</details>
 
 **Wordmark (`ui_logo`, 256 × 64).**
 

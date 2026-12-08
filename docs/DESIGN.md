@@ -24,6 +24,8 @@ Each zone is a campaign chapter with its own texture kit (asset IDs carry the zo
 
 Z0 textures are shared by every zone.
 
+![Wall textures for each zone, from the shared set to the Bloom](img/zones.png)
+
 ## Modes
 
 ```mermaid
@@ -51,7 +53,11 @@ flowchart LR
 | 7 | Flamethrower | Crowd control; sets enemies burning | Fuel |
 | 8 | Pipe bombs | Thrown area damage on a fuse | Pipe bombs |
 
+![The eight weapons as you hold them](img/arsenal.png)
+
 ## Enemies
+
+![The cast: Shamblers in three outfits, Runner, Crawler, Spitter, Screamer, Hazmat, Rot Hound, Bloater, Riot Brute, and the raiders](img/cast.png)
 
 | Enemy | Threat | Counter |
 | --- | --- | --- |
@@ -69,9 +75,13 @@ flowchart LR
 
 **Bosses:** the Abomination (Z4), a fused mass of bodies that slams and vomits acid. The Warden (Z6), a mutated commander with a rotary gun arm. The Hive Heart (Z7), a stationary fungal heart with tendrils and spawn pods, and an exposed core in phase two.
 
+![The Abomination, the Warden and the Hive Heart](img/bosses.png)
+
 ## Items
 
 Health (canned food, bandage, first-aid tin, trauma bag, adrenaline), armour (scrap plate, kevlar vest, riot armour), ammo for each weapon, red, blue and yellow keycards, and power-ups: gas mask, Rage serum, rucksack, night-vision goggles and survey map. Survivor tapes are the secret collectible. Values are in [ASSETS.md](ASSETS.md#pickups-and-items) and are starting points for balancing.
+
+![The pickups: health, armour, ammunition, keycards and power-ups](img/pickups.png)
 
 ## Presentation
 

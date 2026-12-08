@@ -22,6 +22,6 @@
   "layoutVersion": 2,
   "artCoverage": "all 60 print and phone panels fill their frames; no reserved lettering headers",
   "pdfPagesRendered": 10,
-  "pdfBytes": 59427645,
+  "pdfBytes": 59556804,
   "note": "RGB artwork at300dpi page dimensions; native generated panels are resampled for print."
 }

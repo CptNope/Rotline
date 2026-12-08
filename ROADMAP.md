@@ -2,13 +2,13 @@
 
 ## After the rename
 
-The game was renamed from Rotline to Wallrot in December 2026 ([CHANGELOG](CHANGELOG.md)). Code, levels, docs, the press page and the promo scripts are done. Left, in this order, because each step uses the one before:
+The game was renamed from Rotline to Wallrot in December 2026 ([CHANGELOG](CHANGELOG.md)). Code, levels, docs, the press page, the logo and comic #1 are done. In order, because each step uses the one before:
 
-1. [ ] **Rename the repository** on GitHub (Settings → General → Repository name: `Wallrot`). Git remotes and github.com links redirect; the GitHub Pages address does **not**, so `cptnope.github.io/Rotline/` stops working and the game moves to `cptnope.github.io/Wallrot/`. To keep old links alive, create a new, empty repository called `Rotline` with Pages on and one `index.html` that redirects to the new address.
-2. [ ] **Redraw the logo family** (`ui_logo`, `ui_logo_mark`, `ui_logo_mark_small`, `ui_logo_mono`) to the WALLROT construction in [ART_BIBLE.md](docs/ART_BIBLE.md#logo). They're hand jobs; `npm run check:assets` lists them as to redraw, and they're hidden from the game until the new files land.
-3. [ ] **Re-export the brand art:** `npm run promo:export` (logo ×4/×8, the one-colour logo, the mark and avatar).
-4. [ ] **Re-letter comic #1:** `python art-source/promo/issue-01-production/build.py`, then `validate.py`. The scripts already say WALLROT and end on *THE WALL. / NEXT: FORTY-ONE DAYS.*; the cover and the back-cover ad take the new logo from the exports. Then point the press page and `promo/comic/issue-01/README.md` at `wallrot-issue-01-day-zero-reader.pdf` and delete the two `rotline-issue-01-*.pdf` files.
-5. [ ] **Recapture and recut the video:** `npm run capture`, then `npm run promo:video`. The title shot shows the logo, and the end cards and captions now say WALLROT, THE WALL and the new address.
+1. [x] **Rename the repository** on GitHub (Settings → General → Repository name: `Wallrot`). Git remotes and github.com links redirect; the GitHub Pages address does **not**, so `cptnope.github.io/Rotline/` stops working and the game moves to `cptnope.github.io/Wallrot/`. To keep old links alive, create a new, empty repository called `Rotline` with Pages on and one `index.html` that redirects to the new address.
+2. [x] **Redraw the logo family** (`ui_logo`, `ui_logo_mark`, `ui_logo_mark_small`, `ui_logo_mono`) to the WALLROT construction in [ART_BIBLE.md](docs/ART_BIBLE.md#logo). They're hand jobs; `npm run check:assets` lists them as to redraw, and they're hidden from the game until the new files land.
+3. [x] **Re-export the brand art:** `npm run promo:export` (logo ×4/×8, the one-colour logo, the mark and avatar).
+4. [x] **Re-letter comic #1:** `python art-source/promo/issue-01-production/build.py`, then `validate.py`. The scripts already say WALLROT and end on *THE WALL. / NEXT: FORTY-ONE DAYS.*; the cover and the back-cover ad take the new logo from the exports. Then point the press page and `promo/comic/issue-01/README.md` at `wallrot-issue-01-day-zero-reader.pdf` and delete the two `rotline-issue-01-*.pdf` files.
+5. [ ] **Recapture and recut the video:** `npm run capture`, then `npm run promo:video`. The title shot shows the logo, and the end cards and captions now say WALLROT, THE WALL and the new address. (The videos in `promo/video/` still end on ROTLINE and the old address.)
 6. [ ] **Rename anywhere outside the repo:** an itch.io page, social handles, the domain (wallrot.com looked unregistered in December 2026; confirm at a registrar).
 
 ---
@@ -21,10 +21,10 @@ flowchart LR
     P1 --> P2[2 Engine core]:::done
     P2 --> P3[3 Level editor]:::done
     P3 --> P4{4 Vertical slice<br/>tier 1: 151 images<br/>Is it fun?}
-    P4 -- yes --> P5[5 Campaign Z2-Z7<br/>levels done, tier 2 art in progress]
+    P4 -- yes --> P5[5 Campaign Z2-Z7<br/>levels done, tier 2 art 98%]
     P4 -- yes --> P6[6 Scavenge mode<br/>procedural generator]:::done
     P5 -- each zone kit --> P6
-    P5 --> P7[7 Polish<br/>tier 3: 76 images]
+    P5 --> P7[7 Polish<br/>tier 3: 77 images, 44 drawn]
     P6 --> P7
     P7 -.-> P8[8 Optional<br/>5-angle enemies]
     P4 -- no --> P2
@@ -92,14 +92,14 @@ Gate: one scripted Main Street level that's fun to replay. If it isn't, go back 
 
 All seven levels are built and playable start to finish, with an ending. What's left is tier 2 art. One zone at a time: its textures, then its enemies, then its boss, so every zone ships complete and playable.
 
-- [x] Z2 The Overpass, layout and scripting (`levels/z2_overpass.json`). Uses 65 assets, 15 drawn so far
-- [x] Z3 St. Agnes Hospital, layout and scripting (`levels/z3_st_agnes.json`). Uses 104 assets, 24 fully drawn so far
+- [x] Z2 The Overpass, layout and scripting (`levels/z2_overpass.json`)
+- [x] Z3 St. Agnes Hospital, layout and scripting (`levels/z3_st_agnes.json`)
 - [x] Z4 The Underline, plus the Abomination (`levels/z4_underline.json`): floors that slow and burn, a `floor` action, enemy death and half-health hooks, boss health bar and enrage
 - [x] Z5 The Foundry (`levels/z5_foundry.json`): a hub with three breakers in any order (`requires.fired`)
 - [x] Z6 The Wall, plus the Warden (`levels/z6_wall.json`): a cover fight against a ranged boss; `wake` action
 - [x] Z7 The Bloom, plus the Hive Heart (`levels/z7_bloom.json`): an armoured boss whose tendrils must be cut first (`shielded` flag, `shield` action), boss summons, an ending screen
 - [x] Remaining weapons: sawn-off, rifle, nail gun, flamethrower, pipe bombs (all in the game; art finished for all five)
-- [ ] All tier 2 art (`npm run check:assets -- --tier 2` at 100%). **303 / 422 (72%)**
+- [ ] All tier 2 art (`npm run check:assets -- --tier 2` at 100%). **443 / 450 (98%)**
 
 ## Phase 6: Scavenge mode ✅
 
@@ -112,9 +112,9 @@ Seeded runs of generated floors in the zones reached in the campaign ([ADR 0009]
 - [x] Run structure: floors, extract or go deeper, score, best runs, zone unlocks
 - [ ] Playtest the balance: budgets, score, how deep a good run goes
 
-## Phase 7: Polish (tier 3: 76 images)
+## Phase 7: Polish (tier 3: 77 images)
 
-- [ ] Screamer and Raider firebug
+- [x] Screamer and Raider firebug
 - [x] Decals: placed in levels and left by play (bullet holes, blood, scorch), drawn into the floor and wall passes ([ADR 0020](docs/adr/0020-decals-painted-into-floors-and-walls.md))
 - [ ] Remaining textures, props and FX
 - [x] Sound and music, synthesized ([ADR 0014](docs/adr/0014-synthesized-audio-with-overrides.md))
