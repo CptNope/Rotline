@@ -1,6 +1,6 @@
 # Wallrot
 
-**[Press kit](https://cptnope.github.io/Wallrot/press/)**: trailer, short videos, screenshots and logos.
+**[Play in your browser](https://cptnope.github.io/Wallrot/)** · **[Press kit](https://cptnope.github.io/Wallrot/press/)**: trailer, short videos, screenshots and logos. · **[Art pipeline](https://cptnope.github.io/Wallrot/pipeline/)**: how the sprites, the comic, the music and the sound effects were made locally with ComfyUI, and what comes next.
 
 A retro first-person zombie-survival shooter for the browser, in the style of 1990s boomer shooters. A 2.5D raycaster, palette-locked pixel art, a hand-built scripted campaign and a procedural Scavenge mode.
 
