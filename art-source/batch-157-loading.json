@@ -1,0 +1,33 @@
+{
+  "upstreamCommit": "bd151de11d7fbe08f93a17d45dea486d8cb69d9e",
+  "kind": "Actual AssetStore native loading, HD index and actual generator RNG weighted floor selection; no generated-map or browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "addedKitReference": {
+    "zone": "Z5",
+    "room": "yard",
+    "role": "floor",
+    "weight": 1
+  },
+  "floorWeights": {
+    "flr_dirt": 2,
+    "flr_asphalt": 1,
+    "flr_mud": 1
+  },
+  "weightedSelectionSamples": {
+    "flr_mud": 39,
+    "flr_dirt": 54,
+    "flr_asphalt": 35
+  },
+  "kitChangesRequired": true
+}

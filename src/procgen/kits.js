@@ -137,7 +137,7 @@ export const KITS = {
       { type: 'furnace hall', weight: 1, minArea: 40, walls: { tex_z5_brick_ind_b: 2, tex_z5_brick_ind: 1 }, accent: { tex_z5_furnace: 3 },
         floor: { flr_conc: 1, flr_dirt: 1 }, ceiling: 'cel_metal', light: [110, 150], props: { prp_firebarrel: 2, prp_barrel: 1, prp_crate: 1 } },
       { type: 'yard', outdoor: true, minArea: 50, weight: 1, walls: { tex_z5_brick_ind: 2, tex_z0_metal_corr: 1 },
-        floor: { flr_dirt: 2, flr_asphalt: 1 }, ceiling: null, light: [100, 140],
+        floor: { flr_dirt: 2, flr_asphalt: 1, flr_mud: 1 }, ceiling: null, light: [100, 140],
         props: { prp_tent: 1, prp_campfire: 1, prp_sandbags: 1, prp_radio: 1, prp_crate: 2, prp_floodlight: 1 } },
     ],
     enemies: [

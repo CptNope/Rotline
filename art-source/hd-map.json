@@ -6795,6 +6795,25 @@
   "status": "ok",
   "seam": 6.94
  },
+ "assets/textures/flats/flr_mud.png": {
+  "raw": "art-source/flr_mud/processed-seam-source-v1.png",
+  "box": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.049,
+  "status": "ok",
+  "seam": 1.87,
+  "locked": true
+ },
  "assets/textures/flats/flr_sidewalk.png": {
   "raw": "art-source/flr_sidewalk/raw.png",
   "box": [

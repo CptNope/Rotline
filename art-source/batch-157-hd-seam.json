@@ -1,0 +1,43 @@
+{
+  "automaticMatch": {
+    "raw": "art-source/flr_mud/raw-v2.png",
+    "box": [
+      0,
+      0,
+      1254,
+      1153.7
+    ],
+    "at": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "score": 0.049,
+    "status": "ok",
+    "seam": 1.87
+  },
+  "candidates": [
+    {
+      "box": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "seamRatio": 0.025845792100274892
+    }
+  ],
+  "chosen": {
+    "box": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "seamRatio": 0.025845792100274892
+  },
+  "cropChanged": true,
+  "processedSource": "art-source/flr_mud/processed-seam-source-v1.png",
+  "reason": "Use the reproducibly seam-finished source, preserving both unmodified generated raws; check palette-quantized HD wrap before rebuilding."
+}

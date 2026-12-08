@@ -1,0 +1,43 @@
+{
+  "id": "flr_mud",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "hdCrop": [
+    0,
+    0,
+    1254,
+    1254
+  ],
+  "hdSeamWarnings": [],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "newFoundryYardFloorChoiceVerified": true,
+  "oldHdPNGsUnchanged": 522,
+  "oldHdMetadataEntriesUnchanged": true,
+  "onlyKitChangeIsMudYardWeight": true,
+  "sourceInteriorPreserved": true,
+  "processedSourceOppositeEdgesMatch": true,
+  "promoCapture": "Attempted Foundry still; blocked by missing playwright-core",
+  "tier3": [
+    44,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}
