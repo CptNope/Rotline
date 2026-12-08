@@ -8045,6 +8045,25 @@
   "status": "ok",
   "seam": 1.32
  },
+ "assets/textures/walls/tex_z7_flesh_b.png": {
+  "raw": "art-source/tex_z7_flesh_b/raw-v1.png",
+  "box": [
+   0,
+   2,
+   1254,
+   1254
+  ],
+  "at": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "score": 0.121,
+  "status": "ok",
+  "seam": 1.46,
+  "locked": true
+ },
  "assets/textures/walls/tex_z7_fungus.png": {
   "raw": "art-source/tex_z7_fungus/raw.png",
   "box": [

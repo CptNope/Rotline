@@ -1,0 +1,19 @@
+{
+  "id": "tex_z7_flesh_b",
+  "batch": 155,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "tex_z7_flesh_b",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/textures/walls/tex_z7_flesh_b.png"
+    ],
+    "prompt": "seamless tileable flesh wall with embedded teeth and ribs texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: square seamless 64×64 game wall texture, generated large for native and4×HD.\nPrimary request: seamless tileable camouflage netting draped over a wall texture, 1990s boomer-shooter wall texture, retro pixel art, straight-on orthographic front view, flat even lighting with no spotlight or vignette, pattern fills the whole square edge to edge, no perspective, nothing in front of the surface, muted post-apocalyptic palette of rust, concrete grey and grime\nSubject and material: military camouflage netting stretched and loosely draped directly against a dark concrete checkpoint wall. A clearly readable coarse diagonal rope lattice with tied intersections, interwoven with broad irregular torn cloth strips and ragged leaf-shaped fabric tabs. Several open diamond-shaped mesh gaps reveal opaque dark grey concrete immediately behind the net. The net lies close to the wall; no transparent holes, free-standing object, scenery or silhouette.\nComposition: material fills whole square edge to edge. Coarse mesh diamonds roughly8–16 native pixels across, so rope strands, knots and torn cloth remain distinct at64×64. Gentle irregular sag in the fabric, no dramatic folds or cast shadows. A natural repeatable surface rather than a framed rectangular net. Continue rope and cloth across opposite edges without a border, horizontal band, central medallion or empty margin. Left/right and top/bottom edges must join seamlessly.\nStyle: chunky hard-edged1990s boomer-shooter pixel art, broad readable shapes, limited small speckle; straight-on orthographic flat wall view. Flat even lighting, small upper-left highlights only. No realistic depth, smooth gradients, vignette or spotlight.\nPalette: dusty khaki #5C5843 #827C5E #AAA37F, dark brown #2A160F #4A2617 #6E3A1F, charcoal #1A1820 #2B2A33 #45434D. Use khaki and brown camouflage, no green/rot-green hues and no emissive colours. Background concrete is dark grey.\nNo writing, insignia, labels, numbers, logos, military symbols, watermark, weapons, people, poles, wall frame, floor or ceiling.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs, vignette, light falloff, visible seams, objects",
+  "activeRaw": "art-source/tex_z7_flesh_b/raw-v1.png",
+  "styleContext": "Existing tex_z7_flesh_a_f1 was visually inspected for palette and lobe/vein consistency"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "tex_z7_flesh_b",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaque": true,
+  "paletteCorrect": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "hdCrop": [
+    0,
+    2,
+    1254,
+    1254
+  ],
+  "hdSeamWarnings": [],
+  "nativeAndHdTiledVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingHiveAndNestKitReferencesVerified": true,
+  "oldHdPNGsUnchanged": 520,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Attempted Bloom and Hive Heart stills; blocked by missing playwright-core",
+  "tier3": [
+    42,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

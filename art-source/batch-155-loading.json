@@ -1,0 +1,32 @@
+{
+  "upstreamCommit": "8ce93dd1c27f1dfd29932fa3e7712a43f4f97efb",
+  "kind": "Actual AssetStore native loading, HD index/crop and existing kit reference; no browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "opaqueWallBacking": true,
+  "fullbrightPixels": 0,
+  "nativeOppositeEdgesMatch": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z7",
+      "room": "hive chamber",
+      "role": "walls",
+      "weight": 2
+    },
+    {
+      "zone": "Z7",
+      "room": "nest",
+      "role": "accent",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false
+}
