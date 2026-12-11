@@ -18,6 +18,7 @@ import { castRay } from './raycast.js';
 import { faceOf, floorUV } from './decals.js';
 
 const TAU = Math.PI * 2;
+const MAX_LAYERS = 4; // see-through walls one column can look through before the rest draw solid
 
 /**
  * Draw the newest floor decal covering floor point (fx, fy) into pixel k, lit `s`.
@@ -75,6 +76,9 @@ export class Renderer {
     this.rowV = new Int32Array(this.vh);
     this.colShade = new Uint32Array(1024);
     this.colBright = new Uint8Array(1024);
+    // See-through walls in front of each column's wall, nearest first (drawn after the flats).
+    this.maskN = new Uint8Array(this.vw);
+    this.masks = Array.from({ length: this.vw * MAX_LAYERS }, () => ({ d: 0, top: 0, y0: 0, y1: 0, vStep: 0, tx: 0, t: null, s: 0 }));
   }
 
   /** Index the level's flats once, so the per-pixel loop works on small integers. */
@@ -86,6 +90,7 @@ export class Renderer {
     const index = new Map(ids.map((id, i) => [id, i]));
     this.floorIdx = Int16Array.from(level.floors, (v) => (v ? index.get(v) : -1));
     this.ceilIdx = Int16Array.from(level.ceilings, (v) => (v ? index.get(v) : -1));
+    this.wallIds = [...new Set(level.walls.filter(Boolean))]; // checked each frame for see-through art
     this.cellFrame = new Int8Array(level.w * level.h); // per-cell frame of flickering flats
     this.flickerCells = null;
   }
@@ -120,13 +125,25 @@ export class Renderer {
     // of drawing flats first and walls over them, without shading pixels that get covered.
     const W = level.w;
     const wallTop = this.wallTop, wallBot = this.wallBot;
+    // Rays reach right across the biggest map, so a long view never ends in a gap.
+    const reach = Math.max(64, Math.hypot(level.w, level.h) + 1);
+    // Walls with see-through texels (a chain-link fence) let the ray carry on behind them.
+    // Checked every frame, since art can arrive mid-game; a level without any skips it all.
+    const clear = new Set(this.wallIds.filter((id) => assets.frame(id).hasAlpha));
+    const through = clear.size ? (this.through || (this.through = { layers: [], max: MAX_LAYERS, see: null })) : null;
+    if (through) through.see = (id) => clear.has(id);
+    const maskN = this.maskN, masks = this.masks;
+    let anyMask = false;
 
     // ---------------------------------------------------------------- walls
     const colShade = this.colShade, colBright = this.colBright;
     for (let x = 0; x < VW; x++) {
       const camX = (2 * x) / VW - 1;
       const rdx = dirX + planeX * camX, rdy = dirY + planeY * camX;
-      const hit = castRay(level, px, py, rdx, rdy, 64);
+      if (through) through.layers.length = 0;
+      const hit = castRay(level, px, py, rdx, rdy, reach, through);
+      maskN[x] = 0;
+      if (through && through.layers.length) { this.recordMasks(x, through.layers, level, assets, time, horizon, rdx, rdy); anyMask = true; }
       if (!hit) { this.zbuf[x] = 1e9; wallTop[x] = wallBot[x] = 0; continue; }
       const d = Math.max(hit.dist, 1e-4);
       this.zbuf[x] = d;
@@ -268,6 +285,24 @@ export class Renderer {
       }
     }
 
+    // ---------------------------------------------------------------- see-through walls
+    // Over the wall and flats behind them, farthest first; their clear texels show what's beyond.
+    if (anyMask) {
+      for (let x = 0; x < VW; x++) {
+        for (let n = maskN[x] - 1; n >= 0; n--) {
+          const m = masks[x * MAX_LAYERS + n], t = m.t, data = t.data, bright = t.bright, tw = t.w, th = t.h;
+          for (let y = m.y0, k = m.y0 * VW + x; y < m.y1; y++, k += VW) {
+            // Worked out the same way as masked() below, so sprites line up with the texels.
+            const i = Math.min(th - 1, Math.floor((y - m.top) * m.vStep)) * tw + m.tx;
+            const c = data[i];
+            if ((c >>> 24) < 128) continue;
+            if (bright[i]) buf[k] = glow[k] = c | 0xff000000;
+            else { buf[k] = shade(c, m.s); glow[k] = 0; }
+          }
+        }
+      }
+    }
+
     // ---------------------------------------------------------------- sprites
     const invDet = 1 / (planeX * dirY - dirX * planeY);
     const sprites = [];
@@ -298,10 +333,12 @@ export class Renderer {
       for (let x = xs; x < xe; x++) {
         if (this.zbuf[x] < depth) continue;
         const u = Math.min(tw - 1, Math.floor(((x - x0) / sw) * tw));
+        const behind = maskN[x] && masks[x * MAX_LAYERS].d < depth; // behind a fence in this column
         for (let y = ys, k = ys * VW + x; y < ye; y++, k += VW) {
           const i = rowV[y] + u;
           const c = data[i];
           if ((c >>> 24) < 128) continue;
+          if (behind && this.masked(x, y, depth)) continue;
           if (bright[i] || fb) buf[k] = glow[k] = c | 0xff000000;
           else { buf[k] = shade(c, s); glow[k] = 0; }
         }
@@ -336,6 +373,44 @@ export class Renderer {
 
     // ---------------------------------------------------------------- screen tints
     for (const tint of player.tints()) this.tint(tint);
+  }
+
+  /** Keep the see-through walls a column passed, to draw over what's behind them. */
+  recordMasks(x, layers, level, assets, time, horizon, rdx, rdy) {
+    const VH = this.vh, W = level.w;
+    let n = 0;
+    for (const hit of layers) {
+      const d = Math.max(hit.dist, 1e-4);
+      const lineH = this.proj / d;
+      const top = horizon - (1 - EYE) * lineH;
+      const y0 = Math.max(0, Math.ceil(top)), y1 = Math.min(VH, Math.ceil(horizon + EYE * lineH));
+      if (y1 <= y0) continue;
+      const ci = hit.cellY * W + hit.cellX;
+      const fixed = level.wallFrame[ci];
+      const t0 = fixed >= 0 ? assets.frame(hit.id, null, fixed) : assets.animated(hit.id, time, 2, null, ci);
+      const t = t0.detail ? pickDetail(t0, lineH / t0.h) : t0;
+      const lx = hit.cellX - (hit.side === 0 ? Math.sign(rdx) : 0);
+      const ly = hit.cellY - (hit.side === 1 ? Math.sign(rdy) : 0);
+      const L = level.inside(lx, ly) ? level.light[ly * W + lx] : level.ambient;
+      const m = this.masks[x * MAX_LAYERS + n++];
+      m.d = d; m.top = top; m.y0 = y0; m.y1 = y1; m.vStep = t.h / lineH; m.t = t;
+      m.tx = Math.min(t.w - 1, Math.floor(hit.u * t.w));
+      m.s = Math.round(this.light(d, L) * (hit.side === 1 ? SIDE_SHADE : 1));
+    }
+    this.maskN[x] = n;
+  }
+
+  /** True if a solid texel of a see-through wall nearer than `depth` covers pixel (x, y). */
+  masked(x, y, depth) {
+    for (let n = 0; n < this.maskN[x]; n++) {
+      const m = this.masks[x * MAX_LAYERS + n];
+      if (m.d >= depth) return false;
+      if (y < m.y0 || y >= m.y1) continue;
+      const t = m.t;
+      const i = Math.min(t.h - 1, Math.floor((y - m.top) * m.vStep)) * t.w + m.tx;
+      if ((t.data[i] >>> 24) >= 128) return true;
+    }
+    return false;
   }
 
   /** Blend a colour over the 3D view. */

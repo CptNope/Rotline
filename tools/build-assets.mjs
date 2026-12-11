@@ -147,6 +147,7 @@ function tagsFor(a) {
   }
   if (role === 'prop') tags.blocks = !['prp_corpse_a', 'prp_bodybag'].includes(a.id);
   if (role === 'decal') tags.surface = a.surface; // 'floor' or 'wall'
+  if (a.seeThrough) tags.seeThrough = true; // a wall with clear texels: drawn with what's behind it showing
   return tags;
 }
 

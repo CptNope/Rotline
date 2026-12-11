@@ -8,10 +8,15 @@
  * world distance, or a camera ray (dir + plane * camX) to get the
  * perpendicular distance the renderer wants.
  *
+ * `through` is for the renderer only: { see(id) => boolean, layers: [], max }. A wall whose
+ * texture has see-through texels (a chain-link fence) is pushed onto `layers`, nearest
+ * first, and the ray goes on to what's behind it, up to `max` of them. Gameplay (shots,
+ * sight, use) leaves it out, so a fence still stops bullets and blocks the view.
+ *
  * @returns {{dist:number, side:0|1, cellX:number, cellY:number, u:number,
  *            id:string, door:object|null, jamb:boolean}|null}
  */
-export function castRay(level, ox, oy, dx, dy, maxDist = 64) {
+export function castRay(level, ox, oy, dx, dy, maxDist = 64, through = null) {
   let mapX = Math.floor(ox);
   let mapY = Math.floor(oy);
   const deltaX = dx === 0 ? 1e30 : Math.abs(1 / dx);
@@ -52,7 +57,12 @@ export function castRay(level, ox, oy, dx, dy, maxDist = 64) {
       if (side === 0 && dx < 0) u = 1 - u;
       if (side === 1 && dy > 0) u = 1 - u;
       const id = level.wallAt(mapX, mapY);
-      return { dist, side, cellX: mapX, cellY: mapY, u, id, door: null, jamb: Boolean(prevDoor) };
+      const hit = { dist, side, cellX: mapX, cellY: mapY, u, id, door: null, jamb: Boolean(prevDoor) };
+      if (through && !hit.jamb && through.layers.length < through.max && level.inside(mapX, mapY) && through.see(id)) {
+        through.layers.push(hit);
+        continue; // on through the fence's cell to whatever is behind it
+      }
+      return hit;
     }
   }
   return null;

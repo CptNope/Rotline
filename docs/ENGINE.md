@@ -156,6 +156,10 @@ Animated walls and flats loop through their frames. An asset whose manifest entr
 
 Blood, scorch marks, puddles and bullet holes (`dcl_*`) lie on floors and walls. The floor and wall passes draw them as part of their surface, lit like it and behind every sprite; `src/engine/decals.js` keeps them per floor cell and per wall face so surfaces without any cost nothing ([ADR 0020](adr/0020-decals-painted-into-floors-and-walls.md)). Levels place them as things. Play adds them: a bullet hole where a hitscan shot hits a wall, blood under a body and sometimes on a wall behind a hit, a scorch under an explosion. Those are kept in pools per kind (`POOLS`: 96 holes, 64 blood, 24 scorch) and the oldest goes first. A decal's manifest `surface` tag (`floor` or `wall`) says which it is.
 
+## See-through walls
+
+A wall whose texture has clear texels (the chain-link fence, tagged `seeThrough` in the manifest) is drawn with what's behind it showing. The renderer's ray passes through it (`castRay`'s `through` option) and goes on to the next solid wall, up to four see-through walls per column. That wall and the floors and ceilings between are drawn as usual, then the see-through wall over them, farthest first; a sprite behind one is hidden wherever its texels are solid (`Renderer.masked`). Only the picture changes: shots, sight, use and movement still stop at the wall. Give the cell a floor and ceiling (or none, for sky), because they show through it.
+
 ## Lighting
 
 Every cell has a light level (0–255) from the level's `ambient`, `light` and `lights`, which the `light` trigger action can change. A pixel's brightness is `light × max(minShade, 1 − distance / 24)`. Y-facing walls are 18% darker for depth. Fullbright palette colours (`x0–x4`) skip shading entirely, so lamps, fire, acid and zombie eyes glow in the dark ([ADR 0003](adr/0003-fixed-40-colour-palette.md)).
@@ -186,7 +190,6 @@ High-res art comes from `assets-hd/`, listed in `assets-hd/index.json` (`npm run
 
 ## Known limits (version 1)
 
-- See-through wall textures (`tex_z2_fence`) draw as solid.
 - One sprite angle per enemy ([ADR 0004](adr/0004-front-only-enemy-sprites.md)).
 
 ## URL options
