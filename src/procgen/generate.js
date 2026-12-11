@@ -11,6 +11,9 @@
 //      secret room (behind a cracked wall), then ordinary doors on some doorways.
 //   5. Keys where they can be reached first, props along walls, an enemy budget and an item
 //      budget that grow with depth, and maybe an ambush.
+//   Then tidy the walls: no two walls may touch only at a corner (a ray slips through the
+//   gap), and a see-through wall (a fence) stands on the floor beside it, so the ground shows
+//   through its gaps.
 //   6. Check it: every key, the exit and everything placed must be reachable (walking
 //      round props, opening doors only with their keys, never relying on a secret), and the
 //      level must pass the same checks as hand-built levels. Otherwise try the next attempt.
@@ -23,11 +26,12 @@ const MIN_LEAF = 8; // smallest BSP leaf, walls included
 const KEYS = ['red', 'blue', 'yellow'];
 const AMBUSH_LINES = ['Something is moving in the walls.', 'Scratching, close.', 'They heard you.', 'Footsteps. Lots of them.'];
 
-/** What the generator needs from the manifest: every asset ID, and which props block. */
+/** What the generator needs from the manifest: every asset ID, which props block, which walls are see-through. */
 export function generatorContext(manifest) {
   return {
     ids: new Set(manifest.assets.map((a) => a.id)),
     blocking: new Set(manifest.assets.filter((a) => a.tags?.blocks).map((a) => a.id)),
+    seeThrough: new Set(manifest.assets.filter((a) => a.tags?.seeThrough).map((a) => a.id)),
   };
 }
 
@@ -137,6 +141,21 @@ function buildFloor(rng, kit, zone, depth, context) {
     const near = rooms.filter((b) => b !== a && dist(a, b) < 22 && !links.has(`${Math.min(a.i, b.i)}-${Math.max(a.i, b.i)}`));
     if (near.length) carve(a, rng.pick(near));
   }
+  // No pinches: where two walls touch only at a corner with floor on the other two sides, a
+  // ray can slip between them and show a sliver of whatever is beyond. Open one of the two.
+  for (let changed = true, guard = 0; changed && guard < 50; guard++) {
+    changed = false;
+    for (let y = 1; y < H - 2; y++) for (let x = 1; x < W - 2; x++) {
+      const a = open[at(x, y)], b = open[at(x + 1, y)], c = open[at(x, y + 1)], d = open[at(x + 1, y + 1)];
+      const k = !a && !d && b && c ? at(x, y) : !b && !c && a && d ? at(x + 1, y) : -1;
+      if (k < 0) continue;
+      open[k] = 1;
+      const kx = k % W, ky = (k / W) | 0;
+      const by = [[1, 0], [-1, 0], [0, 1], [0, -1]].map(([dx, dy]) => at(kx + dx, ky + dy)).find((n) => open[n] && region[n] < 0 && corrLook[n] >= 0);
+      corrLook[k] = by !== undefined ? corrLook[by] : lookOf();
+      changed = true;
+    }
+  }
 
   // ---- openings: open cells outside a room, next to its floor. A doorway is one with walls
   // on both sides across it, so a door (or a keycard door) can go there.
@@ -206,6 +225,12 @@ function buildFloor(rng, kit, zone, depth, context) {
   const walls = new Array(W * H).fill(null), floors = new Array(W * H).fill(null), ceilings = new Array(W * H).fill(null);
   const cKit = kit.corridor;
   const filler = pickId(rng, cKit.walls);
+  // A see-through wall (the chain-link fence) shows what's behind it: the wall a cell back, or
+  // the room beyond. It needs a side you can see it from; a cell touching floor only at a
+  // corner can't be seen, so it stays solid.
+  const seeThrough = context?.seeThrough || new Set();
+  const facesFloor = (x, y) => DIRS.some(([dx, dy]) => !isWall(x + dx, y + dy));
+  const solidUnless = (id, x, y, instead) => (seeThrough.has(id) && !facesFloor(x, y) ? instead : id);
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
     const k = at(x, y);
     if (open[k]) {
@@ -227,14 +252,24 @@ function buildFloor(rng, kit, zone, depth, context) {
     for (const [g, c] of count) if (c >= n) { best = g; n = c; }
     if (best >= 0) {
       const r = rooms[best];
-      walls[k] = r.type.accent && rng.chance(0.18) ? pickId(rng, r.type.accent) : r.wall;
-    } else walls[k] = corridor ? pickId(rng, cKit.walls) : filler;
+      walls[k] = solidUnless(r.type.accent && rng.chance(0.18) ? pickId(rng, r.type.accent) : r.wall, x, y, r.wall);
+    } else walls[k] = solidUnless(corridor ? pickId(rng, cKit.walls) : filler, x, y, filler);
+  }
+  // You see the ground through a fence: it stands on the floor (and under the sky or ceiling)
+  // of the room beside it, else the corridor's.
+  for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+    const k = at(x, y);
+    if (!seeThrough.has(walls[k])) continue;
+    const beside = DIRS.map(([dx, dy]) => at(x + dx, y + dy)).filter((n) => open[n]);
+    const side = beside.find((n) => region[n] >= 0) ?? beside[0];
+    floors[k] = floors[side];
+    ceilings[k] = ceilings[side];
   }
   // A secret room hides behind a cracked wall that looks like the wall beside it.
   if (secret) {
     const o = secret.openings[0];
     const side = isWall(o.x - 1, o.y) ? walls[at(o.x - 1, o.y)] : walls[at(o.x, o.y - 1)];
-    addDoor(o, 'int_secret_crack', { texture: side });
+    addDoor(o, 'int_secret_crack', { texture: seeThrough.has(side) ? secret.wall : side });
   }
   // Hazard patches (water, acid) in rooms that have them, never the start or exit.
   for (const r of rooms) {
@@ -252,8 +287,9 @@ function buildFloor(rng, kit, zone, depth, context) {
     const facing = DIRS.filter(([dx, dy]) => region[at(x + dx, y + dy)] === exit.i);
     if (facing.length !== 1) continue; // corners face two ways
     const [dx, dy] = facing[0];
-    // Flat wall: the cells either side along the wall are walls too.
-    if (!isWall(x + dy, y + dx) || !isWall(x - dy, y - dx)) continue;
+    // Flat wall: the cells either side along the wall are walls too. And solid behind, so the
+    // switch can't be pressed from outside the locked wing.
+    if (!isWall(x + dy, y + dx) || !isWall(x - dy, y - dx) || !isWall(x - dx, y - dy)) continue;
     const near = exit.openings.some((o) => Math.abs(o.x - x) + Math.abs(o.y - y) <= 2);
     if (!near) exitWalls.push([x, y]);
   }

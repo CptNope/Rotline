@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import * as levelModule from '../src/engine/level.js';
 import { validateLevel } from '../src/engine/validate.js';
 import { ENEMIES, PICKUPS, WEAPON_BY_ID } from '../src/game/defs.js';
 import { World } from '../src/game/world.js';
@@ -63,6 +64,30 @@ test('generated floors pass the level checks and can be finished, in every zone 
     for (const c of doors) assert.ok(keys.has(c), `${where}: ${c} door without its key`);
     assert.ok(l.things.some((t) => t.type.startsWith('enm_')), `${where}: no enemies`);
   }
+});
+
+test('generated walls have no seams: no corner-only gaps, fences stand on floor, the exit switch is backed by wall', () => {
+  const { Level } = levelModule;
+  for (const zone of ZONES) for (let depth = 1; depth <= 6; depth += 1) for (let i = 0; i < 6; i++) {
+    const where = `${zone} floor ${depth} seed W${i}`;
+    const l = new Level(generateFloor({ seed: `W${i}`, zone, depth, context }));
+    const wall = (x, y) => l.isWall(x, y);
+    for (let y = 0; y < l.h - 1; y++) for (let x = 0; x < l.w - 1; x++) {
+      const a = wall(x, y), b = wall(x + 1, y), c = wall(x, y + 1), d = wall(x + 1, y + 1);
+      assert.ok(!((a && d && !b && !c) || (b && c && !a && !d)), `${where}: walls touch only at a corner by ${x},${y}`);
+    }
+    for (let y = 0; y < l.h; y++) for (let x = 0; x < l.w; x++) {
+      const id = l.walls[y * l.w + x];
+      if (id === 'int_door_exit') {
+        const open = [[1, 0], [-1, 0], [0, 1], [0, -1]].filter(([dx, dy]) => !wall(x + dx, y + dy));
+        assert.equal(open.length, 1, `${where}: the exit switch can be pressed from ${open.length} sides`);
+      }
+      if (!context.seeThrough.has(id)) continue;
+      assert.ok(l.floors[y * l.w + x], `${where}: fence at ${x},${y} has no floor to show through it`);
+      assert.ok([[1, 0], [-1, 0], [0, 1], [0, -1]].some(([dx, dy]) => !wall(x + dx, y + dy)), `${where}: fence at ${x},${y} can't be seen`);
+    }
+  }
+  assert.ok(context.seeThrough.has('tex_z2_fence'));
 });
 
 test('deeper floors are bigger and have more enemies', () => {

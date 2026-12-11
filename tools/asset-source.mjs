@@ -66,6 +66,7 @@ const WALLS = [
   wall('tex_z2_retaining', 'concrete highway retaining wall with a drain pipe outlet', 2),
   wall('tex_z2_fence', 'chain-link fence topped with barbed wire, see-through gaps', 2, {
     note: 'The gaps in the fence must be fully transparent.',
+    seeThrough: true, // the engine draws what's behind the gaps; the generator only puts it where there's something to see
   }),
   wall('tex_z2_billboard', 'blank peeling billboard paper on a steel frame', 3),
   wall('tex_z2_wreckwall', 'barricade wall of crushed cars stacked on top of each other', 2),

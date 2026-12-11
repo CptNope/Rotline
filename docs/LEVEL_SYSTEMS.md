@@ -47,6 +47,8 @@ One JSON file per level: grid layers of asset IDs, a list of placed things, and 
 
 Grids are stored row by row. Coordinates are in map cells; `x.5` is the middle of a cell. `angle` is in degrees, 0 = east, 90 = south.
 
+A see-through wall, like the chain-link fence `tex_z2_fence`, shows what's behind it ([See-through walls](ENGINE.md#see-through-walls)), including the floor and ceiling of its own cell, so paint those under it too.
+
 Each grid (`walls`, `floors`, `ceilings`, `light`) can be written in any of three forms. The engine reads all three. The editor writes the legend form and keeps the characters a file already uses:
 
 - a flat array of `w × h` IDs, with `null` for empty;
@@ -161,6 +163,7 @@ flowchart TD
 - **Size and difficulty grow with depth:** from about 34 × 26 cells and 14 enemies on floor 1 to about 50 × 38 and 30 enemies on floor 5. Each zone's enemy mix brings stronger enemies in at set depths, and the weapon found on a floor gets better.
 - **The exit wing:** the room farthest from the start whose every doorway can take a door. All its doorways become one keycard colour, and the key goes in a far room you can reach first. The exit is an `int_door_exit` switch on its wall.
 - **Vault** (from floor 2, about half the time): a dead-end room behind a second keycard, with rare items (rucksack, adrenaline, Rage serum…) and extra health, armour and ammo. **Secret** (about a third of floors): a dead-end room behind an `int_secret_crack` that looks like the wall beside it. **Ambush** (from floor 2, half the time): walking into a room spawns a few enemies from its corner.
+- **Walls without seams:** after the corridors are cut, two walls never touch only at a corner (a ray could slip between them); one of them is opened up. A see-through wall (the fence) stands on the floor and under the ceiling or sky of the room beside it, so the ground shows through its gaps. The exit switch always has solid wall behind it.
 - **Props** go along walls (and a couple in the middle of outdoor rooms), never in front of a doorway. Blocking props count as walls in the reachability check.
 - **The check** walks the floor like a player who never finds secrets, picking up keys as it goes: the exit and every key must be reached, then everything placed once secrets are open too. Then `validateLevel` must find nothing. About 7% of floors need a second attempt.
 

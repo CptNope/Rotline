@@ -2999,7 +2999,8 @@
         "role": "wall",
         "zone": "Z2",
         "rooms": [],
-        "weight": 1
+        "weight": 1,
+        "seeThrough": true
       },
       "jobs": [
         {
