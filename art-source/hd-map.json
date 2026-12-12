@@ -6259,6 +6259,24 @@
   "score": 0.136,
   "status": "ok"
  },
+ "assets/sprites/props/prp_mailbox.png": {
+  "raw": "art-source/prp_mailbox/raw-v1.png",
+  "box": [
+   11,
+   234,
+   781,
+   1983
+  ],
+  "at": [
+   18,
+   2,
+   27,
+   62
+  ],
+  "score": 0.125,
+  "status": "ok",
+  "locked": true
+ },
  "assets/sprites/props/prp_sandbags.png": {
   "raw": "art-source/prp_sandbags/raw.png",
   "box": [

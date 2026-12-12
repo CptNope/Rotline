@@ -1,0 +1,43 @@
+{
+  "id": "prp_mailbox",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    11,
+    234,
+    781,
+    1983
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingZ1StreetPropWeight": 1,
+  "manifestBlockingProp": true,
+  "twoFeetOnBottomBaseline": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 525,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Main Street still and clip attempted; blocked by missing playwright-core",
+  "tier3": [
+    47,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "prp_mailbox",
+  "batch": 160,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "prp_mailbox",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/prp_mailbox.png"
+    ],
+    "prompt": "dented blue street mailbox with no logos, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one transparent scenery prop sprite for a retro first-person game; native64×64 and source-derived256×256 HD.\nPrimary request: dented blue street mailbox with no logos, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, fully transparent background, no ground shadow, no scenery\nSubject: an original generic freestanding blue street mailbox, battered and abandoned. Broad rectangular sheet-metal collection box, shallow rounded top, one narrow dark horizontal mail slot near the top, a closed large blank access door below with a small round lock. Dented blue panels, chipped paint exposing grey metal, restrained rust around seams and lower edges. Two short sturdy feet support the box and both touch the same bottom baseline, leaving a small visible gap beneath the body.\nCamera: strictly straight-on front view, no visible side face or receding top plane. Complete prop silhouette, no cropped roof, legs or corners. Centre the mailbox, use most of the height but leave a little top/side clearance. Bottom of both feet touches the bottom edge.\nShape readability: broad chunky simple features readable at64×64; deliberately chosen dent clusters and chips, not heavy speckle. One-pixel selective dark outline, flat upper-left lighting. Keep the slot clearly separate from the door seam.\nPalette: worn blue #1F3048 #35506E #5F86A6, charcoal #1A1820 #2B2A33, exposed metal #6B6873 #9A97A0, restrained rust #4A2617 #6E3A1F #9A5A2C. No emissive colours or neon.\nNo writing, post-service logo, labels, flags, numbers, arrows, insignia, brands, symbols or watermark. Door and metal panels stay blank. No letters or envelopes sticking out, extra objects, pavement, ground shadow, scenery, person or backdrop.\nBackground: genuinely transparent alpha, no magenta or painted checkerboard.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "activeRaw": "art-source/prp_mailbox/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}

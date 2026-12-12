@@ -1,0 +1,32 @@
+{
+  "automaticMatch": {
+    "raw": "art-source/prp_mailbox/raw-v1.png",
+    "box": [
+      18.1,
+      234,
+      781,
+      1983
+    ],
+    "at": [
+      18,
+      2,
+      27,
+      62
+    ],
+    "score": 0.125,
+    "status": "ok"
+  },
+  "finalCrop": [
+    11,
+    234,
+    781,
+    1983
+  ],
+  "at": [
+    18,
+    2,
+    27,
+    62
+  ],
+  "reason": "Retain the complete roof, box and feet with the native placement; native and HD stay non-emissive."
+}

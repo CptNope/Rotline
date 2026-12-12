@@ -1,0 +1,20 @@
+// Run from repository root: node art-source/batch-160-loading.mjs
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {PNG} from 'pngjs';
+import {AssetStore} from '../src/engine/assets.js';
+import {Texture} from '../src/engine/texture.js';
+import {KITS} from '../src/procgen/kits.js';
+const manifest=JSON.parse(readFileSync('assets/manifest.json','utf8')),file='assets/sprites/props/prp_mailbox.png';
+const assets=new AssetStore({manifest,loadImage:async file=>{const p=PNG.sync.read(readFileSync(file));return new Texture(p.width,p.height,new Uint32Array(new Uint8Array(p.data).buffer)).finalize();}});
+await assets.load(['prp_mailbox']);assert.equal(assets.stats.real,1);assert.equal(assets.stats.placeholder,0);
+const t=assets.frame('prp_mailbox');assert.deepEqual([t.w,t.h],[64,64]);assert.equal(t.hasAlpha,true);assert.equal(t.placeholder,false);assert.ok(t.bright.every(v=>v===0));
+const feet=[];let start=null;for(let x=0;x<=64;x++){const on=x<64&&(t.data[63*64+x]>>>24)===255;if(on&&start===null)start=x;if(!on&&start!==null){feet.push([start,x]);start=null;}}assert.equal(feet.length,2);
+assert.equal(t.data[14*64+32]>>>24,255,'mail slot is painted darkness, not an alpha hole');
+const hi=PNG.sync.read(readFileSync('assets-hd/sprites/props/prp_mailbox.png'));assert.deepEqual([hi.width,hi.height],[256,256]);
+assert.deepEqual(JSON.parse(readFileSync('assets-hd/index.json','utf8')).files[file],[256,256]);
+const entry=JSON.parse(readFileSync('art-source/hd-map.json','utf8'))[file];assert.equal(entry.raw,'art-source/prp_mailbox/raw-v1.png');
+assert.equal(assets.asset('prp_mailbox').tags.role,'prop');assert.equal(assets.asset('prp_mailbox').tags.blocks,true);
+assert.equal(KITS.Z1.rooms.find(r=>r.type==='street').props.prp_mailbox,1);
+const report={upstreamCommit:'d210d5a8113ed21839a13d86cdc42e6a6bb34135',kind:'Actual AssetStore loading, native feet and slot alpha, HD index and existing street-kit reference; no collision simulation or browser capture',real:1,placeholders:0,nativeCanvas:[64,64],hdCanvas:[256,256],nativeFullbrightPixels:0,twoFeetOnBottomBaseline:feet,mailSlotOpaque:true,manifestBlockingProp:true,existingKitReference:{zone:'Z1',room:'street',role:'props',weight:1},kitChangesRequired:false,gameplayCodeChanges:false};
+writeFileSync('art-source/batch-160-loading.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

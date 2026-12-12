@@ -1,0 +1,35 @@
+{
+  "upstreamCommit": "d210d5a8113ed21839a13d86cdc42e6a6bb34135",
+  "kind": "Actual AssetStore loading, native feet and slot alpha, HD index and existing street-kit reference; no collision simulation or browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "nativeFullbrightPixels": 0,
+  "twoFeetOnBottomBaseline": [
+    [
+      18,
+      24
+    ],
+    [
+      39,
+      45
+    ]
+  ],
+  "mailSlotOpaque": true,
+  "manifestBlockingProp": true,
+  "existingKitReference": {
+    "zone": "Z1",
+    "room": "street",
+    "role": "props",
+    "weight": 1
+  },
+  "kitChangesRequired": false,
+  "gameplayCodeChanges": false
+}
