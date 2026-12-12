@@ -1,0 +1,44 @@
+{
+  "id": "prp_hive_cocoon",
+  "nativeCanvas": [
+    64,
+    128
+  ],
+  "hdCanvas": [
+    256,
+    512
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    131,
+    3,
+    756,
+    1774
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingHiveChamberAndNestReferences": true,
+  "manifestBlockingProp": true,
+  "nativeSingleConnectedSilhouette": true,
+  "silhouetteCentred": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 533,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Bloom and Hive Heart stills attempted; blocked by missing playwright-core",
+  "tier3": [
+    55,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

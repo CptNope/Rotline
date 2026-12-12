@@ -1,0 +1,28 @@
+{
+  "id": "prp_hive_cocoon",
+  "raw": "art-source/prp_hive_cocoon/raw-v1.png",
+  "rawCanvas": [
+    887,
+    1774
+  ],
+  "sourceBox": [
+    131,
+    3,
+    756,
+    1774
+  ],
+  "nativeCanvas": [
+    64,
+    128
+  ],
+  "destination": [
+    10,
+    2,
+    44,
+    126
+  ],
+  "pipeline": "preserve generated alpha; alpha128 cutoff; tight crop; NN fit; exact non-emissive palette0-34 without dithering; complete silhouette centred and bottom anchored",
+  "anchorShiftX": 0,
+  "nativeFullbrightPixels": 0,
+  "bottomAnchored": true
+}

@@ -1,0 +1,32 @@
+{
+  "previousEntry": {
+    "raw": "art-source/prp_hive_cocoon/raw-v1.png",
+    "box": [
+      131,
+      3,
+      756,
+      1774
+    ],
+    "at": [
+      10,
+      2,
+      44,
+      126
+    ],
+    "score": 0.123,
+    "status": "ok"
+  },
+  "finalCrop": [
+    131,
+    3,
+    756,
+    1774
+  ],
+  "at": [
+    10,
+    2,
+    44,
+    126
+  ],
+  "reason": "Retain the complete wrapped humanoid silhouette and rooted base; centred and bottom anchored, non-emissive."
+}

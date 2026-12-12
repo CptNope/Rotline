@@ -1,0 +1,19 @@
+{
+  "id": "prp_hive_cocoon",
+  "batch": 168,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "prp_hive_cocoon",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/prp_hive_cocoon.png"
+    ],
+    "prompt": "upright human shape wrapped in white mycelium, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one tall transparent scenery-prop sprite for Wallrot, native64x128 and source-derived256x512 HD.\nPrimary request: upright human shape wrapped in white mycelium, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, fully transparent background, no ground shadow, no scenery\nSubject: one upright human-sized fungal cocoon. An anonymous humanoid outline completely enclosed in dense pale ivory-white mycelium wrapping; rounded hooded head, subtly broader shoulders, arms pressed against the torso beneath the wrapping, lower legs bound together and merging into a compact rooted fungal base. No exposed skin, face, hands, limbs, wounds or organs. Clearly a sealed cocoon prop, motionless, not an animated bandaged person or a skeletal creature.\nWhite and grey fibrous fungal bands cross in broad overlapping strands with a few small dark recesses and muted olive patches. Sparse thick mycelial roots connect the lower cocoon to a small stable base. All strands attached; no floating spores, loose detached pieces, hanging ceiling ropes, tentacles or additional figures. Avoid tiny hairlike detail; use broad clustered shapes readable at64x128.\nCamera/composition: strictly straight-on full front elevation, centred on a tall1:2 transparent canvas, full rounded top and rooted base visible with small top/side clearance, bottom of base touching bottom edge. No background, wall, floor, scenery, ground or cast shadow.\nStyle: chunky crisp retro pixel art for a grim1990s boomer shooter, selective1px dark outline, flat upper-left illumination. Off-white #CFCBD0 #F2ECE0, bone #E6CFAE, shadows #9A97A0 #6B6873 #45434D, restrained olive #5C5843 #827C5E. No emissive fullbright colors; pale fibers reflect light only.\nNo text, logos, letters, numbers, symbols, insignia or watermark.\nBackground: genuine transparent alpha, no magenta or painted checkerboard.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "activeRaw": "art-source/prp_hive_cocoon/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}

@@ -6205,6 +6205,24 @@
   "status": "ok",
   "locked": true
  },
+ "assets/sprites/props/prp_hive_cocoon.png": {
+  "raw": "art-source/prp_hive_cocoon/raw-v1.png",
+  "box": [
+   131,
+   3,
+   756,
+   1774
+  ],
+  "at": [
+   10,
+   2,
+   44,
+   126
+  ],
+  "score": 0.123,
+  "status": "ok",
+  "locked": true
+ },
  "assets/sprites/props/prp_hive_pod_f1.png": {
   "raw": "art-source/prp_hive_pod/raw.png",
   "box": [

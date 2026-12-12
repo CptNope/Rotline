@@ -1,0 +1,32 @@
+{
+  "upstreamCommit": "2fd7766d7b7f9ffecdba3693be093fa627d72ae7",
+  "kind": "Actual AssetStore loading, cocoon/root alpha connectivity, bottom anchor, HD index and existing kit references; no collision simulation or browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    128
+  ],
+  "hdCanvas": [
+    256,
+    512
+  ],
+  "nativeFullbrightPixels": 0,
+  "nativeSingleConnectedSilhouette": true,
+  "bottomAnchored": true,
+  "manifestBlockingProp": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z7",
+      "room": "hive chamber",
+      "weight": 2
+    },
+    {
+      "zone": "Z7",
+      "room": "nest",
+      "weight": 3
+    }
+  ],
+  "kitChangesRequired": false,
+  "gameplayCodeChanges": false
+}
