@@ -1,0 +1,18 @@
+{
+  "id": "pkp_nightvision",
+  "batch": 158,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "pkp_nightvision",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/pickups/pkp_nightvision.png"
+    ],
+    "prompt": "night-vision goggles with a green lens glint, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "activeRaw": "art-source/pkp_nightvision/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}

@@ -1,0 +1,20 @@
+{
+  "upstreamCommit": "b6b0c8890d68f207271c73cb8f7a1380ee2083ad",
+  "kind": "Actual AssetStore loading, HD index, existing pickup definition and Scavenge rare-item reference; no browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    32,
+    32
+  ],
+  "hdCanvas": [
+    128,
+    128
+  ],
+  "nativeFullbrightPixels": 1,
+  "greenOnlyHdGlow": true,
+  "existingNightVisionDurationSeconds": 60,
+  "existingRareItemWeight": 4,
+  "kitChangesRequired": false,
+  "gameplayCodeChanges": false
+}

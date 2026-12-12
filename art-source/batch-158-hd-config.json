@@ -1,0 +1,35 @@
+{
+  "automaticMatch": {
+    "raw": "art-source/pkp_nightvision/raw-v1.png",
+    "box": [
+      26,
+      595,
+      1227,
+      1254
+    ],
+    "at": [
+      1,
+      16,
+      30,
+      16
+    ],
+    "score": 0.101,
+    "status": "ok"
+  },
+  "finalCrop": [
+    26,
+    598,
+    1227,
+    1254
+  ],
+  "at": [
+    1,
+    16,
+    30,
+    16
+  ],
+  "glowPalette": [
+    38
+  ],
+  "reason": "Retain the complete alpha-bounded goggles and strap with the native placement; emissive glint stays green."
+}

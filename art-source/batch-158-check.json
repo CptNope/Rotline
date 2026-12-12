@@ -1,0 +1,47 @@
+{
+  "id": "pkp_nightvision",
+  "nativeCanvas": [
+    32,
+    32
+  ],
+  "hdCanvas": [
+    128,
+    128
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 1,
+  "nativeGlint": [
+    15,
+    27
+  ],
+  "hdFullbrightPixels": 7,
+  "hdGlowGreenAndLensConfined": true,
+  "hdCrop": [
+    26,
+    598,
+    1227,
+    1254
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingNightVisionEffectSeconds": 60,
+  "existingRareItemWeight": 4,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 523,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Scavenge still attempted; blocked by missing playwright-core",
+  "tier3": [
+    45,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

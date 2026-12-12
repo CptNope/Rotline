@@ -1,0 +1,32 @@
+{
+  "id": "pkp_nightvision",
+  "raw": "art-source/pkp_nightvision/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "sourceBox": [
+    26,
+    598,
+    1227,
+    1254
+  ],
+  "nativeCanvas": [
+    32,
+    32
+  ],
+  "destination": [
+    1,
+    16,
+    30,
+    16
+  ],
+  "pipeline": "preserve generated alpha; alpha128 cutoff; tight crop; NN fit; normal palette0-34 without dithering; one native green fullbright glint",
+  "glint": [
+    15,
+    27
+  ],
+  "glintPalette": 38,
+  "nativeFullbrightPixels": 1,
+  "bottomAnchored": true
+}
