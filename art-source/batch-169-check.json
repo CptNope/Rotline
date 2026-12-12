@@ -1,0 +1,44 @@
+{
+  "id": "dcl_blood_floor_a",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "clearBorderOnEverySide": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    111,
+    152,
+    1140,
+    1109
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "manifestRole": "decal",
+  "manifestSurface": "floor",
+  "detachedDropletsExpected": true,
+  "silhouetteCentred": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 534,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Scavenge still attempted; blocked by missing playwright-core",
+  "tier3": [
+    56,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "upstreamCommit": "6a4dad631def8c32cb556af6151cc74428061e90",
+  "kind": "Actual AssetStore loading, native and HD transparent margins, HD index and manifest floor-decal tags; no browser or surface-rendering test",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "nativeFullbrightPixels": 0,
+  "clearBorderOnEverySide": true,
+  "minimumNativeMargin": 5,
+  "manifestRole": "decal",
+  "manifestSurface": "floor",
+  "blocking": false,
+  "detachedDropletsExpected": true,
+  "gameplayCodeChanges": false,
+  "upstreamIntegration": "docs/ENGINE.md documents floor-decal rendering and automatic blood placement; local partial engine is older"
+}

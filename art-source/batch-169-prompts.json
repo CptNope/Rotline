@@ -1,0 +1,20 @@
+{
+  "id": "dcl_blood_floor_a",
+  "batch": 169,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "dcl_blood_floor_a",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/dcl_blood_floor_a.png"
+    ],
+    "prompt": "blood splatter seen from directly above, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, solid flat magenta #FF00FF background",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "note": "Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.",
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one transparent64x64 floor decal for Wallrot, with source-derived256x256 HD.\nPrimary request: blood splatter seen from directly above, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, genuinely transparent background\nSubject: one stylized dried-blood splatter stain. Flat directly overhead orthographic view, organic irregular central blot with several short radial streaks and a few small detached droplets. Broad chunky asymmetrical shapes, readable at64x64. Dried dark maroon and red with darker clotted interior clusters. This is an isolated graphic game stain; no body, injury, anatomy, handprint, footprints, weapon or scene.\nComposition: stain centered on a square transparent canvas, takes up about80percent width and height; all droplets comfortably inside the canvas, clear empty border on EVERY side. No edge touches canvas. No horizon, perspective, thickness, bevel, highlights, wet reflections, ground texture, floor, cast shadow or scenery. Irregular silhouette with shorter streaks so it reads as a splash rather than a starburst or paint brush icon. Do not create letters or symbols.\nStyle: crisp chunky1990s pixel art, hard-edged clusters, flat color with2–3 restrained value steps, no dithering or smooth gradient. Palette dark blood #2E0A0C #5A1014 #8C1C1E with sparse #C03028 and soot #0B0A0C. Muted and non-emissive.\nNo text, letters, numbers, symbols, logos, watermark, border or background.\nBackground: true transparent alpha, not magenta and not a painted checkerboard.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "activeRaw": "art-source/dcl_blood_floor_a/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}

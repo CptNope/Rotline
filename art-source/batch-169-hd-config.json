@@ -1,0 +1,32 @@
+{
+  "previousEntry": {
+    "raw": "art-source/dcl_blood_floor_a/raw-v1.png",
+    "box": [
+      111,
+      152,
+      1140,
+      1109
+    ],
+    "at": [
+      6,
+      8,
+      52,
+      48
+    ],
+    "score": 0.092,
+    "status": "ok"
+  },
+  "finalCrop": [
+    111,
+    152,
+    1140,
+    1109
+  ],
+  "at": [
+    6,
+    8,
+    52,
+    48
+  ],
+  "reason": "Retain complete stain and detached droplets; centred with clear margins on every edge for rotation, with blood and soot palette only."
+}
