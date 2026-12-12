@@ -5771,6 +5771,31 @@
    26
   ]
  },
+ "assets/sprites/props/dcl_blood_floor_b.png": {
+  "raw": "art-source/dcl_blood_floor_b/raw-v1.png",
+  "box": [
+   111,
+   231,
+   1140,
+   1060
+  ],
+  "at": [
+   6,
+   11,
+   52,
+   42
+  ],
+  "score": 0.027,
+  "status": "ok",
+  "locked": true,
+  "normalPalette": [
+   0,
+   23,
+   24,
+   25,
+   26
+  ]
+ },
  "assets/sprites/props/prp_barrel.png": {
   "raw": "art-source/prp_barrel/raw.png",
   "box": [

@@ -1,0 +1,20 @@
+{
+  "id": "dcl_blood_floor_b",
+  "batch": 170,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "dcl_blood_floor_b",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/dcl_blood_floor_b.png"
+    ],
+    "prompt": "blood pool with drag marks seen from directly above, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, solid flat magenta #FF00FF background",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "note": "Lies flat on the floor: seen from straight above, centred, with clear magenta all round so no edge touches the canvas. The game turns it to any angle.",
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one transparent64x64 floor decal for Wallrot with source-derived256x256 HD.\nPrimary request: blood pool with drag marks seen from directly above, retro pixel art decal for a 1990s boomer shooter, flat with no perspective, chunky hard-edged pixels, limited muted palette of dried-blood red, soot black and grime, genuinely transparent background\nSubject: a stylized dark dried-blood POOL WITH DRAG MARKS, viewed directly overhead. One broad irregular rounded pooled blot at the lower-left end; from that pool three thick roughly parallel smeared streaks trail diagonally toward the upper-right, tapering into short uneven broken ends. Strong directional dragged-stain silhouette. A few small adjacent droplets only. Broad pooled region occupies roughly half the stain; streaks occupy the other half. A flat graphic game stain, no body, wound, anatomy, limb, handprint, footprints, weapon, tool or scene.\nMake this clearly different from a radial splatter: keep the overall shape elongated and directional with three parallel drag tracks, no radiating spikes or starburst. The drag marks are smudged blood, not claw scratches or cuts in a floor.\nComposition: centered on a square transparent canvas, longest dimension about80percent canvas. Clear empty border on ALL FOUR sides, including every droplet and smear tip; nothing touches an edge. Strict flat top-down orthographic view. No perspective, dimensional thickness, gloss, reflections, bevel, floor texture, ground shadow or scenery.\nStyle: crisp chunky1990s pixel-art clusters, hard edges, dark central clotted patches and muted red perimeter areas,2–3 flat restrained value steps, no dithering or smooth gradient.\nPalette: dried blood #2E0A0C #5A1014 #8C1C1E, sparing #C03028, soot #0B0A0C. All non-emissive.\nNo text, letters, digits, symbols, logos, watermark, border or background.\nBackground: genuine transparent alpha, no magenta or painted checkerboard.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "activeRaw": "art-source/dcl_blood_floor_b/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}

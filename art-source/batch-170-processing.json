@@ -1,0 +1,28 @@
+{
+  "id": "dcl_blood_floor_b",
+  "raw": "art-source/dcl_blood_floor_b/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "sourceBox": [
+    111,
+    231,
+    1140,
+    1060
+  ],
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "destination": [
+    6,
+    11,
+    52,
+    42
+  ],
+  "pipeline": "preserve generated alpha; alpha128 cutoff; tight crop; NN fit; exact non-emissive palette indices0,23,24,25,26 without dithering; complete silhouette centred with clear border on all sides",
+  "anchorShiftX": 0,
+  "nativeFullbrightPixels": 0,
+  "clearBorder": true
+}

@@ -1,0 +1,32 @@
+{
+  "previousEntry": {
+    "raw": "art-source/dcl_blood_floor_b/raw-v1.png",
+    "box": [
+      111,
+      231,
+      1124.9,
+      1060
+    ],
+    "at": [
+      6,
+      11,
+      51,
+      42
+    ],
+    "score": 0.027,
+    "status": "ok"
+  },
+  "finalCrop": [
+    111,
+    231,
+    1140,
+    1060
+  ],
+  "at": [
+    6,
+    11,
+    52,
+    42
+  ],
+  "reason": "Retain the broad pool, three trailing drag smears and droplets; centred with clear margins on every edge for rotation, with blood and soot palette only."
+}
