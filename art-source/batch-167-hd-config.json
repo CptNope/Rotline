@@ -1,0 +1,32 @@
+{
+  "previousEntry": {
+    "raw": "art-source/prp_generator/raw-v1.png",
+    "box": [
+      23,
+      58,
+      1230,
+      1244
+    ],
+    "at": [
+      2,
+      5,
+      60,
+      59
+    ],
+    "score": 0.104,
+    "status": "ok"
+  },
+  "finalCrop": [
+    23,
+    58,
+    1230,
+    1244
+  ],
+  "at": [
+    2,
+    5,
+    60,
+    59
+  ],
+  "reason": "Retain the complete generator frame, feet, connected cords and loose plug; centred and bottom anchored, non-emissive."
+}

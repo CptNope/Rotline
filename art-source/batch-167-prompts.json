@@ -1,0 +1,19 @@
+{
+  "id": "prp_generator",
+  "batch": 167,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "prp_generator",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/prp_generator.png"
+    ],
+    "prompt": "dead portable generator with cables, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one transparent64x64 scenery-prop sprite for Wallrot with source-derived256x256 HD.\nPrimary request: dead portable generator with cables, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, fully transparent background, no ground shadow, no scenery\nSubject: one abandoned portable industrial generator in a squat rectangular tubular steel carry-frame. Front-facing worn olive-grey fuel tank across the top, a dark ribbed motor visible below, a small front control panel with blank unlit gauge and two dark round power sockets. No readable markings, symbols, digits or branding. Chipped khaki paint, grey steel frame, small rust patches, heavy industrial shapes.\nTwo thick black electrical cables are physically plugged into the panel and hang down in loose broad loops beside and below the machine. One ends in a simple disconnected plug resting beside the lower frame. Cables must be a continuous chunky silhouette, about2 native pixels wide, visibly connected to sockets, no tiny detached wires or floating pieces. Keep loops close to the machine so it occupies most of the square canvas. Short solid lower frame feet support the machine at the bottom edge.\nComposition: strictly front-facing level game billboard, no perspective floor. Whole generator, frame, feet and cables visible; no clipped handles or cords. Assembly centred on square transparent canvas with small top and side clearance. No environment, hand, person, smoke, sparks, fire, ground or cast shadow.\nStyle: crisp chunky1990s pixel art, broad readable mechanical forms, selective1px dark outline and flat upper-left light. Muted palette charcoal #1A1820 #2B2A33 #45434D, steel #6B6873 #9A97A0, khaki #3B382C #5C5843 #827C5E, restrained rust #4A2617 #6E3A1F #9A5A2C. Generator is DEAD: every control, bulb and screen off. No luminous colors.\nText: none. No letters, digits, logos, labels, insignia, border or watermark.\nBackground: genuine transparent alpha, no magenta or painted checkerboard.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "activeRaw": "art-source/prp_generator/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}

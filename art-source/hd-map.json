@@ -6152,6 +6152,24 @@
   "locked": true,
   "note": "Exact opaque native source bounds preserve the complete outline and bottom anchoring."
  },
+ "assets/sprites/props/prp_generator.png": {
+  "raw": "art-source/prp_generator/raw-v1.png",
+  "box": [
+   23,
+   58,
+   1230,
+   1244
+  ],
+  "at": [
+   2,
+   5,
+   60,
+   59
+  ],
+  "score": 0.104,
+  "status": "ok",
+  "locked": true
+ },
  "assets/sprites/props/prp_gurney.png": {
   "raw": "art-source/prp_gurney/raw.png",
   "box": [

@@ -1,0 +1,44 @@
+{
+  "id": "prp_generator",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    23,
+    58,
+    1230,
+    1244
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingMaintenanceFoundryAndCommandReferences": true,
+  "manifestBlockingProp": true,
+  "nativeSingleConnectedSilhouette": true,
+  "silhouetteCentred": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 532,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Scavenge still attempted; blocked by missing playwright-core",
+  "tier3": [
+    54,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

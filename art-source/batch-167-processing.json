@@ -1,0 +1,28 @@
+{
+  "id": "prp_generator",
+  "raw": "art-source/prp_generator/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "sourceBox": [
+    23,
+    58,
+    1230,
+    1244
+  ],
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "destination": [
+    2,
+    5,
+    60,
+    59
+  ],
+  "pipeline": "preserve generated alpha; alpha128 cutoff; tight crop; NN fit; exact non-emissive palette0-34 without dithering; complete silhouette centred and bottom anchored",
+  "anchorShiftX": 0,
+  "nativeFullbrightPixels": 0,
+  "bottomAnchored": true
+}
