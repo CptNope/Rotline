@@ -1,0 +1,19 @@
+{
+  "upstreamCommit": "d814d183a59e6723948ec49d21b85f4ee2f88b3b",
+  "kind": "Actual AssetStore loading, HD index, existing automap pickup definition and Scavenge rare-item reference; no browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    32,
+    32
+  ],
+  "hdCanvas": [
+    128,
+    128
+  ],
+  "nativeFullbrightPixels": 0,
+  "existingAutomapReveal": true,
+  "existingRareItemWeight": 3,
+  "kitChangesRequired": false,
+  "gameplayCodeChanges": false
+}

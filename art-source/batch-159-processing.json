@@ -1,0 +1,27 @@
+{
+  "id": "pkp_map",
+  "raw": "art-source/pkp_map/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "sourceBox": [
+    19,
+    693,
+    1229,
+    1254
+  ],
+  "nativeCanvas": [
+    32,
+    32
+  ],
+  "destination": [
+    1,
+    18,
+    30,
+    14
+  ],
+  "pipeline": "preserve generated alpha; alpha128 cutoff; tight crop; NN fit; exact non-emissive palette0-34 without dithering",
+  "nativeFullbrightPixels": 0,
+  "bottomAnchored": true
+}

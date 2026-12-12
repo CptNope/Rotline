@@ -1,0 +1,42 @@
+{
+  "id": "pkp_map",
+  "nativeCanvas": [
+    32,
+    32
+  ],
+  "hdCanvas": [
+    128,
+    128
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    19,
+    693,
+    1229,
+    1254
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingAutomapReveal": true,
+  "existingRareItemWeight": 3,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 524,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Scavenge still attempted; blocked by missing playwright-core",
+  "tier3": [
+    46,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "pkp_map",
+  "batch": 159,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "pkp_map",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/pickups/pkp_map.png"
+    ],
+    "prompt": "folded paper city map with pen marks, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one transparent item pickup sprite for a retro first-person game, native32×32 and source-derived128×128 HD.\nPrimary request: night-vision goggles with a green lens glint, single item pickup sprite for a 1990s boomer-shooter first-person game, retro pixel art, front three-quarter view, resting on the floor, bottom touching the bottom edge, centred, one bright highlight pixel, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, fully transparent background, no ground shadow, no scenery\nSubject: a single compact pair of old binocular night-vision goggles resting on its housing. Two short cylindrical objective lenses joined by a central bridge, chunky worn charcoal polymer body, a folded dark olive head strap visible behind. Front three-quarter view, both objective lenses recognizable, no head or person wearing them. Generic original design, no brand.\nReadability: simple broad hard-edged shapes that survive32×32; one coherent silhouette and a selective dark1-pixel outline. The lens glass is dark green, with one small bright green glint on the nearer lens. No green light spill, beam or halo. The glint will be reduced to a single fullbright pixel in the native sprite.\nFraming: complete goggles and folded strap visible, centered horizontally, low compact pickup proportions; the bottom of the housing touches the bottom edge. Do not clip any strap, lens or housing at the left/right/top. No extra gear or duplicate objects.\nPalette: charcoal #0B0A0C #1A1820 #2B2A33 #45434D #6B6873, muted olive #34452A #52663B, lens green #1F2A1A #34452A; one glint #3BFF6A. Flat upper-left lighting, tiny wear marks only.\nBackground: genuinely transparent alpha, no floor, ground shadow, pedestal, checkerboard painted into the art or scenery.\nNo writing, numbers, logos, labels, insignia, watermark or symbols.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "activeRaw": "art-source/pkp_map/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}

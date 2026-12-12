@@ -1,0 +1,32 @@
+{
+  "automaticMatch": {
+    "raw": "art-source/pkp_map/raw-v1.png",
+    "box": [
+      20.2,
+      699.8,
+      1233.8,
+      1254
+    ],
+    "at": [
+      1,
+      18,
+      30,
+      14
+    ],
+    "score": 0.154,
+    "status": "ok"
+  },
+  "finalCrop": [
+    19,
+    693,
+    1229,
+    1254
+  ],
+  "at": [
+    1,
+    18,
+    30,
+    14
+  ],
+  "reason": "Retain all paper corners and folded panels with the native placement; native and HD stay non-emissive."
+}
