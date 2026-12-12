@@ -5831,6 +5831,24 @@
   "score": 0.194,
   "status": "ok"
  },
+ "assets/sprites/props/prp_bench.png": {
+  "raw": "art-source/prp_bench/raw-v1.png",
+  "box": [
+   24,
+   128,
+   1749,
+   887
+  ],
+  "at": [
+   2,
+   9,
+   124,
+   55
+  ],
+  "score": 0.112,
+  "status": "ok",
+  "locked": true
+ },
  "assets/sprites/props/prp_bodybag.png": {
   "raw": "art-source/prp_bodybag/raw.png",
   "box": [

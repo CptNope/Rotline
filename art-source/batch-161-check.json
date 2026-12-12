@@ -1,0 +1,43 @@
+{
+  "id": "prp_bench",
+  "nativeCanvas": [
+    128,
+    64
+  ],
+  "hdCanvas": [
+    512,
+    256
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    24,
+    128,
+    1749,
+    887
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingApartmentCorridorPlatformReferences": true,
+  "manifestBlockingProp": true,
+  "twoFeetOnBottomBaseline": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 526,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Main Street, ward and Underline stills attempted; blocked by missing playwright-core",
+  "tier3": [
+    48,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

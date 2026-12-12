@@ -1,0 +1,32 @@
+{
+  "automaticMatch": {
+    "raw": "art-source/prp_bench/raw-v1.png",
+    "box": [
+      24,
+      128,
+      1749,
+      887
+    ],
+    "at": [
+      2,
+      9,
+      124,
+      55
+    ],
+    "score": 0.112,
+    "status": "ok"
+  },
+  "finalCrop": [
+    24,
+    128,
+    1749,
+    887
+  ],
+  "at": [
+    2,
+    9,
+    124,
+    55
+  ],
+  "reason": "Retain both armrests, broken slat ends and supporting feet, with the native placement and wide aspect."
+}

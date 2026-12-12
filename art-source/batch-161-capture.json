@@ -1,0 +1,16 @@
+{
+  "requestedBy": "AGENTS.md promotional-art capture refresh instruction",
+  "jobs": [
+    "s01_main_street",
+    "s04_ward",
+    "s05_underline"
+  ],
+  "command": "node tools/capture.mjs s01_main_street s04_ward s05_underline",
+  "scriptRef": "435830b65c23819f0fde975e8565d16e05655cd5",
+  "status": "blocked",
+  "errorCode": "ERR_MODULE_NOT_FOUND",
+  "error": "Cannot find package 'playwright-core' imported from tools/capture.mjs",
+  "screenshotsOrClipsGenerated": false,
+  "promoVideoRebuild": "Not run: capture did not produce refreshed source media",
+  "note": "No promotional media was changed."
+}

@@ -1,0 +1,20 @@
+// Run from repository root: node art-source/batch-161-loading.mjs
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {PNG} from 'pngjs';
+import {AssetStore} from '../src/engine/assets.js';
+import {Texture} from '../src/engine/texture.js';
+import {KITS} from '../src/procgen/kits.js';
+const manifest=JSON.parse(readFileSync('assets/manifest.json','utf8')),file='assets/sprites/props/prp_bench.png';
+const assets=new AssetStore({manifest,loadImage:async file=>{const p=PNG.sync.read(readFileSync(file));return new Texture(p.width,p.height,new Uint32Array(new Uint8Array(p.data).buffer)).finalize();}});
+await assets.load(['prp_bench']);assert.equal(assets.stats.real,1);assert.equal(assets.stats.placeholder,0);
+const t=assets.frame('prp_bench');assert.deepEqual([t.w,t.h],[128,64]);assert.equal(t.hasAlpha,true);assert.equal(t.placeholder,false);assert.ok(t.bright.every(v=>v===0));
+const feet=[];let start=null;for(let x=0;x<=128;x++){const on=x<128&&(t.data[63*128+x]>>>24)===255;if(on&&start===null)start=x;if(!on&&start!==null){feet.push([start,x]);start=null;}}assert.equal(feet.length,2);
+const hi=PNG.sync.read(readFileSync('assets-hd/sprites/props/prp_bench.png'));assert.deepEqual([hi.width,hi.height],[512,256]);
+assert.deepEqual(JSON.parse(readFileSync('assets-hd/index.json','utf8')).files[file],[512,256]);
+const entry=JSON.parse(readFileSync('art-source/hd-map.json','utf8'))[file];assert.equal(entry.raw,'art-source/prp_bench/raw-v1.png');
+assert.equal(assets.asset('prp_bench').tags.role,'prop');assert.equal(assets.asset('prp_bench').tags.blocks,true);
+const refs=[];for(const [zone,k]of Object.entries(KITS))for(const room of k.rooms)if(room.props?.prp_bench)refs.push({zone,room:room.type,weight:room.props.prp_bench});
+assert.deepEqual(refs,[{zone:'Z1',room:'apartment',weight:1},{zone:'Z3',room:'corridor',weight:1},{zone:'Z4',room:'platform',weight:3}]);
+const report={upstreamCommit:'435830b65c23819f0fde975e8565d16e05655cd5',kind:'Actual AssetStore loading, native foot baseline, HD index and existing kit references; no collision simulation or browser capture',real:1,placeholders:0,nativeCanvas:[128,64],hdCanvas:[512,256],nativeFullbrightPixels:0,twoFeetOnBottomBaseline:feet,manifestBlockingProp:true,existingKitReferences:refs,kitChangesRequired:false,gameplayCodeChanges:false};
+writeFileSync('art-source/batch-161-loading.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

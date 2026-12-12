@@ -1,0 +1,27 @@
+{
+  "id": "prp_bench",
+  "raw": "art-source/prp_bench/raw-v1.png",
+  "rawCanvas": [
+    1774,
+    887
+  ],
+  "sourceBox": [
+    24,
+    128,
+    1749,
+    887
+  ],
+  "nativeCanvas": [
+    128,
+    64
+  ],
+  "destination": [
+    2,
+    9,
+    124,
+    55
+  ],
+  "pipeline": "preserve generated alpha; alpha128 cutoff; tight crop; NN fit; exact non-emissive palette0-34 without dithering",
+  "nativeFullbrightPixels": 0,
+  "bottomAnchored": true
+}

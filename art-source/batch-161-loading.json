@@ -1,0 +1,45 @@
+{
+  "upstreamCommit": "435830b65c23819f0fde975e8565d16e05655cd5",
+  "kind": "Actual AssetStore loading, native foot baseline, HD index and existing kit references; no collision simulation or browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    128,
+    64
+  ],
+  "hdCanvas": [
+    512,
+    256
+  ],
+  "nativeFullbrightPixels": 0,
+  "twoFeetOnBottomBaseline": [
+    [
+      5,
+      16
+    ],
+    [
+      112,
+      123
+    ]
+  ],
+  "manifestBlockingProp": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z1",
+      "room": "apartment",
+      "weight": 1
+    },
+    {
+      "zone": "Z3",
+      "room": "corridor",
+      "weight": 1
+    },
+    {
+      "zone": "Z4",
+      "room": "platform",
+      "weight": 3
+    }
+  ],
+  "kitChangesRequired": false,
+  "gameplayCodeChanges": false
+}
