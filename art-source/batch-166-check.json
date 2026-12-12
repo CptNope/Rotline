@@ -1,0 +1,44 @@
+{
+  "id": "prp_tent",
+  "nativeCanvas": [
+    128,
+    64
+  ],
+  "hdCanvas": [
+    512,
+    256
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    0,
+    169,
+    1774,
+    887
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingFoundryYardReference": true,
+  "manifestBlockingProp": true,
+  "nativeSingleConnectedSilhouette": true,
+  "silhouetteCentred": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 531,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Foundry still attempted; blocked by missing playwright-core",
+  "tier3": [
+    53,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

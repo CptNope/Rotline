@@ -1,0 +1,19 @@
+{
+  "id": "prp_tent",
+  "batch": 166,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "prp_tent",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/prp_tent.png"
+    ],
+    "prompt": "torn olive military tent, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one transparent wide scenery-prop sprite for Wallrot; native128x64 and source-derived512x256 HD.\nPrimary request: torn olive military tent, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, fully transparent background, no ground shadow, no scenery\nSubject: a single abandoned broad olive-drab military field tent. A simple low pitched canvas roof, central ridge and wide front wall with a dark central open doorway. Two rolled-back entrance flaps remain attached; inside is unlit empty darkness, no people or objects. Heavy faded olive canvas with readable seams and folds, a few rough frayed tears along the lower hem and one modest torn patch on a roof slope. Canvas tears must look like torn fabric, no printed symbols or camouflage patterns. Slight sag and battered utilitarian steel supports. No extra shelters or accessories.\nCamera: straight-on level front elevation, centered doorway, roof ridge above center, tent left and right eaves fully visible. Broad low silhouette suitable for a2:1 wide sprite. All tent canvas and attached structural parts fit within the image with small top and side clearance. Both lower side hems contact bottom edge. No perspective floor, ground, terrain, shadow, scenery, ropes extending off canvas or detached floating pieces.\nStyle: crisp chunky retro pixel art with broad readable planes, selective1px dark outline, flat upper-left light. Main canvas palette subdued olive #3B382C #5C5843 #827C5E #AAA37F, charcoal #1A1820 #2B2A33, minimal muted rust #4A2617 #6E3A1F on hardware. No glow colors.\nText: none. No numbers, lettering, flag, emblem, insignia, medical cross, logos or watermark.\nBackground: genuinely transparent alpha, no magenta or painted checkerboard.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "activeRaw": "art-source/prp_tent/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}

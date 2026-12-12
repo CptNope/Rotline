@@ -1,0 +1,27 @@
+{
+  "upstreamCommit": "2a2ea8dcbeafd5fa088fb874727ece678e8b6634",
+  "kind": "Actual AssetStore loading, tent alpha connectivity, bottom anchor, HD index and existing kit references; no collision simulation or browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    128,
+    64
+  ],
+  "hdCanvas": [
+    512,
+    256
+  ],
+  "nativeFullbrightPixels": 0,
+  "nativeSingleConnectedSilhouette": true,
+  "bottomAnchored": true,
+  "manifestBlockingProp": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z5",
+      "room": "yard",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false,
+  "gameplayCodeChanges": false
+}

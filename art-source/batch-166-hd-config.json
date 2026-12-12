@@ -1,0 +1,32 @@
+{
+  "previousEntry": {
+    "raw": "art-source/prp_tent/raw-v1.png",
+    "box": [
+      0,
+      169,
+      1774,
+      887
+    ],
+    "at": [
+      2,
+      14,
+      124,
+      50
+    ],
+    "score": 0.08,
+    "status": "ok"
+  },
+  "finalCrop": [
+    0,
+    169,
+    1774,
+    887
+  ],
+  "at": [
+    2,
+    14,
+    124,
+    50
+  ],
+  "reason": "Retain the full roof, side panels, tied entrance flaps and torn hem; centred and bottom anchored, non-emissive."
+}

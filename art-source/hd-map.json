@@ -6366,6 +6366,24 @@
   "score": 0.159,
   "status": "ok"
  },
+ "assets/sprites/props/prp_tent.png": {
+  "raw": "art-source/prp_tent/raw-v1.png",
+  "box": [
+   0,
+   169,
+   1774,
+   887
+  ],
+  "at": [
+   2,
+   14,
+   124,
+   50
+  ],
+  "score": 0.08,
+  "status": "ok",
+  "locked": true
+ },
  "assets/sprites/props/prp_trash.png": {
   "raw": "art-source/prp_trash/raw.png",
   "box": [
