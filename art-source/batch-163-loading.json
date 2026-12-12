@@ -1,0 +1,49 @@
+{
+  "upstreamCommit": "e04f8bb7137ad0490cadbe5dbc3936296b0e1a21",
+  "kind": "Actual AssetStore loading, native caster baseline and middle-pole continuity, HD index and existing kit references; no collision simulation or browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    128
+  ],
+  "hdCanvas": [
+    256,
+    512
+  ],
+  "nativeFullbrightPixels": 0,
+  "fourCasterContactsOnBottomBaseline": [
+    [
+      8,
+      12
+    ],
+    [
+      21,
+      24
+    ],
+    [
+      40,
+      43
+    ],
+    [
+      52,
+      56
+    ]
+  ],
+  "middlePoleRows50to109Continuous": true,
+  "manifestBlockingProp": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z3",
+      "room": "ward",
+      "weight": 2
+    },
+    {
+      "zone": "Z3",
+      "room": "surgery",
+      "weight": 2
+    }
+  ],
+  "kitChangesRequired": false,
+  "gameplayCodeChanges": false
+}

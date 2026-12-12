@@ -6243,6 +6243,24 @@
   "score": 0.124,
   "status": "ok"
  },
+ "assets/sprites/props/prp_ivstand.png": {
+  "raw": "art-source/prp_ivstand/raw-v1.png",
+  "box": [
+   93,
+   15,
+   795,
+   1774
+  ],
+  "at": [
+   7,
+   2,
+   50,
+   126
+  ],
+  "score": 0.144,
+  "status": "ok",
+  "locked": true
+ },
  "assets/sprites/props/prp_lamp.png": {
   "raw": "art-source/prp_lamp/raw.png",
   "box": [

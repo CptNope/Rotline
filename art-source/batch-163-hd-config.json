@@ -1,0 +1,32 @@
+{
+  "automaticMatch": {
+    "raw": "art-source/prp_ivstand/raw-v1.png",
+    "box": [
+      93,
+      15,
+      795,
+      1774
+    ],
+    "at": [
+      7,
+      2,
+      50,
+      126
+    ],
+    "score": 0.144,
+    "status": "ok"
+  },
+  "finalCrop": [
+    93,
+    15,
+    795,
+    1774
+  ],
+  "at": [
+    7,
+    2,
+    50,
+    126
+  ],
+  "reason": "Retain the complete hooks, empty bag, pole, tube and caster base with the native placement; native and HD stay non-emissive."
+}

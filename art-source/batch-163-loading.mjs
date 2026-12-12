@@ -1,0 +1,21 @@
+// Run from repository root: node art-source/batch-163-loading.mjs
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {PNG} from 'pngjs';
+import {AssetStore} from '../src/engine/assets.js';
+import {Texture} from '../src/engine/texture.js';
+import {KITS} from '../src/procgen/kits.js';
+const manifest=JSON.parse(readFileSync('assets/manifest.json','utf8')),file='assets/sprites/props/prp_ivstand.png';
+const assets=new AssetStore({manifest,loadImage:async file=>{const p=PNG.sync.read(readFileSync(file));return new Texture(p.width,p.height,new Uint32Array(new Uint8Array(p.data).buffer)).finalize();}});
+await assets.load(['prp_ivstand']);assert.equal(assets.stats.real,1);assert.equal(assets.stats.placeholder,0);
+const t=assets.frame('prp_ivstand');assert.deepEqual([t.w,t.h],[64,128]);assert.equal(t.hasAlpha,true);assert.equal(t.placeholder,false);assert.ok(t.bright.every(v=>v===0));
+const contacts=[];let start=null;for(let x=0;x<=64;x++){const on=x<64&&(t.data[127*64+x]>>>24)===255;if(on&&start===null)start=x;if(!on&&start!==null){contacts.push([start,x]);start=null;}}assert.equal(contacts.length,4);
+for(let y=50;y<110;y++)assert.ok(Array.from({length:15},(_,i)=>t.data[y*64+25+i]>>>24).some(a=>a===255),'middle pole must remain visible on every row');
+const hi=PNG.sync.read(readFileSync('assets-hd/sprites/props/prp_ivstand.png'));assert.deepEqual([hi.width,hi.height],[256,512]);
+assert.deepEqual(JSON.parse(readFileSync('assets-hd/index.json','utf8')).files[file],[256,512]);
+const entry=JSON.parse(readFileSync('art-source/hd-map.json','utf8'))[file];assert.equal(entry.raw,'art-source/prp_ivstand/raw-v1.png');
+assert.equal(assets.asset('prp_ivstand').tags.role,'prop');assert.equal(assets.asset('prp_ivstand').tags.blocks,true);
+const refs=[];for(const [zone,k]of Object.entries(KITS))for(const room of k.rooms)if(room.props?.prp_ivstand)refs.push({zone,room:room.type,weight:room.props.prp_ivstand});
+assert.deepEqual(refs,[{zone:'Z3',room:'ward',weight:2},{zone:'Z3',room:'surgery',weight:2}]);
+const report={upstreamCommit:'e04f8bb7137ad0490cadbe5dbc3936296b0e1a21',kind:'Actual AssetStore loading, native caster baseline and middle-pole continuity, HD index and existing kit references; no collision simulation or browser capture',real:1,placeholders:0,nativeCanvas:[64,128],hdCanvas:[256,512],nativeFullbrightPixels:0,fourCasterContactsOnBottomBaseline:contacts,middlePoleRows50to109Continuous:true,manifestBlockingProp:true,existingKitReferences:refs,kitChangesRequired:false,gameplayCodeChanges:false};
+writeFileSync('art-source/batch-163-loading.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

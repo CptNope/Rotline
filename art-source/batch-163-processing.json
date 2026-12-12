@@ -1,0 +1,27 @@
+{
+  "id": "prp_ivstand",
+  "raw": "art-source/prp_ivstand/raw-v1.png",
+  "rawCanvas": [
+    887,
+    1774
+  ],
+  "sourceBox": [
+    93,
+    15,
+    795,
+    1774
+  ],
+  "nativeCanvas": [
+    64,
+    128
+  ],
+  "destination": [
+    7,
+    2,
+    50,
+    126
+  ],
+  "pipeline": "preserve generated alpha; alpha128 cutoff; tight crop; NN fit; exact non-emissive palette0-34 without dithering",
+  "nativeFullbrightPixels": 0,
+  "bottomAnchored": true
+}

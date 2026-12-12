@@ -1,0 +1,43 @@
+{
+  "id": "prp_ivstand",
+  "nativeCanvas": [
+    64,
+    128
+  ],
+  "hdCanvas": [
+    256,
+    512
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    93,
+    15,
+    795,
+    1774
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingWardAndSurgeryReferences": true,
+  "manifestBlockingProp": true,
+  "fourCasterContactsOnBottomBaseline": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 528,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Ward still and clip attempted; blocked by missing playwright-core",
+  "tier3": [
+    50,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}
