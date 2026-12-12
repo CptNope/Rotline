@@ -1,0 +1,20 @@
+// Run from repository root: node art-source/batch-162-loading.mjs
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {PNG} from 'pngjs';
+import {AssetStore} from '../src/engine/assets.js';
+import {Texture} from '../src/engine/texture.js';
+import {KITS} from '../src/procgen/kits.js';
+const manifest=JSON.parse(readFileSync('assets/manifest.json','utf8')),file='assets/sprites/props/prp_wheelchair.png';
+const assets=new AssetStore({manifest,loadImage:async file=>{const p=PNG.sync.read(readFileSync(file));return new Texture(p.width,p.height,new Uint32Array(new Uint8Array(p.data).buffer)).finalize();}});
+await assets.load(['prp_wheelchair']);assert.equal(assets.stats.real,1);assert.equal(assets.stats.placeholder,0);
+const t=assets.frame('prp_wheelchair');assert.deepEqual([t.w,t.h],[64,64]);assert.equal(t.hasAlpha,true);assert.equal(t.placeholder,false);assert.ok(t.bright.every(v=>v===0));
+const contacts=[];let start=null;for(let x=0;x<=64;x++){const on=x<64&&(t.data[63*64+x]>>>24)===255;if(on&&start===null)start=x;if(!on&&start!==null){contacts.push([start,x]);start=null;}}assert.equal(contacts.length,4);
+const hi=PNG.sync.read(readFileSync('assets-hd/sprites/props/prp_wheelchair.png'));assert.deepEqual([hi.width,hi.height],[256,256]);
+assert.deepEqual(JSON.parse(readFileSync('assets-hd/index.json','utf8')).files[file],[256,256]);
+const entry=JSON.parse(readFileSync('art-source/hd-map.json','utf8'))[file];assert.equal(entry.raw,'art-source/prp_wheelchair/raw-v1.png');
+assert.equal(assets.asset('prp_wheelchair').tags.role,'prop');assert.equal(assets.asset('prp_wheelchair').tags.blocks,true);
+const refs=[];for(const [zone,k]of Object.entries(KITS))for(const room of k.rooms)if(room.props?.prp_wheelchair)refs.push({zone,room:room.type,weight:room.props.prp_wheelchair});
+assert.deepEqual(refs,[{zone:'Z3',room:'ward',weight:1},{zone:'Z3',room:'corridor',weight:1}]);
+const report={upstreamCommit:'897ea4e3776a52487014c7ecdd7084227a285b96',kind:'Actual AssetStore loading, native wheel-contact baseline, HD index and existing kit references; no collision simulation or browser capture',real:1,placeholders:0,nativeCanvas:[64,64],hdCanvas:[256,256],nativeFullbrightPixels:0,fourWheelContactsOnBottomBaseline:contacts,manifestBlockingProp:true,existingKitReferences:refs,kitChangesRequired:false,gameplayCodeChanges:false};
+writeFileSync('art-source/batch-162-loading.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

@@ -1,0 +1,27 @@
+{
+  "id": "prp_wheelchair",
+  "raw": "art-source/prp_wheelchair/raw-v1.png",
+  "rawCanvas": [
+    1254,
+    1254
+  ],
+  "sourceBox": [
+    139,
+    10,
+    1115,
+    1254
+  ],
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "destination": [
+    7,
+    2,
+    49,
+    62
+  ],
+  "pipeline": "preserve generated alpha; alpha128 cutoff; tight crop; NN fit; exact non-emissive palette0-34 without dithering",
+  "nativeFullbrightPixels": 0,
+  "bottomAnchored": true
+}

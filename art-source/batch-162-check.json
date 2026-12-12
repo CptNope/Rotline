@@ -1,0 +1,43 @@
+{
+  "id": "prp_wheelchair",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    139,
+    10,
+    1115,
+    1254
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingWardAndCorridorReferences": true,
+  "manifestBlockingProp": true,
+  "fourWheelContactsOnBottomBaseline": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 527,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Ward still and clip attempted; blocked by missing playwright-core",
+  "tier3": [
+    49,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

@@ -6401,6 +6401,24 @@
   "locked": true,
   "note": "Fixed shared geometry crop; frame 2 is a lighting-only palette edit of frame 1."
  },
+ "assets/sprites/props/prp_wheelchair.png": {
+  "raw": "art-source/prp_wheelchair/raw-v1.png",
+  "box": [
+   139,
+   10,
+   1115,
+   1254
+  ],
+  "at": [
+   7,
+   2,
+   49,
+   62
+  ],
+  "score": 0.119,
+  "status": "ok",
+  "locked": true
+ },
  "assets/sprites/props/prp_wire.png": {
   "raw": "art-source/prp_wire/raw.png",
   "box": [

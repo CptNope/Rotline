@@ -1,0 +1,32 @@
+{
+  "automaticMatch": {
+    "raw": "art-source/prp_wheelchair/raw-v1.png",
+    "box": [
+      139,
+      10,
+      1115,
+      1254
+    ],
+    "at": [
+      7,
+      2,
+      49,
+      62
+    ],
+    "score": 0.119,
+    "status": "ok"
+  },
+  "finalCrop": [
+    139,
+    10,
+    1115,
+    1254
+  ],
+  "at": [
+    7,
+    2,
+    49,
+    62
+  ],
+  "reason": "Retain the complete handles, frame, wheels and footrests with the native placement; native and HD stay non-emissive."
+}

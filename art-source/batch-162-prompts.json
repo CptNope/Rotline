@@ -1,0 +1,19 @@
+{
+  "id": "prp_wheelchair",
+  "batch": 162,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "prp_wheelchair",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/prp_wheelchair.png"
+    ],
+    "prompt": "empty rusty wheelchair, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one wide transparent scenery-prop sprite, native128×64 and source-derived512×256 HD.\nPrimary request: bus-stop bench with broken slats, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, fully transparent background, no ground shadow, no scenery\nSubject: a single abandoned bus-stop bench made from weathered horizontal wooden slats on a dark rusted metal frame. Wide seat and backrest, two sturdy end supports and simple curved armrests. A few backrest slats have jagged broken ends and small missing sections, leaving clearly visible transparent gaps. Most slats remain attached so the whole object still reads as one usable bench. The seat front edge is cracked and worn, but the two end supports and feet are intact.\nView: directly front-on orthographic, no visible side faces or angled receding edges. Show the backrest slats, narrow seat-front edge and both supporting feet. Both feet rest on the same bottom baseline. The object is roughly twice as wide as tall; do not squeeze it into a narrow square.\nComposition: complete silhouette, centre horizontally on a wide2:1 transparent canvas. Leave small clearance at left/right/top so no armrest or broken slat is clipped. Bottom of both feet touches the bottom edge. No loose debris or disconnected splinters floating around it.\nPixel style: chunky crisp1990s boomer-shooter pixel art, simple readable slat breaks at128×64, selective dark1px outline, restrained wear instead of dense speckle. Flat upper-left lighting. No smooth gradients, cast shadows, spotlight, glossy finish or vignette.\nPalette: weathered wood #4A2617 #6E3A1F #9A5A2C with small dusty #C4853F highlights; dark metal #1A1820 #2B2A33 #45434D #6B6873 and rust #6E3A1F. No neon or emissive colours.\nNo text, lettering, plaques, labels, numbers, logos, brands, insignia, people, bus-stop sign, shelter, pavement, backdrop, ground shadow or extra objects.\nBackground: genuine transparent alpha, no magenta or painted checkerboard.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "activeRaw": "art-source/prp_wheelchair/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}
