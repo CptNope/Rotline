@@ -1,0 +1,27 @@
+{
+  "upstreamCommit": "b2251ca223c9067223e37caad56e159bc97f1836",
+  "kind": "Actual AssetStore loading, beam alpha connectivity, bottom anchor, HD index and existing kit references; no collision simulation or browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "nativeFullbrightPixels": 0,
+  "nativeSingleConnectedSilhouette": true,
+  "bottomAnchored": true,
+  "manifestBlockingProp": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z6",
+      "room": "checkpoint",
+      "weight": 2
+    }
+  ],
+  "kitChangesRequired": false,
+  "gameplayCodeChanges": false
+}

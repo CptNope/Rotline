@@ -1,0 +1,19 @@
+{
+  "id": "prp_hedgehog",
+  "batch": 165,
+  "tool": "built-in image_gen",
+  "job": {
+    "job": "prp_hedgehog",
+    "state": null,
+    "frames": 1,
+    "type": "generate",
+    "files": [
+      "assets/sprites/props/prp_hedgehog.png"
+    ],
+    "prompt": "steel anti-tank hedgehog of crossed beams, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, solid flat magenta #FF00FF background, no ground shadow, no scenery",
+    "negative": "blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs"
+  },
+  "generationPrompt": "Use case: stylized-concept\nAsset type: one transparent scenery-prop sprite for Wallrot, native64x64 with source-derived256x256 HD.\nPrimary request: steel anti-tank hedgehog of crossed beams, single sprite for a 1990s boomer-shooter first-person game, retro pixel art, front view facing the camera, full figure, bottom of the figure touching the bottom edge, centred, chunky hard-edged pixels, 1-pixel dark outline, limited muted palette of rust brown, concrete grey, sickly green and dried-blood red, flat lighting from the upper left, fully transparent background, no ground shadow, no scenery\nSubject: one rusty steel Czech hedgehog barricade made of exactly THREE long straight steel I-beams joined at their centres, making a stable six-armed crossed-beam obstacle. Two diagonal beams form a bold broad X facing the viewer; the third projects fore-and-aft through the centre, with its near lower end visibly separated from the diagonal feet and its far upper end visible. All six beam ends must be identifiable, the centre junction mechanically coherent. Use plain industrial I-beam profiles with flanges and a few bolts, no spikes, wire or extra beams. One complete connected solid object.\nFront-facing game billboard, level camera, no ground plane or scenery. The depth beam may be foreshortened enough to make the three-beam construction readable. Solid load-bearing lower beam ends touch the bottom of the square sprite, the centre joint and full obstacle centered. Leave small clearance at sides and top; no cropped arms.\nStyle: chunky crisp 1990s pixel art, broad simple readable planes, selective dark outline, flat upper-left illumination. Gunmetal charcoal #1A1820 #2B2A33 #45434D, steel #6B6873 #9A97A0, subdued rust #4A2617 #6E3A1F #9A5A2C. Scuffed worn edges, restrained rust patches, no emissive colors.\nNo text, digits, logos, insignia, characters, weapons, surroundings, border, shadow, floor or watermark.\nBackground: true transparent alpha, no painted checkerboard, no magenta.\nAvoid: blurry, smooth gradients, anti-aliasing, soft edges, 3D render, photorealistic, painterly, high detail, text, letters, numbers, watermark, signature, logo, border, frame, drop shadow, cast shadow, perspective floor, cropped, cut off, multiple characters, duplicate, extra limbs",
+  "activeRaw": "art-source/prp_hedgehog/raw-v1.png",
+  "background": "Generated with true transparency instead of magenta keying."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "prp_hedgehog",
+  "nativeCanvas": [
+    64,
+    64
+  ],
+  "hdCanvas": [
+    256,
+    256
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    43,
+    72,
+    1205,
+    1254
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingCheckpointReference": true,
+  "manifestBlockingProp": true,
+  "nativeSingleConnectedSilhouette": true,
+  "silhouetteCentred": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 530,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Foundry still attempted; blocked by missing playwright-core",
+  "tier3": [
+    52,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

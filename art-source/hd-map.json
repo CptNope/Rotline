@@ -6169,6 +6169,24 @@
   "score": 0.212,
   "status": "ok"
  },
+ "assets/sprites/props/prp_hedgehog.png": {
+  "raw": "art-source/prp_hedgehog/raw-v1.png",
+  "box": [
+   43,
+   72,
+   1205,
+   1254
+  ],
+  "at": [
+   2,
+   3,
+   60,
+   61
+  ],
+  "score": 0.107,
+  "status": "ok",
+  "locked": true
+ },
  "assets/sprites/props/prp_hive_pod_f1.png": {
   "raw": "art-source/prp_hive_pod/raw.png",
   "box": [
