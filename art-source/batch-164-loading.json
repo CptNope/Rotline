@@ -1,0 +1,32 @@
+{
+  "upstreamCommit": "a4074d28d120bd8b7072876c4edda8c0b1e56d04",
+  "kind": "Actual AssetStore loading, handset/cord alpha connectivity, pedestal anchor, HD index and existing kit references; no collision simulation or browser capture",
+  "real": 1,
+  "placeholders": 0,
+  "nativeCanvas": [
+    64,
+    128
+  ],
+  "hdCanvas": [
+    256,
+    512
+  ],
+  "nativeFullbrightPixels": 0,
+  "nativeSingleConnectedSilhouette": true,
+  "nativePedestalCentreX": 31.5,
+  "manifestBlockingProp": true,
+  "existingKitReferences": [
+    {
+      "zone": "Z1",
+      "room": "storefront",
+      "weight": 1
+    },
+    {
+      "zone": "Z4",
+      "room": "platform",
+      "weight": 1
+    }
+  ],
+  "kitChangesRequired": false,
+  "gameplayCodeChanges": false
+}

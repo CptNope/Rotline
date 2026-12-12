@@ -1,0 +1,33 @@
+{
+  "finalCrop": [
+    32,
+    9,
+    723,
+    1774
+  ],
+  "at": [
+    3,
+    2,
+    49,
+    126
+  ],
+  "reason": "Retain the complete phone, hanging handset, cord and base with the pedestal-centred native placement; native and HD stay non-emissive.",
+  "previousEntry": {
+    "raw": "art-source/prp_payphone/raw-v1.png",
+    "box": [
+      32,
+      9,
+      723,
+      1774
+    ],
+    "at": [
+      7,
+      2,
+      49,
+      126
+    ],
+    "score": 0.122,
+    "status": "ok",
+    "locked": true
+  }
+}

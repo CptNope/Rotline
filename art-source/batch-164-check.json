@@ -1,0 +1,44 @@
+{
+  "id": "prp_payphone",
+  "nativeCanvas": [
+    64,
+    128
+  ],
+  "hdCanvas": [
+    256,
+    512
+  ],
+  "binaryAlpha": true,
+  "paletteCorrect": true,
+  "bottomAnchored": true,
+  "nativeFullbrightPixels": 0,
+  "hdFullbrightPixels": 0,
+  "hdCrop": [
+    32,
+    9,
+    723,
+    1774
+  ],
+  "nativeAndHdVisuallyReviewed": true,
+  "workspaceTests": {
+    "pass": 34,
+    "fail": 0
+  },
+  "assetChecks": "Every existing file passes",
+  "existingStorefrontAndPlatformReferences": true,
+  "manifestBlockingProp": true,
+  "nativeSingleConnectedSilhouette": true,
+  "pedestalCentred": true,
+  "gameplayCodeChanged": false,
+  "oldHdPNGsUnchanged": 529,
+  "oldHdMetadataEntriesUnchanged": true,
+  "promoCapture": "Main Street and Underline stills attempted; blocked by missing playwright-core",
+  "tier3": [
+    51,
+    77
+  ],
+  "tier2": [
+    443,
+    450
+  ]
+}

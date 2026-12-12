@@ -1,0 +1,28 @@
+{
+  "id": "prp_payphone",
+  "raw": "art-source/prp_payphone/raw-v1.png",
+  "rawCanvas": [
+    887,
+    1774
+  ],
+  "sourceBox": [
+    32,
+    9,
+    723,
+    1774
+  ],
+  "nativeCanvas": [
+    64,
+    128
+  ],
+  "destination": [
+    3,
+    2,
+    49,
+    126
+  ],
+  "pipeline": "preserve generated alpha; alpha128 cutoff; tight crop; NN fit; exact non-emissive palette0-34 without dithering; pedestal centred on bottom anchor",
+  "anchorShiftX": -4,
+  "nativeFullbrightPixels": 0,
+  "bottomAnchored": true
+}

@@ -6313,6 +6313,24 @@
   "status": "ok",
   "locked": true
  },
+ "assets/sprites/props/prp_payphone.png": {
+  "raw": "art-source/prp_payphone/raw-v1.png",
+  "box": [
+   32,
+   9,
+   723,
+   1774
+  ],
+  "at": [
+   3,
+   2,
+   49,
+   126
+  ],
+  "score": 0.122,
+  "status": "ok",
+  "locked": true
+ },
  "assets/sprites/props/prp_sandbags.png": {
   "raw": "art-source/prp_sandbags/raw.png",
   "box": [
